@@ -1,0 +1,6 @@
+# n | Arabic (Uthmani) | English translation
+1|تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ|Ruined are the hands of Abu Lahab, and ruined is he.
+2|مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ|His wealth did not help him, nor what he earned.
+3|سَيَصۡلَىٰ نَارٗا ذَاتَ لَهَبٖ|He will burn in a fire of blazing flame,
+4|وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ|and his wife too, the carrier of firewood,
+5|فِي جِيدِهَا حَبۡلٞ مِّن مَّسَدِۭ|with a rope of twisted fibre around her neck.

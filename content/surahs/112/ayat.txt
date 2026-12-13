@@ -1,0 +1,5 @@
+# n | Arabic (Uthmani) | English translation
+1|قُلۡ هُوَ ٱللَّهُ أَحَدٌ|Say, “He is Allah, One;
+2|ٱللَّهُ ٱلصَّمَدُ|Allah, the Eternal Refuge.
+3|لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ|He neither begets nor is begotten,
+4|وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ|and there is none comparable to Him.”

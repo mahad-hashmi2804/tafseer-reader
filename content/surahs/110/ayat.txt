@@ -1,0 +1,4 @@
+# n | Arabic (Uthmani) | English translation
+1|إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ|When the help of Allah comes, and the victory,
+2|وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجٗا|and you see people entering the religion of Allah in crowds,
+3|فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا|then glorify your Lord with praise and ask His forgiveness. He is always ready to accept repentance.

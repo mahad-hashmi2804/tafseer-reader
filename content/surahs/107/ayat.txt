@@ -1,0 +1,8 @@
+# n | Arabic (Uthmani) | English translation
+1|أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ|Have you seen the one who denies the Judgement?
+2|فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ|That is the one who roughly pushes away the orphan
+3|وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ|and does not urge the feeding of the poor.
+4|فَوَيۡلٞ لِّلۡمُصَلِّينَ|So woe to those who pray,
+5|ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ|who are heedless of their prayer,
+6|ٱلَّذِينَ هُمۡ يُرَآءُونَ|who make a show,
+7|وَيَمۡنَعُونَ ٱلۡمَاعُونَ|and withhold small kindnesses.

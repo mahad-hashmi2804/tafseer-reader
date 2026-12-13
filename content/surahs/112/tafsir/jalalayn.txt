@@ -1,0 +1,28 @@
+### 1
+> { قُلْ هُوَ ٱللَّهُ أَحَدٌ } فالله خبر «هو» و «أحد» بدل منه أو خبر ثان.
+= {Say, He is Allah, One}: "Allah" is the predicate of "He", and "One" is in apposition to it, or a second predicate.
+~ "He" is the subject and "Allah" its predicate; "One" either renames Allah or is a second predicate.
+@ خبر | khabar | predicate (grammar)
+@ بدل | badal | apposition
+
+### 2
+> { ٱللَّهُ ٱلصَّمَدُ } مبتدأ وخبر: أي المقصود في الحوائج على الدوام.
+= {Allah, al-Ṣamad}: subject and predicate, i.e. the One always turned to in every need.
+~ Allah is al-Ṣamad: the One people always turn to for everything they need.
+@ الصمد | al-ṣamad | the Eternal Refuge, the One turned to in need
+@ الحوائج | al-ḥawāʾij | needs
+
+### 3
+> { لَمْ يَلِدْ } لانتفاء مجانسته. { وَلَمْ يُولَدْ } لانتفاء الحدوث عنه.
+= {He does not beget}, because nothing is of His kind; {nor is He begotten}, because He has no beginning in time.
+~ He has no child, because nothing shares His nature; and no parent, because He did not come into being.
+@ مجانسة | mujānasa | being of the same kind
+@ الحدوث | al-ḥudūth | coming into being, temporality
+
+### 4
+> { وَلَمْ يَكُنْ لَّهُ كُفُواً أَحَدٌ } أي مكافئاً ومماثلاً و «له» متعلق ب «كفواً» وقُدِّم عليه لأنه مَحطُّ القصد بالنفي، وأَخَّر «أحد» وهو اسم «يكن» عن خبرها رعاية للفاصلة.
+= {And there is none kufuw to Him}, i.e. equal or like Him. "To Him" attaches to "kufuw" and is placed before it because it is the focus of the negation; "anyone", the subject of "is", is placed after its predicate to keep the verse-ending rhyme.
+~ No one is His equal or like Him. "To Him" comes first because the denial is about Him; "anyone", the grammatical subject, is moved to the end to keep the rhyme with "aḥad" in ayah 1.
+@ كفو / كفء | kufuw | equal, peer
+@ مماثل | mumāthil | similar, like
+@ محط القصد | maḥaṭṭ al-qaṣd | the focus of the intended meaning

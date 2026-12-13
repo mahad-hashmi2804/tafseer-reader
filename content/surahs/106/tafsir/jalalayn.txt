@@ -1,0 +1,29 @@
+### 1
+> { لإِيلَٰفِ قُرَيْشٍ }.
+= {For the īlāf of Quraysh}.
+~ The phrase is completed by what follows.
+@ إيلاف | īlāf | familiarity, accustomed security
+
+### 2
+> { إِيلَٰفِهِمْ } تأكيد وهو مصدر آلف بالمدّ { رِحْلَةَ ٱلشِّتآءِ } إلى اليمن { وَ } رحلة { الصَّيْفِ } إلى الشام في كل عام يستعينون بالرحلتين للتجارة على المقام بمكة لخدمة البيت الذي هو فخرهم، وهم ولد النضر بن كنانة.
+= {Their īlāf} is emphasis; it is the verbal noun of āllafa (with a long vowel). {The journey of winter} to Yemen {and} the journey of {summer} to Syria, every year. The two trading journeys helped them to stay in Makka to serve the House, which was their pride. They are the descendants of al-Naḍr ibn Kināna.
+~ The repetition "their īlāf" adds emphasis. Every year Quraysh made a winter caravan to Yemen and a summer caravan to Syria; this trade let them live in Makka and serve the Kaʿba, their great source of pride. Quraysh are the descendants of al-Naḍr ibn Kināna.
+@ تأكيد | taʾkīd | emphasis (grammar)
+@ مصدر | maṣdar | verbal noun
+@ رحلة | riḥla | journey
+@ الشام | al-Shām | Syria, the Levant
+@ فخر | fakhr | pride, glory
+
+### 3
+> { فَلْيَعْبُدُواْ } تعلق به ل «إيلاف» والفاء زائدة { رَبَّ هَٰذَا ٱلْبَيْتِ }.
+= {So let them worship}: the "for" of "for the īlāf" attaches to this verb, and the "so" (fa-) is extra; {the Lord of this House}.
+~ Grammatically, "For the security of Quraysh…" connects to "let them worship", and the "so" is an added particle: let them worship the Lord of this House because of that security.
+@ تعلق | taʿalluq | grammatical attachment
+@ زائدة | zāʾida | extra, redundant (particle)
+
+### 4
+> { ٱلَّذِى أَطْعَمَهُم مّن جُوعٍ } أي من أجله { وَءَامَنَهُمْ مِّنْ خَوْفِ } أي من أجله وكان يصيبهم الجوع لعدم الزرع بمكة وخافوا جيش الفيل.
+= {Who fed them min hunger}, i.e. because of it, {and made them safe min fear}, i.e. because of it. They used to suffer hunger because nothing was grown in Makka, and they feared the army of the elephant.
+~ "Min" here means "because of": He fed them because they were hungry — nothing grew in Makka — and made them safe because they were afraid, as they had been of the elephant army.
+@ من أجله | min ajlihi | because of it
+@ الزرع | al-zarʿ | crops, cultivation

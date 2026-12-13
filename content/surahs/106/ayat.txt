@@ -1,0 +1,5 @@
+# n | Arabic (Uthmani) | English translation
+1|لِإِيلَٰفِ قُرَيۡشٍ|For the security of Quraysh,
+2|إِۦلَٰفِهِمۡ رِحۡلَةَ ٱلشِّتَآءِ وَٱلصَّيۡفِ|their security in the journeys of winter and summer,
+3|فَلۡيَعۡبُدُواْ رَبَّ هَٰذَا ٱلۡبَيۡتِ|let them worship the Lord of this House,
+4|ٱلَّذِيٓ أَطۡعَمَهُم مِّن جُوعٖ وَءَامَنَهُم مِّنۡ خَوۡفِۭ|who fed them against hunger and made them safe from fear.

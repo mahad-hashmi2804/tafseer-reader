@@ -1,0 +1,6 @@
+# n | Arabic (Uthmani) | English translation
+1|قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ|Say, “I seek refuge in the Lord of daybreak
+2|مِن شَرِّ مَا خَلَقَ|from the evil of what He has created,
+3|وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ|and from the evil of darkness when it settles,
+4|وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ|and from the evil of those who blow on knots,
+5|وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ|and from the evil of an envier when he envies.”

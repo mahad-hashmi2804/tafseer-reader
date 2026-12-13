@@ -1,0 +1,41 @@
+### 1
+> { تَبَّتْ } خسرت { يَدآ أَبِى لَهَبٍ } أي جملته، وعبر عنها باليدين مجازاً لأنّ أكثر الأفعال تزاول بهما، وهذه الجملة دعاء { وَتَبَّ } خسر هو، وهذه خبر كقولهم: أهلكه الله وقد هلك.
+= {Tabbat}: may they lose — {the hands of Abū Lahab}, i.e. his whole self; it is expressed by "the hands" figuratively, because most actions are done with them. This clause is a prayer [against him]. {And tabba}: he has lost; this clause is a statement, as when people say "May Allah destroy him — and he has been destroyed."
+> ولما خوفه النبي بالعذاب فقال: إن كان ما يقول ابن أخي حقاً فإني أفتدي منه بمالي وولدي نزل:
+= When the Prophet warned him of the punishment, he said: "If what my nephew says is true, I will ransom myself from it with my wealth and my children." Then this was revealed:
+~ "Ruined are the hands of Abū Lahab" means ruin to the man himself; hands stand for the person because most deeds are done with them. The first clause is a curse, the second ("and ruined is he") a statement that it has happened. When warned of punishment, Abū Lahab boasted that if his nephew were right he would buy himself free with his wealth and sons; the next ayah answers that.
+@ تبّ | tabba | to perish, be ruined
+@ مجازاً | majāzan | figuratively
+@ دعاء | duʿāʾ | prayer, imprecation
+@ أفتدي | aftadī | I ransom myself
+
+### 2
+> { مَا أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ } أي كسبه، أي ولده وأغنى بمعنى يغني.
+= {His wealth did not avail him, nor what he earned}, i.e. his earnings, meaning his children. "Aghnā" (did avail) has the sense of "yughnī" (will avail).
+~ Neither his wealth nor his "earnings" — his children — will help him. The past tense here carries a future meaning.
+@ أغنى عن | aghnā ʿan | to avail, benefit
+@ كسب | kasb | earnings
+
+### 3
+> { سَيَصْلَىٰ نَاراً ذَاتَ لَهَبٍ } أي تلهُّب وتوقد فهي مآل تكنيته لتلهّب وجهه إشراقاً وحمرة.
+= {He will burn in a fire of lahab}, i.e. of flaming and blazing; this is where his nickname ends up, since he was called "Abū Lahab" because his face glowed with brightness and redness.
+~ He will burn in a blazing fire — the real fulfilment of his nickname, "Father of Flame", which he was given for his glowing, ruddy face.
+@ لهب | lahab | flame
+@ تكنية | takniya | giving a kunya (nickname "Abū …")
+@ مآل | maʾāl | outcome, where something ends up
+
+### 4
+> { وَٱمْرَأَتُهُ } عطف على ضمير «يصلى» سَوَّغه الفصلُ بالمفعول وصفته، وهي أمّ جميل { حَمَّالَةَ } بالرفع والنصب { ٱلْحَطَبِ } الشوك والسعدان تلقيه في طريق النبي صلى الله عليه وسلم.
+= {And his wife} is joined to the pronoun in "he will burn", which is permitted because the object and its description come between them; she is Umm Jamīl, {the carrier} — read with -u or -a — {of firewood}: thorns and saʿdān, which she threw in the path of the Prophet ﷺ.
+~ His wife, Umm Jamīl, will burn with him. She is "the carrier of firewood" because she used to scatter thorns and prickly saʿdān in the Prophet's ﷺ path. ("Ḥammāla" is read both ḥammālatu and ḥammālata.)
+@ عطف | ʿaṭf | conjunction (grammar)
+@ الشوك | al-shawk | thorns
+@ السعدان | al-saʿdān | a thorny plant
+
+### 5
+> { فِى جِيدِهَا } عنقها { حَبْلٌ مِّن مَّسَدٍ } أي ليف. وهذه الجملة حال من «حمالة الحطب» الذي هو نعت ل«امرأته» أو خبر مبتدأ مقدّر.
+= {On her jīd}: her neck, {is a rope of masad}, i.e. palm fibre. This clause describes the state of "the carrier of firewood", which is either an adjective of "his wife" or the predicate of an implied subject.
+~ Around her neck will be a rope of palm fibre. Grammatically the clause describes her as "carrier of firewood", a phrase that either qualifies "his wife" or stands as the predicate of an implied "she is".
+@ جيد | jīd | neck
+@ مسد / ليف | masad / līf | palm fibre
+@ حال | ḥāl | circumstantial clause (grammar)

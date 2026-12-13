@@ -1,0 +1,64 @@
+### 1,2,3,4
+> { هُوَ } ضمير الشأن، و { ٱللَّهُ أَحَدٌ } هو الشأن، كقولك هو زيد منطلق، كأنه قيل الشأن هذا، وهو أن الله واحد لا ثاني له. فإن قلت ما محل هو؟ قلت الرفع على الابتداء والخبر الجملة.
+= {He} is the pronoun of the matter (ḍamīr al-shaʾn), and {Allah is One} is the matter itself, as when you say "huwa Zaydun munṭaliq" (it is that Zayd is leaving) — as if it were said: the matter is this, namely that Allah is One, with no second. If you say: what is the grammatical position of "huwa"? I say: nominative as subject, and the predicate is the sentence.
+> فإن قلت فالجملة الواقعة خبراً لا بد فيها من راجع إلى المبتدأ، فأين الراجع؟
+= If you say: a sentence that serves as a predicate must contain something referring back to the subject, so where is the referent?
+> قلت حكم هذه الجملة حكم المفرد في قولك «زيد غلامك» في أنه هو المبتدأ في المعنى، وذلك أن قوله { ٱللَّهُ أَحَدٌ } هو الشأن الذي هو عبارة عنه، وليس كذلك «زيد أبوه منطلق» فإن زيداً والجملة يدلان على معنيين مختلفين، فلا بد مما يصل بينهما.
+= I say: this sentence is treated like a single word, as in your saying "Zayd is your servant", in that it is itself the subject in meaning; for His words {Allah is One} are the very "matter" that the pronoun stands for. That is not so in "Zayd, his father is leaving", where Zayd and the sentence point to two different meanings, so something must link them.
+~ "He" here is the "pronoun of the matter": it announces "the matter is this", and "Allah is One" is that matter. Grammatically "He" is the subject and the whole sentence "Allah is One" is the predicate. Such a predicate needs no pronoun pointing back, because the sentence is identical in meaning with "He", unlike a sentence such as "Zayd, his father is leaving", where Zayd and the clause are different things.
+
+> وعن ابن عباس قالت قريش يا محمد، صف لنا ربك الذي تدعونا إليه، فنزلت يعني الذي سألتموني وصفه هو الله، وأحد بدل من قوله، «الله». أو على هو أحد، وهو بمعنى واحد، وأصله وحد.
+= From Ibn ʿAbbās: Quraysh said, "O Muhammad, describe to us your Lord to whom you call us," so this was revealed — meaning: the one whose description you asked me for is Allah. "Aḥad" is in apposition to "Allah"; or it stands for "He is Aḥad". It means wāḥid (one), and its origin is waḥad.
+> وقرأ عبد الله وأبيّ «هو الله أحد» بغير { قُلْ } وفي قراءة النبي صلى الله عليه وسلم «الله أحد» بغير { قُلْ هُوَ } وقال من قرأ الله أحد، كان بعدل القرآن. وقرأ الأعمش «قل هو الله الواحد». وقرىء «أحد الله» بغير تنوين أسقط لملاقاته لام التعريف. ونحوه
+= ʿAbd Allāh [ibn Masʿūd] and Ubayy read "huwa Llāhu aḥad" without {Say}, and in the Prophet's ﷺ recitation it is "Allāhu aḥad" without {Say, He}. And he said: whoever recites "Allāhu aḥad", it is equal to the Qur'an. Al-Aʿmash read "Say: He is Allah, al-Wāḥid". It was also read "aḥadu Llāh" without nunation, dropped because it meets the lām of the definite article; similar to this is [the poet's line, not shown at the source].
+> والجيد هو التنوين، وكسره لالتقاء الساكنين. و { ٱلصَّمَدُ } فعل بمعنى مفعول، من صمد إليه إذا قصده، وهو السيد المصمود إليه في الحوائج.
+= The better reading is with nunation, given a kasra because of the meeting of two quiescent letters. {Al-Ṣamad} is a faʿal form with a passive meaning, from ṣamada ilayhi, "he headed for him"; it is the master who is turned to in needs.
+> والمعنى هو الله الذي تعرفونه وتقرّون بأنه خالق السمٰوات والأرض وخالقكم، وهو واحد متوحد بالإلٰهية لا يشارك فيها، وهو الذي يصمد إليه كل مخلوق ولا يستغنون عنه، وهو الغني عنهم { لَمْ يَلِدْ } لأنه لا يجانس، حتى يكون له من جنسه صاحبه فيتوالدا. وقد دلّ على هذا المعنى بقوله
+= The meaning is: He is Allah, whom you know and acknowledge to be the Creator of the heavens and the earth and your Creator. He is one, alone in divinity, sharing it with no one; He is the one to whom every creature turns, and they cannot do without Him, while He has no need of them. {He does not beget}, because He has no kind, so that He might have a mate of His kind with whom to produce offspring. He has indicated this meaning in His words
+> الأنعام 101. { وَلَمْ يُولَدْ } لأنّ كل مولود محدث وجسم، وهو قديم لا أوّل لوجوده وليس بجسم ولم يكافئه أحد، أي لم يماثله ولم يشاكله.
+= [al-Anʿām 6:101: "How could He have a son when He has no mate?"]. {Nor is He begotten}, because everything begotten is originated and a body, whereas He is eternal, with no beginning to His existence, and is not a body. And none is His equal, i.e. none is like or resembles Him.
+~ The surah answers Quraysh's demand that the Prophet ﷺ describe his Lord. "Aḥad" means one; some early codices lack "Say". Zamakhsharī prefers the reading "aḥadun Allāh" with its n sounded. "Al-Ṣamad" means the Master whom all seek out for their needs. In sum: the Allah you yourselves acknowledge as Creator is one in divinity, sought by all and needing no one. He has no child, because He has no equal of His kind to be a mate (as al-Anʿām 6:101 argues), and no parent, because whatever is born is a created body, while He is eternal and not a body.
+
+> ويجوز أن يكون من الكفاءة في النكاح، نفياً للصاحبة سألوه أن يصفه لهم، فأوحى إليه ما يحتوى على صفاته، فقوله { هُوَ ٱللَّهُ } إشارة لهم إلى من هو خالق الأشياء وفاطرها، وفي طيّ ذلك وصفه بأنه قادر عالم لأنّ الخلق يستدعي القدرة والعلم، لكونه واقعاً على غاية إحكام واتساق وانتظام. وفي ذلك وصفه بأنه حيّ سميع بصير. وقوله { أَحَدٌ } وصف بالوحدانية ونفي الشركاء.
+= It may also be from kafāʾa (suitability) in marriage, as a denial of a consort. They asked him to describe Him, so He revealed to him what contains His attributes. His words {He is Allah} point them to the One who is the Creator and Originator of things, and implicit in that is His description as powerful and knowing, because creation requires power and knowledge, since it occurs with the utmost precision, harmony and order. And in that is His description as living, hearing, seeing. His word {One} describes Him by oneness and denies partners.
+> وقوله { ٱلصَّمَدُ } وصف بأنه ليس إلاّ محتاجاً إليه، وإذا لم يكن إلاّ محتاجاً إليه فهو غني.
+= His word {al-Ṣamad} describes Him as One who is only needed [and never needs]; and if He is only needed, He is self-sufficient.
+> وفي كونه غنياً مع كونه عالماً أنه عدل غير فاعل للقبائح، لعلمه بقبح القبيح وعلمه بغناه عنه. وقوله { لَمْ يُولَدْ } وصف بالقدم والأوّلية.
+= From His being self-sufficient together with His being knowing, [it follows] that He is just and does no evil, since He knows the evil of what is evil and knows that He has no need of it. His word {nor is He begotten} describes Him as eternal and first.
+> وقوله { لَمْ يَلِدْ } نفي للشبه والمجانسة. وقوله { وَلَمْ يَكُنْ لَّهُ كُفُواً أَحَدٌ } تقرير لذلك وبت للحكم به، فإن قلت الكلام العربي الفصيح أن يؤخر الظرف الذي هو لغو غير مستقر ولا يقدم، وقد نصّ سيبويه على ذلك في كتابه، فما باله مقدّماً في أفصح كلام وأعربه؟
+= His word {He does not beget} denies likeness and sameness of kind. His word {And there is none equal to Him} confirms this and settles the judgement. If you say: in eloquent Arabic, an adverbial phrase that is merely attached (laghw), not a predicate, is put after, not before — Sībawayh states this in his Book — so why is it put first in the most eloquent and purest speech?
+> قلت هذا الكلام إنما سيق لنفي المكافأة عن ذات الباري سبحانه وهذا المعنى مصبه ومركزه هو هذا الظرف، فكان لذلك أهم شيء وأعناه، وأحقه بالتقدم وأحراه. وقرىء «كفؤاً» بضم الكاف والفاء.
+= I say: this speech is set out to deny that anything is equal to the Creator's essence, and the focus and centre of this meaning is this very phrase ["to Him"]; so it is the most important and relevant thing, and the most deserving and fitting to come first. It was also read "kufuʾan" with u on k and f,
+> وبضم الكاف وكسرها مع سكون الفاء فإن قلت لم كانت هذه السورة عدل القرآن كله على قصر منها وتقارب طرفيها؟
+= and with u or i on k and a quiescent f. If you say: why is this surah equal to the whole Qur'an, short as it is and close together as its ends are?
+> قلت لأمر ما يسود من يسود، وما ذاك إلا لاحتوائها على صفات الله تعالى وعدله وتوحيده، وكفى دليلاً من اعتراف بفضلها وصدق بقول رسول الله صلى الله عليه وسلم فيها إنّ علم التوحيد من الله تعالى بمكان، وكيف لا يكون كذلك والعلم تابع للمعلوم يشرف بشرفه، ويتضع بضعته ومعلوم هذا العلم هو الله تعالى وصفاته، وما يجوز عليه وما لا يجوز، فما ظنك بشرف منزلته وجلالة محله، وإنافته على كل علم، واستيلائه على قصب السبق دونه ومن ازدراه فلضعف علمه بمعلومه، وقلة تعظيمه له،
+= I say: there is a reason why those who lead, lead. It is only because it contains the attributes of Allah the Exalted, His justice and His oneness. It is proof enough, for whoever acknowledges its merit and believes the words of the Messenger of Allah ﷺ about it, that the science of tawḥīd holds a high place with Allah. How could it not, when knowledge follows its object, ennobled by its nobility and lowered by its lowliness? The object of this science is Allah the Exalted and His attributes, what may and may not be ascribed to Him. So what do you think of the nobility of its rank, the majesty of its place, its eminence over every other science and its taking the prize ahead of them? Whoever belittles it does so only because of his weak knowledge of its object, his lack of reverence for it,
+> وخلوه من خشيته، وبعده من النظر لعاقبته. اللهم احشرنا في زمرة العالمين بك العاملين لك، القائلين بعدلك وتوحيدك، الخائفين من وعيدك.
+= his want of fear of Him and his remoteness from considering his own end. O Allah, gather us among those who know You and act for You, who affirm Your justice and Your oneness, who fear Your threat.
+~ The surah sums up Allah's attributes. "He is Allah" points to the Creator, which implies power, knowledge, life, hearing and sight. "One" denies partners. "Al-Ṣamad" means He is needed by all and needs nothing, and since He is all-knowing and self-sufficient, He is also just and never does wrong. "Not begotten" means eternal; "does not beget" denies any likeness; "none equal" seals the point. "To Him" comes before "equal", against the usual rule in Sībawayh, because it is the heart of what is being denied. The surah equals the whole Qur'an because it contains Allah's attributes, justice and oneness, and the science of tawḥīd is the noblest of all, since a science is as noble as its object. (Zamakhsharī's stress on "justice" reflects his Muʿtazilī theology.)
+
+> وتسمى سورة الأساس لاشتمالها على أصول الدين، وروى أبيّ وأنس عن النبي صلى الله عليه وسلم
+= It is called "the Surah of the Foundation" because it contains the fundamentals of the religion. Ubayy and Anas related from the Prophet ﷺ:
+> " أسست السمٰوات السبع والأرضون السبع على قل هو الله أحد "
+= "The seven heavens and the seven earths were founded on 'Say: He is Allah, One'."
+> يعني ما خلقت إلاّ لتكون دلائل على توحيد الله ومعرفة صفاته التي نطقت بها هذه السورة.
+= Meaning: they were created only to be proofs of the oneness of Allah and of the knowledge of His attributes that this surah expresses.
+> عن رسول الله صلى الله عليه وسلم أنه سمع رجلاً يقرأ قل هو الله أحد فقال «وجبت». قيل يا رسول الله وما وجبت؟ قال
+= From the Messenger of Allah ﷺ: he heard a man reciting "Say: He is Allah, One" and said, "It is due." It was said, "O Messenger of Allah, what is due?" He said:
+> " وجبت له الجنة ".
+= "Paradise is due to him."
+~ The surah is also called "al-Asās", the Foundation, because it holds the roots of the faith; a report says the heavens and earth were founded on it, meaning they exist to point to the truths it states. Hearing a man recite it, the Prophet ﷺ said Paradise was now due to him.
+
+@ ضمير الشأن | ḍamīr al-shaʾn | the pronoun of the matter (introducing a statement)
+@ الراجع | al-rājiʿ | the referring pronoun
+@ بدل | badal | apposition
+@ التنوين | al-tanwīn | nunation
+@ التقاء الساكنين | iltiqāʾ al-sākinayn | meeting of two quiescent letters
+@ يجانس | yujānis | to be of the same kind
+@ محدث | muḥdath | originated, created in time
+@ قديم | qadīm | eternal, without beginning
+@ إحكام | iḥkām | precision, perfection
+@ لغو | laghw | a merely attached phrase (grammar)
+@ قصب السبق | qaṣab al-sabq | the winner's prize
+@ الأساس | al-asās | the foundation
+

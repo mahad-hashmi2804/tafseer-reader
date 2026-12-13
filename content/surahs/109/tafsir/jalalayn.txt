@@ -1,0 +1,37 @@
+### 1
+> { قُلْ يٰأَيُّهَا ٱلْكَٰفِرُونَ }.
+= {Say, O disbelievers}.
+~ The address that opens the declaration.
+@ الكافرون | al-kāfirūn | the disbelievers
+
+### 2
+> { لاَ أَعْبُدُ } في الحال { مَا تَعْبُدُونَ } من الأصنام.
+= {I do not worship} now {what you worship} of idols.
+~ At present I do not worship the idols you worship.
+@ في الحال | fī l-ḥāl | at present
+@ الأصنام | al-aṣnām | idols
+
+### 3
+> { وَلاَ أَنتُمْ عَٰبِدُونَ } في الحال { مآ أَعْبُدُ } وهو الله تعالى وحده.
+= {Nor are you worshippers} now {of what I worship}, which is Allah the Exalted alone.
+~ Nor do you at present worship the One I worship: Allah alone.
+
+### 4
+> { وَلا أَنَآ عَابِدٌ } في الاستقبال { مَّا عَبَدتُّمْ }.
+= {Nor will I be a worshipper} in the future {of what you have worshipped}.
+~ Nor will I in the future worship what you worship.
+@ الاستقبال | al-istiqbāl | the future
+
+### 5
+> { وَلاَ أَنتُمْ عَٰبِدُونَ } في الاستقبال { مَآ أَعْبُدُ } علم الله منهم أنهم لا يؤمنون، وإطلاق «ما» على الله على وجه المقابلة.
+= {Nor will you be worshippers} in the future {of what I worship}: Allah knew of them that they would not believe. "Mā" ("what") is used of Allah for the sake of parallelism.
+~ Nor will you in future worship what I worship, since Allah knew these particular men would never believe. "What" (rather than "Who") is used of Allah to mirror "what you worship".
+@ المقابلة | al-muqābala | parallelism, matching
+
+### 6
+> { لَكُمْ دِينُكُمْ } الشرك { وَلِىَ دِينِ } الإِسلام. وهذا قبل أن يؤمر بالحرب. وحذف ياء الإِضافة القراء السبعة وقفاً ووصلاً. وأثبتها يعقوب في الحالين.
+= {For you your religion}: polytheism, {and for me my religion}: Islam. This was before he was commanded to fight. The seven reciters drop the possessive -ī [of "dīnī"] both when pausing and when continuing; Yaʿqūb keeps it in both cases.
+~ Your religion is polytheism, mine is Islam. This was said before fighting was commanded. On the reading: the Seven reciters say "dīn" without the final -ī; Yaʿqūb pronounces "dīnī".
+@ الشرك | al-shirk | polytheism
+@ القراء السبعة | al-qurrāʾ al-sabʿa | the seven (canonical) reciters
+@ وقفاً ووصلاً | waqfan wa-waṣlan | when pausing and when joining

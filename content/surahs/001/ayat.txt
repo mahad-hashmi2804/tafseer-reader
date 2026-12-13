@@ -1,0 +1,8 @@
+# n | Arabic (Uthmani) | English translation
+1|بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ|In the name of Allah, the Most Compassionate, the Most Merciful.
+2|ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ|All praise belongs to Allah, Lord of the worlds,
+3|ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ|the Most Compassionate, the Most Merciful,
+4|مَٰلِكِ يَوۡمِ ٱلدِّينِ|Master of the Day of Judgement.
+5|إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ|You alone we worship, and You alone we ask for help.
+6|ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ|Guide us to the straight path,
+7|صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ|the path of those You have blessed, not of those who have earned anger, nor of those who have gone astray.

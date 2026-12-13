@@ -1,0 +1,49 @@
+### 1,2,3,4,5,6
+> قرىء «قل أعوذ» بحذف الهمزة ونقل حركتها إلى اللام، ونحوه.
+= It was also read "qul ʿaūdhu", dropping the hamza and moving its vowel to the l, and similar to it is
+> البقرة260. فإن قلت لم قيل { بِرَبّ ٱلنَّاسِ } مضافاً إليهم خاصة؟
+= [a similar case in al-Baqara 2:260; the quotation is not shown at the source]. If you say: why is it said {the Lord of mankind}, linked to them in particular?
+> قلت لأنّ الاستعاذة وقعت من شرّ الموسوس في صدور الناس، فكأنه قيل أعوذ من شرّ الموسوس إلى الناس بربهم الذي يملك عليهم أمورهم، وهو إلـٰههم ومعبودهم، كما يستغيث بعض الموالى إذا اعتراهم خطب بسيدهم ومخدومهم ووالي أمرهم.
+= I say: because refuge is sought from the evil of the one who whispers in the breasts of mankind; so it is as if it were said: I seek refuge from the evil of the one who whispers to people, in their Lord who has charge of their affairs and who is their God and the One they worship — just as servants, when calamity befalls them, call for help to their master, the one they serve and who has charge of their affairs.
+~ Some read "qul ʿaūdhu", softening the hamza. "Lord of mankind" is chosen because the danger is to people's hearts: one seeks refuge for people in their own Lord, as servants in trouble run to the master who rules their affairs.
+
+> فإن قلت { مَلِكِ ٱلنَّاسِ إِلَـٰهِ ٱلنَّاسِ } ما هما من رب الناس؟ قلت هما عطف بيان، كقولك سيرة أبي حفص عمر الفاروق.
+= If you say: {the King of mankind, the God of mankind} — what is their relation to "the Lord of mankind"? I say: they are explanatory appositions, as when you say "the life of Abū Ḥafṣ, ʿUmar al-Fārūq".
+> بين بملك الناس، ثم زيد بياناً بإلـٰه الناس، لأنه قد يقال لغيره رب الناس، كقوله
+= It is explained by "the King of mankind", then further explained by "the God of mankind", because "lord of men" may be said of others, as in His words
+> التوبة 31 وقد يقال ملك الناس. وأمّا { إِلَـٰهِ ٱلنَّاسِ } فخاص لا شركة فيه، فجعل غاية للبيان.
+= [al-Tawba 9:31: "They took their rabbis and monks as lords besides Allah"], and "king of men" may also be said [of others]. But {the God of mankind} is exclusive, with no sharing in it, so it is made the culmination of the explanation.
+> فإن قلت فهلا اكتفى بإظهار المضاف إليه الذي هو الناس مرّة واحدة؟
+= If you say: why was it not enough to state the governed noun, "mankind", openly just once?
+> قلت لأنّ عطف البيان للبيان، فكان مظنة للإظهار دون الإضمار { ٱلْوَسْوَاسِ } اسم بمعنى الوسوسة، كالزلزال بمعنى الزلزلة. وأمّا المصدر فوسواس بالكسر كزلزال.
+= I say: because explanatory apposition is for explaining, so it called for stating the noun openly rather than using a pronoun. {Al-waswās} is a noun meaning waswasa (whispering), as zalzāl means zalzala. The verbal noun, however, is wiswās with i, like zilzāl.
+> والمراد به الشيطان، سمي بالمصدر كأنه وسوسة في نفسه، لأنها صنعته وشغله الذي هو عاكف عليه. أو أريد ذو الوسواس. والوسوسة الصوت الخفي. ومنه وسواس الحلي.
+= What is meant by it is Satan, named by the verbal noun as if he were whispering itself, because it is his craft and the occupation he is devoted to. Or it means "the possessor of whispering". Waswasa is a hidden sound; from it comes "the waswās of jewellery" [its faint jingle].
+~ "King" and "God" explain "Lord" step by step: "lord" and "king" can be used of humans (as 9:31 shows of rabbis and monks), but "God of mankind" belongs to Allah alone, so it comes last as the climax. "Mankind" is repeated each time because explanation calls for clarity. "Al-waswās" means whispering, used as a name for Satan because whispering is his whole occupation; the word means a faint sound, like the tinkle of jewellery.
+
+> و { ٱلْخَنَّاسِ } الذي عادته أن يخنس، منسوب إلى الخنوس وهو التأخر كالعواج والبتات، لما روي عن سعيد بن جبير إذا ذكر الإنسان ربه خنس الشيطان وولى، فإذا غفل وسوس إليه { ٱلَّذِى يُوَسْوِسُ } يجوز في محله الحركات الثلاث، فالجر على الصفة، والرفع والنصب على الشتم، ويحسن أن يقف القارىء على { ٱلْخَنَّاسِ } ويبتدىء { ٱلَّذِى يُوَسْوِسُ } على أحد هذين الوجهين { مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ } بيان للذي يوسوس، على أن الشيطان ضربان جنى وإنسي، كما قال
+= {Al-khannās} is the one whose habit is to slink back; it is linked to khunūs, drawing back, like ʿawwāj and battāt; for it is reported from Saʿīd ibn Jubayr: when a person remembers his Lord, Satan slinks back and turns away, and when he is heedless, Satan whispers to him. {Who whispers}: all three case-endings are possible in its position: the genitive as an attribute, and the nominative and accusative as [an expression of] censure. It is good for the reciter to pause at {al-khannās} and begin {who whispers} on either of these two views. {From among jinn and mankind} explains the one who whispers, on the view that devils are of two kinds, jinn and human, as He said
+> الأنعام وعن أبي ذر رضي الله عنه قال لرجل هل تعوذت بالله من شيطان الإنس؟
+= [al-Anʿām 6:112: "devils of mankind and jinn"]. And it is reported that Abū Dharr said to a man: "Have you sought refuge in Allah from the devil among humans?"
+> ويجوز أن يكون من متعلقاً بيوسوس، ومعناه ابتداء الغاية، أي يوسوس في صدروهم من جهة الجنّ ومن جهة الناس، وقيل من الجنّة والناس بيان للناس، وأن اسم الناس ينطلق على الجنة، واستدلّوا بنفر و رجال في سورة الجن.
+= It is also possible that "from" attaches to "whispers", meaning the starting point, i.e. he whispers in their breasts from the direction of the jinn and from the direction of people. And it is said "from among jinn and mankind" explains "mankind", and that the word "people" applies to jinn too; they cite as evidence "a group" and "men" [used of jinn] in Surat al-Jinn.
+> وما أحقه لأن الجن سموا «جنا» لاجتنانهم، والناس «ناساً» لظهورهم، من الإيناس وهو الإبصار، كما سموا بشراً ولو كان يقع على الناس على القبيلين، وصحّ ذلك وثبت لم يكن مناسباً لفصاحة القرآن وبعده من التصنع. وأجود منه أن يراد بالناس الناسي، كقوله
+= How unlikely that is! For the jinn are called "jinn" because they are hidden, and people "nās" because they are visible, from īnās, which is seeing — just as they are called bashar. Even if "nās" could apply to both groups, and that were sound and established, it would not suit the eloquence of the Qur'an and its distance from affectation. Better than that is that "al-nās" means al-nāsī (the one who forgets), as in His words
+> القمر 6 كما قرىء
+= [al-Qamar 54:6: "the day the caller calls (yadʿu l-dāʿi)", where the final -ī is dropped], as it was also read
+> البقرة ثم يبين بالجنة والناس لأنّ الثقلين هما النوعان الموصوفان بنسيان حق الله عزّ وجلّ. وعن رسول الله صلى الله عليه وسلم
+= [al-Baqara 2:199: "min ḥaythu afāḍa l-nāsi", read "al-nāsī"]; then it is explained by "jinn and mankind", because these two weighty kinds are the ones described as forgetting the right of Allah, Mighty and Majestic. From the Messenger of Allah ﷺ:
+> " لقد أنزلت عليّ سورتان ما أنزل مثلهما، وإنك لن تقرأ سورتين أحب ولا أرضى عند الله منهما "
+= "Two surahs have been revealed to me the like of which have never been revealed, and you will never recite two surahs more beloved or more pleasing to Allah than them,"
+> يعني المعوذتين. ويقال للمعوذتين المقشقشتان.
+= meaning the two refuge-surahs (al-Muʿawwidhatān). The two are also called al-Muqashqishatān [the two that cure of hypocrisy].
+~ "Al-khannās" is the one who habitually slinks away: Satan retreats when a person remembers Allah and returns to whisper when he forgets. A reciter may pause after "al-khannās" and start afresh with "who whispers". "From among jinn and mankind" most likely means the whisperer may be a jinn or a human devil (6:112); Abū Dharr spoke of seeking refuge from the human devil. Zamakhsharī rejects the view that "mankind" can include jinn: jinn are named for being hidden, humans for being seen. A better alternative, he says, is to read "al-nās" as "al-nāsī", "the forgetful", with jinn and humans as the two kinds who forget Allah's due. He closes with the Prophet's ﷺ praise of the two refuge-surahs, also called "al-Muqashqishatān".
+
+@ عطف بيان | ʿaṭf bayān | explanatory apposition
+@ الإظهار / الإضمار | al-iẓhār / al-iḍmār | stating a noun / using a pronoun
+@ الوسواس | al-waswās | whispering; the whisperer
+@ الخنوس | al-khunūs | slinking back, retreating
+@ الشتم | al-shatm | censure (as a grammatical function)
+@ الثقلان | al-thaqalān | the two weighty kinds (jinn and humans)
+@ المعوذتان | al-muʿawwidhatān | the two surahs of seeking refuge
+

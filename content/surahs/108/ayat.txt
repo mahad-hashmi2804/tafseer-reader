@@ -1,0 +1,4 @@
+# n | Arabic (Uthmani) | English translation
+1|إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ|We have given you al-Kawthar.
+2|فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ|So pray to your Lord and sacrifice.
+3|إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ|It is your hater who is cut off.

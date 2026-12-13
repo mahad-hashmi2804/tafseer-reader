@@ -1,0 +1,37 @@
+### 1
+> { قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ } الصبح.
+= {Say, I seek refuge in the Lord of al-falaq}: the dawn.
+~ "Al-falaq" is daybreak.
+@ الفلق | al-falaq | daybreak, the dawn
+@ أعوذ | aʿūdhu | I seek refuge
+
+### 2
+> { مِن شَرِّ مَا خَلَقَ } من حيوان مكلف وغير مكلف وجماد كالسم وغير ذلك.
+= {From the evil of what He created}: of living beings, morally responsible and not, and of inanimate things such as poison, and so on.
+~ From the harm of everything created: responsible beings and animals, and lifeless things such as poison.
+@ مكلف | mukallaf | morally responsible
+@ جماد | jamād | inanimate thing
+@ السم | al-summ | poison
+
+### 3
+> { وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ } أي الليل إذا أظلم، أوالقمر إذا غاب.
+= {And from the evil of a ghāsiq when it waqaba}, i.e. the night when it grows dark, or the moon when it sets.
+~ "Ghāsiq" is the night as it darkens, or the moon when it disappears.
+@ غاسق | ghāsiq | darkness; the darkening night
+@ وقب | waqaba | to come on, settle; to set
+
+### 4
+> { وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ } السواحر تنفث { فِى ٱلْعُقَدِ } التي تعقدها في الخيط تنفخ فيها بشيء تقوله من غير ريق. وقال الزمخشري معه كبنات لبيد المذكور.
+= {And from the evil of al-naffāthāt}: sorceresses who blow {on the knots} they tie in a thread, blowing on them with something they say, without spittle. Al-Zamakhsharī says "with it" [i.e. with spittle] — like the daughters of the Labīd mentioned.
+~ "Those who blow on knots" are sorceresses who tie knots in a thread and breathe spells over them — without spittle, though Zamakhsharī says with it — like the daughters of Labīd (the man said to have bewitched the Prophet ﷺ).
+@ النفاثات | al-naffāthāt | women who blow (on knots)
+@ السواحر | al-sawāḥir | sorceresses
+@ العقد | al-ʿuqad | knots
+@ ريق | rīq | spittle
+
+### 5
+> { وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ } أظهر حسده وعمل بمقتضاه كلبيد المذكور من اليهود الحاسدين للنبي صلى الله عليه وسلم، وذكر الثلاثة الشامل لها «ما خلق» بعده لشدّة شرها.
+= {And from the evil of an envier when he envies}: shows his envy and acts on it, like the Labīd mentioned, one of the Jews who envied the Prophet ﷺ. These three are mentioned after "what He created", which already includes them, because of the severity of their evil.
+~ The envier is harmful once he shows his envy and acts on it, as Labīd did. Darkness, sorcery and envy are already covered by "what He created", but they are named separately because their harm is so great.
+@ حاسد | ḥāsid | envier
+@ مقتضى | muqtaḍā | what something requires; acting on it

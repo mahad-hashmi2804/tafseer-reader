@@ -1,0 +1,32 @@
+### 1,2,3,4,5,6
+> المخاطبون كفرة مخصوصون قد علم الله منهم أنهم لا يؤمنون. روي أنّ رهطاً من قريش قالوا يا محمد، هلم فاتبع ديننا ونتبع دينك تعبد آلهتنا سنة ونعبد إلٰهك سنة، فقال «معاذ الله أن أشرك بالله غيره» فقالوا فاستلم بعض آلهتنا نصدقك ونعبد إلٰهك، فنزلت فغدا إلى المسجد الحرام وفيه الملأ من قريش فقام على رؤوسهم فقرآها عليهم. فأيسوا.
+= Those addressed are particular disbelievers of whom Allah knew that they would not believe. It is related that a group of Quraysh said: "O Muhammad, come, follow our religion and we will follow yours: you worship our gods for a year, and we worship your God for a year." He said, "Allah forbid that I should associate anyone else with Him." They said, "Then touch some of our gods and we will believe you and worship your God." So this was revealed, and the next morning he went to the Sacred Mosque, where the chiefs of Quraysh were gathered, stood over them and recited it to them, and they gave up hope.
+~ The surah addresses specific disbelievers whom Allah knew would never believe. Quraysh had proposed a compromise — alternate years of worship, or at least touching their idols — and after the surah came down the Prophet ﷺ recited it to their chiefs at the Kaʿba, and they gave up.
+
+> { لاَ أَعْبُدُ } أريدت به العبادة فيما يستقبل، لأنّ «لا» لا تدخل إلاّ على مضارع في معنى الاستقبال، كما أن «ما» لا تدخل إلاّ على مضارع في معنى الحال، ألا ترى أن «لن» تأكيد فيما تنفيه «لا».
+= {I do not worship}: what is meant is worship in the future, because "lā" only comes before an imperfect verb with a future sense, just as "mā" only comes before an imperfect with a present sense. Do you not see that "lan" is an emphatic form of what "lā" negates?
+> وقال الخليل في «لن» أنّ أصله «لا أن» والمعنى لا أفعل في المستقبل ما تطلبونه مني من عبادة آلهتكم، ولا أنتم فاعلون فيه ما أطلب منكم من عبادة إلٰهي { وَلا أَنَا عَابِدٌ مَّا عَبَدتُّمْ } أي وما كنت قطّ عابداً فيما سلف ما عبدتم فيه يعني لم تعهد مني عبادة صنم في الجاهلية، فكيف ترجى مني في الإسلام { وَلاَ أَنتُمْ عَـٰبِدُونَ مَا أَعْبُدُ } أي وما عبدتم في وقت ما أنا على عبادته. فإن قلت فهلا قيل ما عبدت، كما قيل ما عبدتم؟
+= Al-Khalīl said of "lan" that its origin is "lā an". So the meaning is: I will not do in the future what you ask of me, worshipping your gods, and you will not do in it what I ask of you, worshipping my God. {Nor am I a worshipper of what you have worshipped}, i.e. I was never in the past a worshipper of what you worshipped — meaning, no worship of an idol was ever known of me in the Jāhiliyya, so how could it be hoped for from me in Islam? {Nor are you worshippers of what I worship}, i.e. you did not at any time worship what I am worshipping. If you say: then why was it not said "what I worshipped", as it was said "what you worshipped"?
+> قلت لأنهم كانوا يعبدون الأصنام قبل المبعث، وهو لم يكن يعبد الله تعالى في ذلك الوقت. فإن قلت فلم جاء على «ما» دون «من»؟
+= I say: because they used to worship idols before the Prophet's mission, whereas he was not [yet] worshipping Allah [in the form of this religion] at that time. If you say: then why does it use "mā" (what) rather than "man" (who)?
+> قلت لأن المراد الصفة، كأنه قال لا أعبد الباطل، ولا تعبدون الحق.
+= I say: because what is meant is the attribute, as if He had said: I do not worship falsehood, and you do not worship the truth.
+> وقيل إن «ما» مصدرية، أي لا أعبد عبادتكم، ولا تعبدون عبادتي { لَكُمْ دِينُكُمْ وَلِىَ دِينِ } لكم شرككم، ولي توحيدي.
+= And it is said that "mā" is the verbal-noun particle, i.e. I do not worship as you worship, and you do not worship as I worship. {For you your religion and for me mine}: for you your polytheism, and for me my tawḥīd.
+~ Zamakhsharī reads the repetition as covering different times. "Lā aʿbudu" refers to the future (lā negates the future, mā the present): I will not worship your gods, nor will you worship mine. Ayat 4–5 then refer to the past: I never worshipped idols, even before Islam, and you never worshipped what I worship. The verb for the Prophet is not "I worshipped" because before his mission he did not yet practise this worship, while they had always worshipped idols. "What" rather than "Who" is used because the point is the quality of the object: I do not worship falsehood, you do not worship the truth. Alternatively "mā" means "the way": I do not worship as you do. "For you your religion" means your shirk; "for me mine" means tawḥīd.
+
+> والمعنى أني نبيّ مبعوث إليكم لأدعوكم إلى الحق والنجاة، فإذا لم تقبلوا مني ولم تتبعوني، فدعونى كفافاً ولا تدعوني إلى الشرك. عن رسول الله صلى الله عليه وسلم
+= The meaning is: I am a prophet sent to you to call you to the truth and salvation; so if you do not accept from me and do not follow me, then leave me alone and do not call me to polytheism. From the Messenger of Allah ﷺ:
+> " من قرأ سورة الكافرون فكأنما قرأ ربع القرآن وتباعدت منه مردة الشياطين، وبرىء من الشرك ويعافي من الفزع الأكبر ".
+= "Whoever recites the surah al-Kāfirūn, it is as if he had recited a quarter of the Qur'an; the rebellious devils keep far from him, he is free of polytheism, and he is kept safe from the Greatest Terror."
+~ The final ayah is not approval of their religion but a demand to be left alone: I was sent to call you to the truth; if you refuse, at least do not call me to shirk. A hadith on the surah's merit closes the comment.
+
+@ رهط | rahṭ | a group (of men)
+@ استلم | istalama | to touch (an idol or the Black Stone)
+@ المضارع | al-muḍāriʿ | the imperfect verb
+@ الاستقبال / الحال | al-istiqbāl / al-ḥāl | the future / the present
+@ المبعث | al-mabʿath | the start of the Prophet's mission
+@ ما مصدرية | mā maṣdariyya | mā as a verbal-noun particle
+@ كفافاً | kafāfan | leaving one alone, with no claim either way
+@ الفزع الأكبر | al-fazaʿ al-akbar | the Greatest Terror (of the Last Day)
+
