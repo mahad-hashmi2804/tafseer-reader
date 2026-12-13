@@ -1,87 +1,156 @@
 ### 1
 > استفهام تقريري وقد بيّنّا غير مرة أن الاستفهام التقريري كثيراً ما يكون على نفي المقرَّر بإثباته للثقة بأن المقرَّر لا يسعه إلا إثبات المنفي وانظر عند قوله تعالى
-
+= An interrogative of affirmation (istifhām taqrīrī). We have explained more than once that the interrogative of affirmation is often put on the negation of what is affirmed, out of confidence that the one asked to affirm can do nothing but affirm what is negated. See at His words, exalted:
 > في سورة البقرة 243. والاستفهام التقريري هنا مجاز بعلاقة اللزوم وهو مجاز كثر استعماله في كلامهم فصار كالحقيقة لشهرته.
+= [Sura 2:243: "Have you not considered those who left their homes in thousands, fearing death?"] in Sūrat al-Baqara 243. The interrogative of affirmation here is a figure by the relation of entailment, and it is a figure whose use has become so frequent in their speech that, by its fame, it has become like literal usage.
 > وعليه فالتقرير مستعمل مجازاً في التكريم إشارة إلى أن ذلك كان إرهاصاً للنبيء صلى الله عليه وسلم فيكون من باب قوله
-
+= Accordingly, the affirmation is used figuratively for honouring, pointing out that this was a herald (irhāṣ) for the Prophet ﷺ; so it is of the kind of His words:
 > البلد 1، 2، وفيه مع ذلك تعريض بكفران قريش نعمة عظيمة من نعم الله عليهم إذ لم يزالوا يعبدون غيره. والخطاب للنبيء صلى الله عليه وسلم كما يقتضيه قوله { ربك }. فمهيع هذه الآية شبيه بقوله تعالى
-
+= [Sura 90:1–2: "I swear by this city — and you are a dweller in this city"] al-Balad 1, 2. And in it, besides that, is an implied reproach of Quraysh's ingratitude for a great blessing of Allah's blessings upon them, since they continued worshipping others than Him. The address is to the Prophet ﷺ, as His words {your Lord} require. So the course of this verse resembles His words, exalted:
 > الضحى 6 الآيات وقوله
-
+= [Sura 93:6: "Did He not find you an orphan and give refuge?"] aḍ-Ḍuḥā 6, the verses; and His words:
 > البلد 1، 2 على أحد الوجوه المتقدمة. فالرؤية يجوز أن تكون مجازية مستعارة للعلم البالغ من اليقين حد الأمر المرئي لتواتر ما فعل الله بأصحاب الفيل بين أهل مكة وبقاء بعض آثار ذلك يشاهدونه.
+= [Sura 90:1–2: "I swear by this city — and you are a dweller in this city"] al-Balad 1, 2, on one of the interpretations mentioned earlier. So the seeing may be figurative, borrowed for knowledge that reaches in certainty the level of something seen, because of the mass transmission among the people of Mecca of what Allah did to the People of the Elephant, and the survival of some of its traces which they could see.
 > وقال أبو صالح رأيت في بيت أم هاني بنتِ أبي طالب نحواً من قفيزين من تلك الحجارة سُوداً مخططة بحمرة.
+= Abū Ṣāliḥ said: I saw in the house of Umm Hāniʾ bint Abī Ṭālib about two qafīz of those stones, black, streaked with red.
+~ "Have you not seen how your Lord dealt with the People of the Elephant?" is a question expecting "yes" — a usage so common it is almost literal (compare al-Baqara 2:243). Here it honours the Prophet ﷺ: the event, in the year of his birth, heralded his prophethood (compare al-Balad 90:1–2), and it also reproaches Quraysh for ingratitude, since they kept worshipping others. "Your Lord" shows it is addressed to him, as in aḍ-Ḍuḥā 93:6. "Seen" may mean knowing with certainty, because the story was widely reported in Mecca and traces remained: Abū Ṣāliḥ saw about two qafīz of the stones, black streaked with red, in Umm Hāniʾ's house.
+
+@ ألم تر | a-lam tara | have you not seen?
+@ أصحاب الفيل | aṣḥāb al-fīl | the People of the Elephant
+@ إرهاص | irhāṣ | a sign heralding a prophet before his mission
 > وقال عتاب بن أسِيدْ أدركت سائس الفيل وقائده أعميين مُقْعَدين يستطعمان الناس.
+= ʿAttāb ibn Asīd said: I met the keeper of the elephant and its leader, both blind and crippled, begging people for food.
 > وقالت عائشة لقد رأيْتُ قائد الفيل وسائقه أعمَيين يستطعمان الناس. وفعل الرؤية معلق بالاستفهام.
+= And ʿĀʾisha said: I saw the leader of the elephant and its driver, blind, begging people for food. The verb of seeing is suspended by the interrogative.
 > ويجوز أن تكون الرؤية بصرية بالنسبة لمن تجاوز سنهُ نيفاً وخمسين سنة عند نزول الآية ممن شهد حادث الفيل غلاماً أو فتى مثل أبي قحافة وأبي طالب وأبي بن خلف.
-
+= It is also possible that the seeing is visual, in relation to whoever was over fifty-some years old at the time of the verse's revelation, of those who witnessed the event of the elephant as a boy or a youth, like Abū Quḥāfa, Abū Ṭālib and Ubayy ibn Khalaf.
 > و { كيف } للاستفهام سَدّ مسدّ مفعوليْ أو مفعول { تَر } ، أي لم تر جواب هذا الاستفهام، كما تقول علمتُ هل زيد قائم؟ وهو نصب على الحال من فاعل { تَر }.
+= {Kayfa} (how) is interrogative, standing in place of the two objects — or the object — of {tara}; i.e. have you not seen the answer to this question, as you say "I knew whether Zayd is standing". It is in the accusative as a circumstantial of the subject of {tara}.
 > ويجوز أن يكون { كيف } مجرداً عن معنى الاستفهام مراداً منه مجرد الكيفية فيكون نصباً على المفعول به.
+= It is also possible that {kayfa} is stripped of the interrogative sense, meant for mere manner, and so it is in the accusative as direct object.
 > وإيثار { كيف } دون غيره من أسماء الاستفهام أو الموصول فلم يقل ألم تر ما فعل ربك، أو الذي فعل ربك، للدلالة على حالة عجيبة يستحضرها من يعلم تفصيل القصة.
+= Choosing {kayfa} rather than other interrogative or relative nouns — He did not say "have you not seen what your Lord did", or "that which your Lord did" — is to indicate a wondrous state which one who knows the details of the story brings to mind.
+~ ʿAttāb ibn Asīd and ʿĀʾisha both saw the elephant's handler and driver blind and crippled, begging for food. Or "seen" may be literal for those over fifty at the time, who saw it as boys or youths — Abū Quḥāfa, Abū Ṭālib, Ubayy ibn Khalaf. "How" either serves as the object of "see" (see the answer to "how…?") or simply means "the manner". "How" rather than "what" evokes the astonishing details known to those who know the story.
+
 > وأوثر لفظ { فعل ربك } دون غيره لأن مدلول هذا الفعل يعم أعمالاً كثيرة لا يدل عليها غيره.
+= The expression {your Lord dealt (faʿala)} was chosen rather than another because the meaning of this verb embraces many deeds that nothing else indicates.
 > وجيء في تعريف الله سبحانه بوصف رب مضافاً إلى ضمير النبي صلى الله عليه وسلم إيماء إلى أن المقصود من التذكير بهذه القصة تكريم النبي صلى الله عليه وسلم إرهاصاً لنبوءته إذ كان ذلك عام مولده.
-
+= In referring to Allah, glorified, the description Rabb was brought, annexed to the pronoun of the Prophet ﷺ, alluding that the aim of reminding of this story is honouring the Prophet ﷺ as a herald of his prophethood, since that was the year of his birth.
 > وأصحاب الفيل الحَبشة الذين جاءوا مكة غازين مضمِرين هدم الكعبة انتقاماً من العرب من أجل ما فعله أحد بني كنانة الذين كانوا أصحاب النسيء في أشهر الحج.
-
+= The People of the Elephant are the Abyssinians who came to Mecca as invaders intending to demolish the Kaʿba in revenge on the Arabs for what one of Banū Kināna — who were the people of the nasīʾ (intercalation) in the months of Ḥajj — had done.
 > وكان خبر ذلك وسببه أن الحبشة قد ملكوا اليمن بعد واقعة الأخدود التي عَذَّب فيها الملكُ ذو نواس النصارى، وصار أمير الحبشة على اليمن رجلاً يقال له أبرهة وأن أبرهة بنى كنيسة عظيمة في صنعاء دعاها القَلِيس بفتح القاف وكسر اللام بعدما تحتية ساكنة، وبعضهم يقولها بضم القاف وفتح اللام وسكون التحتية. وفي «القاموس» بضم القاف وتشديد اللام مفتوحة وسكون الياء.
+= The account of it and its cause is that the Abyssinians had ruled Yemen after the event of the Trench, in which King Dhū Nuwās tortured the Christians; and the Abyssinian governor over Yemen became a man called Abraha. Abraha built a great church in Ṣanʿāʾ which he called al-Qalīs (with fatḥa on the qāf, kasra on the lām, then a vowelless yāʾ); some say it al-Qulays, with ḍamma on the qāf, fatḥa on the lām and a vowelless yāʾ; and in al-Qāmūs: al-Qullays, with ḍamma on the qāf, a doubled lām with fatḥa, and a vowelless yāʾ.
 > وكتبه السهيلي بنون بعد اللام ولم يضبطه وزعم أنه اسم مأخوذ من معاني القَلْس للارتفاع.
+= As-Suhaylī wrote it with a nūn after the lām and did not vocalize it, and claimed it is a name taken from the meanings of qals, for height,
 > ومنه القلنسوة واقتصر على ذلك ولم أعرف أصل هذا اللفظ فإما أن يكون اسم جنس للكنيسة ولعل لفظ كنيسة في العربية معرّب منه، وإما أن يكون علماً وضعوه لهذه الكنيسة الخاصة وأراد أن يصرف حج العرب إليها دون الكعبة فروي أن رجلاً من بني فُقَيم من بني كنانة وكانوا أهل النسيء للعرب كما تقدم عند قوله تعالى
+= from which comes qalansuwa (tall cap); and he limited himself to that. I have not known the origin of this word: either it is a generic noun for church — and perhaps the word kanīsa in Arabic is Arabized from it — or it is a proper name they set for this particular church. He wanted to divert the Arabs' pilgrimage to it rather than the Kaʿba. It is narrated that a man of Banū Fuqaym of Banū Kināna — and they were the people of the nasīʾ for the Arabs, as went before at His words, exalted:
+~ "Dealt with" covers the many things Allah did. "Your Lord" ties the story to honouring the Prophet ﷺ, born that year. The People of the Elephant were the Abyssinians who marched on Mecca to destroy the Kaʿba, in revenge for what a man of Kināna (the clan in charge of calendar intercalation) had done. After the Trench massacre in which Dhū Nuwās tortured the Christians, Abyssinia ruled Yemen under Abraha, who built a great church in Ṣanʿāʾ, al-Qalīs (also given as al-Qulays or al-Qullays; as-Suhaylī links it to "qals", height, as in qalansuwa — perhaps the root of "kanīsa", or the church's own name), meaning to draw the Arabs' pilgrimage away from the Kaʿba.
 
+@ القليس | al-qalīs | Abraha's cathedral in Ṣanʿāʾ
+@ النسيء | an-nasīʾ | the pre-Islamic intercalation/postponement of sacred months
 > في سورة براءة 37، قَصد الكنانيُّ صنعاء حتى جاء القليس فأحدث فيها تحقيراً لها ليتسامَعَ العربُ بذلك فغضب أبرهة وأزمع غزو مكة ليهدم الكعبة وسار حتى نزل خارج مكة ليلاً بمكان يقال له المُغَمَّس كمعظم موضع قرب مكة في طريق الطائف أو ذو الغميس لم أر ضبطه وأرسل إلى عبد المطلب ليحذره من أن يحاربوه وجرى بينهما كلام، وأمر عبد المطلب آله وجميع أهل مكة بالخروج منها إلى الجبال المحيطة بها خشية من معرة الجيش إذا دخلوا مكة.
+= [Sura 9:37: "Indeed, the postponing (an-nasīʾ) is an increase in disbelief…"] in Sūrat Barāʾa 37 — the Kinānī headed for Ṣanʿāʾ until he came to al-Qalīs and defiled it, in contempt of it, so that the Arabs would hear of that. Abraha became angry and resolved to raid Mecca to demolish the Kaʿba. He marched until he camped outside Mecca at night at a place called al-Mughammas (like muʿaẓẓam), a spot near Mecca on the road to aṭ-Ṭāʾif — or Dhū al-Ghumays, I have not seen its vocalization. He sent to ʿAbd al-Muṭṭalib to warn him against fighting him, and words passed between them. ʿAbd al-Muṭṭalib ordered his family and all the people of Mecca to leave it for the mountains surrounding it, for fear of the army's ravages if they entered Mecca.
 > فلما أصبح هيّأ جَيْشه لدخول مكة وكان أبرهة راكباً فيلاً وجيشه معه فبينا هو يَتهيّأ لذلك إذ أصاب جنده داء عضال هو الجُدريّ الفتاك يتساقط منه الأنامل، ورأوا قبل ذلك طيراً ترميهم بحجارة لا تصيب أحداً إلا هلك وهي طير من جند الله فهلك معظم الجيش وأدبر بعضهم ومرض أبرهة فقفل راجعاً إلى صنعاء مريضاً، فهلك في صنعاء وكفى الله أهل مكة أمر عدوّهم.
+= When morning came he readied his army to enter Mecca. Abraha was riding an elephant, with his army with him. While he was preparing for that, a grievous disease struck his soldiers — deadly smallpox, from which fingertips fell off; and before that they had seen birds pelting them with stones which struck no one without his perishing; and they were birds of Allah's soldiers. Most of the army perished, some of them turned back, and Abraha fell ill and went back to Ṣanʿāʾ sick, and perished in Ṣanʿāʾ; and Allah sufficed the people of Mecca against their enemy.
 > وكان ذلك في شهر محرم الموافق لشهر شباط فبراير سنة 570 بعد ميلاد عيسى عليه السلام، وبعد هذا الحادث بخمسين يوماً ولد النبي على أصح الأخبار وفيها اختلاف كثير.
+= That was in the month of Muḥarram, corresponding to the month of Shubāṭ (February) of the year 570 after the birth of ʿĪsā, peace be upon him; and fifty days after this event the Prophet was born, according to the soundest reports, though there is much disagreement about it.
 > والتعريف في { الفيل } للعهد، وهو فيل أبرهة قائد الجيش كما قالوا للجيش الذي خرج مع عائشة أم المؤمنين أصحاب الجَمل يريدون الجمل الذي كانت عليه عائشة، مع أن في الجيش جمالاً أخرى.
+= The definiteness in {the elephant} is for familiarity: it is the elephant of Abraha, the army's commander — as they said of the army that went out with ʿĀʾisha, Mother of the Believers, "the People of the Camel", meaning the camel ʿĀʾisha was on, although there were other camels in the army.
 > وقد قيل إن جيش أبرهة لم يكن فيه إلا فيل واحد، وهو فيل أبرهة، وكان اسمه محمود. وقيل كان فيه فِيَلَة أخرى، قيل ثمانية وقيل اثنا عشر. وقال بعضٌ ألف فيل. ووقع في رجز ينسب إلى عبد المطلب
+= It has been said that there was only one elephant in Abraha's army, Abraha's elephant, and its name was Maḥmūd. It has been said there were other elephants in it — said to be eight, and said to be twelve; and someone said a thousand elephants. And in a rajaz attributed to ʿAbd al-Muṭṭalib there occurs: [verse not shown at the source]
+~ (see at-Tawba 9:37) — a Kinānī defiled al-Qalīs to spread contempt for it. Enraged, Abraha marched on Mecca and camped by night at al-Mughammas on the Ṭāʾif road. He sent warning to ʿAbd al-Muṭṭalib, who ordered the Meccans into the surrounding mountains. In the morning, as Abraha on his elephant prepared to enter, his troops were struck by a lethal smallpox that made fingertips drop off, and before that birds pelted them with stones that killed whoever they hit. Most died, some fled, and Abraha returned sick to Ṣanʿāʾ and died there. This was in Muḥarram, February 570 CE; the Prophet ﷺ was born fifty days later by the soundest (though disputed) reports. "The elephant" is Abraha's own — just as "the People of the Camel" refers to ʿĀʾisha's camel. Some say it was the only one, named Maḥmūd; others say eight, twelve, or even a thousand, and a rajaz attributed to ʿAbd al-Muṭṭalib speaks of elephants:
 
 > فيكون التعريف تعريف الجنس ويكون العهد مستفاداً من الإِضافة. والفيل حيوان عظيم من ذوات الأربع ذواتِ الخف، من حيوان البلاد الحارة ذات الأنهار من الهند والصين والحبشة والسودان، ولا يوجد في غير ذلك إلا مجلوباً، وهو ذكي قابل للتأنس والتربية، ضخم الجثة أضخم من البعير، وأعلى منه بقليل وأكثر لحماً وأكبر بطناً.
-
+= — so the definiteness would be that of genus, and the familiarity is gained from the annexation. The elephant is a huge four-footed animal with padded feet, of the animals of hot lands with rivers — India, China, Abyssinia and the Sudan — and it is not found elsewhere except imported. It is intelligent, capable of being tamed and trained, huge of body, bigger than the camel, a little taller than it, with more flesh and a bigger belly.
 > وخف رجله يشبه خف البعير وعنقه قصير جداً له خرطوم طويل هو أنفه يتناول به طعامه وينتشق به الماء فيفرغه في فيه ويدافع به عن نفسه يختطف به ويلويه على ما يريد أذاه من الحيوان، ويلقيه على الأرض ويدوسه بقوائمه.
+= The pad of its foot resembles the pad of a camel's foot. Its neck is very short. It has a long trunk, which is its nose: it takes its food with it, sucks up water with it and empties it into its mouth, and defends itself with it — snatching with it and coiling it around an animal it wants to harm, throwing it to the ground and trampling it with its legs.
 > وفي عينيه خزر وأذناه كبيرتان مسترخيتان، وذَنبه قصير أقصر من ذنب البعير وقوائمه غليظة.
+= Its eyes are narrow; its ears are large and drooping; its tail is short, shorter than a camel's tail; and its legs are thick.
 > ومناسمه كمناسم البعير وللذكر منه نابان طويلان بارزان من فمه يتخِذ الناس منها العاجَ.
+= Its toes are like a camel's toes, and the male has two long tusks protruding from its mouth, from which people take ivory.
 > وجلده أجرد مثل جلد البقر، أصهب اللون قاتم كلون الفار ويكون منه الأبيض الجلد.
+= Its skin is hairless like the skin of cattle, reddish-grey in colour, dark like the colour of a mouse; and there are some with white skin.
 > وهو مركوبٌ وحاملُ أثقال وأهل الهند والصين يجعلون الفيل كالحصن في الحرب يجعلون محفة على ظهره تسع ستة جنود.
+= It is ridden and carries loads; and the people of India and China make the elephant like a fortress in war, placing on its back a litter that holds six soldiers.
+~ then the article denotes the species. Ibn ʿĀshūr describes the elephant: a huge padded-footed beast of hot river lands (India, China, Abyssinia, Sudan), intelligent and trainable, larger than a camel; a very short neck and a long trunk to feed, drink and fight — seizing, coiling, throwing and trampling foes; small eyes, large floppy ears, a short tail, thick legs; tusks on the male, the source of ivory; hairless grey skin (some are white); used for riding, carrying, and in India and China as a fortress in war, with a litter for six soldiers.
 
+@ الفيل | al-fīl | the elephant
 > ولم يكن الفيل معروفاً عند العرب فلذلك قلّ أن يُذكر في كلامهم وأول فيل دخل بلاد العرب هو الفيل المذكور في هذه السورة. وقد ذكرت أشعار لهم في ذكر هذه الحادثة في السيرة.
+= The elephant was not known among the Arabs, so it is rarely mentioned in their speech; and the first elephant to enter the land of the Arabs is the elephant mentioned in this sūra. Poems of theirs mentioning this event have been recorded in the Sīra.
 > ولكن العرب كانوا يسمعون أخبار الفيل ويتخيلونه عظيماً قوياً، قال لبيد
-
+= But the Arabs used to hear reports of the elephant and imagine it great and strong. Labīd said: [verse not shown at the source]
 > وقال كَعب بن زهير في قصيدته
-
+= And Kaʿb ibn Zuhayr said in his ode: [verse not shown at the source]
 > وكنت رأيْتُ أنّ.... قال إن أمه أرته أو حدثته أنها رأت روث الفيل بمكة حول الكعبة ولعلهم تركوا إزالته ليبقى تذكرة.
+= And I had seen that … [text incomplete at the source] he said that his mother showed him, or told him, that she had seen the elephant's dung in Mecca around the Kaʿba; and perhaps they left off removing it so that it would remain a reminder.
 > وعن عائشة وعتاب بن أسيد رأيت قائد الفيل وسائسه بمكة أعميين مقعدين يستطعمان الناس.
+= From ʿĀʾisha and ʿAttāb ibn Asīd: I saw the leader of the elephant and its keeper in Mecca, blind and crippled, begging people for food.
 > والمعنى ألم تعلم الحالة العجيبة التي فعلها الله بأصحاب الفيل، فهذا تقرير على إجمال يفسره ما بعده.
+= The meaning is: have you not known the wondrous state Allah brought upon the People of the Elephant? So this is an affirmation in summary which what follows explains.
+~ The Arabs did not know elephants and rarely mention them; this was the first to enter Arabia, and poems about the event are recorded in the Sīra. Yet they heard of its size and strength (Labīd; Kaʿb ibn Zuhayr's ode). Someone reported his mother saw elephant dung around the Kaʿba, perhaps left as a reminder; ʿĀʾisha and ʿAttāb saw its handlers blind and crippled, begging. The verse asks: do you not know the astonishing thing Allah did to them? — summarized here, explained next.
 
 ### 2,3,4,5
 > هذه الجمل بيان لما في جملة
-
+= These clauses are an explanation of the summary in the clause
 > الفيل 1 من الإِجمال. وسمى حربهم كيداً لأنه عمل ظاهره الغضب من فعل الكناني الذي قعد في القليس.
+= [Sura 105:1: "Have you not seen how your Lord dealt with the People of the Elephant?"] al-Fīl 1. He called their war a plot (kayd) because it was an action whose outward appearance was anger at the deed of the Kinānī who defiled al-Qalīs,
 > وإنما هو تعلة تعللوا بها لإِيجاد سبب لحرب أهل مكة وهدم الكعبة لينصرف العرب إلى حجّ القليس في صنعاء فيتنصّروا.
+= whereas it was only a pretext they made to create a cause for war on the people of Mecca and demolishing the Kaʿba, so that the Arabs would turn to pilgrimage to al-Qalīs in Ṣanʿāʾ and become Christians.
 > أو أريد بكيدهم بناؤهم القليس مظهرين أنهم بنوا كنيسة وهم يريدون أن يبطلوا الحج إلى الكعبة ويصرفوا العرب إلى صنعاء. والكَيد الاحتيال على إلحاق ضر بالغير ومعالجة إيقاعه.
+= Or by their plot is meant their building al-Qalīs, outwardly showing that they had built a church, while they wanted to nullify the pilgrimage to the Kaʿba and divert the Arabs to Ṣanʿāʾ. Kayd is contriving to inflict harm on another and working to bring it about.
 > والتضليل جعل الغير ضالاً، أي لا يهتدي لمراده وهو هنا مجاز في الإِبطال وعدم نوال المقصود لأن ضلال الطريق عدم وصول السائر.
+= Taḍlīl is making another go astray, i.e. not find his way to what he wants; and here it is a figure for nullification and failing to attain the goal, because losing the road is the traveller's not arriving.
 > وظرفية الكيد في التضليل مجازية، استعير حرف الظرفية لمعنى المصاحبة الشديدة، أي أبطل كيدهم بتضليل، أي مصاحباً للتضليل لا يفارقه، والمعنى أنه أبطله إبطالاً شديداً إذ لم ينتفعوا بقوتهم مع ضعف أهل مكة وقلة عددهم. وهذا كقوله تعالى
-
+= The "in"-ness of the plot in taḍlīl is figurative: the particle of containment is borrowed for the sense of intense accompaniment; i.e. He nullified their plot with a leading astray, i.e. accompanied by leading astray, never parting from it. The meaning is that He nullified it intensely, since they gained no benefit from their strength despite the weakness of the people of Mecca and their small number. This is like His words, exalted:
 > غافر 37 أي ضياع وتلف، وقد شمل تضليلُ كيدهم جميعَ ما حلّ بهم من أسباب الخيبة وسوء المنقلب.
+= [Sura 40:37: "…and the plot of Pharaoh was not except in ruin (tabāb)"] Ghāfir 37, i.e. waste and destruction. And the leading astray of their plot included all the causes of failure and evil end that befell them.
+~ Verses 2–5 explain verse 1. Their war is called a "plot" because the stated grievance (the defiled church) was a pretext for attacking Mecca and destroying the Kaʿba, to divert the Arabs' pilgrimage to Ṣanʿāʾ and make them Christian; or the plot was building the church itself, to undermine the Kaʿba. "Kayd" is scheming to harm. "Made their plot go astray" means He frustrated it, like a traveller who loses his way and never arrives; "in" conveys total, lasting failure — their might availed them nothing against Mecca's weak, few people — like "Pharaoh's plot was only in ruin" (Ghāfir 40:37). It covers every cause of their failure and doom.
+
+@ كيدهم | kaydahum | their plot
+@ تضليل | taḍlīl | leading astray; frustrating, bringing to nothing
 > وجملة { وأرسل عليهم طيراً أبابيل } يجوز أن تجعل معطوفة على جملة
-
+= The clause {and He sent against them birds in flocks (abābīl)} may be made joined to the clause
 > الفيل 1، أي وكيف أرسل عليهم طيراً من صفتها كَيْت وكَيْت، فبعد أن وقع التقرير على ما فَعل الله بهم من تضليل كيدهم عطف عليه تقرير بعلم ما سُلط عليهم من العقاب على كيدهم تذكيراً بما حلّ بهم من نقمة الله تعالى، لقصدهم تخريب الكعبة، فذلك من عناية الله ببيته لإظهار توطئته لبعثة رسوله صلى الله عليه وسلم بدينه في ذلك البلد، إجابة لدعوة إبراهيم عليه السلام، فكما كان إرسال الطير عليهم من أسباب تضليل كيدهم، كان فيه جزاء لهم، ليعلموا أن الله مانع بيته،
+= [Sura 105:1: "Have you not seen how your Lord dealt…"] al-Fīl 1, i.e. and how He sent against them birds of such-and-such a description. So after the affirmation fell on what Allah did to them of leading their plot astray, there was joined to it an affirmation of knowing the punishment set upon them for their plot — reminding of what befell them of Allah's vengeance, exalted, for their intending to destroy the Kaʿba. That is of Allah's care for His House, to manifest His preparing for the sending of His Messenger ﷺ with His religion in that land, in answer to the prayer of Ibrāhīm, peace be upon him. So just as sending the birds against them was among the causes of leading their plot astray, there was in it a requital for them, so that they would know that Allah protects His House;
 > وتكون جملة { ألم يجعل كيدهم في تضليل } معترضة بين الجملتين المتعاطفتين.
+= and the clause {Did He not make their plot go astray?} would be a parenthesis between the two joined clauses.
 > ويجوز أن تجعل { وأرسل عليهم } عطفاً على جملة { ألم يجعل كيدهم في تضليل } فيكون داخلاً في حيز التقرير الثاني بأن الله جعل كيدهم في تضليل، وخص ذلك بالذكر لجمعه بين كونه مبطلاً لكيدهم وكونه عقوبة لهم، ومَجيئهُ بلفظ الماضي باعتبار أن المضارع في قوله { ألم يجعل كيدهم في تضليل } قُلب زمانه إلى المضي لدخول حرف { لم } كما تقدم في قوله تعالى
-
+= And {and He sent against them} may be made joined to the clause {Did He not make their plot go astray?}, so it falls within the scope of the second affirmation, that Allah made their plot go astray; and that was singled out for mention because it combines being a nullification of their plot and a punishment for them. Its coming in the past tense is considering that the imperfect in His words {Did He not make (a-lam yajʿal) their plot go astray} had its time turned to the past by the entry of the particle {lam}, as went before at His words, exalted:
 > في سورة الضحى 6، 7، فكأنه قيل أليس جعَل كيدهم في تضليل. والطير اسم جمع طائر، وهو الحيوان الذي يرتفع في الجو بعمل جناحيه. وتنكيره للنوعية لأنه نوع لم يكن معروفاً عند العرب. وقد اختلف القصّاصون في صفته اختلافاً خيالياً.
+= [Sura 93:6–7: "Did He not find you an orphan and give refuge? And He found you lost and guided"] in Sūrat aḍ-Ḍuḥā 6, 7; so it is as if it were said: "Did He not make their plot go astray?" Ṭayr is a collective noun of ṭāʾir, the animal that rises in the air by the work of its wings. Its indefiniteness is for type, because it was a kind not known among the Arabs. The storytellers differed about its description, in fanciful ways.
 > والصحيح ما رُوي عن عائشة أنها أشبه شيء بالخطاطيف، وعن غيرها أنها تشبه الوطواط.
-
+= The correct view is what was narrated from ʿĀʾisha, that they were most like swallows; and from others that they resembled bats.
 > و { أبابيل } جماعات. قال الفراء وأبو عبيدة أبابيل اسم جمع لا واحد له من لفظه مثل عباديد وشماطيط وتبعهما الجوهري، وقال الرُّؤَاسي والزمخشري واحد أبابيل إبَّالة مشددة الموحدة مكسورة الهمزة.
+= {Abābīl}: groups. Al-Farrāʾ and Abū ʿUbayda said: abābīl is a collective noun without a singular from its own root, like ʿabādīd and shamāṭīṭ (scattered bands), and al-Jawharī followed them. Ar-Ruʾāsī and az-Zamakhsharī said: the singular of abābīl is ibbāla, with doubled bāʾ and kasra on the hamza,
+~ "And He sent against them birds in flocks" may join verse 1 ("…and how He sent birds…"), with verse 2 in between: after their frustrated plot, a reminder of the punishment for seeking to destroy the Kaʿba — Allah protecting His House in preparation for sending His Messenger there, answering Ibrāhīm's prayer. The birds both foiled the plot and punished them. Or it joins verse 2, giving the means by which He foiled them; "sent" is past because "lam" makes "did He not make" past (as in aḍ-Ḍuḥā 93:6–7). "Ṭayr" means birds; indefinite because they were a kind unknown to the Arabs. Storytellers' descriptions are fanciful; the sound report is ʿĀʾisha's: most like swallows (others say bats). "Abābīl" means flocks — a collective with no singular (al-Farrāʾ, Abū ʿUbayda, al-Jawharī), or plural of "ibbāla" (ar-Ruʾāsī, az-Zamakhsharī),
+
+@ طيرا أبابيل | ṭayran abābīl | birds in flocks/swarms
 > ومنه قولهم في المثل «ضِغث على إبّالة» وهي الحزمة الكبيرة من الحطب. وعليه فوصف الطير بأبابيل على وجه التشبيه البليغ.
+= from which comes their saying in the proverb "a handful (of grass) on top of an ibbāla", which is a big bundle of firewood. On that view, describing the birds as abābīl is by way of eloquent simile.
 > وجملة { ترميهم } حال من { طيراً } وجيء بصيغة المضارع لاستحضار الحالة بحيث تخيل للسامع كالحادثة في زمن الحال ومنه قوله تعالى
-
+= The clause {pelting them} is a circumstantial clause of {birds}; the imperfect form was brought to evoke the scene, so that the hearer imagines it as an event in the present time; and of it is His words, exalted:
 > فاطر 9 الآية. وحجارة اسم جمع حَجر. عن ابن عباس قال طين في حجارة، وعنه أن سجيل معرب سَنْك كِلْ من الفارسية، أي عن كلمة سنك وضبط بفتح السين وسكون النون وكسر الكاف اسم الحجر وكلمة كلْ بكسر الكاف اسم الطين ومجموع الكلمتين يراد به الآجُر.
+= [Sura 35:9: "And it is Allah who sends the winds, and they stir the clouds…"] Fāṭir 9, the verse. Ḥijāra is a collective noun of ḥajar (stone). From Ibn ʿAbbās: he said: clay in stones. And from him: that sijjīl is Arabized from sang-gil in Persian — i.e. from the word sang (with fatḥa on the sīn, vowelless nūn and kasra on the kāf), the name for stone, and the word gil (with kasra on the kāf), the name for clay; and the two words together mean baked brick.
 > وكلتا الكلمتين بالكاف الفارسية المعمّدة وهي بين مخرج الكاف ومخرج القاف، ولذلك تكون { من } بيانية، أي حجارة هي سجيل، وقد عد السبكي كلمة سجيل في «منظومته في المعرَّب الواقع في القرآن». وقد أشار إلى أصل معناه قوله تعالى
-
+= Both words are with the Persian kāf, which is between the articulation of kāf and that of qāf. Therefore {min} is explanatory, i.e. stones that are sijjīl. As-Subkī counted the word sijjīl in his "Poem on the Arabized Words Occurring in the Qurʾān". And the origin of its meaning is pointed to by His words, exalted:
 > الذاريات 33 مع قوله في آيات أُخر { حجارة من سجيل } فعلم أنه حجر أصله طين. وجاء نظيره في قصة قوم لوط في سورة هود 82
-
+= [Sura 51:33: "To send down upon them stones of clay"] adh-Dhāriyāt 33, together with His saying in other verses {stones of sijjīl}; so it is known that it is stone whose origin is clay. And its parallel came in the story of the people of Lūṭ in Sūrat Hūd 82:
 > وفي سورة الحجر 74 فجعلنا عاليها سافلها وأمطرنا عليهم حجارة من سجيل فتعين أن تكون الحجارة التي أرسلت على أصحاب الفيل من جنس الحجارة التي أمطرت على قوم لوط، أي ليست حجراً صخرياً ولكنها طين متحجر دلالة على أنها مخلوقة لعذابهم.
-> قال ابن عباس كانَ الحجر إذا وقع على أحدهم نفط جلده فكان ذلك أول الجُدري. وقال عكرمة إذا أصاب أحدَهم حجر منها خرج به الجدري. وقد قيل إن الجدري لم يكن معروفاً في مكة قبل ذلك. وروي أن الحجر كان قدر الحِمَّص.
-> روى أبو نعيم عن نوفل بن أبي معاوية الديلمي قال رأيت الحصَى التي رمي بها أصحاب الفيل حصى مثل الحمص حمراً بحُتْمَة أي سواد كأنها جِزع ظَفَارِ.
-> وعن ابن عباس أنه رأى من هذه الحجارة عند أم هاني نحو قفيز مخططة بحُمرة بالجزع الظَّفاري. والعصف ورق الزرع وهو جمع عَصْفة.
-> والعصف إذا دخلته البهائم فأكلته داسته بأرجلها وأكلت أطرافه وطرحته على الأرض بعد أن كان أخضر يانعاً.
+= [Sura 11:82: "…and We rained upon them stones of layered baked clay (sijjīl)"] and in Sūrat al-Ḥijr 74: "So We made its highest part its lowest and rained upon them stones of sijjīl." So it is fixed that the stones sent against the People of the Elephant were of the kind of the stones rained on the people of Lūṭ — i.e. not rocky stone but petrified clay — indicating that they were created for their punishment.
+~ as in the proverb "a handful on a bundle of firewood" — so "birds like bundles", an implied simile. "Pelting them" in the present tense brings the scene to life (compare Fāṭir 35:9). "Sijjīl": Ibn ʿAbbās said clay in stones, from Persian "sang" (stone) + "gil" (clay), i.e. fired brick; as-Subkī lists it among foreign words in the Qurʾān. "Stones of clay" (adh-Dhāriyāt 51:33) alongside "stones of sijjīl" shows they were clay turned to stone — the same as rained on Lūṭ's people (Hūd 11:82; al-Ḥijr 15:74) — not ordinary rock but made especially for their punishment.
 
+@ سجيل | sijjīl | baked clay (stones of hardened clay)
+> قال ابن عباس كانَ الحجر إذا وقع على أحدهم نفط جلده فكان ذلك أول الجُدري. وقال عكرمة إذا أصاب أحدَهم حجر منها خرج به الجدري. وقد قيل إن الجدري لم يكن معروفاً في مكة قبل ذلك. وروي أن الحجر كان قدر الحِمَّص.
+= Ibn ʿAbbās said: When a stone fell on one of them, his skin blistered, and that was the first smallpox. ʿIkrima said: When a stone of them hit one of them, smallpox broke out on him. It has been said that smallpox was not known in Mecca before that. And it is narrated that the stone was the size of a chickpea.
+> روى أبو نعيم عن نوفل بن أبي معاوية الديلمي قال رأيت الحصَى التي رمي بها أصحاب الفيل حصى مثل الحمص حمراً بحُتْمَة أي سواد كأنها جِزع ظَفَارِ.
+= Abū Nuʿaym narrated from Nawfal ibn Abī Muʿāwiya ad-Daylamī, who said: I saw the pebbles with which the People of the Elephant were pelted — pebbles like chickpeas, red with ḥutma (blackness), as if they were Ẓafārī onyx.
+> وعن ابن عباس أنه رأى من هذه الحجارة عند أم هاني نحو قفيز مخططة بحُمرة بالجزع الظَّفاري. والعصف ورق الزرع وهو جمع عَصْفة.
+= From Ibn ʿAbbās: that he saw about a qafīz of these stones at Umm Hāniʾ's, streaked with red like Ẓafārī onyx. Al-ʿaṣf is the leaves of crops, and it is the plural of ʿaṣfa.
+> والعصف إذا دخلته البهائم فأكلته داسته بأرجلها وأكلت أطرافه وطرحته على الأرض بعد أن كان أخضر يانعاً.
+= When livestock get into ʿaṣf and eat it, they trample it with their feet, eat its tips and throw it on the ground, after it had been green and ripe.
 > وهذا تمثيل لحال أصحاب الفيل بعد تلك النضرة والقوة كيف صاروا متساقطين على الأرض هالكين.
+= This is a representation of the state of the People of the Elephant, after that freshness and strength, how they became fallen on the ground, perishing.
+~ Ibn ʿAbbās: the stone blistered the skin — the first smallpox; ʿIkrima likewise; it is said smallpox was unknown in Mecca before. The stones were chickpea-sized; Nawfal ad-Daylamī saw them red with black, like Ẓafārī onyx, and Ibn ʿAbbās saw about a qafīz of them, streaked with red, at Umm Hāniʾ's. "ʿAṣf" is the leaves of crops: once livestock get in, they trample them, eat the tips and leave them strewn on the ground. So the mighty, flourishing army ended up strewn on the ground, dead.
+
+@ عصف مأكول | ʿaṣf maʾkūl | chewed-up, trampled crop leaves
 

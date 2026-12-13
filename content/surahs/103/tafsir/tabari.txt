@@ -1,24 +1,48 @@
 ### 1,2,3
 > اختلف أهل التأويل في تأويل قوله: { وَالْعَصْرِ } فقال بعضهم: هو قَسَم أقسم ربنا تعالى ذكره بالدهر، فقال: العصر: هو الدهر.
+= The people of interpretation differed about the interpretation of His words "By al-ʿaṣr." Some of them said: it is an oath; our Lord, exalted be His mention, swore by time (ad-dahr), and said: al-ʿaṣr is time.
 > ذكر من قال ذلك: حدثني عليّ، قال: ثنا أبو صالح، قال: ثني معاوية، عن عليّ، عن ابن عباس، في قوله: { وَالْعَصْرِ } قال: العصر: ساعة من ساعات النهار.
+= Mention of who said that: ʿAlī told me: Abū Ṣāliḥ told us: Muʿāwiya told me, from ʿAlī, from Ibn ʿAbbās, regarding His words "By al-ʿaṣr": he said: al-ʿaṣr is an hour among the hours of the day.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن الحسن { وَالْعَصْرِ } قال: هو العشيّ.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from al-Ḥasan: "By al-ʿaṣr" — he said: it is the late afternoon (al-ʿashī).
 > والصواب من القول في ذلك: أن يقال: إن ربنا أقسم بالعصر { وَالْعَصْرِ } اسم للدهر، وهو العشيّ والليل والنهار، ولم يخصص مما شمله هذا الاسم معنى دون معنى، فكلّ ما لزِمه هذا الاسم، فداخل فيما أقسم به جلّ ثناؤه.
+= The correct saying in that is to say: our Lord swore by al-ʿaṣr, and "al-ʿaṣr" is a name for time, and it is the late afternoon, and the night and the day; and He did not specify one meaning to the exclusion of another among what this name covers. So everything to which this name applies is included in what He, majestic be His praise, swore by.
 > وقوله: { إنَّ الإنْسانَ لَفِي خُسْرٍ } يقول: إن ابن آدم لفي هلَكة ونقصان.
+= His words "Indeed, mankind is in loss" — He says: the son of Ādam is in destruction and diminution.
+~ Interpreters differ on "al-ʿaṣr": some say it is an oath by time itself; Ibn ʿAbbās (in this chain) said an hour of the day; al-Ḥasan said the late afternoon. Ṭabarī's verdict: the word covers time, the late afternoon, and night and day, and Allah did not restrict it, so the oath covers all of them. "Mankind is in loss" means the son of Ādam is in ruin and decline.
 
+@ العصر | al-ʿaṣr | time/age; the late afternoon
 > وكان عليّ رضي الله عنه يقرأ ذلك: «إنَّ الإنْسانَ لَفِي خُسْرٍ، وإنه فيه إلى آخر الدهر».
+= ʿAlī, may Allah be pleased with him, used to read that: "Indeed, mankind is in loss, and he is in it to the end of time."
 > حدثني ابن عبد الأعلى بن واصل، قال: ثنا أبو نعيم الفضل بن دكين، قال: أخبرنا إسرائيل، عن أبي إسحاق، عن عمر ذي مرّ، قال: سمعت علياً رضي الله عنه يقرأ هذا الحرف: «وَالْعَصْرِ وَنَوَائِبِ الدَّهْرِ، إن الإنْسانَ لفي خُسْرٍ، وإنه فيه إلى آخر الدهر».
+= Ibn ʿAbd al-Aʿlā ibn Wāṣil told me: Abū Nuʿaym al-Faḍl ibn Dukayn told us: Isrāʾīl informed us, from Abū Isḥāq, from ʿAmr Dhī Murr, who said: I heard ʿAlī, may Allah be pleased with him, read this passage: "By time and the calamities of time, indeed mankind is in loss, and he is in it to the end of time."
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { إنَّ الإنْسانَ لَفِي خُسْرٍ } ففي بعض القراءات: «وإنه فيه إلى آخر الدهر».
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "Indeed, mankind is in loss" — and in some readings: "and he is in it to the end of time."
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن سفيان، عن أبي إسحاق، عن عمرو ذي مرّ، أن علياً رضي الله عنه قرأها: «وَالْعَصْرِ وَنَوَائِبِ الدَّهْرِ، إنَّ الإنْسانَ لَفِي خُسْرٍ».
+= Abū Kurayb told us: Wakīʿ told us, from Sufyān, from Abū Isḥāq, from ʿAmr Dhī Murr, that ʿAlī, may Allah be pleased with him, read it: "By time and the calamities of time, indeed mankind is in loss."
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد { إنَّ الإنْسانَ لَفِي خُسْرٍ } إلاَّ من آمن.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid: "Indeed, mankind is in loss" — except whoever believed.
+~ ʿAlī is reported, through several chains, to have read "By time and the calamities of time, mankind is in loss, and he is in it to the end of time"; Qatāda also mentions the addition "to the end of time" in some readings. Mujāhid: mankind is in loss — except whoever believes.
 
 > { إلاَّ الَّذِينَ آمَنُوا وعَمِلُوا الصَّالِحاتِ } يقول: إلاَّ الذين صدّقوا الله ووحَّدوه، وأقرّوا له بالوحدانية والطاعة، وعملوا الصالحات، وأدّوا ما لزمهم من فرائضه، واجتنبوا ما نهاهم عنه من معاصيه، واستثنى الذين آمنوا عن الإنسان، لأن الإنسان بمعنى الجمع، لا بمعنى الواحد.
+= "Except those who believe and do righteous deeds" — He says: except those who believed Allah and affirmed His oneness, acknowledged His oneness and obedience to Him, and did righteous deeds — performed the obligations of His that were binding on them and avoided the acts of disobedience He forbade them. He excepted "those who believe" from "mankind" because "mankind" has the sense of a plural, not of a singular.
 > وقوله: { وَتَوَاصَوْا بالْحَقِّ } يقول: وأوصى بعضهم بعضاً بلزوم العمل بما أنزل الله في كتابه، من أمره، واجتناب ما نهى عنه فيه. وبنحو الذي قلنا في ذلك قال أهل التأويل.
+= His words "and urge one another to the truth" — He says: they enjoined one another to keep to acting on what Allah revealed in His Book of His command, and to avoid what He forbade in it. The people of interpretation said something like what we have said about that.
 > ذكر من قال ذلك: حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { وَتَوَاصَوْا بالْحَقِّ } والحقّ: كتاب الله.
+= Mention of who said that: Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "and urge one another to the truth" — and the truth is the Book of Allah.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن الحسن { وَتَوَاصَوْا بالْحَقِّ } قال: الحقّ كتاب الله.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from al-Ḥasan: "and urge one another to the truth" — he said: the truth is the Book of Allah.
 > حدثني عمران بن بكّار الكُلاعِيّ، قال: ثنا خطاب بن عثمان، قال: ثنا عبد الرحمن بن سنان أبو رَوْح السَّكونيّ، حِمْصيّ لقيته بإرمينية، قال: سمعت الحسن يقول في { وَتَوَاصَوْا بالْحَقِّ } قال: الحقّ: كتاب الله.
+= ʿImrān ibn Bakkār al-Kulāʿī told me: Khaṭṭāb ibn ʿUthmān told us: ʿAbd ar-Raḥmān ibn Sinān Abū Rawḥ as-Sakūnī — a man of Ḥimṣ whom I met in Armenia — told us: I heard al-Ḥasan say about "and urge one another to the truth": he said: the truth is the Book of Allah.
+~ "Except those who believe and do good": those who affirmed Allah and His oneness, obeyed Him, fulfilled His obligations and avoided His prohibitions. The exception shows "mankind" means people collectively. "Urge one another to the truth": they encourage one another to act on what Allah revealed in His Book and avoid what it forbids; Qatāda and al-Ḥasan (by several chains) said "the truth" is the Book of Allah.
 
 > وقوله: { وَتَوَاصَوْا بالصَّبْرِ } يقول: وأوصى بعضهم بعضاً بالصبر على العمل بطاعة الله. وبنحو الذي قلنا في ذلك قال أهل التأويل.
+= His words "and urge one another to patience" — He says: they enjoined one another to patience in acting in obedience to Allah. The people of interpretation said something like what we have said about that.
 > ذكر من قال ذلك: حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { وَتَوَاصَوْا بالصَّبْرِ } قال: الصبر: طاعة الله.
+= Mention of who said that: Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "and urge one another to patience" — he said: patience is obedience to Allah.
 > حدثني عمران بن بكار الكُلاعي، قال: ثنا خطاب بن عثمان، قال: ثنا عبد الرحمن بن سنان أبو روح، قال: سمعت الحسن يقول في قوله { وَتَوَاصَوْا بالصَّبْرِ } قال: الصبر: طاعة الله.
+= ʿImrān ibn Bakkār al-Kulāʿī told me: Khaṭṭāb ibn ʿUthmān told us: ʿAbd ar-Raḥmān ibn Sinān Abū Rawḥ told us: I heard al-Ḥasan say about His words "and urge one another to patience": he said: patience is obedience to Allah.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن الحسن { وَتَوَاصَوْا بالصَّبْرِ } قال: الصبر: طاعة الله.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from al-Ḥasan: "and urge one another to patience" — he said: patience is obedience to Allah.
+~ "Urge one another to patience": they encourage one another to persevere in obeying Allah. Qatāda and al-Ḥasan (by several chains): patience here is obedience to Allah.
 

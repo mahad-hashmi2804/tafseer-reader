@@ -1,478 +1,601 @@
-### 1,2,3,4,5,6
+### 1,2,3,4,5,6,7
 > فيما تضمنته الفاتحة من المعاني والقراءات والإعراب وفضل الحامدين، وفيه ست وثلاثون مسألة: الأولى: قوله سبحانه وتعالى: { ٱلْحَمْدُ لِلَّهِ } روى أبو محمد عبد الغني بن سعيد الحافظ من حديث أبي هريرة وأبي سعيد الخُدْرِيّ عن النبيّ صلى الله عليه وسلم قال:
-
+= On the meanings, readings and grammar contained in al-Fātiḥa and the merit of those who praise; it contains thirty-six issues. The first: His words, glory be to Him, Exalted: "All praise (al-ḥamd) is for Allah." Abū Muḥammad ʿAbd al-Ghanī ibn Saʿīd al-Ḥāfiẓ narrated, from the hadith of Abū Hurayra and Abū Saʿīd al-Khudrī, from the Prophet ﷺ, who said:
 > " إذا قال العبد الحمد لله قال صدق عبدي الحمد لي "
-
+= "When the servant says, 'Praise be to Allah,' He says: My servant has spoken truly; praise belongs to Me."
 > وروى مسلم عن أنس بن مالك قال قال رسول الله صلى الله عليه وسلم:
-
+= Muslim narrated from Anas ibn Mālik: the Messenger of Allah ﷺ said:
 > " إن الله ليرضى عن العبد أن يأكل الأكلة فيحمده عليها أو يشرب الشربة فيحمده عليها "
-
+= "Allah is pleased with the servant who eats a meal and praises Him for it, or drinks a drink and praises Him for it."
 > وقال الحسن: ما مِن نعمة إلا والحمد لله أفضل منها. وروى ٱبن ماجه عن أنس بن مالك قال قال رسول الله صلى الله عليه وسلم:
+= Al-Ḥasan said: There is no blessing but "Praise be to Allah" is better than it. Ibn Māja narrated from Anas ibn Mālik: the Messenger of Allah ﷺ said:
+~ Qurṭubī discusses al-Fātiḥa's meanings, readings, grammar and the merit of praise in thirty-six issues. First, the virtue of "al-ḥamdu lillāh": when a servant says it, Allah says, "My servant has spoken truly; praise is Mine." Allah is pleased with one who praises Him for a meal or a drink (Muslim). Al-Ḥasan: saying "praise be to Allah" is better than any blessing it is said for. Ibn Māja reports:
 
+@ الحمد | al-ḥamd | praise; complete commendation for perfection and favour
 > " ما أنعم الله على عبد نعمة فقال الحمد لله إلا كان الذي أعطاه أفضل مما أَخذ "
-
+= "Allah does not bestow a blessing on a servant and he says 'Praise be to Allah,' except that what he gave is better than what he received."
 > وفي نوادر الأصول عن أنس بن مالك قال قال رسول الله صلى الله عليه وسلم:
-
+= In Nawādir al-Uṣūl, from Anas ibn Mālik: the Messenger of Allah ﷺ said:
 > " لو أن الدنيا كلها بحذافيرها بيد رجل من أمتي ثم قال الحمد لله لكانت الحمد لله أفضلَ من ذلك "
-
+= "If the whole world with all it contains were in the hand of a man of my community, and then he said 'Praise be to Allah,' 'Praise be to Allah' would be better than that."
 > قال أبو عبد اللَّه: معناه عندنا أنه قد أُعطي الدنيا، ثم أُعطي على أثرها هذه الكلمة حتى نطق بها، فكانت هذه الكلمة أفضل من الدنيا كلها، لأن الدنيا فانية والكلمة باقية، هي من الباقيات الصالحات قال الله تعالى:
-
+= Abū ʿAbd Allāh (al-Ḥakīm at-Tirmidhī) said: its meaning in our view is that he was given the world, then after it was given this word until he uttered it; so this word was better than the whole world, because the world passes away and the word remains — it is of the lasting righteous deeds. Allah the Exalted said:
 > [الكهف: 46]. وقيل في بعض الروايات: لكان ما أَعطى أكثر مما أخذ.
+= [Sura 18:46: "… but the lasting good deeds are better with your Lord for reward"]. It is said in some narrations: "what he gave would be more than what he took."
+~ whenever Allah blesses someone who then says "praise be to Allah", what he gives is worth more than what he got. In Nawādir al-Uṣūl: if one man held the whole world and said "praise be to Allah", the words would be worth more — al-Ḥakīm at-Tirmidhī explains that the world perishes while the word lasts among "the lasting good deeds" (al-Kahf 18:46).
+
 > فصير الكلمة إعطاءً من العبد، والدنيا أخذاً من الله فهذا في التدبير.
+= So he made the word a giving from the servant and the world a taking from Allah; this is in the arrangement.
 > كذاك يجري في الكلام أن هذه الكلمة من العبد، والدنيا من الله وكلاهما من الله في الأصل، الدنيا منه والكلمة منه أعطاه الدنيا فأغناه، وأعطاه الكلمة فشرفه بها في الآخرة.
+= Thus it runs in the speech that this word is from the servant and the world from Allah — and both are from Allah in origin: the world is from Him and the word is from Him. He gave him the world and made him rich, and gave him the word and honoured him with it in the Hereafter.
 > وروى ٱبن ماجه عن ٱبن عمر أن رسول الله صلى الله عليه وسلم حدّثهم:
-
+= Ibn Māja narrated from Ibn ʿUmar that the Messenger of Allah ﷺ told them:
 > " أن عبداً من عباد الله قال يا رَب لك الحمد كما ينبغي لجلال وجهك وعظيم سلطانك فَعَضَلَتْ بالمَلَكَيْن فلم يدريا كيف يكتبانها فصعدا إلى السماء وقالا يا رَبَّنا إن عبدك قد قال مقالة لا ندري كيف نكتبها قال الله عزّ وجلّ وهو أعلم بما قال عبده ماذا قال عبدي قالا يا ربّ إنه قد قال يارب لك الحمد كما ينبغي لجلال وجهك وعظيم سلطانك فقال الله لهما ٱكتباها كما قال عبدي حتى يلقاني فأجْزِيَهُ بها "
-
+= "A servant among the servants of Allah said: 'O Lord, to You be praise as befits the majesty of Your face and the greatness of Your authority.' It baffled the two angels, and they did not know how to write it. They ascended to heaven and said: 'Our Lord, Your servant has said a saying we do not know how to write.' Allah, Mighty and Majestic — and He knows best what His servant said — said: 'What did My servant say?' They said: 'O Lord, he said: O Lord, to You be praise as befits the majesty of Your face and the greatness of Your authority.' Allah said to them: 'Write it as My servant said it, until he meets Me and I reward him for it.'"
 > قال أهل اللغة: أعضل الأمر: ٱشتد وٱستغلق والمعضّلات بتشديد الضاد: الشدائد.
+= The linguists said: aʿḍala al-amr: the matter became hard and closed. Al-muʿaḍḍilāt, with doubled ḍād, are hardships.
+~ Some versions say "what he gave would be more than what he took": the word counts as the servant's gift and the world as what he received — though both really come from Allah, who enriched him with the world and honoured him in the Hereafter with the word. Ibn Māja: a man praised Allah "as befits the majesty of Your face and the greatness of Your authority", and the angels, baffled how to record it, asked Allah, who told them to write it as said and He would reward it Himself. "Aʿḍala" means a matter became hard and closed;
+
 > وعضَّلت المرأة والشاة: إذا نَشِب ولدها فلم يسهل مخرجه بتشديد الضاد أيضاً فعلى هذا يكون: أَعْضَلت الملكين أو عَضَّلَت الملكين بغير ياء.
-
+= And ʿaḍḍalat the woman and the ewe — when her young sticks and its exit is not easy — also with doubled ḍād. On this it would be: "aʿḍalat the two angels" or "ʿaḍḍalat the two angels", without yāʾ.
 > والله أعلم. ورُوي عن مسلم عن أبي مالك الأشعري قال قال رسول الله صلى الله عليه وسلم:
-
+= And Allah knows best. It is narrated from Muslim, from Abū Mālik al-Ashʿarī: the Messenger of Allah ﷺ said:
 > " الطُّهور شَطْرُ الإيمان والحمد لله تملأ الميزان وسبحان الله والحمد لله تملآن أو تملأ ما بين السماء والأرض "
-
+= "Purity is half of faith; 'Praise be to Allah' fills the Scale; and 'Glory be to Allah and praise be to Allah' fill — or fills — what is between the heavens and the earth."
 > وذكر الحديث. الثانية: اختلف العلماء أيُّما أفضل قول العبد: الحمد لله رب العالمين، أو قول لا إلٰه إلا الله؟
+= And he mentioned the hadith. The second: The scholars differed about which is better — the servant's saying "Praise be to Allah, Lord of the worlds," or his saying "There is no god but Allah."
 > فقالت طائفة: قوله الحمد لله رب العالمين أفضل لأن في ضمنه التوحيد الذي هو لا إلٰه إلا الله ففي قوله توحيد وحمد وفي قوله لا إلٰه إلا الله توحيد فقط.
+= A group said: his saying "Praise be to Allah, Lord of the worlds" is better, because it includes tawḥīd, which is "There is no god but Allah"; so his saying contains tawḥīd and praise, while "There is no god but Allah" contains only tawḥīd.
+~ used of a difficult birth, so "it baffled the angels". Muslim: purification is half of faith, "praise be to Allah" fills the Scale, and "glory and praise be to Allah" fill the space between heaven and earth. Second: which is better, "praise be to Allah, Lord of the worlds" or "there is no god but Allah"? Some say the first, since it contains tawḥīd plus praise;
+
 > وقال طائفة: لا إلٰه إلا الله أفضل لأنها تدفع الكفر والإشراك، وعليها يقاتل الخلق قال رسول الله صلى الله عليه وسلم:
-
+= Another group said: "There is no god but Allah" is better, because it repels disbelief and associating partners, and on it people are fought. The Messenger of Allah ﷺ said:
 > " أُمِرت أن أقاتل الناس حتى يقولوا لا إلٰه إلا الله "
-
+= "I have been commanded to fight people until they say: There is no god but Allah."
 > وٱختار هذا القول ٱبن عطية قال: والحاكم بذلك قول النبيّ صلى الله عليه وسلم:
-
+= Ibn ʿAṭiyya chose this view. He said: what decides it is the saying of the Prophet ﷺ:
 > " أفضل ما قلت أنا والنبيون مِن قبلي لا إلٰه إلا الله وحده لا شريك له "
-
+= "The best of what I and the prophets before me have said is: There is no god but Allah alone, without partner."
 > الثالثة: أجمع المسلمون على أن الله محمود على سائر نعمه، وأن مما أنعم الله به الإيمان فدلّ على أن الإيمان فعله وخلقه والدليل على ذلك قوله: { رَبِّ ٱلْعَالَمِينَ }.
+= The third: The Muslims agree that Allah is praised for all His blessings, and that among the things Allah has blessed with is faith; so this indicates that faith is His act and His creation. The proof of that is His words: "Lord of the worlds."
+~ others say the second, since it is what removes disbelief and on it rests the command to fight until people say it — Ibn ʿAṭiyya agrees, citing "the best thing I and the prophets before me said is: there is no god but Allah alone, without partner". Third: Muslims agree Allah is praised for all His blessings, including faith, which shows faith is His creation — as "Lord of the worlds" implies.
+
 > والعالَمون جملة المخلوقات، ومن جملتها الإيمان، لا كما قال القَدَرِيَّةُ: إنه خَلْقٌ لهم على ما يأتي بيانه.
+= The worlds are the totality of created things, and among them is faith — not as the Qadariyya said, that it is their own creation — as its explanation will come.
 > الرابعة: الحمد في كلام العرب معناه الثناء الكامل والألف واللام لاستغراق الجنس من المحامد فهو سبحانه يستحق الحمد بأجمعه إذ له الأسماء الحسنى والصفات العلا وقد جُمع لفظ الحمد جمع القلة في قول الشاعر:
-
+= The fourth: al-ḥamd in the speech of the Arabs means complete commendation. The alif-lām is for comprehending the whole genus of praises, so He, glory be to Him, deserves all praise, since His are the most beautiful names and the highest attributes. The word ḥamd has been pluralised with a plural of paucity in the poet's saying: [verse not shown at the source]
 > فالحمد نقيض الذم، تقول: حمدت الرجل أحْمَدُه حَمْداً فهو حميد ومحمود والتحميد أبلغ من الحمد. والحمد أعمّ من الشكر، والمحمَّد: الذي كثرت خصاله المحمودة. قال الشاعر:
-
+= Ḥamd is the opposite of blame. You say: ḥamidtu ar-rajula aḥmaduhu ḥamdan, so he is ḥamīd and maḥmūd. At-taḥmīd is more emphatic than al-ḥamd. Ḥamd is more general than shukr (thanks). Al-muḥammad is one whose praiseworthy qualities are many. The poet said: [verse not shown at the source]
 > وبذلك سُمّي رسول الله صلى الله عليه وسلم. وقال الشاعر:
-
+= And by that the Messenger of Allah ﷺ was named. The poet said: [verse not shown at the source]
 > والمَحْمَدة: خلاف المذمّة. وأَحْمَد الرجلُ: صار أمره إلى الحمد.
+= Al-maḥmada is the opposite of al-madhamma. Aḥmada ar-rajul: his affair came to praise.
+~ "The worlds" are all created things, faith among them — against the Qadarites, who said people create their own acts. Fourth: "ḥamd" is complete commendation; the "al-" takes in every kind of praise, all of which is Allah's due, since His are the most beautiful names and highest attributes. Ḥamd is the opposite of blame; "taḥmīd" is stronger, and ḥamd is broader than thanks (shukr). "Muḥammad" means one with many praiseworthy qualities — hence the Prophet's ﷺ name.
+
 > وأحمدته: وجدته محموداً تقول: أتيت موضع كذا فأحمدته أي صادفته محموداً موافقاً، وذلك إذا رضيت سكناه أو مرعاه.
+= Aḥmadtuhu: I found him praiseworthy. You say: I came to such-and-such a place and aḥmadtuhu — I found it praiseworthy and agreeable — that is when you are pleased with living there or with its pasture.
 > ورجل حُمَدَة ـ مثل هُمَزَة ـ يكثر حمد الأشياء ويقول فيها أكثر مما فيها. وحَمدة النار ـ بالتحريك ـ: صوت التهابها.
+= A man is ḥumada — like humaza — who praises things a lot and says more about them than is in them. Ḥamadat an-nār, with vowelled mīm, is the sound of its blazing.
 > الخامسة: ذهب أبو جعفر الطبري وأبو العباس المبرد إلى أن الحمد والشكر بمعنى واحد سواء، وليس بمرضي.
+= The fifth: Abū Jaʿfar aṭ-Ṭabarī and Abū al-ʿAbbās al-Mubarrad held that ḥamd and shukr have one and the same meaning; this is not acceptable.
 > وحكاه أبو عبد الرحمن السلميّ في كتاب «الحقائق» له عن جعفر الصادق وٱبن عطاء.
-
+= Abū ʿAbd ar-Raḥmān as-Sulamī related it in his book al-Ḥaqāʾiq from Jaʿfar aṣ-Ṣādiq and Ibn ʿAṭāʾ.
 > قال ٱبن عطاء: معناه الشكر لله إذْ كان منه الامتنان على تعليمنا إياه حتى حمدناه. وٱستدل الطبري على أنهما بمعنىً بصحة قولك: الحمد لله شكراً.
+= Ibn ʿAṭāʾ said: its meaning is thanks to Allah, since from Him was the favour of teaching us it so that we praised Him. Aṭ-Ṭabarī argued that they have one meaning from the soundness of your saying, "Praise be to Allah in thanks (shukran)."
+~ Related forms: "aḥmadtu" a place means I found it good to live in; a "ḥumada" over-praises things; "ḥamadat an-nār" is the roar of fire. Fifth: aṭ-Ṭabarī and al-Mubarrad said praise and thanks mean the same — Qurṭubī rejects this (as-Sulamī reports it from Jaʿfar aṣ-Ṣādiq and Ibn ʿAṭāʾ). Aṭ-Ṭabarī argued from the phrase "praise be to Allah in thanks".
+
+@ الشكر | ash-shukr | thanks, gratitude for a favour received
 > قال ٱبن عطية: وهو في الحقيقة دليل على خلاف ما ذهب إليه لأن قولك شكراً، إنما خصصت به الحمد لأنه على نعمة من النعم.
-
+= Ibn ʿAṭiyya said: in reality it is a proof against what he held, because when you say "in thanks", you have only specified the praise by it because it is for one of the blessings.
 > وقال بعض العلماء: إن الشكر أعمّ من الحمد لأنه باللسان وبالجوارح والقلب والحمد إنما يكون باللسان خاصّة.
+= Some scholars said: shukr is more general than ḥamd, because it is by the tongue, the limbs and the heart, while ḥamd is by the tongue only.
 > وقيل: الحمد أعمّ، لأن فيه معنى الشكر ومعنى المدح، وهو أعمّ من الشكر لأن الحمد يوضع موضع الشكر ولا يوضع الشكر موضع الحمد.
+= It is also said: ḥamd is more general, because it contains the meaning of thanks and the meaning of commendation; it is more general than shukr because ḥamd is put in place of shukr, but shukr is not put in place of ḥamd.
 > ورُوي عن ٱبن عباس أنه قال: الحمد لله كلمةُ كل شاكر، وإن آدم عليه السلام قال حين عَطَس: الحمد لله. وقال الله لنوح عليه السلام:
-
+= It is narrated from Ibn ʿAbbās that he said: "Praise be to Allah" is the word of every thankful one; Ādam, peace be upon him, said when he sneezed, "Praise be to Allah." And Allah said to Nūḥ, peace be upon him:
 > [المؤمنون: 28] وقال إبراهيم عليه السلام:
+= [Sura 23:28: "… say: Praise be to Allah, who has saved us from the wrongdoing people"]. And Ibrāhīm, peace be upon him, said:
+~ Ibn ʿAṭiyya replies that adding "in thanks" actually shows the two differ, since it narrows praise to one prompted by a favour. Some say thanks is broader, being by tongue, limbs and heart, while praise is by the tongue; others that praise is broader, combining thanks and commendation — praise can replace thanks but not the reverse. Ibn ʿAbbās: "praise be to Allah" is every grateful person's word: Ādam said it on sneezing; Nūḥ was told to say it when saved (al-Muʾminūn 23:28);
 
 > [إبراهيم: 39]. وقال في قصة داود وسليمان:
-
+= [Sura 14:39: "Praise be to Allah, who has granted me in old age Ismāʿīl and Isḥāq"]. And He said in the story of Dāwūd and Sulaymān:
 > [النمل: 15]. وقال لنبيه صلى الله عليه وسلم:
-
+= [Sura 27:15: "… and they said: Praise be to Allah, who has favoured us over many of His believing servants"]. And He said to His Prophet ﷺ:
 > [الإسراء: 111]. وقال أهل الجنة:
-
+= [Sura 17:111: "And say: Praise be to Allah, who has not taken a son"]. And the people of Paradise said:
 > [فاطر:34]
-
+= [Sura 35:34: "Praise be to Allah, who has removed from us all sorrow"],
 > [يونس: 34]. فهي كلمة كلّ شاكر. قلت: الصحيح أن الحمد ثناء على الممدوح بصفاته من غير سبق إحسان، والشكر ثناء على المشكور بما أولى من الإحسان.
+= [Sura 10: "… and the last of their call will be: Praise be to Allah, Lord of the worlds"]. So it is the word of every thankful one. I say: what is correct is that ḥamd is commendation of the one commended for his attributes without a prior kindness, and shukr is commendation of the one thanked for the kindness he has bestowed.
+~ Ibrāhīm said it for Ismāʿīl and Isḥāq (14:39); Dāwūd and Sulaymān for their favour (27:15); the Prophet ﷺ was told to say it (17:111); and the people of Paradise say it (35:34, and Yūnus). Qurṭubī's own definition: praise is commending someone for his qualities without any prior favour; thanks is commending him for a favour received.
+
 > وعلى هذا الحدّ قال علماؤنا: الحمد أعمّ من الشكر لأن الحمد يقع على الثناء وعلى التحميد وعلى الشكر والجزاء مخصوص إنما يكون مكافأة لمن أوْلاك معروفاً فصار الحمد أعم في الآية لأنه يزيد على الشكر. ويُذكر الحمد بمعنى الرضا يقال: بلوته فحمدته، أي رضيته. ومنه قوله تعالى:
-
+= On this definition our scholars said: ḥamd is more general than shukr, because ḥamd applies to commendation, to extolling and to thanks; while requital is specific — it is only a recompense to one who has done you a kindness. So ḥamd became more general in the verse because it goes beyond shukr. Ḥamd is also mentioned in the sense of being pleased; one says: I tested him and ḥamidtuhu, i.e. was pleased with him. And from it is His saying, Exalted:
 > [الإسراء: 79]. وقال عليه السلام:
-
+= [Sura 17:79: "… it is expected that your Lord will raise you to a praised station (maqāman maḥmūdan)"]. And he, peace be upon him, said:
 > " أحمد إليكم غسل الإحليل "
-
+= "I commend (aḥmadu) to you washing the urethra,"
 > أي أرضاه لكم. ويذكر عن جعفر الصادق في قوله «الحمد لله»: من حمده بصفاته كما وصف نفسه فقد حمد لأن الحمد حاء وميم ودال فالحاء من الوحدانية، والميم من الملك، والدال من الدّيمومية فمن عرفه بالوحدانية والديمومية والملك فقد عرفه، وهذا هو حقيقة الحمد لله.
+= — that is, I am pleased with it for you. It is mentioned from Jaʿfar aṣ-Ṣādiq about His words "Praise be to Allah": whoever praises Him by His attributes as He described Himself has praised; for ḥamd is ḥāʾ, mīm and dāl: the ḥāʾ is from waḥdāniyya (oneness), the mīm from mulk (sovereignty), and the dāl from daymūmiyya (everlastingness). Whoever knows Him by oneness, everlastingness and sovereignty has known Him — and this is the reality of "Praise be to Allah".
 > وقال شقيق بن إبراهيم في تفسير «الحمد لله» قال: هو على ثلاثة أوجه: أوّلها إذا أعطاك الله شيئاً تعرف من أعطاك. والثاني أن ترضى بما أعطاك. والثالث ما دامت قوته في جسدك ألا تعصيه فهذه شرائط الحمد.
+= Shaqīq ibn Ibrāhīm said in explaining "Praise be to Allah": it has three aspects. The first: when Allah gives you something, you know who gave it to you. The second: that you are pleased with what He gave you. The third: that as long as His strength is in your body, you do not disobey Him. These are the conditions of ḥamd.
+~ So praise is broader: it covers commendation, glorification and thanks, whereas thanks only repays a kindness. "Ḥamida" can also mean to approve — the "praised station" (17:79), "I approve for you washing the urethra". Jaʿfar aṣ-Ṣādiq read the letters ḥ-m-d as oneness (waḥdāniyya), sovereignty (mulk) and everlastingness (daymūmiyya): whoever knows Allah by these truly praises Him. Shaqīq al-Balkhī gave three conditions of praise: know who gave you a gift, be content with it, and do not disobey Him while His strength is in your body.
+
 > السادسة: أثنى الله سبحانه بالحمد على نفسه، وٱفتتح كتابه بحمده، ولم يأذن في ذلك لغيره بل نهاهم عن ذلك في كتابه وعلى لسان نبيّه عليه السلام، فقال:
-
+= The sixth: Allah, glory be to Him, commended Himself with praise and opened His Book with His praise, and did not permit that to anyone else; rather He forbade them that in His Book and on the tongue of His Prophet, peace be upon him. He said:
 > [النجم: 32]. وقال عليه السلام:
-
+= [Sura 53:32: "So do not claim yourselves to be pure"]. And he, peace be upon him, said:
 > " ٱحْثُوا في وجوه المدّاحين التراب "
-
+= "Throw dust in the faces of those who praise (others) excessively."
 > رواه المقداد. وسيأتي القول فيه في «النساء» إن شاء الله تعالى.
+= Al-Miqdād narrated it. The discussion of it will come in an-Nisāʾ, Allah willing.
 > فمعنى «الحمد لله رب العالمين»: أي سبق الحمد منّي لنفسي قبل أن يَحْمَدني أحد من العالمين، وحَمْدِي نفسي لنفسي في الأزل لم يكن بعلة، وحَمْدِي الخلق مشوب بالعلل.
+= So the meaning of "Praise be to Allah, Lord of the worlds" is: My praise of Myself came before any of the worlds praised Me; and My praise of Myself for Myself in pre-eternity was not for a cause, whereas My praising creation is mixed with causes.
+~ Sixth: Allah praised Himself and opened His Book with it, but forbade others to praise themselves — "do not claim purity for yourselves" (an-Najm 53:32) — and the Prophet ﷺ said to throw dust in flatterers' faces. So "praise be to Allah" means: I praised Myself before any creature praised Me, and My self-praise from eternity needs no reason, while My praise of creatures is tied to reasons.
 
 > قال علماؤنا: فيستقبح من المخلوق الذي لم يعط الكمال أن يحمد نفسه ليستجلب لها المنافع ويدفع عنها المضار.
+= Our scholars said: it is ugly for a creature who has not been given perfection to praise himself in order to draw benefits to himself and ward off harms from himself.
 > وقيل: لما علم سبحانه عجز عباده عن حمده، حَمِد نفسه لنفسه في الأزل فٱستفراغ طَوْق عباده هو محل العجز عن حمده. ألا ترى سيد المرسلين كيف أظهر العجز بقوله:
-
+= It is also said: since He, glory be to Him, knew His servants' incapacity to praise Him, He praised Himself for Himself in pre-eternity; the exhaustion of His servants' capacity is the place of incapacity to praise Him. Do you not see how the master of the messengers showed incapacity by saying:
 > " لا أُحصِي ثناء عليك "
-
+= "I cannot enumerate praise of You."
 > وأنشدوا:
-
+= And they recited: [verse not shown at the source]
 > وقيل: حَمِد نفسه في الأزل لما علم من كثرة نعمه على عباده وعجزهم عن القيام بواجب حمده فَحمِد نفسه عنهم لتكون النعمة أهنأ لديهم، حيث أسقط عنهم به ثقل المِنّة.
-> السابعة: وأجمع القرّاء السبعة وجمهور الناس على رفع الدال من «الحمدُ لله».
-> ورُوي عن سفيان بن عُيينة ورؤُبة بن العَجَّاج: «الحمدَ لله» بنصب الدال وهذا على إضمار فعل.
-> ويقال: «الحمدُ لله» بالرفع مبتدأ وخبر، وسبيل الخبر أن يفيد فما الفائدة في هذا؟
-> فالجواب أن سيبويه قال: إذا قال الرجل الحمدُ لله بالرفع ففيه من المعنى مثل ما في قولك: حمدت الله حمداً إلا أن الذي يرفع الحمد يخبر أن الحمد منه ومن جميع الخلق لله والذي ينصب الحمد يخبر أن الحمد منه وحده لله. وقال غير سيبويه.
+= It is also said: He praised Himself in pre-eternity because He knew the abundance of His blessings on His servants and their incapacity to fulfil the duty of praising Him; so He praised Himself on their behalf, so that the blessing would be more pleasant for them, since He removed from them by it the weight of obligation.
+~ It is ugly for an imperfect creature to praise himself to gain benefits or avoid harm. Or: knowing His servants could never praise Him enough, He praised Himself — as the Prophet ﷺ confessed, "I cannot count Your praise". Or: knowing how many blessings He would give and how unable they would be to thank Him, He praised Himself on their behalf, lifting the weight of indebtedness and making the blessing sweeter.
 
+> السابعة: وأجمع القرّاء السبعة وجمهور الناس على رفع الدال من «الحمدُ لله».
+= The seventh: The seven reciters and the majority of people agree on the ḍamma of the dāl in "al-ḥamdu lillāh".
+> ورُوي عن سفيان بن عُيينة ورؤُبة بن العَجَّاج: «الحمدَ لله» بنصب الدال وهذا على إضمار فعل.
+= It is narrated from Sufyān ibn ʿUyayna and Ruʾba ibn al-ʿAjjāj: "al-ḥamda lillāh" with fatḥa on the dāl; this is on an implied verb.
+> ويقال: «الحمدُ لله» بالرفع مبتدأ وخبر، وسبيل الخبر أن يفيد فما الفائدة في هذا؟
+= It is said: "al-ḥamdu lillāh" in the nominative is subject and predicate; and the way of a predicate is to convey information — so what is the information in this?
+> فالجواب أن سيبويه قال: إذا قال الرجل الحمدُ لله بالرفع ففيه من المعنى مثل ما في قولك: حمدت الله حمداً إلا أن الذي يرفع الحمد يخبر أن الحمد منه ومن جميع الخلق لله والذي ينصب الحمد يخبر أن الحمد منه وحده لله. وقال غير سيبويه.
+= The answer is that Sībawayh said: when a man says "al-ḥamdu lillāh" in the nominative, it has the same meaning as your saying "I praised Allah with praise," except that the one who makes ḥamd nominative reports that praise — from him and from all creation — belongs to Allah, while the one who puts it in the accusative reports that praise from him alone belongs to Allah. Others than Sībawayh said:
 > إنما يتكلم بهذا تعرّضاً لعفو الله ومغفرته وتعظيماً له وتمجيداً فهو خلاف معنى الخبر وفيه معنى السؤال. وفي الحديث:
+= One only says this as an approach to Allah's pardon and forgiveness and in glorifying and extolling Him; so it is contrary to the meaning of a report, and contains the meaning of a request. And in the hadith:
+~ Seventh: all seven reciters read "al-ḥamdu" (nominative); Sufyān ibn ʿUyayna and Ruʾba read "al-ḥamda", implying "I praise". Why state the obvious? Sībawayh: the nominative declares that all praise, from everyone, belongs to Allah, while the accusative speaks only of the speaker's praise. Others say it is not really a statement but a way of seeking Allah's pardon and glorifying Him — in effect a request, as in the hadith:
 
 > " مَن شغل بذكري عن مسألتي أعطيته أفضل ما أعطي السائلين "
-
+= "Whoever is kept busy by remembering Me from asking Me, I will give him better than what I give those who ask."
 > وقيل: إن مدحه عزّ وجلّ لنفسه وثناءه عليها ليعلِّم ذلك عباده فالمعنى على هذا: قولوا الحمد لله.
+= It is also said: His commending Himself, Mighty and Majestic, and His praise of Himself, is to teach that to His servants; so the meaning on this is: Say "Praise be to Allah."
 > قال الطبري: «الحمد لله» ثناء أثنى به على نفسه، وفي ضمنه أمرَ عباده أن يثنوا عليه فكأنه قال: قولوا الحمد لله وعلى هذا يجيء قولوا إياك. وهذا من حذف العرب ما يدل ظاهر الكلام عليه، كما قال الشاعر:
-
+= Aṭ-Ṭabarī said: "Praise be to Allah" is a commendation with which He commended Himself, and within it He commanded His servants to commend Him; as if He said: Say "Praise be to Allah." On this "Say: You (alone)…" comes. This is of the Arabs' omitting what the apparent speech indicates, as the poet said: [verse not shown at the source]
 > المعنى: المحفور له وزير، فحذف لدلالة ظاهر الكلام عليه، وهذا كثير.
+= The meaning: the one dug for is a vizier; it was omitted because the apparent speech indicates it, and this is common.
 > وروي عن ٱبن أبي عَبَلَة: «الحمد لله» بضم الدال واللام على إتباع الثاني الأوّل وليتجانس اللفظ، وطلبُ التجانس في اللفظ كثير في كلامهم نحو: أجُوءُك، وهو منحدُرٌ من الجبل، بضم الدال والجيم. قال:
+= It is narrated from Ibn Abī ʿAbla: "al-ḥamdu lulillāh" with ḍamma on the dāl and the lām, making the second follow the first so that the wording harmonises; seeking harmony in wording is common in their speech, as in: "ajūʾuk" and "huwa munḥudurun min al-jabal" with ḍamma on the dāl and jīm. A poet said: [verse not shown at the source]
+~ "Whoever is too busy remembering Me to ask Me, I will give him more than those who ask." Or Allah praised Himself to teach His servants to say it: aṭ-Ṭabarī reads it as "Say: praise be to Allah", which also explains the following "You alone we worship" — Arabs often leave out what context makes obvious. Ibn Abī ʿAbla read "al-ḥamdu lulillāh", harmonising the vowels, as Arabs sometimes do ("munḥudur");
 
 > بضم النون لأجل ضم الهمزة. وفي قراءةٍ لأهل مكة «مُرُدفين» بضم الراء إتباعاً للميم، وعلى ذلك «مُقُتلين» بضم القاف.
+= — with ḍamma on the nūn because of the ḍamma of the hamza. And in a reading of the people of Mecca, "murudifīn" with ḍamma on the rāʾ following the mīm; and on that "muqutilīn" with ḍamma on the qāf.
 > وقالوا: لإمِّك، فكسروا الهمزة ٱتباعاً للاّم وأنشد للنعمان بن بشير:
-
+= They also said "li-immik", making the hamza kasra to follow the lām; and he recited for an-Nuʿmān ibn Bashīr: [verse not shown at the source]
 > الأصل: ويلٌ لأمها فحذفت اللام الأولى وٱستثقل ضم الهمزة بعد الكسرة فنقلها للام ثم أتبع اللام الميمَ.
+= The original is "waylun li-ummihā"; the first lām was dropped, the ḍamma of the hamza after kasra was found heavy, so it was moved to the lām, then the lām was made to follow the mīm.
 > وروي عن الحسن بن أبي الحسن وزيد بن عليّ: «الحمدِ للهِ» بكسر الدال على إتباع الأوّل الثاني.
-
+= It is narrated from al-Ḥasan ibn Abī al-Ḥasan and Zayd ibn ʿAlī: "al-ḥamdi lillāh" with kasra on the dāl, making the first follow the second.
 > الثامنة: قوله تعالى: { رَبِّ ٱلْعَالَمِينَ } أي مالكهم، وكل من ملك شيئاً فهو رَبّه فالربُّ: المالك.
+= The eighth: His words, Exalted: "Lord of the worlds" — that is, their Owner. Everyone who owns something is its rabb; so ar-rabb is the owner.
+~ similar harmonising occurs in "murudifīn", "muqutilīn" and "li-immik". Al-Ḥasan and Zayd ibn ʿAlī read "al-ḥamdi lillāh", the other way round. Eighth: "Rabb" means owner — whoever owns something is its rabb.
+
+@ رب | rabb | Lord: owner, master, nurturer, one who sets right
 > وفي الصحاح: والرب ٱسم من أسماء الله تعالى، ولا يقال في غيره إلا بالإضافة وقد قالوه في الجاهلية للملِك، قال الحارث بن حِلِّزة:
-
+= In the Ṣiḥāḥ: ar-Rabb is one of the names of Allah the Exalted; it is not said of others except in construct. They said it in the Jāhiliyya of the king; al-Ḥārith ibn Ḥilliza said: [verse not shown at the source]
 > والرب: السيد ومنه قوله تعالى:
-
+= Ar-rabb is the master; and from it is His saying, Exalted:
 > [يوسف: 42]. وفي الحديث:
-
+= [Sura 12:42: "Mention me before your master (rabbik)"]. And in the hadith:
 > " أنْ تلد الأَمَةُ ربَّتها "
-
+= "that the slave-woman gives birth to her mistress (rabbatahā),"
 > أي سيدتها وقد بينّاه في كتاب التذكرة. والربّ: المصلح والمدبّر والجابر والقائم.
+= — that is, her mistress; we have explained it in the book at-Tadhkira. Ar-rabb is also the one who sets right, manages, mends and maintains.
+~ Per the Ṣiḥāḥ, "ar-Rabb" alone is a name of Allah; for others it is used only in a construct (pre-Islamic Arabs used it for a king). It means master — "mention me to your master" (Yūsuf 12:42), and the hadith of the slave-girl bearing "her mistress" — and also one who reforms, manages, repairs and sustains.
+
 > قال الهَرَوِيّ وغيره: يقال لمن قام بإصلاح شيء وإتمامه: قد رَبّه يَرُبّه فهو رَبٌّ له ورابٌّ ومنه سمي الربّانيون لقيامهم بالكتب. وفي الحديث:
-
+= Al-Harawī and others said: of one who undertakes setting a thing right and completing it, one says: rabbahu yarubbuhu, so he is its rabb and rābb; and from it the rabbāniyyūn were named, because of their undertaking the books. And in the hadith:
 > " هل لك مِن نعمة تَرُبُّها عليه "
-
+= "Do you have any favour you are nurturing (tarubbuhā) over him?"
 > أي تقوم بها وتصلحها. والربّ: المعبود ومنه قول الشاعر:
-
+= — that is, maintaining it and making it good. Ar-rabb is also the one worshipped; and from it is the poet's saying: [verse not shown at the source]
 > ويقال على التكثير: ربّاه وربّبه وربَّتَه حكاه النحاس. وفي الصحاح: ورَبّ فلانٌ ولدَه يُرُّبه رَبًّا، وربَّبَه وَتَرَبَّبه بمعنىً أي ربّاه. والمَرْبوب: المربَّى.
+= One says, for intensification: rabbāhu, rabbabahu and rabbatahu; an-Naḥḥās related it. In the Ṣiḥāḥ: rabba fulānun waladahu yarubbuhu rabban, and rabbabahu and tarabbabahu, with one meaning: he raised him. Al-marbūb is the one raised.
 > التاسعة: قال بعض العلماء: إن هذا الاسم هو ٱسم الله الأعظم لكثرة دعوة الداعين به، وتأمل ذلك في القرآن، كما في آخر «آل عمران» وسورة «إبراهيم» وغيرهما، ولما يشعر به هذا الوصف من الصلة بين الربّ والمَرْبوب، مع ما يتضمّنه من العطف والرحمة والافتقار في كل حال.
+= The ninth: Some scholars said this name is the Greatest Name of Allah, because of how often those who supplicate call upon Him by it — consider that in the Qurʾān, as at the end of Āl ʿImrān, Sūrat Ibrāhīm and others — and because of what this description conveys of the connection between the Lord and the one nurtured, together with what it contains of affection, mercy and neediness in every state.
+~ One who looks after and completes something "rabbahu"; hence "rabbāniyyūn", those who tend the scriptures, and the hadith "a favour you are tending". Rabb is also the one worshipped; intensive forms mean to raise a child. Ninth: some scholars think "Rabb" is Allah's Greatest Name, since supplications in the Qurʾān so often use it (end of Āl ʿImrān, Ibrāhīm), and it expresses the tender bond of care and need between the Lord and those He tends.
+
 > وٱختلِف في ٱشتقاقه فقيل: إنه مشتق من التربية فالله سبحانه وتعالى مدبِّر لخلقه ومربيّهم، ومنه قوله تعالى:
-
+= There is disagreement about its derivation. It is said: it is derived from tarbiya (nurturing), for Allah, glory be to Him, the Exalted, manages His creation and nurtures them; and from it is His saying, Exalted:
 > [النساء: 23]. فسمى بنت الزوجة رَبِيبة لتربية الزوج لها. فعلى أنه مدبر لخلقه ومربيهم يكون صفة فعل وعلى أن الربّ بمعنى المالك والسيد يكون صفة ذات.
+= [Sura 4:23: "… and your step-daughters (rabāʾibukum) who are in your care"]. He called the wife's daughter rabība because of the husband's raising her. On its being "Manager of His creation and their Nurturer," it is an attribute of action; and on rabb meaning owner and master, it is an attribute of essence.
 > العاشرة: متى أدخلت الألف واللام على «ربّ» ٱختص الله تعالى به لأنها للعهد، وإن حذفنا منه صار مشتركاً بين الله وبين عباده.
+= The tenth: When the alif-lām is put on "rabb", it is exclusive to Allah the Exalted, because it is for the known; if we remove it, it becomes shared between Allah and His servants.
 > فيقال: الله رَبّ العباد، وزيد رَبّ الدّار فالله سبحانه رَبّ الأرباب يملك المالك والمملوك، وهو خالق ذلك ورازقه، وكل رَبٍّ سواه غير خالق ولا رازق، وكل مملوك فَمُملَّك بعد أن لم يكن، ومنتزع ذلك من يده، وإنما يملك شيئاً دون شيء وصفة الله تعالى مخالفة لهذه المعاني، فهذا الفرق بين صفة الخالق والمخلوقين.
+= One says: Allah is Lord of the servants, and Zayd is lord (owner) of the house. Allah, glory be to Him, is Lord of lords; He owns the owner and the owned, He is the creator of that and its provider. Every lord besides Him is neither creator nor provider, and every owner was made an owner after not being one, and it will be taken from his hand; he owns one thing and not another. Allah the Exalted's attribute differs from these meanings; this is the difference between the attribute of the Creator and the creatures.
 > الحادية عشرة: قوله تعالى: { ٱلْعَالَمِينَ } اختلف أهل التأويل في { ٱلْعَـٰلَمِينَ } اختلافاً كثيراً فقال قتادة: العالمَون جمع عالَم، وهو كل موجود سوى الله تعالى، ولا واحد له من لفظه مثل رهط وقوم. وقيل: أهل كل زمان عالم قاله الحسين بن الفضل لقوله تعالى:
+= The eleventh: His words, Exalted: "the worlds" — the people of interpretation differed greatly about "al-ʿālamīn". Qatāda said: al-ʿālamūn is the plural of ʿālam, which is every existent besides Allah the Exalted; it has no singular from its own wording, like rahṭ and qawm. It is also said: the people of each age are a world; al-Ḥusayn ibn al-Faḍl said this, because of His saying, Exalted:
+~ Its derivation may be from "tarbiya", nurturing, as a stepdaughter is "rabība" (an-Nisāʾ 4:23); in that sense it is an attribute of action, while "owner/master" is an attribute of essence. Tenth: "ar-Rabb" with "al-" is Allah alone; without it the word can apply to people ("owner of the house"). Allah is Lord of lords, owning owner and owned, creating and providing; any other owner neither creates nor provides, became an owner after not being one, will lose it, and owns only some things. Eleventh: "al-ʿālamīn" — Qatāda: everything other than Allah, a plural with no singular of its own. Al-Ḥusayn ibn al-Faḍl: the people of each age, as in
 
+@ العالمين | al-ʿālamīn | the worlds: all that exists besides Allah (or all rational beings)
 > [الشعراء: 165] أي من الناس. وقال العَجَاج:
-
+= [Sura 26:165: "Do you approach males among the worlds (al-ʿālamīn)?"] — that is, among people. Al-ʿAjjāj said: [verse not shown at the source]
 > وقال جرير بن الخَطَفَى:
-
+= And Jarīr ibn al-Khaṭafā said: [verse not shown at the source]
 > وقال ٱبن عباس: العالَمون الجنّ والإنس دليله قوله تعالى:
-
+= Ibn ʿAbbās said: al-ʿālamūn are jinn and humans; its proof is His saying, Exalted:
 > [الفرقان: 1] ولم يكن نذيراً للبهائم. وقال الفرّاء وأبو عبيدة: العالَم عبارة عمن يعقل وهم أربع أمم: الإنس والجنّ والملائكة والشياطين.
+= [Sura 25:1: "… that he may be to the worlds a warner"] — and he was not a warner to the beasts. Al-Farrāʾ and Abū ʿUbayda said: al-ʿālam is an expression for those who reason, and they are four nations: humans, jinn, angels and devils.
 > ولا يقال للبهائم: عالَم لأن هذا الجمع إنما هو جَمْع مَن يعقل خاصّة. قال الأعشى:
+= One does not call beasts a world, because this plural is only a plural of those who reason specifically. Al-Aʿshā said: [verse not shown at the source]
+~ "Do you approach males among the worlds?" (ash-Shuʿarāʾ 26:165), i.e. people (poets al-ʿAjjāj and Jarīr cited). Ibn ʿAbbās: jinn and humans, since the Prophet ﷺ is "a warner to the worlds" (al-Furqān 25:1), not to animals. Al-Farrāʾ and Abū ʿUbayda: beings with reason — humans, jinn, angels and devils — since this plural is used only for rational beings.
 
 > وقال زيد بن أسلم: هم المرتزقون ونحوه قول أبي عمرو بن العلاء: هم الروحانيون. وهو معنى قول ٱبن عباس أيضاً: كل ذي رُوح دبّ على وجه الأرض.
+= Zayd ibn Aslam said: they are those who are provided for; similar is the saying of Abū ʿAmr ibn al-ʿAlāʾ: they are the spiritual beings. And this is the meaning of Ibn ʿAbbās's saying too: every possessor of a spirit that crawls on the face of the earth.
 > وقال وَهَب بن مُنَبّه: إن لله عزّ وجلّ ثمانية عشر ألف عالَم الدنيا عالَم منها.
+= Wahb ibn Munabbih said: Allah, Mighty and Majestic, has eighteen thousand worlds; this world is one world among them.
 > وقال أبو سعيد الخُدْرِي: إن لله أربعين ألف عالَم الدنيا مِن شرقها إلى غربها عالَمٌ واحد.
+= Abū Saʿīd al-Khudrī said: Allah has forty thousand worlds; this world from its east to its west is one world.
 > وقال مقاتل: العالمُون ثمانون ألف عالَم، أربعون ألف عالَم في البر، وأربعون ألف عالم في البحر.
+= Muqātil said: al-ʿālamūn are eighty thousand worlds: forty thousand worlds on land and forty thousand worlds in the sea.
 > وروى الربيع بن أنس عن أبي العالية قال: الجنّ عالم، والإنس عالَم وسوى ذلك للأرض أربع زوايا في كل زاوية ألف وخمسمائة عالَم، خلقهم لعبادته.
+= Ar-Rabīʿ ibn Anas narrated from Abū al-ʿĀliya, who said: the jinn are a world and humans are a world, and besides that the earth has four corners, in each corner one thousand five hundred worlds, whom He created to worship Him.
+~ Zayd ibn Aslam: all that receive provision; Abū ʿAmr: beings with spirits; also from Ibn ʿAbbās: every living creature on earth. Wahb ibn Munabbih: Allah has eighteen thousand worlds, ours being one; Abū Saʿīd: forty thousand; Muqātil: eighty thousand, half on land and half in the sea; Abū al-ʿĀliya: jinn and humans, plus 1,500 worlds in each of the earth's four corners, made to worship Him.
 
 > قلت: والقول الأوّل أصحّ هذه الأقوال لأنه شامل لكل مخلوق وموجود دليله قوله تعالى:
-
+= I say: the first saying is the most correct of these sayings, because it includes every created and existing thing; its proof is His saying, Exalted:
 > [الشعراء: 23]. ثم هو مأخوذ من العَلَم والعَلاَمة لأنه يدل على مُوجده.
+= [Sura 26:23–24: "Pharaoh said: And what is the Lord of the worlds? He said: The Lord of the heavens and the earth and what is between them"]. Then it is taken from al-ʿalam and al-ʿalāma (sign), because it indicates its Bringer-into-being.
 > كذا قال الزجاج قال: العالَم كل ما خلقه الله في الدنيا والآخرة.
+= So az-Zajjāj said; he said: the world is everything Allah created in this world and the Hereafter.
 > وقال الخليل: العَلَم والعَلاَمة والمَعْلَم: ما دَلّ على الشيء فالعالَم دالٌّ على أن له خالقاً ومدبراً، وهذا واضح.
+= Al-Khalīl said: al-ʿalam, al-ʿalāma and al-maʿlam are what indicate a thing; so the world indicates that it has a Creator and Manager — and this is clear.
 > وقد ذُكر أن رجلاً قال بين يدي الجُنَيد: الحمد لله فقال له: أتمها كما قال الله، قل: رَبّ العالمين فقال الرجل: ومَن العالَمين حتى تذكر مع الحق؟ قال: قل يا أخي؟ فإن المحدَث إذا قُرن مع القديم لا يبقى له أثر.
+= It is mentioned that a man said in the presence of al-Junayd, "Praise be to Allah." He said to him: "Complete it as Allah said; say: Lord of the worlds." The man said: "And who are the worlds, that they should be mentioned with the Truth?" He said: "Say it, my brother; for when the originated is joined with the Eternal, no trace of it remains."
+~ Qurṭubī prefers the first view — everything that exists — as Moses' answer to Pharaoh shows (ash-Shuʿarāʾ 26:23–24). The word comes from "ʿalam/ʿalāma", sign, because the world points to its Maker (az-Zajjāj, al-Khalīl). A man at al-Junayd's said only "praise be to Allah"; told to finish with "Lord of the worlds", he asked why mention creation beside the Truth; al-Junayd said: say it, brother — when the created is set beside the Eternal it vanishes to nothing.
+
 > الثانية عشرة: يجوز الرفع والنصب في «ربّ» فالنصب على المدح، والرفع على القطع أي هو رب العالمين.
-
+= The twelfth: the nominative and the accusative are permissible in "rabb": the accusative as praise, and the nominative as a break — that is, He is Lord of the worlds.
 > الثالثة عشرة: قوله تعالى: { ٱلرَّحْمـٰنِ ٱلرَّحِيمِ } وصف نفسه تعالى بعد { رَبِّ ٱلْعَـٰلَمِينَ } ، بأنه { ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ } لأنه لما كان في ٱتصافه بـ { رَبِّ ٱلْعَـٰلَمِينَ } ترهيبٌ قَرَنه بـ { ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ } ، لما تضمن من الترغيب ليجمع في صفاته بين الرهبة منه، والرغبة إليه فيكون أعون على طاعته وأمنع كما قال:
-
+= The thirteenth: His words, Exalted: "the Most Merciful, the Especially Merciful." He described Himself, after "Lord of the worlds," as "the Most Merciful, the Especially Merciful," because since there was intimidation in His being described as "Lord of the worlds," He joined it with "the Most Merciful, the Especially Merciful," for the encouragement it contains, so as to combine in His attributes fear of Him and hope in Him; so it is more helpful to obedience to Him and more restraining, as He said:
 > [الحجر: 49 ـ 50]. وقال:
-
+= [Sura 15:49–50: "Inform My servants that it is I who am the Forgiving, the Merciful, and that My punishment is the painful punishment"]. And He said:
 > [غافر: 3]. وفي صحيح مسلم عن أبي هريرة أن رسول الله صلى الله عليه وسلم قال:
-
+= [Sura 40:3: "the Forgiver of sin, the Accepter of repentance, severe in punishment, Owner of abundance"]. In Ṣaḥīḥ Muslim, from Abū Hurayra, the Messenger of Allah ﷺ said:
 > " لو يعلم المؤمن ما عند الله من العقوبة ما طمِع بجنّته أحد ولو يعلم الكافر ما عند الله من الرحمة ما قَنَطَ من جنّته أحد "
+= "If the believer knew what punishment is with Allah, no one would hope for His Paradise; and if the disbeliever knew what mercy is with Allah, no one would despair of His Paradise."
+~ Twelfth: "Rabb" may be read "rabba" (as praise) or "rabbu" ("He is Lord"). Thirteenth: after "Lord of the worlds", which inspires awe, come "the Most Merciful, the Especially Merciful" to inspire hope — combining fear and hope, which best helps obedience and restrains from sin, as in al-Ḥijr 15:49–50 and Ghāfir 40:3. Muslim: if the believer knew Allah's punishment no one would hope for Paradise, and if the disbeliever knew His mercy no one would despair of it.
 
 > وقد تقدّم ما في هذين الاسمين من المعاني، فلا معنى لإعادته. الرابعة عشرة: قوله تعالى: { مَـٰلِكِ يَوْمِ ٱلدِّينِ } قرأ محمد بن السَّمَيْقَع بنصب مالك وفيه أربع لغات: مالِك ومَلِك ومَلْك ـ مخففة من مَلِك ـ ومَلِيك قال الشاعر:
-
+= What these two names contain of meanings has preceded, so there is no point repeating it. The fourteenth: His words, Exalted: "Master (Māliki) of the Day of Recompense." Muḥammad ibn as-Samayqaʿ read "Mālika" in the accusative. There are four dialect forms in it: Mālik, Malik, Malk — lightened from Malik — and Malīk. The poet said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > الخلائق: الطبائع التي جُبِل الإنسان عليها. وروي عن نافع إشباع الكسرة في «مَلِك» فيقرأ «مَلِكِي» على لغة من يشبع الحركات، وهي لغة للعرب ذكرها المهدوي وغيره. الخامسة عشرة: اختلف العلماء أيّما أبلغ: ملِك أو مالك؟
+= Al-khalāʾiq are the natures on which man is created. It is narrated from Nāfiʿ that he prolonged the kasra in "malik", reading "malikī", in the dialect of those who prolong vowels; it is a dialect of the Arabs mentioned by al-Mahdawī and others. The fifteenth: the scholars differed about which is more emphatic: Malik (King) or Mālik (Owner)?
 > والقراءتان مَرْوِيتَان عن النبيّ صلى الله عليه وسلم وأبي بكر وعمر.
+= Both readings are narrated from the Prophet ﷺ, Abū Bakr and ʿUmar;
 > ذكرهما الترمذي فقيل: «مَلِك» أعمّ وأبلغ من «مالك» إذ كل مَلِك مالك، وليس كل مالك مَلِكا ولأن أمر الملِك نافذ على المالك في مِلْكه، حتى لا يتصرف إلا عن تدبير الملك قاله أبو عبيدة والمبرد.
+= at-Tirmidhī mentioned them. It is said: "Malik" is more general and more emphatic than "Mālik", since every king is an owner, but not every owner is a king; and because the command of the king is effective over the owner in his property, so that he only disposes by the king's management; Abū ʿUbayda and al-Mubarrad said this.
+~ The two names were explained earlier (under the basmala). Fourteenth: "Māliki yawmi d-dīn" — Ibn as-Samayqaʿ read "Mālika"; the word has four forms, Mālik, Malik, Malk and Malīk; Nāfiʿ is reported to have lengthened it to "Malikī". Fifteenth: which is stronger, Malik (King) or Mālik (Owner)? Both readings come from the Prophet ﷺ, Abū Bakr and ʿUmar (at-Tirmidhī). Abū ʿUbayda and al-Mubarrad: "King" is stronger, since every king owns, not every owner is a king, and the king's orders bind owners in their property.
+
+@ مالك / ملك | Mālik / Malik | Owner / King (two canonical readings of 1:4)
 > وقيل: «مالك» أبلغ لأنه يكون مالكاً للناس وغيرهم فالمالك أبلغ تصرُّفاً وأعظم إذ إليه إجراء قوانين الشرع، ثم عنده زيادة التّملك.
+= It is also said: "Mālik" is more emphatic, because He is Owner of people and others; so the Owner is more far-reaching in disposal and greater, since to Him belongs the carrying out of the laws of the Sharīʿa, and with Him is the additional quality of ownership.
 > وقال أبو عليّ: حكى أبو بكر بن السراج عن بعض من ٱختار القراءة بـ «ـملك» أن الله سبحانه قد وصف نفسه بأنه مالك كلّ شيء بقوله: { رَبِّ ٱلْعَالَمِينَ } فلا فائدة في قراءة من قرأ «مالك» لأنها تكرار.
-
+= Abū ʿAlī said: Abū Bakr ibn as-Sarrāj related from someone who chose the reading "Malik" that Allah, glory be to Him, has described Himself as Owner of everything by His words "Lord of the worlds," so there is no benefit in the reading of whoever read "Mālik," because it is repetition.
 > قال أبو عليّ: ولا حجة في هذا لأن في التنزيل أشياء على هذه الصورة، تقدُّم العام ثم ذِكر الخاص كقوله:
-
+= Abū ʿAlī said: there is no proof in this, because in the Revelation there are things in this form — the general coming first and then the specific mentioned — as in His saying:
 > [الحشر: 24] فالخالق يعمّ. وذكر المصوّر لما فيه من التنبيه على الصنعة ووجود الحكمة وكما قال تعالى:
+= [Sura 59:24: "He is Allah, the Creator, the Inventor, the Fashioner"]. "The Creator" is general, and He mentioned "the Fashioner" for what it contains of drawing attention to the craftsmanship and the presence of wisdom; and as He, the Exalted, said:
+~ Others say "Owner" is stronger, since He owns people and everything else and enacts the law. Some who preferred "Malik" argued that "Lord of the worlds" already means Owner, so "Mālik" would repeat it; Abū ʿAlī replied that the Qurʾān often gives the general and then the specific, as in "the Creator, the Inventor, the Fashioner" (al-Ḥashr 59:24), where "Fashioner" adds emphasis on craftsmanship and wisdom — and as He says:
 
 > [البقرة: 4] بعد قوله:
-
+= [Sura 2:4: "… and of the Hereafter they are certain"] after His saying:
 > [البقرة: 3]. والغيب يعم الآخرة وغيرها ولكن ذكرها لعظمها، والتنبيه على وجوب اعتقادها، والردّ على الكفرة الجاحدين لها وكما قال: { ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ } فذكر «الرحمن» الذي هو عام وذكر «الرحيم» بعده، لتخصيص المؤمنين به في قوله:
-
+= [Sura 2:3: "who believe in the unseen"]. The unseen includes the Hereafter and other things, but He mentioned it for its greatness, to draw attention to the obligation of believing in it, and to refute the disbelievers who deny it. And as He said "the Most Merciful, the Especially Merciful": He mentioned "ar-Raḥmān", which is general, and mentioned "ar-Raḥīm" after it to single out the believers with it, in His saying:
 > [الأحزاب: 43]. وقال أبو حاتم: إن «مالكاً» أبلغ في مدح الخالق من «ملِك»، و «ملك» أبلغ في مدح المخلوقين من مالك والفرق بينهما أن المالك من المخلوقين قد يكون غير ملك وإذا كان الله تعالى مالكاً كان ملكاً، وٱختار هذا القول القاضي أبو بكر بن العربي وذكر ثلاثة أوجه الأوّل: أنك تضيفه إلى الخاص والعام فتقول: مالك الدار والأرض والثوب، كما تقول: مالك الملوك.
+= [Sura 33:43: "… and He is ever, to the believers, Especially Merciful (raḥīm)"]. Abū Ḥātim said: "Mālik" is more emphatic in praising the Creator than "Malik", and "Malik" is more emphatic in praising creatures than "Mālik". The difference between them is that an owner among creatures may not be a king, but if Allah the Exalted is Owner, He is King. Judge Abū Bakr ibn al-ʿArabī chose this view and mentioned three aspects. The first: you attach it to the specific and the general, saying "owner of the house, the land and the garment," as you say "Owner of kings."
 > الثاني: أنه يطلق على مالك القليل والكثير وإذا تأمّلت هذين القولين وجدتهما واحداً. والثالث: أنك تقول: مالك المُلْك ولا تقول: مِلك المُلْك.
+= The second: it is applied to the owner of little and much; and if you reflect on these two sayings you find them one. The third: you say "Owner (Mālik) of sovereignty (al-mulk)," and you do not say "King (Malik) of sovereignty."
 > قال ٱبن الحصار: إنما كان ذلك لأن المراد من «مالك» الدلالة على المِلك ـ بكسر الميم - وهو لا يتضمن «المُلْك» ـ بضم الميم ـ و «ملِك» يتضمن الأمرين جميعاً فهو أوْلى بالمبالغة.
+= Ibn al-Ḥaṣṣār said: that is only because what is meant by "Mālik" is indicating possession (milk, with kasra on the mīm), which does not include sovereignty (mulk, with ḍamma), while "Malik" includes both matters together; so it is more deserving of emphasis.
+~ — such as "and of the Hereafter they are certain" coming after "who believe in the unseen", which already includes it, to stress its importance against those who deny it; and "Raḥīm" after "Raḥmān", singling out the believers for special mercy ("He is ever merciful to the believers"). Abū Ḥātim: "Mālik" is the stronger praise for Allah, "Malik" for creatures, since a human owner may not be a king, but Allah as Owner is also King; Ibn al-ʿArabī agrees, noting "owner" attaches to anything large or small and one says "Owner of sovereignty" but not "King of sovereignty". Ibn al-Ḥaṣṣār prefers "Malik" as stronger, since it includes both ownership and rule.
+
 > ويتضمن أيضاً الكمال، ولذلك استحق الملك على من دونه ألا ترى إلى قوله تعالى:
-
+= It also includes perfection; that is why he deserves kingship over those below him. Do you not see His saying, Exalted:
 > [ البقرة: 247]، ولهذا قال عليه السلام:
-
+= [Sura 2:247: "Indeed, Allah has chosen him over you and increased him abundantly in knowledge and stature"]. And for this he, peace be upon him, said:
 > " الإمامة في قريش "
-
+= "The imamate is in Quraysh."
 > وقريش أفضل قبائل العرب، والعرب أفضل من العَجَم وأشرف. ويتضمن الاقتدار والاختيار، وذلك أمر ضروري في المَلِك، إن لم يكن قادراً مختاراً نافذاً حكمه وأمره، قهره عدوّه وغلبه غيره وازدرته رعيته ويتضمن البطش والأمر والنهي والوعد والوعيد ألا ترى إلى قول سليمان عليه السلام:
-
+= Quraysh are the best of the Arab tribes, and the Arabs are better and nobler than the non-Arabs. It also includes power and free choice, which is necessary in a king; if he is not powerful, choosing, with his judgement and command effective, his enemy will subdue him, others will overcome him and his subjects will despise him. It includes force, command, prohibition, promise and threat. Do you not see the saying of Sulaymān, peace be upon him:
 > [النمل: 20 ـ 21] إلى غير ذلك من الأمور العجيبة والمعاني الشريفة التي لا توجد في المالك.
+= [Sura 27:20–21: "Why do I not see the hoopoe…? I will surely punish him with a severe punishment, or slaughter him, unless he brings me a clear authority"] — and other wondrous matters and noble meanings not found in the owner.
+~ Kingship also implies excellence — Ṭālūt was chosen for knowledge and stature, and "leadership is in Quraysh", the best of the Arabs — as well as power, free decision and effective command, without which a king is overthrown and despised; and force, command, prohibition, promise and threat, as in Sulaymān's words about the hoopoe — meanings mere ownership lacks.
+
 > قلت: وقد احتج بعضهم على أن مالكاً أبلغ لأن فيه زيادة حرف فلقارئه عشر حسنات زيادة عمن قرأ ملك.
+= I say: some argued that "Mālik" is more emphatic because it has an extra letter, so its reciter has ten good deeds more than whoever reads "Malik".
 > قلت: هذا نظر إلى الصيغة لا إلى المعنى، وقد ثبتت القراءة بملك، وفيه من المعنى ما ليس في مالك، على ما بينا والله أعلم.
+= I say: this looks at the form, not at the meaning. The reading "Malik" is established, and it contains meaning that is not in "Mālik," as we have explained; and Allah knows best.
 > السادسة عشرة: لا يجوز أن يتسمَى أحد بهذا الاسم ولا يدعى به إلا الله تعالى روى البخاريّ ومسلم عن أبي هريرة قال قال رسول الله صلى الله عليه وسلم:
-
+= The sixteenth: no one may be named with this name or called by it except Allah the Exalted. Al-Bukhārī and Muslim narrated from Abū Hurayra: the Messenger of Allah ﷺ said:
 > " يقبض الله الأرض يوم القيامة ويطوي السماء بيمينه ثم يقول أنا الملك أين ملوك الأرض "
-
+= "Allah will grasp the earth on the Day of Resurrection and fold up the heaven in His right hand, then say: I am the King; where are the kings of the earth?"
 > وعنه أيضاً عن النبيّ صلى الله عليه وسلم قال:
+= And also from him, from the Prophet ﷺ, he said:
+~ Some argued "Mālik" wins because its extra letter earns the reciter ten more good deeds; Qurṭubī says that looks at form, not meaning — "Malik" is an established reading with meanings "Mālik" lacks. Sixteenth: no one but Allah may be called by this name. On Judgement Day He will fold up the heavens and say, "I am the King; where are the kings of the earth?"
 
 > " إن أَخْنَع اسم عند الله رجل تسمّى ملك الأملاك ـ زاد مسلم ـ لا مالك إلا الله عزّ وجلّ "
-
+= "The vilest name with Allah is a man who calls himself King of Kings" — Muslim added — "there is no owner except Allah, Mighty and Majestic."
 > قال سفيان: «مثل: شاهانْ شَاهْ. وقال أحمد بن حنبل: سألت أبا عمرو الشيبانيّ عن اخنع فقال: أوْضع». وعنه قال قال رسول الله صلى الله عليه وسلم:
-
+= Sufyān said: "Like Shāhān Shāh." Aḥmad ibn Ḥanbal said: I asked Abū ʿAmr ash-Shaybānī about "akhnaʿ" and he said: "lowest." And from him: the Messenger of Allah ﷺ said:
 > " أغيظ رجل على الله يوم القيامة وأخبثه رجل كان يسمى ملك الأملاك لا ملك إلا الله سبحانه "
-
+= "The man most angering to Allah on the Day of Resurrection, and the most wicked, is a man who was called King of Kings; there is no King but Allah, glory be to Him."
 > قال ٱبن الحصار: وكذلك { مَـٰلِكِ يَوْمِ ٱلدِّينِ } و { مَـٰلِكَ ٱلْمُلْكِ } لا ينبغي أن يُختلف في أن هذا محرّم على جميع المخلوقين كتحريم ملك الأملاك سواء، وأما الوصف بمالك وملك.
+= Ibn al-Ḥaṣṣār said: likewise "Master of the Day of Recompense" and "Owner of sovereignty" — there should be no disagreement that this is forbidden to all creatures, exactly like the prohibition of "King of Kings." As for being described as owner and king:
 > السابعة عشرة: فيجوز أن يوصف بهما من ٱتصف بمفهومهما قال الله العظيم:
+= The seventeenth: it is permissible that whoever has their meaning be described by them. Allah the Mighty said:
+~ The vilest name to Allah is a man calling himself "King of Kings" — like the Persian Shāhanshāh, says Sufyān — for there is no king but Allah. Ibn al-Ḥaṣṣār: titles like "Master of the Day of Judgement" and "Owner of sovereignty" are likewise forbidden to any creature. Seventeenth: but anyone who truly is an owner or king may be called so —
 
 > [البقرة: 247]. وقال صلى الله عليه وسلم:
-
+= [Sura 2:247: "Indeed, Allah has sent to you Ṭālūt as a king"]. And he ﷺ said:
 > " ناس من أمتي عُرِضُوا عليَّ غُزاةً في سبيل الله يركبون ثَبَجَ هذا البحر ملوكا على الأسِرّة أو مثل الملوك على الأسرة "
-
+= "People of my community were shown to me as raiders in the path of Allah, riding the middle of this sea, kings upon thrones — or like kings upon thrones."
 > الثامنة عشرة: إن قال قائل: كيف قال: { مَـٰلِكِ يَوْمِ ٱلدِّينِ } ويوم الدين لم يوجد بعدُ، فكيف وصف نفسه بملك ما لم يوجده؟
+= The eighteenth: If someone says: how did He say "Master of the Day of Recompense" when the Day of Recompense does not yet exist — how did He describe Himself as owning what He has not brought into being?
 > قيل له: اعلم أن مالكاً اسم فاعل من ملك يملك، واسم الفاعل في كلام العرب قد يضاف إلى ما بعده وهو بمعنى الفعل المستقبل ويكون ذلك عندهم كلاماً سديداً معقولا صحيحاً كقولك: هذا ضارب زيد غدا أي سيضرب زيداً.
+= It is said to him: know that "Mālik" is an active participle from malaka yamliku, and the active participle in Arabic may be annexed to what follows it while having the sense of a future verb, and that is for them sound, intelligible and correct speech — as your saying "This is the striker of Zayd tomorrow," i.e. he will strike Zayd.
 > وكذلك: هذا حاجّ بيت الله في العام المقبل، تأويله سيحج في العام المقبل أفلا ترى أن الفعل قد يُنسب إليه وهو لم يفعله بعدُ، وإنما أريد به الاستقبال فكذلك قوله عزّ وجلّ: { مَـٰلِكِ يَوْمِ ٱلدِّينِ } على تأويل الاستقبال، أي سيملك يوم الدِّين أو في يوم الدين إذا حضر.
+= Likewise: "This is the pilgrim to the House of Allah next year," whose interpretation is: he will make pilgrimage next year. Do you not see that the act may be attributed to him when he has not yet done it, and only the future is meant? Likewise His words, Mighty and Majestic, "Master of the Day of Recompense," are on the interpretation of the future — i.e. He will own the Day of Recompense, or in the Day of Recompense, when it comes.
+~ "Allah has sent you Ṭālūt as king", and the Prophet ﷺ saw his community as "kings on thrones" sailing in jihād. Eighteenth: how can Allah own a Day that does not yet exist? Arabic participles can refer to the future — "he is the striker of Zayd tomorrow", "the pilgrim next year" — so it means He will own that Day, or own all in it, when it comes;
 
 > ووجه ثان: أن يكون تأويل المالك راجعاً إلى القدرة أي إنه قادر في يوم الدين، أو على يوم الدين وإحداثه لأن المالك للشيء هو المتصرف في الشيء والقادر عليه والله عزّ وجلّ مالك الأشياء كلها ومصرفها على إرادته، لا يمتنع عليه منها شيء.
+= A second aspect: that the interpretation of "owner" goes back to power — i.e. He is able on the Day of Recompense, or able over the Day of Recompense and bringing it about — because the owner of a thing is the one who disposes of it and has power over it, and Allah, Mighty and Majestic, is Owner of all things, disposing of them by His will; nothing of them is beyond Him.
 > والوجه الأوّل أمَسُّ بالعربية وأنفذ في طريقها قاله أبو القاسم الزجاجي.ووجه ثالث: فيقال لِمَ خصص يوم الدِّين وهو مالك يوم الدين وغيره؟
+= The first aspect is closer to Arabic and more in keeping with its way; Abū al-Qāsim az-Zajjājī said this. And a third aspect: it is said, why did He specify the Day of Recompense, when He is Owner of the Day of Recompense and others?
 > قيل له: لأن في الدنيا كانوا منازعين في الملك، مثل فرعون ونمروذ وغيرهما، وفي ذلك اليوم لا ينازعه أحد في ملكه، وكلهم خضعوا له، كما قال تعالى:
-
+= It is said to him: because in this world they contested His kingship — like Pharaoh, Nimrod and others — while on that Day no one will contest His kingship; all of them will submit to Him, as He the Exalted said:
 > [غافر: 16] فأجاب جميع الخلق: { لِلَّهِ ٱلْوَاحِدِ ٱلْقَهَّارِ } فلذلك قال: مالك يوم الدين أي في ذلك اليوم لا يكون مالك ولا قاضٍ ولا مُجازٍ غيره سبحانه لا إله إلا هو.
+= [Sura 40:16: "To whom belongs the dominion this Day?"] — and all creation will answer: "To Allah, the One, the Subduer." That is why He said: Master of the Day of Recompense — that is, on that Day there will be no owner, judge or recompenser other than Him, glory be to Him; there is no god but He.
 > التاسعة عشرة: إنْ وُصِف الله سبحانه بأنه مَلِكٌ كان ذلك من صفات ذاته، وإن وُصف بأنه مالك كان ذلك من صفات فعله.
+= The nineteenth: If Allah, glory be to Him, is described as King (Malik), that is among the attributes of His essence; and if He is described as Owner (Mālik), that is among the attributes of His action.
+~ or "owner" means having power over that Day and bringing it about, since He controls all things; az-Zajjājī prefers the first as better Arabic. Why that Day in particular, when He owns all days? Because here, the likes of Pharaoh and Nimrod disputed His rule, while on that Day no one will: "Whose is the kingdom today? Allah's, the One, the Subduer" — no owner, judge or rewarder but Him. Nineteenth: "King" is an attribute of His essence; "Owner" an attribute of action.
+
 > الموفية العشرين: اليوم: عبارة عن وقت طلوع الفجر إلى وقت غروب الشمس، فٱستعير فيما بين مبتدأ القيامة إلى وقت استقرار أهل الدارين فيهما. وقد يطلق اليوم على الساعة منه قال الله تعالى:
-
+= The twentieth: "day" (yawm) expresses the time from the rising of dawn to the setting of the sun; so it was borrowed for what is between the beginning of the Resurrection and the time when the people of the two abodes settle in them. "Day" is also used for an hour of it; Allah the Exalted said:
 > [المائدة: 3]. وجَمْعُ يومٍ أيام وأصله أَيْوَام فأدغم وربما عبّروا عن الشدة باليوم، يقال: يوم أيْوَم، كما يقال: ليلةٌ لَيْلاَء. قال الراجز:
-
+= [Sura 5:3: "This day I have perfected for you your religion"]. The plural of yawm is ayyām; its origin is aywām, then assimilated. Sometimes they express hardship by "day": they say "yawmun ayyamu," as they say "laylatun laylāʾ." The rajaz poet said: [verse not shown at the source]
 > وهو مقلوب منه، أخَّر الواو وقدّم الميم ثم قلبت الواو ياء حيث صارت طَرَفا كما قالوا: أدْلٍ في جمع دَلْوٍ.
+= It is inverted from it: he put the wāw after and the mīm before, then the wāw was changed to yāʾ where it became final, as they said adlin in the plural of dalw.
 > الحادية والعشرون: الدِّين: الجزاء على الأعمال والحساب بها كذلك قال ٱبن عباس وٱبن مسعود وٱبن جريج وقتادة وغيرهم، وروي عن النبيّ صلى الله عليه وسلم ويدل عليه قوله تعالى:
-
+= The twenty-first: ad-dīn is recompense for deeds and reckoning for them; so said Ibn ʿAbbās, Ibn Masʿūd, Ibn Jurayj, Qatāda and others; it is narrated from the Prophet ﷺ, and His saying, Exalted, indicates it:
 > [النور: 25] أي حسابهم. وقال:
+= [Sura 24:25: "That Day, Allah will pay them in full their due (dīnahum)"] — that is, their reckoning. And He said:
+~ Twentieth: "yawm" means dawn to sunset, borrowed here for the span from the start of the Resurrection until people settle in Paradise or Hell; it can also mean a moment ("today I have perfected your religion"). Its plural is ayyām, from aywām; a hard day is "yawm ayyam" (with an inverted form in rajaz). Twenty-first: "dīn" is recompense and reckoning for deeds (Ibn ʿAbbās, Ibn Masʿūd, Ibn Jurayj, Qatāda; also from the Prophet ﷺ), as in an-Nūr 24:25,
 
+@ يوم الدين | yawm ad-dīn | the Day of Recompense/Judgement
 > [غافر: 17] و
-
+= [Sura 40:17: "This Day every soul will be recompensed for what it earned"], and
 > [الجاثية: 28] وقال:
-
+= [Sura 45:28: "This Day you will be recompensed for what you used to do"], and He said:
 > [الصافات: 53] أي مجزيُّون محاسبون. وقال لَبيد:
-
+= [Sura 37:53: "Are we indeed to be recompensed (madīnūn)?"] — that is, recompensed and reckoned with. Labīd said: [verse not shown at the source]
 > آخر:
-
+= Another: [verse not shown at the source]
 > آخر:
+= Another: [verse not shown at the source]
+~ Ghāfir 40:17, al-Jāthiya 45:28 and aṣ-Ṣāffāt 37:53 ("are we to be repaid?"), and in verses by Labīd and others (not shown at the source).
 
 > وحكى أهل اللغة: دِنْته بفعله دَيْناً بفتح الدال ودِيناً بكسرها جزيته ومنه الدّيّان في صفة الرب تعالى أي المجازي وفي الحديث:
-
+= The linguists related: dintuhu bi-fiʿlihi dayn (with fatḥa) and dīn (with kasra) — I recompensed him. From it is ad-Dayyān among the attributes of the Lord the Exalted, i.e. the Recompenser. And in the hadith:
 > " الكيِّس من دان نفسه "
-
+= "The shrewd one is he who yadīnu (brings to account) himself,"
 > أي حاسب. وقيل: القضاء. روي عن ٱبن عباس أيضاً ومنه قول طَرَفة:
-
+= — that is, reckons with. It is also said: it is judgement; also narrated from Ibn ʿAbbās; and from it is the saying of Ṭarafa: [verse not shown at the source]
 > ومعاني هذه الثلاثة متقاربة. والدِّين أيضاً: الطاعة ومنه قول عمرو بن كلثوم:
-
+= The meanings of these three are close. Ad-dīn is also obedience; and from it is the saying of ʿAmr ibn Kulthūm: [verse not shown at the source]
 > فعلى هذا هو لفظ مشترك وهي: الثانية والعشرون: قال ثعلب: دان الرجل إذا أطاع، ودان إذا عصى، ودان إذا عَزّ، ودان إذا ذلّ، ودان إذا قهر فهو من الأضداد. ويطلق الدِّين على العادة والشأن، كما قال:
+= On this it is a shared word, and that is the twenty-second: Thaʿlab said: dāna the man when he obeyed, dāna when he disobeyed, dāna when he became mighty, dāna when he was humbled, dāna when he subdued — so it is among the words with opposite meanings. Ad-dīn is also used for habit and affair, as the poet said: [verse not shown at the source]
+~ "Dintuhu" means I repaid him; Allah is "ad-Dayyān", the Requiter; "the wise man holds himself to account (dāna nafsahu)". Dīn also means judgement (Ibn ʿAbbās) — the three meanings are close — and obedience. Twenty-second: Thaʿlab notes "dāna" can mean to obey, to disobey, to be mighty, to be humbled and to dominate — a word with opposite senses; dīn can also mean custom or habit.
 
+@ الدين | ad-dīn | recompense; reckoning; judgement; obedience; religion; custom
 > وقال المُثقِّب يذكر ناقته:
-
+= And al-Muthaqqib said, mentioning his she-camel: [verse not shown at the source]
 > والدِّين: سيرة الملك. قال زُهير:
-
+= Ad-dīn is also the conduct of the king. Zuhayr said: [verse not shown at the source]
 > أراد في موضع طاعة عمرو. والدِّين: الدّاء عن اللّحياني. وأنشد:
-
+= — he meant: in the place of obedience to ʿAmr. Ad-dīn is also illness, from al-Liḥyānī; and he recited: [verse not shown at the source]
 > الثالثة والعشرون: قوله تعالى: { إِيَّاكَ نَعْبُدُ } رجع من الغيبة إلى الخطاب على التلوين لأنّ من أوّل السورة إلى ها هنا خبراً عن الله تعالى وثناءً عليه، كقوله:
-
+= The twenty-third: His words, Exalted: "You (alone) we worship" — He turned from the third person to direct address by way of variation, because from the beginning of the sūrah to here is a report about Allah the Exalted and praise of Him, like His saying:
 > [الإنسان: 21]. ثم قال: «إنَّ هَذَا كَان لَكُمْ جَزَاءً». وعكسه:
+= [Sura 76:21: "… and their Lord will give them a purifying drink"]. Then He said: "Indeed, this is for you a reward." And its reverse:
+~ Al-Muthaqqib uses it of his camel's habit; it is also a king's rule (Zuhayr: "in the dīn of ʿAmr") and even illness (al-Liḥyānī). Twenty-third: "You alone we worship" switches from speaking about Allah to speaking to Him — a style shift (iltifāt), as in al-Insān 76:21–22, where description turns to address, and the reverse in
 
+@ الالتفات | al-iltifāt | shifting between third, second and first person for rhetorical effect
 > [يونس: 22] على ما يأتي. و { نَعْبُدُ } معناه نطيع والعبادة الطاعة والتذلل. وطريق مُعبَّد إذا كان مذلّلا للسالكين قاله الهَرَوِيّ.
+= [Sura 10:22: "… until, when you are in ships and they sail with them"], as will come. "We worship" means we obey; worship (ʿibāda) is obedience and abasement. A road is muʿabbad when it is made smooth for travellers; al-Harawī said this.
 > ونُطقُ المكلّف به إقرارٌ بالربوبية وتحقيقٌ لعبادة الله تعالى إذ سائر الناس يعبدون سواه من أصنام وغير ذلك.
+= The responsible person's uttering it is an acknowledgement of lordship and a realisation of worship of Allah the Exalted, since other people worship others besides Him — idols and other things.
 > { وإِيَّاكَ نَسْتَعِينُ } أي نطلب العَوْن والتأييد والتوفيق.
+= "And You (alone) we ask for help" — that is, we seek aid, support and success.
 > قال السُّلَمِيّ في حقائقه: سمعت محمد بن عبد اللَّه بن شاذان يقول: سمعت أبا حفص الفرغاني يقول: من أقرّ بـ «إياك نعبد وإياك نستعين» فقد برىء من الجَبْر والقَدَر. الرابعة والعشرون: إن قيل: لم قدّم المفعول على الفعل؟ قيل له: قدّم ٱهتماماً، وشأن العرب تقديم الأهم.
+= As-Sulamī said in his Ḥaqāʾiq: I heard Muḥammad ibn ʿAbd Allāh ibn Shādhān say: I heard Abū Ḥafṣ al-Farghānī say: whoever affirms "You alone we worship and You alone we ask for help" is free of compulsionism (jabr) and of Qadarism (qadar). The twenty-fourth: If it is said: why did He put the object before the verb? It is said: He put it first out of concern, and the way of the Arabs is to put the more important first.
 > يذكر أن أعرابياً سبّ آخر فأعرض المسبوبُ عنه فقال له الساب: إياك أعْني: فقال له الآخر: وعنك أُعرض فقدّما الأهم.
+= It is mentioned that a Bedouin reviled another, and the reviled one turned away from him. The reviler said: "It is you (iyyāka) I mean!" The other said: "And from you (ʿanka) I turn away!" — so both put the more important first.
+~ Yūnus 10:22 ("when you are in ships, and they sail with them"). "Naʿbudu" means we obey: worship is obedience and humbling oneself — a "muʿabbad" road is one beaten smooth (al-Harawī). Saying it affirms Allah's lordship and true worship, since others worship idols. "We ask for help" means we seek His aid, support and success. Abū Ḥafṣ al-Farghānī: whoever truly says this verse is free of both fatalism and Qadarism. Twenty-fourth: the object "You" comes first for emphasis, as Arabs put the important first — as when one man said to another who ignored his insults, "It's you I mean!" and he replied, "And it's you I'm ignoring!"
 
+@ إياك نعبد | iyyāka naʿbudu | You alone we worship (object placed first = exclusivity)
 > وأيضاً لئلا يتقدّم ذكر العبد والعبادة على المعبود فلا يجوز نعبدك ونستعينك، ولا نعبد إياك ونستعين إياك فيقدّم الفعل على كناية المفعول، وإنما يتبع لفظ القرآن. وقال العَجّاج:
-
+= Also, so that the mention of the servant and worship does not come before the One worshipped. So it is not permissible to say "naʿbuduka wa nastaʿīnuka," nor "naʿbudu iyyāka wa nastaʿīnu iyyāka," putting the verb before the pronoun of the object; one follows only the wording of the Qurʾān. Al-ʿAjjāj said: [verse not shown at the source]
 > ويروى: وثَمِّر. وأمّا قول الشاعر:
-
+= And it is narrated: "wa thammir". As for the poet's saying: [verse not shown at the source]
 > فشاذٌ لا يقاس عليه. والورِق بكسر الرّاء من الدراهم، وبفتحها المال. وكرر الاسم لئلا يتوهّم إياك نعبد ونستعين غيرك.
+= — it is anomalous and not taken as a model. Al-wariq with kasra on the rāʾ is silver coins, and with fatḥa it is wealth. And He repeated the pronoun so that it would not be imagined: "You we worship, and we seek the help of other than You."
 > الخامسة والعشرون: الجمهور من القرّاء والعلماء على شدّ الياء من «إياك» في الموضعين.
+= The twenty-fifth: the majority of reciters and scholars double the yāʾ of "iyyāka" in both places.
 > وقرأ عمرو بن فائد: «إيَاك» بكسر الهمزة وتخفيف الياء، وذلك أنه كره تضعيف الياء لثقلها وكون الكسرة قبلها.
+= ʿAmr ibn Fāʾid read "iyāka" with kasra on the hamza and the yāʾ light, because he disliked doubling the yāʾ for its heaviness and the kasra before it.
+~ It also keeps the worshipper and the act from coming before the One worshipped; so one may not say "naʿbuduka" or "naʿbudu iyyāka" in reciting — only the Qurʾān's wording (a rare poetic exception is not a model). The pronoun is repeated so no one imagines "You we worship, but we seek others' help". Twenty-fifth: nearly all read "iyyāka" with doubled yāʾ; ʿAmr ibn Fāʾid read "iyāka", lightening it,
+
 > وهذه قراءة مرغوب عنها، فإن المعنى يصير: شمسَك نعبد أو ضوءك وإيَاةُ الشمس بكسر الهمزة: ضوءها وقد تُفتح. وقال:
-
+= This is a reading to be shunned, for the meaning becomes "Your sunlight we worship" or "Your light"; iyāt ash-shams, with kasra on the hamza, is its light, and it may have fatḥa. A poet said: [verse not shown at the source]
 > فإن أسقطت الهاء مددت.
-
+= If you drop the hāʾ, you lengthen.
 > ويقال: الإياة للشمس كالهالة للقمر، وهي الدّارة حولها. وقرأ الفضل الرّقاشيّ: «أياك» بفتح الهمزة وهي لغة مشهورة.
+= It is said: al-iyāt for the sun is like the hāla for the moon — the halo around it. Al-Faḍl ar-Raqāshī read "ayyāka" with fatḥa on the hamza, and it is a well-known dialect.
 > وقرأ أبو السَّوّار الغَنَوِي: «هياك» في الموضعين، وهي لغة قال:
-
+= Abū as-Sawwār al-Ghanawī read "hiyyāka" in both places, and it is a dialect; a poet said: [verse not shown at the source]
 > السادسة والعشرون: { وإِيَّاكَ نَسْتَعِينُ } [الفاتحة: 5]. عطف جملة على جملة.
-> وقرأ يحيى بن وَثَّاب والأعمش: «نِستعين» بكسر النون، وهي لغة تميم وأسد وقيس وربيعة، ليدل على أنه من ٱستعان، فكُسرت النون كما تُكسر ألف الوصل.
-> وأصل «نستعين» نستعوِن، قلبت حركة الواو إلى العين فصارت ياء، والمصدر ٱستعانة، والأصل ٱستعوان قلبت حركة الواو إلى العين فانقلبت ألفا ولا يلتقي ساكنان فحذفت الألف الثانية لأنها زائدة، وقيل الأولى لأن الثانية للمعنى، ولزمت الهاء عِوَضاً.
-> السابعة والعشرون: قوله تعالى: { ٱهْدِنَا ٱلصِّرَاطَ ٱلْمُسْتَقِيمَ } [الفاتحة: 6].
-> اهدنا دعاء ورغبة من المربوب إلى الرب والمعنى: دلنا على الصراط المستقيم وأرشدنا إليه، وأرنا طريق هدايتك الموصلة إلى أنسك وقُرْبك.
+= The twenty-sixth: "And You (alone) we ask for help" [al-Fātiḥa: 5] — a sentence joined to a sentence.
+~ which is to be avoided, since "iyā" means the sun's light or halo, so it would mean "Your sunlight we worship". "Ayyāka" (al-Faḍl ar-Raqāshī) and "hiyyāka" (Abū as-Sawwār) are genuine dialect forms. Twenty-sixth: "and You alone we ask for help" is a second sentence joined to the first.
 
+> وقرأ يحيى بن وَثَّاب والأعمش: «نِستعين» بكسر النون، وهي لغة تميم وأسد وقيس وربيعة، ليدل على أنه من ٱستعان، فكُسرت النون كما تُكسر ألف الوصل.
+= Yaḥyā ibn Waththāb and al-Aʿmash read "nistaʿīn" with kasra on the nūn, which is the dialect of Tamīm, Asad, Qays and Rabīʿa, to show that it is from istaʿāna; so the nūn was given kasra as the connecting alif is given kasra.
+> وأصل «نستعين» نستعوِن، قلبت حركة الواو إلى العين فصارت ياء، والمصدر ٱستعانة، والأصل ٱستعوان قلبت حركة الواو إلى العين فانقلبت ألفا ولا يلتقي ساكنان فحذفت الألف الثانية لأنها زائدة، وقيل الأولى لأن الثانية للمعنى، ولزمت الهاء عِوَضاً.
+= The origin of "nastaʿīn" is nastaʿwin; the vowel of the wāw was moved to the ʿayn, and it became yāʾ. The verbal noun is istiʿāna; the origin is istiʿwān — the vowel of the wāw was moved to the ʿayn and it turned into alif; two quiescents cannot meet, so the second alif was dropped because it is extra (it is also said the first, because the second carries the meaning), and the hāʾ became a fixed compensation.
+> السابعة والعشرون: قوله تعالى: { ٱهْدِنَا ٱلصِّرَاطَ ٱلْمُسْتَقِيمَ } [الفاتحة: 6].
+= The twenty-seventh: His words, Exalted: "Guide us to the straight path" [al-Fātiḥa: 6].
+> اهدنا دعاء ورغبة من المربوب إلى الرب والمعنى: دلنا على الصراط المستقيم وأرشدنا إليه، وأرنا طريق هدايتك الموصلة إلى أنسك وقُرْبك.
+= "Guide us" is a supplication and a request from the one nurtured to the Lord; the meaning is: direct us to the straight path, lead us to it, and show us the way of Your guidance that brings us to intimacy with You and nearness to You.
 > قال بعض العلماء: فجعل الله جلّ وعزّ عظم الدعاء وجملته موضوعاً في هذه السورة، نصفها فيه مجمع الثناء، ونصفها فيه مجمع الحاجات، وجعل هذا الدعاء الذي في هذه السورة أفضل من الذي يدعو به الداعي لأن هذا الكلام قد تكلم به رب العالمين، فأنت تدعو بدعاء هو كلامه الذي تكلم به وفي الحديث:
+= Some scholars said: Allah, Majestic and Mighty, placed the bulk and summary of supplication in this sūrah — half of it gathers praise and half of it gathers needs — and made this supplication in this sūrah better than what a supplicant prays with, because these words were spoken by the Lord of the worlds; so you are supplicating with a supplication that is His speech which He spoke. And in the hadith:
+~ Yaḥyā ibn Waththāb and al-Aʿmash read "nistaʿīn" in the dialect of Tamīm and others. Morphology: nastaʿīn comes from nastaʿwin, and istiʿāna from istiʿwān, with the usual changes. Twenty-seventh: "Guide us to the straight path" is the request of the one cared for to his Lord: show us the right road and lead us along it to Your nearness. Scholars note the sūrah is half praise and half request, and this prayer is better than any other because it is Allah's own words; and
 
 > " ليس شيء أكرم على الله من الدعاء "
-
+= "Nothing is more honourable to Allah than supplication."
 > وقيل المعنى: أرشدنا باستعمال السُّنن في أداء فرائضك وقيل: الأصل فيه الإمالة ومنه قوله تعالى:
-
+= It is also said the meaning is: guide us by using the Sunnas in performing Your obligations. It is also said: the root of it is inclining; and from it is His saying, Exalted:
 > [الأعراف: 156] أي مِلْنا وخرج عليه السلام في مرضه يتهادى بين ٱثنين، أي يتمايل. ومنه الهدية لأنها تمال من مِلك إلى مِلك.
+= [Sura 7:156: "Indeed, we have turned (hudnā) to You"] — that is, we inclined. And he, peace be upon him, came out in his illness yatahādā between two men, i.e. swaying. And from it is al-hadiyya (gift), because it is inclined from one ownership to another.
 > ومنه الهَدْيُ للحيوان الذي يساق إلى الحَرَم فالمعنى مِل بقلوبنا إلى الحق.
+= And from it is al-hady, the animal driven to the Sanctuary. So the meaning is: incline our hearts to the truth.
 > وقال الفُضيل بن عِيَاض: «الصراط المستقيم» طريق الحج، وهذا خاص والعموم أولى.
+= Al-Fuḍayl ibn ʿIyāḍ said: "the straight path" is the road of Ḥajj; this is specific, and the general is better.
+~ "nothing is more honoured by Allah than supplication". Other senses: guide us to follow the Sunna in our duties; or "hidāya" comes from inclining — "we have turned to You" (al-Aʿrāf 7:156), the Prophet ﷺ "swaying" between two men, a gift (hadiyya) passing between owners, the sacrificial animal (hady) driven to Mecca — so: incline our hearts to the truth. Al-Fuḍayl's "the road of Ḥajj" is too narrow; the general meaning is better.
+
+@ الصراط المستقيم | aṣ-ṣirāṭ al-mustaqīm | the straight path/road
 > قال محمد بن الحنفية في قوله عزّ وجل: { ٱهْدِنَا ٱلصِّرَاطَ ٱلْمُسْتَقِيمَ } [الفاتحة: 6]: هو دين الله الذي لا يقبل من العباد غيره.
+= Muḥammad ibn al-Ḥanafiyya said about His words, Mighty and Majestic, "Guide us to the straight path": it is the religion of Allah, besides which He accepts nothing from the servants.
 > وقال عاصم الأحْوَل عن أبي العالية: { ٱلصِّرَاطَ ٱلْمُسْتَقِيمَ } رسول الله صلى الله عليه وسلم وصاحباه من بعده.
-
+= ʿĀṣim al-Aḥwal said from Abū al-ʿĀliya: "the straight path" is the Messenger of Allah ﷺ and his two companions after him.
 > قال عاصم فقلت للحسن: إن أبا العالية يقول: «الصراط المستقيم» رسول الله صلى الله عليه وسلم وصاحباه، قال: صدق ونصح.
+= ʿĀṣim said: I said to al-Ḥasan: Abū al-ʿĀliya says "the straight path" is the Messenger of Allah ﷺ and his two companions. He said: "He has spoken the truth and given sincere advice."
 > الثامنة والعشرون: أصل الصراط في كلام العرب الطريق قال عامر بن الطُّفيل:
-
+= The twenty-eighth: the root of aṣ-ṣirāṭ in the speech of the Arabs is the road. ʿĀmir ibn aṭ-Ṭufayl said: [verse not shown at the source]
 > وقال جَرير:
+= And Jarīr said: [verse not shown at the source]
+~ Muḥammad ibn al-Ḥanafiyya: it is Allah's religion, the only one He accepts. Abū al-ʿĀliya: it is the Prophet ﷺ and his two companions after him (Abū Bakr and ʿUmar); al-Ḥasan said this was true and sincere. Twenty-eighth: "ṣirāṭ" is the Arabic word for a road, as poets such as ʿĀmir ibn aṭ-Ṭufayl and Jarīr use it.
 
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > وحكى النقاش: الصراط الطريق بلغة الروم قال ٱبن عطية: وهذا ضعيف جدّاً.
+= An-Naqqāsh related: aṣ-ṣirāṭ is the road in the language of the Romans. Ibn ʿAṭiyya said: this is very weak.
 > وقُرىء: السراط بالسين من الاستراط بمعنى الابتلاع كأن الطريق يسترط مَن يسلكه. وقرىء بين الزاي والصاد. وقرىء بزاي خالصة والسين الأصل.
+= It was read "as-sirāṭ" with sīn, from al-istirāṭ meaning swallowing, as if the road swallows whoever travels it. It was read between zāy and ṣād, and with pure zāy; and the sīn is the original.
 > وحكى سَلَمَة عن الفرّاء قال: الزراط بإخلاص الزاي لغة لعُذْرة وكَلْب وبنى الْقَيْن، قال: وهؤلاء يقولون في أصدق: أزدق.
-
+= Salama related from al-Farrāʾ: az-zirāṭ with pure zāy is the dialect of ʿUdhra, Kalb and Banū al-Qayn; he said: and these say "azdaq" for "aṣdaq".
 > وقد قالوا: الأَزْد والأَسْد، ولسق به ولصق به. و «الصِّراط» نصب على المفعول الثاني لأن الفعل من الهداية يتعدّى إلى المفعول الثاني بحرف جر قال الله تعالى:
+= They have also said al-Azd and al-Asd, and lasiqa bihi and laṣiqa bihi. "Aṣ-ṣirāṭ" is accusative as a second object, because the verb of guidance takes the second object with a preposition — Allah the Exalted said:
+~ An-Naqqāsh's claim that it is a Roman (Greek) word is very weak (Ibn ʿAṭiyya). It is also read "sirāṭ" (from "istirāṭ", swallowing — the road swallows its traveller), with a sound between z and ṣ, or with pure "z" ("zirāṭ", a dialect of ʿUdhra, Kalb and Banū al-Qayn, who also say "azdaq"); s is the original. Grammatically it is a second object, which "hadā" can take with a preposition,
 
 > [الصافات: 23]. وبغير حرف كما في هذه الآية. «المستقيم» صفة لـ «ـلصراط»، وهو الذي لا ٱعوجاج فيه ولا ٱنحراف ومنه قوله تعالى:
-
+= [Sura 37:23: "… and guide them to the path of Hellfire"] — and without a preposition, as in this verse. "Al-mustaqīm" is an attribute of "aṣ-ṣirāṭ"; it is that in which there is no crookedness and no deviation; and from it is His saying, Exalted:
 > [الأنعام: 153] وأصله مُستقْوِم، نقلت الحركة إلى القاف وٱنقلبت الواو ياء لانكسار ما قبلها.
+= [Sura 6:153: "And this is My path, straight (mustaqīman), so follow it"]. Its origin is mustaqwim; the vowel was moved to the qāf, and the wāw turned into yāʾ because of the kasra before it.
 > التاسعة والعشرون: { صِرَاطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ }.
+= The twenty-ninth: "The path of those You have blessed."
 > صراط بدل من الأوّل بدل الشيء من الشيء كقولك: جاءني زيد أبوك.
+= "Ṣirāṭ" is in apposition to the first — apposition of a thing to itself — as in your saying: "Zayd your father came to me."
 > ومعناه: أدِم هدايتنا، فإن الإنسان قد يُهدَى إلى الطريق ثم يُقطع به.
+= Its meaning is: keep up our guidance, for a person may be guided to the road and then be cut off.
+~ as in aṣ-Ṣāffāt 37:23, or without one, as here. "Mustaqīm" means without bend or deviation, as in al-Anʿām 6:153 (from mustaqwim). Twenty-ninth: "the path of those You blessed" restates the first "path", like "Zayd, your father, came". It means: keep us guided, since one can be guided onto the road and then lose it.
+
 > وقيل: هو صراط آخر، ومعناه العلم بالله جلّ وعزّ والفهم عنه قاله جعفر بن محمد.
-
+= It is also said: it is another path, and its meaning is knowledge of Allah, Majestic and Mighty, and understanding from Him; Jaʿfar ibn Muḥammad said this.
 > ولغة القرآن «الَّذِين» في الرفع والنصب والجر وهُذَيل تقول: اللّذُون في الرفع، ومن العرب من يقول: اللذو، ومنهم من يقول: الذي وسيأتي.
+= The language of the Qurʾān is "alladhīna" in the nominative, accusative and genitive; Hudhayl say "alladhūna" in the nominative; some Arabs say "alladhū", and some say "alladhī"; this will come.
 > وفي «عليهم» عشر لغات قرىء بعامتها: «عليهُمْ» بضم الهاء وإسكان الميم. «وعليهِم» بكسر الهاء وإسكان الميم. و «عليهِمِي» بكسر الهاء والميم وإلحاق ياء بعد الكسرة. و «عليهِمُو» بكسر الهاء وضم الميم وزيادة واو بعد الضمة. و «عليهُمُو» بضم الهاء والميم كلتيهما وإدخال واو بعد الميم. و «عليهُمُ» بضم الهاء والميم من غير زيادة واو. وهذه الأوجه الستة مأثورة عن الأئمة من القرّاء.
+= In "ʿalayhim" there are ten dialect forms, most of which have been read: "ʿalayhum" with ḍamma on the hāʾ and sukūn on the mīm; "ʿalayhim" with kasra on the hāʾ and sukūn on the mīm; "ʿalayhimī" with kasra on the hāʾ and mīm and a yāʾ added after the kasra; "ʿalayhimū" with kasra on the hāʾ, ḍamma on the mīm and a wāw added after the ḍamma; "ʿalayhumū" with ḍamma on both hāʾ and mīm and a wāw after the mīm; and "ʿalayhumu" with ḍamma on the hāʾ and mīm without adding wāw. These six forms are transmitted from the imāms of recitation.
 > وأوجه أربعة منقولة عن العرب غير محكية عن القرّاء: «عليهُمِي» بضم الهاء وكسر الميم وإدخال ياء بعد الميم حكاها الأخفش البصري عن العرب. و «عليهُمِ» بضم الهاء وكسر الميم من غير زيادة ياء. و «عليهِمُ» بكسر الهاء وضم الميم من غير إلحاق واو. و «عليهِمِ» بكسر الهاء والميم ولا ياء بعد الميم. وكلها صواب قاله ٱبن الأنباري.
+= And four forms are transmitted from the Arabs, not reported from the reciters: "ʿalayhumī" with ḍamma on the hāʾ, kasra on the mīm and a yāʾ after the mīm, which al-Akhfash al-Baṣrī related from the Arabs; "ʿalayhumi" with ḍamma on the hāʾ and kasra on the mīm without adding yāʾ; "ʿalayhimu" with kasra on the hāʾ and ḍamma on the mīm without adding wāw; and "ʿalayhimi" with kasra on the hāʾ and mīm and no yāʾ after the mīm. All are correct; Ibn al-Anbārī said this.
 > الموفية الثلاثين: قرأ عمر بن الخطاب وٱبن الزبير رضي الله عنهما «صراط مَن أنعمت عليهم».
+= The thirtieth: ʿUmar ibn al-Khaṭṭāb and Ibn az-Zubayr, may Allah be pleased with them, read: "the path of whoever (man) You have blessed."
+~ Jaʿfar aṣ-Ṣādiq took it as a further path: knowing and understanding Allah. "Alladhīna" stays the same in every case in Qurʾānic Arabic, though dialects vary (alladhūna, alladhū, alladhī). "ʿAlayhim" has ten pronunciations: six read by recognised reciters (ʿalayhum, ʿalayhim, ʿalayhimī, ʿalayhimū, ʿalayhumū, ʿalayhumu) and four more heard from Arabs; all correct, says Ibn al-Anbārī. Thirtieth: ʿUmar and Ibn az-Zubayr read "the path of whoever You blessed".
+
 > وٱختلف الناس في المُنْعَم عليهم فقال الجمهور من المفسرين: إنه أراد صراط النبيين والصدّيقين والشهداء والصالحين. وٱنتزعوا ذلك من قوله تعالى:
-
+= People differed about those who have been blessed. The majority of exegetes said: He meant the path of the prophets, the truthful, the martyrs and the righteous; and they took that from His saying, Exalted:
 > [النساء: 69]. فالآية تقتضي أن هؤلاء على صراط مستقيم، وهو المطلوب في آية الحمد وجميع ما قيل إلى هذا يرجع، فلا معنى لتعديد الأقوال والله المستعان.
+= [Sura 4:69: "… those upon whom Allah has bestowed favour among the prophets, the steadfast affirmers of truth, the martyrs and the righteous"]. So the verse requires that these are on a straight path, which is what is sought in the verse of praise; and all that has been said returns to this, so there is no point listing the sayings. And Allah is the one whose help is sought.
 > الحادية والثلاثون: في هذه الآية ردّ على القَدَرية والمعتزلة والإمامية، لأنهم يعتقدون أن إرادة الإنسان كافية في صدور أفعاله منه، طاعةً كانت أو معصيةً لأن الإنسان عندهم خالق لأفعاله، فهو غير محتاج في صدورها عنه إلى ربه وقد أكذبهم الله تعالى في هذه الآية إذ سألوه الهداية إلى الصراط المستقيم فلو كان الأمر إليهم والاختيار بيدهم دون ربهم لما سألوه الهداية،
+= The thirty-first: In this verse is a refutation of the Qadariyya, the Muʿtazila and the Imāmiyya, because they believe that a person's will suffices for his acts to issue from him, whether obedience or disobedience, since in their view a person is the creator of his acts, so he does not need his Lord for them to issue from him. Allah the Exalted has given them the lie in this verse, since they ask Him for guidance to the straight path; if the matter were up to them and the choice in their hands rather than their Lord's, they would not ask Him for guidance,
 > ولا كرروا السؤال في كل صلاة وكذلك تضرعهم إليه في دفع المكروه وهو ما يناقض الهداية حيث قالوا: { صِرَاطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِم وَلاَ ٱلضَّآلِّينَ }.
-
+= nor repeat the request in every prayer. Likewise their humbly entreating Him to ward off the hateful, which is the opposite of guidance, when they say: "the path of those You have blessed, not of those who have earned anger, nor of those who are astray."
 > فكما سألوه أن يهديهم سألوه ألاّ يُضلّهم، وكذلك يدعون فيقولون:
+= So just as they asked Him to guide them, they asked Him not to lead them astray; and likewise they supplicate, saying:
+~ Most exegetes say the blessed are the prophets, the truthful, the martyrs and the righteous, from an-Nisāʾ 4:69; every other opinion comes back to this. Thirty-first: the verse refutes the Qadarites, Muʿtazilites and Imāmīs, who hold that human will alone produces human acts: if guidance were entirely in our hands, why would we ask Allah for it, and repeat the request in every prayer? We also ask Him to keep us from the path of the wrath-earners and the astray — asking Him not to let us go astray, just as believers pray elsewhere:
 
 > [آل عمران: 8] الآية. الثانية والثلاثون: { غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِم وَلاَ ٱلضَّآلِّينَ }. ٱختلف في «المغضوب عليهم» و «الضالين» من هم؟
+= [Sura 3:8: "Our Lord, let not our hearts deviate after You have guided us"] — the verse. The thirty-second: "not of those who have earned anger, nor of those who are astray." There is disagreement about who "those who have earned anger" and "those who are astray" are.
 > فالجمهور أن المغضوب عليهم اليهود، والضالين النصارى، وجاء ذلك مفسراً عن النبيّ صلى الله عليه وسلم في حديث عَدِي بن حاتم.
+= The majority hold that those who have earned anger are the Jews and those who are astray are the Christians; this has come explained from the Prophet ﷺ in the hadith of ʿAdī ibn Ḥātim
 > وقصة إسلامه، أخرجه أبو داود الطيالسي في مسنده، والترمذي في جامعه. وشهد لهذا التفسير أيضاً قوله سبحانه في اليهود:
-
+= and the story of his embracing Islam; Abū Dāwūd aṭ-Ṭayālisī included it in his Musnad, and at-Tirmidhī in his Jāmiʿ. This interpretation is also supported by His saying, glory be to Him, about the Jews:
 > [آل عمران: 112] وقال:
-
+= [Sura 3:112: "… and they have drawn upon themselves anger from Allah"]; and He said:
 > [الفتح: 6] وقال في النصارى:
+= [Sura 48:6: "… and Allah is angry with them and has cursed them"]; and He said about the Christians:
+~ "Our Lord, do not let our hearts swerve after You have guided us" (Āl ʿImrān 3:8). Thirty-second: who are "those who earned anger" and "those astray"? Most say the Jews and the Christians respectively, as the Prophet ﷺ explained in the hadith of ʿAdī ibn Ḥātim's conversion (aṭ-Ṭayālisī, at-Tirmidhī). Supporting verses speak of Allah's anger (Āl ʿImrān 3:112, al-Fatḥ 48:6) and, of Christians,
 
 > [المائدة: 77]. وقيل: «المغضوب عليهم» المشركون. و «الضالين» المنافقون.
+= [Sura 5:77: "… and do not follow the desires of a people who had gone astray before"]. It is also said: "those who have earned anger" are the associators, and "those who are astray" the hypocrites.
 > وقيل: «المغضوب عليهم» هو مَن أسقط فرض هذه السورة في الصلاة و «الضالين» عن بركة قراءتها. حكاه السُّلَمِيّ في حقائقه والماوردي في تفسيره وليس بشيء.
+= It is also said: "those who have earned anger" are whoever drops the obligation of this sūrah in prayer, and "those who are astray" are those astray from the blessing of reciting it. As-Sulamī related it in his Ḥaqāʾiq and al-Māwardī in his tafsīr; it is nothing.
 > قال الماوردي: وهذا وجه مردود لأن ما تعارضت فيه الأخبار وتقابلت فيه الآثار وٱنتشر فيه الخلاف، لم يجز أن يطلق عليه هذا الحكم.
+= Al-Māwardī said: this aspect is rejected, because something about which reports conflict, transmitted reports stand opposed, and disagreement has spread, may not have this ruling applied to it.
 > وقيل: «المغضوب عليهم» بٱتباع البدع و «الضالين» عن سنن الهدى.
+= It is also said: "those who have earned anger" by following innovations, and "those who are astray" from the ways of guidance.
 > قلت: وهذا حسن وتفسير النبيّ صلى الله عليه وسلم أوْلَى وأعلى وأحسن. و «عليهم» في موضع رفع، لأن المعنى غضب عليهم. والغضب في اللغة الشدّة. ورجل غضوب أي شديد الخُلُق. والغَضُوب: الحية الخبيثة لشدّتها.
+= I say: this is good, but the Prophet's ﷺ interpretation is more fitting, higher and better. "ʿAlayhim" is in the position of a nominative, because the meaning is: anger is upon them. Ghaḍab in the language is severity. A man is ghaḍūb, i.e. of severe temper; al-ghaḍūb is the malicious snake, because of its severity.
+~ "a people who went astray before" (al-Māʾida 5:77). Others: idolaters and hypocrites. A view that they are those who drop al-Fātiḥa from prayer, or miss its blessing, is worthless; al-Māwardī notes a disputed legal question cannot be judged so harshly. Another: those who follow innovations and those who stray from guidance — good, says Qurṭubī, but the Prophet's ﷺ explanation is better. "Ghaḍab" (anger) at root means severity — a harsh man is "ghaḍūb", as is a vicious snake;
 
+@ المغضوب عليهم | al-maghḍūbi ʿalayhim | those on whom anger has fallen
 > والغَضْبَة: الدَّرَقَة من جلد البعير يُطوى بعضها على بعض سُمِّيت بذلك لشدّتها.
+= Al-ghaḍba is a shield of camel-hide folded layer on layer, so named for its toughness.
 > ومعنى الغضب في صفة الله تعالى إرادة العقوبة، فهو صفة ذات، وإرادة الله تعالى من صفات ذاته أو نفس العقوبة، ومنه الحديث:
-
+= The meaning of anger as an attribute of Allah the Exalted is willing punishment — so it is an attribute of essence, since Allah the Exalted's will is among the attributes of His essence — or it is the punishment itself; and from that is the hadith:
 > " إن الصدقة لتطفىء غضب الرب "
-
+= "Charity extinguishes the anger of the Lord,"
 > فهو صفة فعل. الثالثة والثلاثون: { وَلاَ ٱلضَّآلِّينَ } الضلال في كلام العرب هو الذهاب عن سنَن القصد وطريق الحق ضل اللبن في الماء أي غاب.
+= — so it is an attribute of action. The thirty-third: "nor of those who are astray (aḍ-ḍāllīn)." Ḍalāl in the speech of the Arabs is going away from the way of the goal and the road of truth. Milk ḍalla in the water: it vanished.
 > ومنه: «أَئذَا ضَلَلْنَا فِي الأَرْض» أي غبنا بالموت وصرنا تراباً قال:
+= And from it: "When we have vanished (ḍalalnā) in the earth…" — that is, vanished by death and become dust. A poet said: [verse not shown at the source]
+~ a "ghaḍba" is a tough shield of layered camel hide. Applied to Allah, anger is either His will to punish (an attribute of essence) or the punishment itself (an attribute of action), as in "charity puts out the Lord's anger". Thirty-third: "ḍalāl" is straying from the right course; milk "ḍalla" in water when it disappears, and "when we have vanished in the earth" means turned to dust after death.
 
+@ الضالين | aḍ-ḍāllīn | those who have gone astray
 > والضُّلَضِلَة: حجر أملس يردّده الماء في الوادي. وكذلك الغضبة: صخرة في الجبل مخالفةٌ لونَه، قال: أَوْ غَضْبَة في هَضْبَةٍ ما أمْنَعا.
+= Aḍ-ḍulaḍila is a smooth stone that water rolls about in a valley. Likewise al-ghaḍba is a rock in a mountain differing from its colour; a poet said: "or a ghaḍba in a hill — how impregnable!"
 > الرابعة والثلاثون: قرأ عمر بن الخطاب وأَبَيّ بن كعب «غير المغضوب عليهم وغير الضالين» وروي عنهما في الراء النصب والخفض في الحرفين فالخفض على البدل من «الذين» أو من الهاء والميم في «عليهم» أو صفة للذين والذين معرفة ولا توصف المعارف بالنكرات ولا النكرات بالمعارف، إلا أنّ الذين ليس بمقصود قصدهم فهو عام فالكلام بمنزلة قولك: إني لأمُرّ بمثلك فأكرمه أو لأن «غير» تعرّفت لكونها بين شيئين لا وسط بينهما، كما تقول: الحيّ غير الميت، والساكن غير المتحرّك،
+= The thirty-fourth: ʿUmar ibn al-Khaṭṭāb and Ubayy ibn Kaʿb read "ghayri l-maghḍūbi ʿalayhim wa ghayri ḍ-ḍāllīn"; and the accusative and genitive on the rāʾ (of ghayr) are narrated from them in both words. The genitive is as apposition to "alladhīna", or to the hāʾ and mīm in "ʿalayhim", or as an attribute of "alladhīna" — and "alladhīna" is definite, and definites are not described by indefinites nor indefinites by definites; except that "alladhīna" does not intend specific people, so it is general, and the speech is like your saying "I pass by one like you and honour him" — or because "ghayr" became definite by being between two things with no middle between them, as you say: the living is other than the dead, the still other than the moving,
 > والقائم غير القاعد، قولان: الأوّل للفارسيّ، والثاني للزمخشريّ.
-
+= the standing other than the sitting. Two sayings: the first is al-Fārisī's and the second az-Zamakhsharī's.
 > والنصب في الراء على وجهين: على الحال من الذين، أو من الهاء والميم في عليهم، كأنك قلت: أنعمت عليهم لا مغضوباً عليهم. أو على الاستثناء، كأنك قلت: إلا المغضوب عليهم. ويجوز النصب بأعني وحُكي عن الخليل.
+= The accusative on the rāʾ is on two aspects: as a circumstantial from "alladhīna," or from the hāʾ and mīm in "ʿalayhim," as if you said: You blessed them, not being objects of anger; or as exception, as if you said: except those who have earned anger. The accusative by an implied "I mean" is also permissible, and was related from al-Khalīl.
 > الخامسة والثلاثون: «لا» في قوله «ولا الضالين» ٱختلف فيها، فقيل هي زائدة قاله الطبريّ. ومنه قوله تعالى:
+= The thirty-fifth: There is disagreement about "lā" in His words "nor of those who are astray." It is said it is extra; aṭ-Ṭabarī said this; and from it is His saying, Exalted:
+~ (A smooth stone rolled by water is "ḍulaḍila"; a differently coloured rock in a mountain is a "ghaḍba".) Thirty-fourth: ʿUmar and Ubayy read "and not (ghayri) those astray". "Ghayr" may be genitive — in apposition to "those", or describing them, which works because "those" is general, or because "ghayr" becomes definite between two exact opposites (al-Fārisī; az-Zamakhsharī) — or accusative, as a circumstantial ("You blessed them, they not being objects of anger"), as an exception, or with "I mean" implied (al-Khalīl). Thirty-fifth: "lā" in "wa lā ḍ-ḍāllīn" is extra (aṭ-Ṭabarī), as in
 
 > [الأعراف: 12]. وقيل: هي تأكيد دخلت لئلا يتوهم أن الضالين معطوف على الذين، حكاه مكيّ والمهدويّ.
+= [Sura 7:12: "What prevented you that you did not (allā) prostrate?"]. It is also said: it is emphasis, inserted lest it be imagined that "those who are astray" is joined to "alladhīna"; Makkī and al-Mahdawī related it.
 > وقال الكوفيون: «لا» بمعنى غير، وهي قراءة عمر وأُبَيّ وقد تقدّم.
+= The Kūfans said: "lā" means "ghayr"; it is the reading of ʿUmar and Ubayy, as has preceded.
 > السادسة والثلاثون: الأصل في «الضالين»: الضاللين حذفت حركة اللام الأولى ثم أدغمت اللام في اللام فٱجتمع ساكنان مَدّة الألف واللام المدغمة.
+= The thirty-sixth: the origin of "aḍ-ḍāllīn" is aḍ-ḍāliliīn; the vowel of the first lām was dropped, then the lām was assimilated into the lām, so two quiescents met: the long alif and the assimilated lām.
 > وقرأ أيوب السختيانيّ: «ولا الضألين» بهمزة غير ممدودة كأنه فرّ من التقاء الساكنين وهي لغة. حكى أبو زيد قال: سمعت عمرو بن عُبيد يقرأ:
-
+= Ayyūb as-Sakhtiyānī read "wa lā ḍ-ḍaʾlīn" with an unlengthened hamza, as if fleeing the meeting of two quiescents; it is a dialect. Abū Zayd related: I heard ʿAmr ibn ʿUbayd recite:
 > [الرحمن: 39]. فظننته قد لحن حتى سمعت من العرب: دأبّة وشأبّة. قال أبو الفتح: وعلى هذه اللغة قول كُثَيّر:
-
+= [Sura 55:39: "… neither human nor jinn (jaʾnn) will be asked about his sin"]. I thought he had made a mistake, until I heard from the Arabs "daʾabba" and "shaʾabba". Abū al-Fatḥ said: on this dialect is the saying of Kuthayyir: [verse not shown at the source]
 > نجز تفسير سورة الحمد، ولله الحمد والمنة.
-
-### 7
-> فيما تضمنته الفاتحة من المعاني والقراءات والإعراب وفضل الحامدين، وفيه ست وثلاثون مسألة: الأولى: قوله سبحانه وتعالى: { ٱلْحَمْدُ لِلَّهِ } روى أبو محمد عبد الغني بن سعيد الحافظ من حديث أبي هريرة وأبي سعيد الخُدْرِيّ عن النبيّ صلى الله عليه وسلم قال:
-
-> " إذا قال العبد الحمد لله قال صدق عبدي الحمد لي "
-
-> وروى مسلم عن أنس بن مالك قال قال رسول الله صلى الله عليه وسلم:
-
-> " إن الله ليرضى عن العبد أن يأكل الأكلة فيحمده عليها أو يشرب الشربة فيحمده عليها "
-
-> وقال الحسن: ما مِن نعمة إلا والحمد لله أفضل منها. وروى ٱبن ماجه عن أنس بن مالك قال قال رسول الله صلى الله عليه وسلم:
-
-> " ما أنعم الله على عبد نعمة فقال الحمد لله إلا كان الذي أعطاه أفضل مما أَخذ "
-
-> وفي نوادر الأصول عن أنس بن مالك قال قال رسول الله صلى الله عليه وسلم:
-
-> " لو أن الدنيا كلها بحذافيرها بيد رجل من أمتي ثم قال الحمد لله لكانت الحمد لله أفضلَ من ذلك "
-
-> قال أبو عبد اللَّه: معناه عندنا أنه قد أُعطي الدنيا، ثم أُعطي على أثرها هذه الكلمة حتى نطق بها، فكانت هذه الكلمة أفضل من الدنيا كلها، لأن الدنيا فانية والكلمة باقية، هي من الباقيات الصالحات قال الله تعالى:
-
-> [الكهف: 46]. وقيل في بعض الروايات: لكان ما أَعطى أكثر مما أخذ.
-> فصير الكلمة إعطاءً من العبد، والدنيا أخذاً من الله فهذا في التدبير.
-> كذاك يجري في الكلام أن هذه الكلمة من العبد، والدنيا من الله وكلاهما من الله في الأصل، الدنيا منه والكلمة منه أعطاه الدنيا فأغناه، وأعطاه الكلمة فشرفه بها في الآخرة.
-> وروى ٱبن ماجه عن ٱبن عمر أن رسول الله صلى الله عليه وسلم حدّثهم:
-
-> " أن عبداً من عباد الله قال يا رَب لك الحمد كما ينبغي لجلال وجهك وعظيم سلطانك فَعَضَلَتْ بالمَلَكَيْن فلم يدريا كيف يكتبانها فصعدا إلى السماء وقالا يا رَبَّنا إن عبدك قد قال مقالة لا ندري كيف نكتبها قال الله عزّ وجلّ وهو أعلم بما قال عبده ماذا قال عبدي قالا يا ربّ إنه قد قال يارب لك الحمد كما ينبغي لجلال وجهك وعظيم سلطانك فقال الله لهما ٱكتباها كما قال عبدي حتى يلقاني فأجْزِيَهُ بها "
-
-> قال أهل اللغة: أعضل الأمر: ٱشتد وٱستغلق والمعضّلات بتشديد الضاد: الشدائد.
-> وعضَّلت المرأة والشاة: إذا نَشِب ولدها فلم يسهل مخرجه بتشديد الضاد أيضاً فعلى هذا يكون: أَعْضَلت الملكين أو عَضَّلَت الملكين بغير ياء.
-
-> والله أعلم. ورُوي عن مسلم عن أبي مالك الأشعري قال قال رسول الله صلى الله عليه وسلم:
-
-> " الطُّهور شَطْرُ الإيمان والحمد لله تملأ الميزان وسبحان الله والحمد لله تملآن أو تملأ ما بين السماء والأرض "
-
-> وذكر الحديث. الثانية: اختلف العلماء أيُّما أفضل قول العبد: الحمد لله رب العالمين، أو قول لا إلٰه إلا الله؟
-> فقالت طائفة: قوله الحمد لله رب العالمين أفضل لأن في ضمنه التوحيد الذي هو لا إلٰه إلا الله ففي قوله توحيد وحمد وفي قوله لا إلٰه إلا الله توحيد فقط.
-> وقال طائفة: لا إلٰه إلا الله أفضل لأنها تدفع الكفر والإشراك، وعليها يقاتل الخلق قال رسول الله صلى الله عليه وسلم:
-
-> " أُمِرت أن أقاتل الناس حتى يقولوا لا إلٰه إلا الله "
-
-> وٱختار هذا القول ٱبن عطية قال: والحاكم بذلك قول النبيّ صلى الله عليه وسلم:
-
-> " أفضل ما قلت أنا والنبيون مِن قبلي لا إلٰه إلا الله وحده لا شريك له "
-
-> الثالثة: أجمع المسلمون على أن الله محمود على سائر نعمه، وأن مما أنعم الله به الإيمان فدلّ على أن الإيمان فعله وخلقه والدليل على ذلك قوله: { رَبِّ ٱلْعَالَمِينَ }.
-> والعالَمون جملة المخلوقات، ومن جملتها الإيمان، لا كما قال القَدَرِيَّةُ: إنه خَلْقٌ لهم على ما يأتي بيانه.
-> الرابعة: الحمد في كلام العرب معناه الثناء الكامل والألف واللام لاستغراق الجنس من المحامد فهو سبحانه يستحق الحمد بأجمعه إذ له الأسماء الحسنى والصفات العلا وقد جُمع لفظ الحمد جمع القلة في قول الشاعر:
-
-> فالحمد نقيض الذم، تقول: حمدت الرجل أحْمَدُه حَمْداً فهو حميد ومحمود والتحميد أبلغ من الحمد. والحمد أعمّ من الشكر، والمحمَّد: الذي كثرت خصاله المحمودة. قال الشاعر:
-
-> وبذلك سُمّي رسول الله صلى الله عليه وسلم. وقال الشاعر:
-
-> والمَحْمَدة: خلاف المذمّة. وأَحْمَد الرجلُ: صار أمره إلى الحمد.
-> وأحمدته: وجدته محموداً تقول: أتيت موضع كذا فأحمدته أي صادفته محموداً موافقاً، وذلك إذا رضيت سكناه أو مرعاه.
-> ورجل حُمَدَة ـ مثل هُمَزَة ـ يكثر حمد الأشياء ويقول فيها أكثر مما فيها. وحَمدة النار ـ بالتحريك ـ: صوت التهابها.
-> الخامسة: ذهب أبو جعفر الطبري وأبو العباس المبرد إلى أن الحمد والشكر بمعنى واحد سواء، وليس بمرضي.
-> وحكاه أبو عبد الرحمن السلميّ في كتاب «الحقائق» له عن جعفر الصادق وٱبن عطاء.
-
-> قال ٱبن عطاء: معناه الشكر لله إذْ كان منه الامتنان على تعليمنا إياه حتى حمدناه. وٱستدل الطبري على أنهما بمعنىً بصحة قولك: الحمد لله شكراً.
-> قال ٱبن عطية: وهو في الحقيقة دليل على خلاف ما ذهب إليه لأن قولك شكراً، إنما خصصت به الحمد لأنه على نعمة من النعم.
-
-> وقال بعض العلماء: إن الشكر أعمّ من الحمد لأنه باللسان وبالجوارح والقلب والحمد إنما يكون باللسان خاصّة.
-> وقيل: الحمد أعمّ، لأن فيه معنى الشكر ومعنى المدح، وهو أعمّ من الشكر لأن الحمد يوضع موضع الشكر ولا يوضع الشكر موضع الحمد.
-> ورُوي عن ٱبن عباس أنه قال: الحمد لله كلمةُ كل شاكر، وإن آدم عليه السلام قال حين عَطَس: الحمد لله. وقال الله لنوح عليه السلام:
-
-> [المؤمنون: 28] وقال إبراهيم عليه السلام:
-
-> [إبراهيم: 39]. وقال في قصة داود وسليمان:
-
-> [النمل: 15]. وقال لنبيه صلى الله عليه وسلم:
-
-> [الإسراء: 111]. وقال أهل الجنة:
-
-> [فاطر:34]
-
-> [يونس: 34]. فهي كلمة كلّ شاكر. قلت: الصحيح أن الحمد ثناء على الممدوح بصفاته من غير سبق إحسان، والشكر ثناء على المشكور بما أولى من الإحسان.
-> وعلى هذا الحدّ قال علماؤنا: الحمد أعمّ من الشكر لأن الحمد يقع على الثناء وعلى التحميد وعلى الشكر والجزاء مخصوص إنما يكون مكافأة لمن أوْلاك معروفاً فصار الحمد أعم في الآية لأنه يزيد على الشكر. ويُذكر الحمد بمعنى الرضا يقال: بلوته فحمدته، أي رضيته. ومنه قوله تعالى:
-
-> [الإسراء: 79]. وقال عليه السلام:
-
-> " أحمد إليكم غسل الإحليل "
-
-> أي أرضاه لكم. ويذكر عن جعفر الصادق في قوله «الحمد لله»: من حمده بصفاته كما وصف نفسه فقد حمد لأن الحمد حاء وميم ودال فالحاء من الوحدانية، والميم من الملك، والدال من الدّيمومية فمن عرفه بالوحدانية والديمومية والملك فقد عرفه، وهذا هو حقيقة الحمد لله.
-> وقال شقيق بن إبراهيم في تفسير «الحمد لله» قال: هو على ثلاثة أوجه: أوّلها إذا أعطاك الله شيئاً تعرف من أعطاك. والثاني أن ترضى بما أعطاك. والثالث ما دامت قوته في جسدك ألا تعصيه فهذه شرائط الحمد.
-> السادسة: أثنى الله سبحانه بالحمد على نفسه، وٱفتتح كتابه بحمده، ولم يأذن في ذلك لغيره بل نهاهم عن ذلك في كتابه وعلى لسان نبيّه عليه السلام، فقال:
-
-> [النجم: 32]. وقال عليه السلام:
-
-> " ٱحْثُوا في وجوه المدّاحين التراب "
-
-> رواه المقداد. وسيأتي القول فيه في «النساء» إن شاء الله تعالى.
-> فمعنى «الحمد لله رب العالمين»: أي سبق الحمد منّي لنفسي قبل أن يَحْمَدني أحد من العالمين، وحَمْدِي نفسي لنفسي في الأزل لم يكن بعلة، وحَمْدِي الخلق مشوب بالعلل.
+= The tafsīr of Sūrat al-Ḥamd is complete; and to Allah belong praise and favour.
+~ al-Aʿrāf 7:12; or it adds emphasis so "the astray" is not misread as joined to "those You blessed" (Makkī, al-Mahdawī); the Kūfans say it means "ghayr", matching ʿUmar's and Ubayy's reading. Thirty-sixth: "aḍ-ḍāllīn" comes from aḍ-ḍāliliīn, with the two lāms merged after a long vowel. Ayyūb as-Sakhtiyānī read "aḍ-ḍaʾlīn", inserting a hamza to break the two silent letters — a real dialect, as in ʿAmr ibn ʿUbayd's "jaʾnn" (ar-Raḥmān 55:39), which Abū Zayd thought a mistake until he heard Arabs say "daʾabba". The commentary on al-Fātiḥa is complete — praise and thanks to Allah.
 

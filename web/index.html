@@ -28,7 +28,7 @@
       <div class="navrow"><div class="pick"><label for="ayahSel">Ayah</label><select id="ayahSel" aria-label="Choose ayah"></select></div><form class="goto" id="goto"><label for="gotoIn">Go to ayah</label><input id="gotoIn" type="number" min="1" inputmode="numeric"></form></div>
       <div class="hero">
         <button class="arrow" id="next" aria-label="Next ayah" title="Next ayah">←</button>
-        <div><p class="ayah-ar" id="ayahAr"></p><div class="wbw" id="wbw"></div><p class="ayah-en" id="ayahEn"></p><div class="ayah-ref"><span id="ayahRef"></span><span id="wsep"> · </span><button class="wtog" id="wtog"></button></div></div>
+        <div><p class="ayah-ar" id="ayahAr"></p><div class="wbw" id="wbw"></div><p class="ayah-en" id="ayahEn"></p><p class="ayah-tl">Translation: AI-assisted · Unverified</p><div class="ayah-ref"><span id="ayahRef"></span><span id="wsep"> · </span><button class="wtog" id="wtog"></button></div></div>
         <button class="arrow" id="prev" aria-label="Previous ayah" title="Previous ayah">→</button>
       </div>
     </div>
@@ -44,6 +44,7 @@
 <main><div class="wrap" id="view"><p class="loading">Loading…</p></div></main>
 <div class="pop" id="pop" hidden></div>
 <footer><div class="wrap" id="foot"></div></footer>
+<div class="strip" id="strip" role="note"></div>
 <script src="assets/owncopy.js"></script>
 <script src="assets/app.js"></script>
 </body>

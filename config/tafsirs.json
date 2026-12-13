@@ -1,5 +1,5 @@
 {
-  "_help": "One entry per tafsir. kind: \"text\" (Arabic + English passages in content/surahs/NNN/tafsir/KEY.txt) or \"notes\" (English study notes in content/surahs/NNN/notes/KEY.txt). url may use {s} (surah number), {s3} (zero-padded) and {a} (ayah). Set enabled:false to hide a tafsir from the published site without deleting its files. Order here is the order in the reader.",
+  "_help": "One entry per tafsir. kind: \"text\" (Arabic + English passages in content/surahs/NNN/tafsir/KEY.txt) or \"notes\" (English study notes in content/surahs/NNN/notes/KEY.txt). url may use {s} (surah number), {s3} (zero-padded) and {a} (ayah). Set enabled:false to hide a tafsir from the published site without deleting its files. Order here is the order in the reader. about: the 'About this tafsir' panel (title, author, period, affiliation, method, optional caution, source). translationStatus: 'unverified', 'reviewed' (add reviewedBy) or 'notes'.",
   "tafsirs": [
     {
       "key": "ibnkathir",
@@ -12,7 +12,16 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=7&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Tafsīr al-Qurʾān al-ʿAẓīm",
+        "author": "ʿImād al-Dīn Ismāʿīl ibn ʿUmar ibn Kathīr",
+        "period": "d. 774 AH / 1373 CE · Damascus, Mamluk era",
+        "affiliation": "Sunni; Shāfiʿī in law. Student of al-Mizzī and Ibn Taymiyya; a hadith scholar and historian.",
+        "method": "Transmitted exegesis (tafsīr bi-l-maʾthūr): explains the Qurʾan by the Qurʾan, then hadith and the sayings of the Companions and Successors, often grading chains. Generally sceptical of Isrāʾīliyyāt (reports from Jewish and Christian sources), though he cites some.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "tabari",
@@ -25,7 +34,16 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=1&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Jāmiʿ al-Bayān ʿan Taʾwīl Āy al-Qurʾān",
+        "author": "Abū Jaʿfar Muḥammad ibn Jarīr al-Ṭabarī",
+        "period": "d. 310 AH / 923 CE · Baghdad, ʿAbbasid era",
+        "affiliation": "Sunni; founder of his own (now extinct) Jarīrī school of law.",
+        "method": "The foundational transmitted commentary. Gathers the reports of the Companions and Successors with full chains, discusses grammar and readings, then states which interpretation he prefers. Reports are recorded with their chains, not all of them authenticated; including a report is not endorsing it.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "qurtubi",
@@ -38,7 +56,16 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=5&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Al-Jāmiʿ li-Aḥkām al-Qurʾān",
+        "author": "Abū ʿAbd Allāh Muḥammad ibn Aḥmad al-Qurṭubī",
+        "period": "d. 671 AH / 1273 CE · born Córdoba, died Upper Egypt",
+        "affiliation": "Sunni; Mālikī in law, Ashʿarī in theology.",
+        "method": "A legal commentary: organises each passage into numbered issues (masāʾil), with extensive discussion of rulings and the views of the law schools, alongside language, readings and hadith.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "kashshaf",
@@ -51,7 +78,17 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=2&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Al-Kashshāf ʿan Ḥaqāʾiq Ghawāmiḍ al-Tanzīl",
+        "author": "Abū al-Qāsim Maḥmūd ibn ʿUmar al-Zamakhsharī",
+        "period": "d. 538 AH / 1144 CE · Khwārazm",
+        "affiliation": "Muʿtazilī in theology; Ḥanafī in law.",
+        "method": "Celebrated for its grammatical and rhetorical analysis (balāgha), which later Sunni commentators drew on heavily.",
+        "caution": "Zamakhsharī reads many verses through Muʿtazilī doctrine — for example on the divine attributes, human free will, the beatific vision and the fate of grave sinners. Sunni scholars wrote critical glosses on these passages, notably Ibn al-Munayyir's al-Intiṣāf. Read his theological conclusions with that background in mind.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "razi",
@@ -64,7 +101,16 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=4&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Mafātīḥ al-Ghayb (al-Tafsīr al-Kabīr)",
+        "author": "Fakhr al-Dīn Muḥammad ibn ʿUmar al-Rāzī",
+        "period": "d. 606 AH / 1210 CE · Herat",
+        "affiliation": "Sunni; Ashʿarī in theology, Shāfiʿī in law.",
+        "method": "A theological and philosophical commentary. Sets out questions (masāʾil), argues them through kalām and philosophy, and engages Muʿtazilī and other positions at length. Some scholars hold that parts of the work were completed by his students.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "jalalayn",
@@ -77,7 +123,16 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=8&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Tafsīr al-Jalālayn",
+        "author": "Jalāl al-Dīn al-Maḥallī and Jalāl al-Dīn al-Suyūṭī",
+        "period": "d. 864 AH / 1459 CE and d. 911 AH / 1505 CE · Cairo",
+        "affiliation": "Sunni; Shāfiʿī in law, Ashʿarī in theology.",
+        "method": "A brief running gloss woven into the text of the verses, giving the meaning in as few words as possible. Al-Maḥallī began it; al-Suyūṭī completed it.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "alusi",
@@ -90,7 +145,16 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=52&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Rūḥ al-Maʿānī fī Tafsīr al-Qurʾān al-ʿAẓīm wa-l-Sabʿ al-Mathānī",
+        "author": "Shihāb al-Dīn Maḥmūd al-Ālūsī",
+        "period": "d. 1270 AH / 1854 CE · Baghdad, Ottoman era",
+        "affiliation": "Sunni; Ḥanafī mufti of Baghdad (he describes moving from the Shāfiʿī to the Ḥanafī school).",
+        "method": "A late encyclopaedic commentary that collects and weighs earlier works, especially al-Rāzī, al-Bayḍāwī and Abū al-Suʿūd, with detailed grammar and rhetoric. Many passages add Sufi allusive readings (ishārī), which he presents as allusion rather than literal exegesis.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "ibnashur",
@@ -103,7 +167,16 @@
       "url": "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=54&tSoraNo={s}&tAyahNo={a}&tDisplay=yes&LanguageId=1",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Al-Taḥrīr wa-l-Tanwīr",
+        "author": "Muḥammad al-Ṭāhir ibn ʿĀshūr",
+        "period": "d. 1393 AH / 1973 CE · Tunis",
+        "affiliation": "Sunni; Mālikī. Shaykh of al-Zaytūna and its leading jurist.",
+        "method": "A modern scholarly commentary centred on language, rhetoric and the coherence of each sūra, with attention to the objectives of the Sharīʿa (maqāṣid). Often independent in his judgements.",
+        "source": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "zilal",
@@ -116,7 +189,17 @@
       "url": "https://quran-tafsir.net/qotb/sura{s}-aya{a}.html",
       "kind": "text",
       "enabled": true,
-      "countsInTopics": true
+      "countsInTopics": true,
+      "about": {
+        "title": "Fī Ẓilāl al-Qurʾān",
+        "author": "Sayyid Quṭb",
+        "period": "d. 1966 CE · Egypt",
+        "affiliation": "Writer and leading ideologue of the Muslim Brotherhood. Not a classically trained scholar of tafsir; much of the work was written and revised in prison.",
+        "method": "A literary and thematic reflection rather than technical exegesis: it reads each sūra as a whole and dwells on its spiritual and social message, with little discussion of chains, grammar or legal detail.",
+        "caution": "Quṭb's political ideas — especially his use of jāhiliyya for contemporary Muslim societies and of ḥākimiyya (divine sovereignty) — run through the commentary. They are contested, and many scholars have criticised them sharply. Read these passages as one modern author's thought, not as established exegesis.",
+        "source": "Arabic text as published on quran-tafsir.net. The site does not name the print edition it follows (the standard is Dār al-Shurūq, Cairo)."
+      },
+      "translationStatus": "unverified"
     },
     {
       "key": "tadabbur",
@@ -132,7 +215,17 @@
       "ownCopy": true,
       "notice": "Study notes: Islahi's points summarised in our own words, not his text.",
       "enabled": true,
-      "countsInTopics": false
+      "countsInTopics": false,
+      "about": {
+        "title": "Tadabbur-i-Qurʾān (Urdu)",
+        "author": "Amīn Aḥsan Iṣlāḥī",
+        "period": "d. 1997 CE · Pakistan",
+        "affiliation": "Student of Ḥamīd al-Dīn al-Farāhī and the main exponent of his school. A founding member of Jamāʿat-i Islāmī who later left it.",
+        "method": "Reads each sūra as a coherent whole (naẓm) and interprets the Qurʾan chiefly by the Qurʾan itself and classical Arabic, giving less weight to individual reports.",
+        "caution": "What appears here is not Iṣlāḥī's text but short study notes summarising his points in our own words, with page references to the English translation.",
+        "source": "Summary notes written for this site. Page references are to Tadabbur-e-Quran (English translation)."
+      },
+      "translationStatus": "notes"
     }
   ]
 }

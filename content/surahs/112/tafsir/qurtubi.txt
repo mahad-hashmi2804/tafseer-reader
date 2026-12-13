@@ -1,122 +1,183 @@
 ### 1,2,3,4
 > قوله تعالى: { قُلْ هُوَ ٱللَّهُ أَحَدٌ } أي الواحد الوِتر، الذي لا شبيه له، ولا نظير ولا صاحبة، ولا ولد ولا شريك. وأصل «أَحَدٌ»: وَحَدٌ قُلِبت الواو همزة. ومنه قول النابغة:
-
+= His words, Exalted: "Say: He is Allah, One (aḥad)" — that is, the One, the Single (al-witr), who has no likeness, no equal, no consort, no child and no partner. The root of "aḥad" is waḥad; the wāw was changed to hamza. And from it is the saying of an-Nābigha: [verse not shown at the source]
 > وقد تقدّم في سورة «البقرة» الفرق بين واحِد وأَحَدٍ، وفي كتاب «الأَسْنَى، في شرح أسماء الله الحسنى» أيضاً مُسْتَوفًى. والحمدُ لله. و { أَحَدٌ } مرفوع، على معنى: هو أَحدٌ. وقيل: المعنى: قل: الأمرُ والشأن: اللَّهُ أَحَد. وقيل: «أَحَد» بدل من قوله: «الله».
+= The difference between wāḥid and aḥad has passed in Sūrat al-Baqara, and also fully in the book "al-Asnā fī Sharḥ Asmāʾ Allāh al-Ḥusnā". And praise be to Allah. "Aḥad" is in the nominative, meaning: He is One. It is also said: the meaning is: Say: the matter and the affair is: Allah is One. It is also said: "aḥad" is in apposition to His saying "Allāh".
 > وقرأ جماعة «أَحَدُ اللَّه» بلا تنوين، طلباً للخفة، وفراراً منِ التقاء الساكنين ومنه قول الشاعر:
-
+= A group read "aḥadu llāh" without tanwīn, seeking lightness and avoiding the meeting of two quiescent letters; and from it is the poet's saying: [verse not shown at the source]
 > { ٱللَّهُ ٱلصَّمَدُ } أي الذي يُصْمَد إليه في الحاجات. كذا رَوَى الضحاك عن ابن عباس، قال: الذي يُصْمَد إليه في الحاجات كما قال عز وجل:
-
+= "Allah, aṣ-Ṣamad" — that is, the one turned to (yuṣmadu ilayhi) in needs. So aḍ-Ḍaḥḥāk narrated from Ibn ʿAbbās: he said: the one turned to in needs, as He, Mighty and Majestic, said:
 > [النحل: 53]. قال أهل اللغة: الصمد: السيد الذي يُصْمد إليه في النوازل والحوائج. قال:
+= [Sura 16:53: "… then when adversity touches you, to Him you cry for help"]. The linguists said: aṣ-ṣamad is the master who is turned to in calamities and needs. A poet said: [verse not shown at the source]
+~ "Aḥad" means the One and Single, with no likeness, equal, wife, child or partner; it comes from "waḥad" with the wāw turned to hamza (an-Nābigha's verse, not shown at the source). The difference between wāḥid and aḥad is covered under al-Baqara and in Qurṭubī's book on the Beautiful Names. Grammatically: "He is One", or "the matter is: Allah is One", or "aḥad" in apposition to "Allah"; some read "aḥadu llāh" without tanwīn for ease. "Aṣ-Ṣamad" is the one everyone turns to in need (Ibn ʿAbbās), as an-Naḥl 16:53 says; linguists define it as the master sought in calamities and needs.
 
+@ الصمد | aṣ-Ṣamad | the Master turned to in every need; the Everlasting; the Perfect
 > وقال قوم: الصَّمَدُ: الدائم الباقي، الذي لم يزل ولا يزال. وقيل: تفسيره ما بعده { لَمْ يَلِدْ وَلَمْ يُولَدْ }.
+= Some people said: aṣ-ṣamad is the Everlasting, the Abiding, who has never ceased and will never cease. It is also said: its explanation is what follows it: "He neither begets nor is begotten."
 > قال أُبَيُّ بنُ كَعْب: الصَّمَدُ: الذي لا يلِدُ ولا يُولَد لأنه ليس شيء إلا سيموت، وليس شيء يموت إلا يُورث.
+= Ubayy ibn Kaʿb said: aṣ-ṣamad is the one who does not beget and is not begotten, because there is nothing but will die, and nothing dies but is inherited from.
 > وقال عليّ وابن عباس أيضاً وأبو وائل شقِيق بن سلمة وسفيان: الصَّمَد: هو السيد الذي قد انتهى سُودَدُه في أنواع الشرف والسُّودَد ومنه قول الشاعر:
-
+= ʿAlī, Ibn ʿAbbās also, Abū Wāʾil Shaqīq ibn Salama and Sufyān said: aṣ-ṣamad is the master whose mastery has reached its utmost in all kinds of honour and mastery; and from it is the poet's saying: [verse not shown at the source]
 > وقال أبو هريرة: إنه المستغنِي عن كل أحد، والمحتاج إليه كل أحد.
+= Abū Hurayra said: He is the one free of need of everyone, whom everyone needs.
 > وقال السدّيّ: إنه: المقصود في الرغائب، والمستعان به في المصائب. وقال الحسين بن الفضل: إنه الذي يفعل ما يشاء ويحكم ما يريد. وقال مقاتل: إنه: الكامل الذي لا عيب فيه ومنه قول الزبرِقان:
+= As-Suddī said: He is the one sought in desires and whose help is sought in calamities. Al-Ḥusayn ibn al-Faḍl said: He is the one who does what He wills and judges what He wants. Muqātil said: He is the Perfect, in whom there is no defect; and from it is the saying of az-Zibriqān: [verse not shown at the source]
+~ Other views of aṣ-Ṣamad: the Everlasting who never ceases; or it is explained by the next verse — Ubayy: the one who neither begets nor is begotten, since everything born dies and is inherited from; the master whose lordship is perfect in every kind of honour (ʿAlī, Ibn ʿAbbās, Abū Wāʾil, Sufyān); the one who needs no one while all need Him (Abū Hurayra); the one sought in hopes and calamities (as-Suddī); the one who does and decrees as He wills (al-Ḥusayn ibn al-Faḍl); the Perfect without flaw (Muqātil).
 
 > وقال الحسن وعِكرمة والضحاك وابن جُبير: الصَّمَد: المُصْمَتُ الّذي لا جَوْف له قال الشاعر:
-
+= Al-Ḥasan, ʿIkrima, aḍ-Ḍaḥḥāk and Ibn Jubayr said: aṣ-ṣamad is the solid one who has no hollow. A poet said: [verse not shown at the source]
 > قلت: قد أتينا على هذه الأقوال مبينة في الصَّمَد، في كتاب الأَسنَى وأن الصحيح منها ما شهد له الاشتقاق وهو القول الأوّل، ذكره الخَطَّابي.
+= I say: we have covered these sayings with explanation regarding aṣ-Ṣamad in the book al-Asnā, and that the correct one among them is what derivation testifies to, which is the first saying; al-Khaṭṭābī mentioned it.
 > وقد أسقط مِن هذه السورة من أبعده الله وأخزاه، وجعل النار مقامه ومثواه، وقرأ «اللَّهُ الواحدُ الصَّمَدُ» في الصلاة، والناس يستمعون، فأَسْقَط: «قُلْ هو»، وزعم أنه ليس من القرآن.
+= One whom Allah has removed and disgraced, and made the Fire his abode and dwelling, dropped from this sūrah and read in prayer, while people listened, "Allāhu l-wāḥidu ṣ-ṣamad", dropping "Say: He is", and claiming it is not part of the Qurʾān.
 > وغيَّر لفظ «أَحَدٍ»، وادعى أن هذا هو الصواب، والذي عليه الناس هو الباطل والمحال فأبطل معنى الآية لأن أهل التفسير قالوا: نزلت الآية جواباً لأهل الشرك لما قالوا لرسول الله صلى الله عليه وسلم: صِفْ لَنَا رَبَّك، أمِن ذهب هو أم مِن نحاس أم مِن صُفْر؟
+= He changed the wording of "aḥad" and claimed that this was correct, and that what people are upon is false and absurd. So he nullified the meaning of the verse, because the people of tafsīr said: the verse came down as an answer to the people of shirk when they said to the Messenger of Allah ﷺ: "Describe your Lord to us — is He of gold, or of copper, or of brass?"
 > فقال الله عز وجل رداً عليهم: { قُلْ هُوَ ٱللَّهُ أَحَدٌ } ففي «هُوَ» دلالة على موضع الردّ، ومكان الجواب، فإذا سقط بطل معنى الآية، وصح الافتراء على الله عز وجل، والتكذيب لرسوله صلى الله عليه وسلم.
+= So Allah, Mighty and Majestic, said in reply to them: "Say: He is Allah, One." In "He" (huwa) is an indication of the place of the reply and the location of the answer; if it is dropped, the meaning of the verse is nullified, and fabrication against Allah, Mighty and Majestic, and giving the lie to His Messenger ﷺ, are confirmed.
+~ Al-Ḥasan, ʿIkrima, aḍ-Ḍaḥḥāk and Ibn Jubayr: the Solid, with no hollow inside. Qurṭubī says the correct meaning is the first — the one turned to in need — as the word's derivation shows (al-Khaṭṭābī). He condemns someone who recited in public prayer "Allah, the One (al-wāḥid), aṣ-Ṣamad", dropping "Say: He is" as supposedly not Qurʾān and changing "aḥad". That destroys the meaning, since the sūrah answered the idolaters who asked whether the Prophet's Lord was made of gold, copper or brass: "He" marks the answer, and dropping it is a lie against Allah and His Messenger.
 
 > ورَوى الترمذي عن أُبيّ بن كعب: أن المشركين قالوا لرسول الله صلى الله عليه وسلم: انْسُبْ لنا ربك فأنزل الله عز وجل: { قُلْ هُوَ ٱللَّهُ أَحَدٌ * ٱللَّهُ ٱلصَّمَدُ }.
+= At-Tirmidhī narrated from Ubayy ibn Kaʿb that the associators said to the Messenger of Allah ﷺ: "Give us the lineage of your Lord." So Allah, Mighty and Majestic, revealed: "Say: He is Allah, One. Allah, aṣ-Ṣamad."
 > والصَّمَد: الذي لم يلد ولم يُولَد لأنه ليس شيء يولد إلا سيموت، وليس شيء يموت إلا سيورث، وأن الله تعالى لا يموت ولا يورث.
+= And aṣ-Ṣamad is the one who neither begot nor was begotten, because there is nothing born but will die, and nothing that dies but will be inherited from; and Allah the Exalted does not die and is not inherited from.
 > { وَلَمْ يَكُنْ لَّهُ كُفُواً أَحَدٌ }: قال: لم يكن له شبيه ولا عدْل، وليس كمثله شيء.
+= "And there is none equal (kufuwan) to Him": he said: He has no likeness or equivalent, and there is nothing like Him.
 > ورُوِي عن أبي العالية: إن النبيّ صلى الله عليه وسلم ذكر آلهتهم فقالوا: انْسُب لنا رَبّك.
+= It is narrated from Abū al-ʿĀliya: the Prophet ﷺ mentioned their gods, and they said: "Give us the lineage of your Lord."
 > قال: فأتاه جبريل بهذه السورة { قُلْ هُوَ ٱللَّهُ أَحَدٌ } ، فذكر نحوه، ولم يذكر فيه عن أُبيّ بن كعب، وهذا أصح قاله الترمذيّ.
+= He said: so Jibrīl came to him with this sūrah, "Say: He is Allah, One," and he mentioned something similar, without mentioning in it "from Ubayy ibn Kaʿb"; and this is more sound — at-Tirmidhī said this.
+~ At-Tirmidhī reports from Ubayy that the idolaters asked for the Lord's lineage, and the sūrah came down; aṣ-Ṣamad was explained as the one who neither begets nor is begotten — since whatever is born dies and is inherited from, while Allah neither dies nor is inherited from — and "none equal to Him" as having no likeness or match. Abū al-ʿĀliya's version, without Ubayy, is judged more sound by at-Tirmidhī.
 
 > قلت: ففي هذا الحديث إثبات لفظ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } وتفسير الصَّمَد، وقد تقدّم. وعن عكرمة نحوه.
+= I say: in this hadith is the confirmation of the wording "Say: He is Allah, One," and the explanation of aṣ-Ṣamad, as has preceded. And from ʿIkrima similarly.
 > وقال ابن عباس: { لَمْ يَلِدْ } كما وَلَدَتْ مَرْيَم، ولم يُولد كما وُلِدَ عيسى وعُزَيرٌ. وهو رد على النصارى، وعلى من قال: عُزيرٌ ابن الله.
+= Ibn ʿAbbās said: "He does not beget" as Maryam gave birth, "nor is He begotten" as ʿĪsā and ʿUzayr were born. It is a refutation of the Christians and of whoever said: ʿUzayr is the son of Allah.
 > { وَلَمْ يَكُنْ لَّهُ كُفُواً أَحَدٌ } أي لم يكن له مِثلاً أحد.
+= "And there is none equal to Him": that is, no one is like Him.
 > وفيه تقديم وتأخير تقديره: ولم يكن له كفواً أحد فقدّم خبر كان على اسمها، لينساقَ أواخرُ الآي على نظم واحد. وقرِىء «كُفُواً» بضم الفاء وسكونها.
+= In it is a fronting and postponing; its implied order is: "and no one is equal to Him" — the predicate of "kāna" was put before its subject so that the endings of the verses would run in one pattern. "Kufuwan" was read with ḍamma and with sukūn on the fāʾ.
 > وقد تقدّم في «البقرة» أن كل اسم على ثلاثة أحرف أوّله مضموم، فإنه يجوز في عينه الضم والإسكان إلا قوله تعالى:
+= It has passed in al-Baqara that every three-letter noun whose first letter has ḍamma may have ḍamma or sukūn on its middle letter, except His saying, Exalted:
+~ This hadith confirms the wording "Say: He is Allah, One" and the meaning of aṣ-Ṣamad. Ibn ʿAbbās: He does not give birth as Maryam did, nor was He born as ʿĪsā and ʿUzayr were — a rebuttal of the Christians and of those who called ʿUzayr Allah's son. "None equal to Him": no one is like Him. The word order is shifted so the verse endings rhyme; "kufuwan" is read with ḍamma or sukūn on the fāʾ, as is allowed in three-letter nouns beginning with ḍamma —
 
+@ كفوا | kufuwan | equal, match, peer
 > [الزخرف: 15] لِعِلة تقدّمت. وقرأ حفص «كفواً» مضموم الفاء غير مهموز. وكلها لغات فصيحة.
+= [Sura 43:15: "… they have attributed to Him from His servants a portion (juzʾan)"], for a reason that has preceded. Ḥafṣ read "kufuwan" with ḍamma on the fāʾ and without hamza. All of them are eloquent dialects.
 > القول في الأحاديث الواردة في فضل هذه السورة وفيه ثلاث مسائل: الأولى: ثبت في صحيح البخاريّ عن أبي سعيد الخُدْريّ:
-
+= The discussion of the hadiths that have come on the merit of this sūrah, in which there are three issues. The first: it is established in Ṣaḥīḥ al-Bukhārī from Abū Saʿīd al-Khudrī:
 > " أن رجلاً سمع رجلاً يقرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } يردّدها فلما أصبح جاء إلى النبيّ صلى الله عليه وسلم، فذكر ذلك له، وكان الرجل يَتقالُّها فقال رسول الله صلى الله عليه وسلم: «والذي نفسي بيده إنها لتعدل ثُلُثَ القُرْآن» "
-
+= "A man heard a man reciting 'Say: He is Allah, One,' repeating it. In the morning he came to the Prophet ﷺ and mentioned that to him, and the man thought it little. The Messenger of Allah ﷺ said: 'By the One in whose hand is my soul, it equals a third of the Qurʾān.'"
 > وعنه قال:
-
+= And from him, he said:
 > " قال النبيّ صلى الله عليه وسلم لأصحابه: «أيعجِز أحدكم أن يقرأ ثلث القرآن في ليلة» فشَقَّ ذلك عليهم، وقالوا: أينا يطِيق ذلك يا رسول الله؟ فقال: «اللَّهُ الواحدُ الصَّمد ثُلُثُ القرآن» "
+= "The Prophet ﷺ said to his Companions: 'Is any of you unable to recite a third of the Qurʾān in a night?' That was hard for them, and they said: 'Which of us can do that, O Messenger of Allah?' He said: 'Allah, the One, aṣ-Ṣamad is a third of the Qurʾān.'"
+~ except "juzʾan" in az-Zukhruf 43:15. Ḥafṣ reads "kufuwan" without hamza; all are good Arabic. Three issues on the sūrah's merits. First: in al-Bukhārī, a man told the Prophet ﷺ about someone repeating this sūrah all night, as if it were too little, and he said it equals a third of the Qurʾān. He also asked his Companions whether they could recite a third of the Qurʾān in a night; when they said no one could, he said this sūrah is a third of the Qurʾān.
 
 > خرجه مسلم من حديث أبي الدرداء بمعناه. وخرج عن أبي هريرة قال: قال رسول الله صلى الله عليه وسلم:
-
+= Muslim included it from the hadith of Abū ad-Dardāʾ with its meaning. And he included from Abū Hurayra: the Messenger of Allah ﷺ said:
 > " احْشِدوا فإني سأقرأ عليكُم ثلثَ القُرْآن»، فحشدَ مَنْ حَشَد ثم خرج نبيّ الله صلى الله عليه وسلم فقرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } ثم دخل، فقال بعضنا لبعض: إني أرى هذا خبراً جاءه من السماء، فذاك الذي أدخله.
+= "'Gather, for I will recite to you a third of the Qurʾān.' Whoever gathered gathered; then the Prophet of Allah ﷺ came out and recited 'Say: He is Allah, One,' then went in. Some of us said to others: 'I think this is news that came to him from heaven; that is what made him go in.'
 > ثم خرج فقال:«إني قلت لكم سأقرأ عليكم ثلث القرآن، أَلاَ إنّها تَعْدِل ثلثَ القرآن "
-
+= Then he came out and said: 'I told you I would recite to you a third of the Qurʾān. Indeed, it equals a third of the Qurʾān.'"
 > قال بعض العلماء: إنها عَدَلَت ثلث القرآن لأجل هذا الاسم، الذي هو «الصَّمَد»، فإنه لا يوجد في غيرها من السُّور. وكذلك «أَحَدٌ».
+= Some scholars said: it equals a third of the Qurʾān because of this name, aṣ-Ṣamad, which is not found in other sūrahs; and likewise "aḥad".
 > وقيل: إن القرآن أنزل أثلاثاً، ثلثاً منه أحكام، وثلثاً منه وعد ووعيد، وثلثاً منه أسماء وصفات وقد جمعت { قُلْ هُوَ ٱللَّهُ أَحَدٌ } أحَدَ الأثلاث، وهو الأسماء والصّفات.
+= It is also said: the Qurʾān was revealed in thirds: a third of it rulings, a third promise and threat, and a third names and attributes. "Say: He is Allah, One" combined one of the thirds, which is names and attributes.
+~ Muslim has similar reports: the Prophet ﷺ gathered people to hear "a third of the Qurʾān", recited this sūrah and went inside; they wondered if revelation had come, and he came back to say it equals a third of the Qurʾān. Some scholars explain this by the names aṣ-Ṣamad and aḥad, found in no other sūrah. Others say the Qurʾān has three parts — laws, promises and warnings, and Allah's names and attributes — and this sūrah holds the third part.
+
 > ودل على هذا التأويل ما في صحيح مسلم، من حديث أبي الدرداء عن النبيّ صلى الله عليه وسلم، قال:
-
+= What indicates this interpretation is what is in Ṣaḥīḥ Muslim, from the hadith of Abū ad-Dardāʾ from the Prophet ﷺ, he said:
 > " إن الله جلّ وعز جزأ القرآن ثلاثة أجزاء، فجعل { قُلْ هُوَ ٱللَّهُ أَحَدٌ } جزءاً من أجزاء القرآن "
-
+= "Allah, Majestic and Mighty, divided the Qurʾān into three parts, and made 'Say: He is Allah, One' one of the parts of the Qurʾān."
 > وهذا نَصُّ وبهذا المعنى سميت سورة الإخلاص، والله أعلم. الثانية: روى مسلم عن عائشة:
-
+= This is explicit; and by this meaning it was named Sūrat al-Ikhlāṣ; and Allah knows best. The second: Muslim narrated from ʿĀʾisha:
 > " أن رسول الله صلى الله عليه وسلم بعث رجلاً على سَرِية، وكان يقرأ لأصحابه في صلاتهم، فيختم بـ { ـقُلْ هُوَ ٱللَّهُ أَحَدٌ } فلما رجعوا ذكروا ذلك للنبيّ صلى الله عليه وسلم فقال: «سَلُوهُ لأيّ شَيء يصْنع ذلك؟» فسألوه فقال: لأنها صفة الرحمن، فأنا أحِبُّ أن أقرأ بها.
+= "The Messenger of Allah ﷺ sent a man in charge of a military detachment, and he used to recite for his companions in their prayer and end with 'Say: He is Allah, One.' When they returned, they mentioned that to the Prophet ﷺ, and he said: 'Ask him why he does that.' They asked him, and he said: 'Because it is the description of the Most Merciful, and I love to recite it.'
 > فقال رسول الله صلى الله عليه وسلم: «أخبروه أن الله عز وجل يحبه» "
+= The Messenger of Allah ﷺ said: 'Tell him that Allah, Mighty and Majestic, loves him.'"
+~ Abū ad-Dardāʾ's hadith in Muslim supports this: Allah divided the Qurʾān into three parts and made this sūrah one of them — and that is why it is called al-Ikhlāṣ. Second: ʿĀʾisha reports a commander who always ended his recitation in prayer with this sūrah because "it describes the Most Merciful and I love it"; the Prophet ﷺ said, "Tell him Allah loves him."
 
 > وروى الترمذيّ
-
+= And at-Tirmidhī narrated
 > " عن أنس بن مالك قال: كان رجل من الأنصار يؤمّهم في مسجد قُباء، وكان كلما افتتح سورة يقرؤها لهم في الصلاة فقرأ بها، افتتح بـ { ـقُلْ هُوَ ٱللَّهُ أَحَدٌ } حتى يفرغ منها، ثم يقرأ بسورة أخرى معها، وكان يصنع ذلك في كل ركعة فكلمه أصحابه، فقالوا: إنك تقرأ بهذه السورة، ثم لا ترى أنها تَجْزيك حتى تقرأَ بسُورة أخرى، فإما أن تقرأ بها، وإما أن تدعها وتقرأ بسورة أخرى؟
+= from Anas ibn Mālik, who said: "A man of the Anṣār used to lead them in the mosque of Qubāʾ. Whenever he began a sūrah to recite for them in prayer, he would begin with 'Say: He is Allah, One' until he finished it, then recite another sūrah with it; he did that in every rakʿa. His companions spoke to him and said: 'You recite this sūrah, then you do not think it suffices you until you recite another sūrah. Either recite it, or leave it and recite another sūrah.'
 > قال: ما أنا بتاركها وإن أحببتم أن أؤمّكم بها فعلت، وإن كرهتم تركتكم وكانوا يرونه أفضلهم، وكرهوا أن يؤمّهم غيره فلما أتاهم النبيّ صلى الله عليه وسلم أخبروه الخبر، فقال: «يا فلان ما يمنعك مما يأمر به أصحابك؟ وما يحملك أن تقرأ هذه السورة في كل ركعة»؟
+= He said: 'I will not leave it. If you would like me to lead you with it, I will; and if you dislike it, I will leave you.' They considered him the best of them and disliked that anyone else lead them. When the Prophet ﷺ came to them, they told him the news, and he said: 'O so-and-so, what prevents you from doing what your companions ask you? And what makes you recite this sūrah in every rakʿa?'
 > فقال: يا رسول الله، إني أحبها فقال رسول الله صلى الله عليه وسلم: «إنَّ حُبَّها أدْخَلَكَ الجَنَّة» "
-
+= He said: 'O Messenger of Allah, I love it.' The Messenger of Allah ﷺ said: 'Your love of it has admitted you to Paradise.'"
 > قال: حديث حسن غريب صحيح. قال ابن العربيّ: «فكان هذا دليلا على أنه يجوز تكرار سورة في كل ركعة.
+= He said: a ḥasan gharīb ṣaḥīḥ hadith. Ibn al-ʿArabī said: "This was evidence that it is permissible to repeat a sūrah in every rakʿa.
+~ At-Tirmidhī, from Anas: an Anṣārī imām at Qubāʾ recited this sūrah before another one in every rakʿa. His people objected, but he refused to stop, and they would not have anyone else lead them. The Prophet ﷺ asked him why; he said he loved it, and the Prophet ﷺ said his love of it had brought him into Paradise. Ibn al-ʿArabī took this as proof that a sūrah may be repeated in every rakʿa:
+
 > وقد رأيت على باب الأسباط فيما يقرب منه، إماماً من جملة الثمانية والعشرين إماماً، كان يصلي فيه التراويح في رمضان بالأتراك فيقرأ في كل ركعة «الحمد لله» و«قل هو الله أحد» حتى يتِم التراويح تخفيفاً عليه، ورغبة في فضلها وليس من السنة ختم القرآن في رمضان».
-
+= I saw at Bāb al-Asbāṭ, or near it, an imām among the twenty-eight imāms who used to pray tarāwīḥ in it in Ramaḍān with the Turks; he would recite in every rakʿa 'al-Ḥamdu lillāh' and 'Qul huwa Allāhu aḥad' until he completed the tarāwīḥ, to make it light for him and out of desire for its merit. And completing the Qurʾān in Ramaḍān is not of the Sunna."
 > قلت: هذا نص قولِ مالك، قال مالك: وليس ختم القرآن في المساجد بسنة. الثالثة: روى الترمذيّ
-
+= I say: this is the text of Mālik's saying; Mālik said: completing the Qurʾān in the mosques is not a Sunna. The third: at-Tirmidhī narrated
 > " عن أنس بن مالك قال: أقبلت مع النبيّ صلى الله عليه وسلم فسمع رجلاً يقرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } فقال رسول الله صلى الله عليه وسلم: «وجبت». قلت: وما وجبت؟ قال: «الجنة» "
-
+= from Anas ibn Mālik, who said: "I came along with the Prophet ﷺ, and he heard a man reciting 'Say: He is Allah, One.' The Messenger of Allah ﷺ said: 'It is due.' I said: 'What is due?' He said: 'Paradise.'"
 > قال: هذا حديث حسن صحيح. قال الترمذي: حدّثنا محمد بن مرزوق البصريّ قال حدّثنا حاتم بن ميمون أبو سهل عن ثابت البُنَانِيّ عن أنس بن مالك عن النبيّ صلى الله عليه وسلم قال:
-
+= He said: this is a ḥasan ṣaḥīḥ hadith. At-Tirmidhī said: Muḥammad ibn Marzūq al-Baṣrī told us: Ḥātim ibn Maymūn Abū Sahl told us, from Thābit al-Bunānī, from Anas ibn Mālik, from the Prophet ﷺ, who said:
 > " من قرأ كل يوم مائتي مرة قل هو الله أحد، مُحِيَ عنه ذنوب خمسين سنة، إلا أن يكون عليه دين "
+= "Whoever recites 'Say: He is Allah, One' two hundred times every day, the sins of fifty years are erased from him, unless he has a debt."
+~ he once saw an imām in Jerusalem, near Bāb al-Asbāṭ, lead tarāwīḥ by reciting al-Fātiḥa and al-Ikhlāṣ in every rakʿa, for ease and for its merit, adding that finishing the whole Qurʾān in Ramaḍān is not Sunna — which Qurṭubī notes is Mālik's view. Third: Anas reports the Prophet ﷺ hearing a man recite it and saying "It is due" — Paradise (ḥasan ṣaḥīḥ). At-Tirmidhī also has, by another chain: whoever recites it two hundred times a day has fifty years of sins erased, except debt;
 
 > وبهذا الإسناد عن النبيّ صلى الله عليه وسلم قال:
-
+= And by this chain, from the Prophet ﷺ, he said:
 > " من أراد أن ينام على فراشه، فنام على يمينه، ثم قرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } مائة مرة، فإذا كان يومَ القيامة يقول الرب: يا عبدي، ادخل على يمينك الجنة "
-
+= "Whoever wants to sleep on his bed, and sleeps on his right side, then recites 'Say: He is Allah, One' a hundred times — when it is the Day of Resurrection, the Lord will say: 'O My servant, enter Paradise on your right.'"
 > قال: هذا حديث غريب من حديث ثابت عن أنس. وفي مسند أبي محمد الدارميّ، عن أنس بن مالك، قال: قال رسول الله صلى الله عليه وسلم:
-
+= He said: this is a gharīb hadith from the hadith of Thābit from Anas. And in the Musnad of Abū Muḥammad ad-Dārimī, from Anas ibn Mālik: the Messenger of Allah ﷺ said:
 > " من قرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } خمسين مرة، غفرت له ذنوب خمسين سنة "
-
+= "Whoever recites 'Say: He is Allah, One' fifty times, the sins of fifty years are forgiven him."
 > قال: وحدّثنا عبد الله بن يزيد قال: حدّثنا حَيْوة قال: أخبرني أبو عَقيل: أنه سمع سعيد بن المسيب يقول: إن نبيّ الله صلى الله عليه وسلم قال:
+= He said: ʿAbd Allāh ibn Yazīd told us: Ḥaywa told us: Abū ʿAqīl informed me that he heard Saʿīd ibn al-Musayyab say that the Prophet of Allah ﷺ said:
+~ and whoever lies on his right side at bedtime and recites it a hundred times will be told on Judgement Day to enter Paradise on his right (gharīb). Ad-Dārimī has: fifty recitations forgive fifty years of sins; and, from Saʿīd ibn al-Musayyab:
 
 > " من قرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } عشر مرات بُنِي له قصر في الجنة. ومن قرأها عشرين مرة بُنِي له بها قصران في الجنة. ومن قرأها ثلاثين مرة بُنِي له بها ثلاثة قصور في الجنة.
+= "Whoever recites 'Say: He is Allah, One' ten times, a palace is built for him in Paradise; whoever recites it twenty times, two palaces are built for him in Paradise by it; whoever recites it thirty times, three palaces are built for him in Paradise by it.
 > فقال عمر بن الخطاب: واللَّهِ يا رسول الله إذاً لَنُكْثِرَنّ قصورنا فقال رسول الله صلى الله عليه وسلم: الله أوسع من ذلك "
-
+= ʿUmar ibn al-Khaṭṭāb said: 'By Allah, O Messenger of Allah, then we will surely increase our palaces!' The Messenger of Allah ﷺ said: 'Allah is more ample than that.'"
 > قال أبو محمد: أبو عقيل زُهْرة بن معبد، وزعموا أنه كان من الأبدال.
+= Abū Muḥammad said: Abū ʿAqīl is Zuhra ibn Maʿbad, and they claimed he was one of the abdāl.
 > وذكر أبو نَعِيم الحافظ من حديث أبي العلاء يزيد بن عبد الله بن الشِّخِّير عن أبيه قال: قال رسول الله صلى الله عليه وسلم:
-
+= Al-Ḥāfiẓ Abū Nuʿaym mentioned, from the hadith of Abū al-ʿAlāʾ Yazīd ibn ʿAbd Allāh ibn ash-Shikhkhīr, from his father: the Messenger of Allah ﷺ said:
 > " مَنْ قَرَأَ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } في مرضه الذي يموت فيه، لم يَفْتَن في قبره. وأمن من ضغطةِ القبر.
+= "Whoever recites 'Say: He is Allah, One' in his illness in which he dies will not be tried in his grave, will be safe from the squeezing of the grave,
+~ ten recitations build a palace in Paradise, twenty two, thirty three; when ʿUmar said they would then have many palaces, the Prophet ﷺ said Allah's bounty is wider still. (The narrator Abū ʿAqīl was said to be one of the abdāl.) Abū Nuʿaym reports that whoever recites it in his final illness is spared the trial and squeeze of the grave,
+
 > وحملته الملائكة يوم القيامة بأكفها، حتى تجيزه من الصراط إلى الجنة "
-
+= and the angels will carry him on the Day of Resurrection on their palms until they take him across the Ṣirāṭ to Paradise."
 > قال: هذا حديث غريب من حديث يزيد، تفرد به نصر بن حماد البَجَليّ.
+= He said: this is a gharīb hadith from the hadith of Yazīd; Naṣr ibn Ḥammād al-Bajalī alone narrated it.
 > وذكر أبو بكر أحمد بن علي ابن ثابت الحافظ عن عيسى بن أبي فاطمة الرازي قَال سمعت مالك بن أنس يقول: إذا نُقِس بالناقوس اشتدّ غضب الرحمن، فتنزل الملائكة، فيأخذون بأقطار الأرض، فلا يزالون يقرؤون { قُلْ هُوَ ٱللَّهُ أَحَدٌ } حتى يسكُن غضبُه جل وعز.
-
+= Abū Bakr Aḥmad ibn ʿAlī ibn Thābit, al-Ḥāfiẓ, mentioned from ʿĪsā ibn Abī Fāṭima ar-Rāzī: I heard Mālik ibn Anas say: When the church clapper (nāqūs) is struck, the anger of the Most Merciful becomes intense, and the angels descend and take hold of the regions of the earth, and they keep reciting "Say: He is Allah, One" until His anger, Majestic and Mighty, subsides.
 > وخَرّج من حديث محمد بن خالد الجَنَدِيّ عن مالك عن نافع عن ابن عمر قال: قال رسول الله صلى الله عليه وسلم:
-
+= And he included from the hadith of Muḥammad ibn Khālid al-Janadī, from Mālik, from Nāfiʿ, from Ibn ʿUmar: the Messenger of Allah ﷺ said:
 > " من دخل يوم الجمعة المسجد، فصلى أربع ركعات يقرأ في كل ركعة بفاتحة الكتاب و { قُلْ هُوَ ٱللَّهُ أَحَدٌ } خمسين مرة فذلك مائتا مرة في أربع ركعات، لم يَمُتْ حتى يرى منزله في الجنة أو يُرَى له "
+= "Whoever enters the mosque on Friday and prays four rakʿas, reciting in each rakʿa the Opening of the Book and 'Say: He is Allah, One' fifty times — that is two hundred times in four rakʿas — will not die until he sees his place in Paradise or it is seen for him."
+~ and angels will carry him over the Bridge into Paradise (gharīb, single narrator). Al-Khaṭīb reports Mālik saying that when the church clapper is struck, Allah's anger grows and angels hold the earth's edges reciting this sūrah until it subsides. And from Ibn ʿUmar: whoever prays four rakʿas in the mosque on Friday, reciting al-Fātiḥa and al-Ikhlāṣ fifty times in each, will see his place in Paradise before he dies.
 
 > وقال أبو عُمر مولى جرير بن عبد الله البجلِيّ، عن جرير قال: قال رسول الله صلى الله عليه وسلم:
-
+= Abū ʿUmar, client of Jarīr ibn ʿAbd Allāh al-Bajalī, said from Jarīr: the Messenger of Allah ﷺ said:
 > " من قرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } حين يدخل منزله، نفت الفقر عن أهل ذلك المنزِل وعن الجيران "
-
+= "Whoever recites 'Say: He is Allah, One' when he enters his home, it drives away poverty from the people of that home and from the neighbours."
 > وعن أنس قال: قال رسول الله صلى الله عليه وسلم:
-
+= And from Anas: the Messenger of Allah ﷺ said:
 > " من قرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } مرة بورِك عليه، ومن قرأها مرتين بورك عليه وعلى أهله، ومن قرأها ثلاث مرات بورك عليه وعلى جميع جيرانه، ومن قرأها اثنتي عشرة بنى الله له اثني عشر قصراً في الجنة، وتقول الحفظة انطلقوا بنا ننظر إلى قصر أخينا، فإن قرأها مائة مرة كفّر الله عنه ذنوب خمسين سنة، ما خلا الدماء والأموال، فإن قرأها أربعمائة مرة كفر الله عنه ذنوب مائة سنة، ما خلا الدماء والأموال، فإن قرأها ألف مرة لم يمت حتى يرى مكانه في الجنة أو يرى له "
-
+= "Whoever recites 'Say: He is Allah, One' once is blessed; whoever recites it twice, he and his family are blessed; whoever recites it three times, he and all his neighbours are blessed; whoever recites it twelve times, Allah builds for him twelve palaces in Paradise, and the guardian angels say: 'Come, let us go and look at our brother's palace.' If he recites it a hundred times, Allah expiates for him the sins of fifty years, except blood and property; if he recites it four hundred times, Allah expiates for him the sins of a hundred years, except blood and property; if he recites it a thousand times, he will not die until he sees his place in Paradise or it is seen for him."
 > وعن سهل بن سعد الساعديّ قال:
+= And from Sahl ibn Saʿd as-Sāʿidī, who said:
+~ From Jarīr: reciting it on entering one's home drives poverty from the household and the neighbours. From Anas: one recitation brings blessing on oneself, two on one's family, three on all one's neighbours; twelve build twelve palaces, which the recording angels go to admire; a hundred expiate fifty years of sins and four hundred a hundred years (except bloodshed and others' property); a thousand and one sees one's place in Paradise before death. From Sahl ibn Saʿd:
 
 > " شكا رجل إلى رسول الله صلى الله عليه وسلم الفقر وضيق المعيشة فقال له رسول الله صلى الله عليه وسلم: «إذا دخلتَ البيت فسلِّمْ إن كان فيه أحد، وإن لم يكن فيه أحد فسلم عليّ، واقرأ { قُلْ هُوَ ٱللَّهُ أَحَدٌ } مرة واحدة» ففعل الرجل فأدرّ الله عليه الرزق، حتى أفاض عليه جيرانه ".
-
+= "A man complained to the Messenger of Allah ﷺ of poverty and hardship of living. The Messenger of Allah ﷺ said to him: 'When you enter the house, give the greeting of peace if anyone is in it; and if no one is in it, give the greeting of peace to me, and recite "Say: He is Allah, One" once.' The man did so, and Allah made provision flow on him until he overflowed onto his neighbours."
 > " وقال أنس: كنا مع رسول الله صلى الله عليه وسلم بتَبُوكَ، فطلعت الشمس بيضاء لها شعاع ونور، لم أرها فيما مضى طلعت قط كذلك، فأتى جبريل، فقال له رسول الله صلى الله عليه وسلم: «يا جبريلُ، ما لي أرى الشمس طلعت بيضاء بشعاع لم أرها طلعت كذلك فيما مضى قط»؟
+= "Anas said: We were with the Messenger of Allah ﷺ at Tabūk, and the sun rose white, with rays and light; I had never seen it rise like that before. Jibrīl came, and the Messenger of Allah ﷺ said to him: 'O Jibrīl, why do I see the sun has risen white with rays such as I have never seen it rise with before?'
 > فقال: «ذلك لأن معاوية بن معاوية الليثي توفي بالمدينة اليوم، فبعث الله سبعين ألف ملك يُصَلُّون عليه». قال: «ومِمّ ذلك»؟
+= He said: 'That is because Muʿāwiya ibn Muʿāwiya al-Laythī died in Medina today, and Allah sent seventy thousand angels to pray over him.' He said: 'And for what is that?'
 > قال: «كان يكثر قراءة { قُلْ هُوَ ٱللَّهُ أَحَدٌ } آناء الليل وآناء النهار، وفي ممشاه وقيامه وقعوده، فهل لك يا رسول الله أن أقبض لك الأرض، فتصلي عليه»؟ قال: «نعم» فصلى عليه، ثم رجع "
-
+= He said: 'He used to recite "Say: He is Allah, One" often, in the hours of the night and the hours of the day, while walking, standing and sitting. Would you like, O Messenger of Allah, for me to fold up the earth for you so that you can pray over him?' He said: 'Yes.' So he prayed over him, then returned."
 > ذكره الثعلبي، والله أعلم.
+= Ath-Thaʿlabī mentioned it; and Allah knows best.
+~ a man complaining of poverty was told to greet the household on entering (or greet the Prophet ﷺ if no one was home) and recite al-Ikhlāṣ once; he did, and grew rich enough to help his neighbours. Anas also tells how at Tabūk the sun rose unusually bright; Jibrīl explained that Muʿāwiya ibn Muʿāwiya al-Laythī had died in Medina and seventy thousand angels were praying over him, because he recited this sūrah constantly, day and night, walking, standing and sitting. Jibrīl folded the earth so the Prophet ﷺ could pray over him. Ath-Thaʿlabī reports it; Allah knows best.
 

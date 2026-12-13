@@ -1,62 +1,98 @@
 ### 1,2,3
 > قوله تعالى: { قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ } أي مالكهم ومُصْلِح أمورِهم.
+= His words, Exalted: "Say: I seek refuge with the Lord of mankind" — that is, their Owner and the one who sets their affairs right.
 > وإنما ذكر أنه رب الناس، وإن كان رباً لجميع الخلق لأمرين: أحدهما: لأن الناس مُعَظَّمون فأعْلَم بذكرهم أنه ربُّ لهم وإن عظموا.
+= He mentioned that He is Lord of mankind, though He is Lord of all creation, for two reasons. The first: because people are held in great esteem, so by mentioning them He made known that He is their Lord even if they are great.
 > الثاني: لأنه أمر بالاستعاذة من شرهم فأعلم بذكرهم أنه هو الذي يعيذ منهم.
+= The second: because He commanded seeking refuge from their evil, so by mentioning them He made known that He is the one who gives refuge from them.
 > وإنما قال: { مَلِكِ ٱلنَّاسِ * إِلَـٰهِ ٱلنَّاسِ } لأن في الناس ملوكاً يذكر أنه مَلِكُهُم، وفي الناس من يعبد غيره، فذكر أنه إلٰههم ومعبودهم، وأنه الذي يجب أن يُستعاذ به، ويُلْجأ إليه، دون الملوك والعظماء.
+= He said "the King of mankind, the God of mankind" only because among people there are kings, so He mentions that He is their King; and among people there are those who worship others than Him, so He mentions that He is their God and the one they worship, and that He is the one with whom refuge must be sought and to whom one must resort, not kings and great men.
+~ "Lord of mankind" means their Owner who sets their affairs right. Though He is Lord of all creation, mankind is named for two reasons: people are esteemed, so He shows He is Lord even of the great; and refuge is being sought from people's evil, so He shows He is the one who protects from them. "King of mankind" because people have kings, and "God of mankind" because some people worship others — so refuge is to be sought with Him, not with kings and the powerful.
 
 ### 4
 > يعني: مِن شر الشيطان. والمعنى: من شر ذي الوسواس فحذف المضاف قاله الفرّاء: وهو بفتح الواو بمعنى الاسم أي المُوسوِس. وبكسر الواو المصدر يعني الوسوسة. وكذا الزَّلزال والزِّلزال. والوسوسة: حديث النفس. يقال: وسوست إليه نفسه وَسْوسة ووِسوسَة بكسر الواو. ويقال لهمس الصائد والكلاب وأصوات الحُلِيّ: وسْواس. قال ذو الرمة:
-
+= He means: from the evil of Shayṭān. The meaning is: from the evil of the one with whispering (dhī al-waswās), with the first term of the construct omitted; al-Farrāʾ said this. With fatḥa on the wāw (waswās) it is a noun, meaning the whisperer; with kasra on the wāw (wiswās) it is the verbal noun, meaning the whispering — likewise zalzāl and zilzāl. Waswasa is the talk of the soul. One says: his soul whispered to him waswasa and wiswasa, with kasra on the wāw. The whispering of the hunter, of dogs, and the sounds of jewellery are also called waswās. Dhū ar-Rumma said: [verse not shown at the source]
 > وقال الأعشى:
-
+= And al-Aʿshā said: [verse not shown at the source]
 > وقيل: إن الوسواس الخناس ابن لإبليس، جاء به إلى حواء، ووضعه بين يديها وقال: اكْفُلِيه. فجاء آدم عليه السلام فقال: ما هذا يا حواء! قالت: جاء عدونا بهذا وقال لي: اكْفُليه.
+= It is said that "the sneaking whisperer" was a son of Iblīs. He brought him to Ḥawwāʾ, put him before her and said: "Look after him." Ādam, peace be upon him, came and said: "What is this, O Ḥawwāʾ?" She said: "Our enemy brought this and said to me: Look after him."
 > فقال: ألم أقل لكِ لا تطيعيه في شيء، هو الذي غرنا حتى وقعنا في المعصية؟
+= He said: "Did I not tell you not to obey him in anything? He is the one who deceived us until we fell into disobedience."
 > وعمد إلى الولد فقطعه أربعة أرباع، وعلق كل ربع على شجرة، غيظاً له فجاء إبليس فقال: يا حواء، أين ابني؟
+= He took hold of the child, cut him into four quarters and hung each quarter on a tree, out of anger at him. Then Iblīs came and said: "O Ḥawwāʾ, where is my son?"
+~ It means the evil of Shayṭān, the one who whispers. "Waswās" (with fatḥa) names the whisperer; "wiswās" (with kasra) is the act of whispering. Waswasa is inner talk, and the word is also used for a hunter's murmur, dogs' faint sounds and the jingle of jewellery, as lines by Dhū ar-Rumma and al-Aʿshā (not shown at the source) attest. A story is told that the khannās was a son of Iblīs whom he left with Ḥawwāʾ; Ādam, angry, cut the child into four and hung the pieces on trees.
+
+@ الوسواس | al-waswās | the whisperer (al-wiswās = whispering)
 > فأخبرته بما صنع به آدم عليه السلام فقال: يا خَنَّاس، فحيي فأجابه.
+= She told him what Ādam, peace be upon him, had done to him. He said: "O Khannās!" and he came back to life and answered him.
 > فجاء به إلى حواء وقال: اكفليه فجاء آدم عليه السلام فحرَّقه بالنار، وذرّ رماده في البحر فجاء إبليس عليه اللعنة فقال: يا حوّاء، أين ابني، فأخبرته بفعل آدم إياه فذهب إلى البحر، فقال: يا خَنَّاس، فحيي فأجابه. فجاء به إلى حواء الثالثة، وقال: اكفليه. فنظر إليه آدم، فذبحه وشواه، وأكلاه جميعاً. فجاء إبليس فسألها فأخبرته حواء. فقال: يا خَنَّاس، فحيي فأجابه فجاء به من جوف آدم وحوّاء.
-
+= He brought him to Ḥawwāʾ and said: "Look after him." Ādam, peace be upon him, came, burned him with fire and scattered his ashes in the sea. Iblīs, upon him be the curse, came and said: "O Ḥawwāʾ, where is my son?" She told him of what Ādam had done to him. He went to the sea and said: "O Khannās!" and he came back to life and answered him. He brought him to Ḥawwāʾ a third time and said: "Look after him." Ādam looked at him, slaughtered him, roasted him, and they both ate him. Iblīs came and asked her, and Ḥawwāʾ told him. He said: "O Khannās!" and he came back to life and answered him, and he came out from inside Ādam and Ḥawwāʾ.
 > فقال إبليس: هذا الذي أردت، وهذا مسكنك في صدر ولد آدم فهو ملتقم قلب ابن آدم ما دام غافلاً يوسوس، فإذا ذكر الله لفظ قلبه وانخنس.
+= Iblīs said: "This is what I wanted. This is your dwelling, in the breast of the son of Ādam." So he holds the heart of the son of Ādam in his mouth as long as he is heedless, whispering; and when he remembers Allah, he spits out his heart and slinks back.
 > ذكر هذا الخبر الترمذيّ الحكيم في نوادر الأصول بإسناد عن وهب بن منبه. وما أظنه يصح، والله تعالى أعلم. ووُصِف بالخناس لأنه كثير الاختفاء ومنه قوله تعالى:
-
+= Al-Ḥakīm at-Tirmidhī mentioned this report in Nawādir al-Uṣūl with a chain from Wahb ibn Munabbih. I do not think it is sound, and Allah the Exalted knows best. He is described as al-khannās because he hides a great deal; and from it is His saying, Exalted:
 > [التكوير: 15] يعني النجوم، لاختفائها بعد ظهورها. وقيل: لأنه يَخْنِس إذا ذكر العبدُ الله، أي يتأخر. وفي الخبر:
+= [Sura 81:15: "So I swear by the retreating stars (al-khunnas)"] — meaning the stars, because they hide after appearing. It is also said: because he slinks back (yakhnisu) when the servant remembers Allah, i.e. he draws back. And in the report:
+~ In the story, Iblīs called "O Khannās!" and the child revived; Ādam then burned him and scattered the ashes in the sea, and again he revived; finally Ādam and Ḥawwāʾ cooked and ate him, and when Iblīs called he answered from inside them. Iblīs said this was his aim: his dwelling would be in human breasts, gripping the heart while it is heedless and letting go when it remembers Allah. Qurṭubī notes al-Ḥakīm at-Tirmidhī's report from Wahb ibn Munabbih but doubts it is sound. "Khannās" means one who hides a lot — like the stars "al-khunnas" that vanish after appearing — or one who draws back when Allah is remembered.
 
+@ الخناس | al-khannās | the one who often hides and draws back
 > " إن الشيطان جاثم على قلب ابن آدم، فإذا غفل وَسْوس، وإذا ذكر الله خَنس "
-
+= "Shayṭān is crouched upon the heart of the son of Ādam; when he is heedless he whispers, and when he remembers Allah he slinks back."
 > أي تأخر وأقصر. وقال قتادة: «الخَنَّاس» الشيطان له خرطوم كخرطوم الكلب في صدر الإنسان، فإذا غفل الإنسان وسوس له، وإذا ذكر العبد ربه خَنَس. يقال: خَنَسْتُهُ فخَنَسَ أي أخرته فتأخر. وأَخنسته أيضاً.
+= That is, he draws back and desists. Qatāda said: al-khannās is the Shayṭān; he has a snout like a dog's snout in the human breast; when the person is heedless he whispers to him, and when the servant remembers his Lord he slinks back. One says khanastuhu fa-khanasa, i.e. I put him back and he went back; and akhnastuhu also.
 > ومنه قول أبي العلاء الحضرمِيّ ـ أنشد رسول الله صلى الله عليه وسلم ـ:
-
+= And from it is the saying of Abū al-ʿAlāʾ al-Ḥaḍramī, which he recited to the Messenger of Allah ﷺ: [verse not shown at the source]
 > الدَحْس: الإفساد. وعن أنس أن رسول الله صلى الله عليه وسلم قال:
-
+= Ad-dahs is corrupting. From Anas: the Messenger of Allah ﷺ said:
 > " إن الشيطان واضع خَطْمه على قلب ابن آدم، فإذا ذكر الله خَنَس، وإذا نسِي الله التقم قلْبه فوسوس "
+= "Shayṭān places his snout on the heart of the son of Ādam; when he remembers Allah he slinks back, and when he forgets Allah he takes his heart in his mouth and whispers."
+~ The report says Shayṭān crouches on the heart, whispering when a person is heedless and drawing back when he remembers Allah. Qatāda describes him with a dog-like snout in the breast. "Khanasa" means to move back. A line Abū al-ʿAlāʾ al-Ḥaḍramī recited to the Prophet ﷺ uses the root (not shown at the source); "ad-dahs" in it means corrupting. Anas reports the Prophet ﷺ saying Shayṭān rests his snout on the heart, retreating at Allah's remembrance and seizing the heart when one forgets.
 
 > وقال ابن عباس: إذا ذكر اللَّهُ العبدَ خَنَس من قلبه فذهب، وإذا غفل الْتَقَم قلبه فحدّثه ومَنَّاه. وقال إبراهيم التيمِيّ: أوّل ما يبدو الوسواس من قِبل الوضوء. وقيل: سمي خَنَّاساً لأنه يرجع إذا غَفَل العبدُ عن ذكر الله. والخَنَس: الرجوعُ. وقال الراجز:
-
+= Ibn ʿAbbās said: when the servant remembers Allah, he slinks back from his heart and leaves; and when he is heedless, he takes hold of his heart, talks to him and fills him with wishes. Ibrāhīm at-Taymī said: the first place whispering appears is in ablution. It is also said: he is called khannās because he returns when the servant is heedless of remembering Allah; al-khanas is returning. The rajaz poet said: [verse not shown at the source]
 > وقد روى ابن جُبير عن ابن عباس في قوله تعالى: { ٱلْوَسْوَاسِ ٱلْخَنَّاسِ } وجهين: أحدهما: أنه الراجع بالوسوسة عن الهدى. الثاني: أنه الخارج بالوسوسة من اليقين.
+= Ibn Jubayr narrated from Ibn ʿAbbās two aspects of His words, Exalted, "the sneaking whisperer": one is that he is the one who turns back from guidance by whispering; the second is that he is the one who goes out of certainty by whispering.
+~ Ibn ʿAbbās: he leaves the heart when Allah is remembered and grips it with talk and false hopes when one is heedless. Ibrāhīm at-Taymī said whispering first shows up in wuḍūʾ. Another view: "khannās" because he comes back whenever a person forgets Allah. Ibn ʿAbbās also explained it as the one who, by whispering, pulls away from guidance, or draws a person out of certainty.
 
 ### 5
 > قال مقاتل: إن الشيطان في صورة خنزير، يجري مِن ابن آدم مجرى الدم في العروق، سَلَّطه الله على ذلك فذلك قوله تعالى: { ٱلَّذِى يُوَسْوِسُ فِي صُدُورِ ٱلنَّاسِ }. وفي الصحيح: عن النبيّ صلى الله عليه وسلم:
-
+= Muqātil said: Shayṭān, in the form of a pig, runs in the son of Ādam as blood runs in the veins; Allah gave him power over that. That is His saying, Exalted: "who whispers in the breasts of mankind." And in the Ṣaḥīḥ, from the Prophet ﷺ:
 > " إن الشيطان يجري من ابن آدم مجرى الدم "
-
+= "Shayṭān runs in the son of Ādam as blood runs."
 > وهذا يصحح ما قاله مقاتل. وروى شَهْر بن حَوْشَب عن أبي ثعلبة الخُشنيّ قال: سأَلت الله أن يريني الشيطان ومكانه من ابن آدم فرأيته، يداه في يديه، ورجلاه في رجليه، ومشاعبه في جسده غير أن له خَطْماً كخطم الكلب، فإذا ذَكَر الله خنس ونكس، وإذا سكت عن ذكر الله أخذ بقلبه.
+= This confirms what Muqātil said. Shahr ibn Ḥawshab narrated from Abū Thaʿlaba al-Khushanī: I asked Allah to show me Shayṭān and his place in the son of Ādam, and I saw him: his hands in his hands, his feet in his feet, and his branches in his body, except that he has a snout like a dog's snout; when he remembers Allah he slinks back and recoils, and when he is silent from remembering Allah he takes hold of his heart.
 > فعلى ما وصف أبو ثعلبة أنه متشعب في الجسد أي في كل عضو منه شعبة.
+= So according to what Abū Thaʿlaba described, he branches out in the body — that is, in every limb of it he has a branch.
 > وروي عن عبد الرحمن بن الأسود أو غيره من التابعين أنه قال ـ وقد كبِر سِنه ـ: ما أمِنت الزنى وما يؤمنني أن يدخل الشيطان ذكره فيوتده! فهذا القول ينبئك أنه متشعب في الجسد، وهذا معنى قول مقاتل.
+= It is narrated from ʿAbd ar-Raḥmān ibn al-Aswad, or another of the Successors, that he said when he had grown old: "I do not feel safe from zinā; what makes me safe from Shayṭān entering my member and making it stiff!" This saying tells you that he branches through the body, and this is the meaning of Muqātil's saying.
 > ووسوسته: هو الدعاء لطاعته بكلام خفٍيّ، يصل مفهومه إلى القلب من غير سماع صوت.
+= His whispering is calling to obey him with hidden speech whose meaning reaches the heart without hearing a sound.
+~ Muqātil said Shayṭān runs through a person like blood in the veins, which the Ṣaḥīḥ hadith confirms. Abū Thaʿlaba reported seeing in a vision Shayṭān spread through a person's limbs, with a dog-like snout, retreating at the remembrance of Allah and seizing the heart when it stops. An elderly Successor said he still did not feel safe from temptation to zinā, since Shayṭān spreads through the whole body. Whispering is a call to obey him in hidden speech that reaches the heart without any audible sound.
 
 ### 6
 > أخبر أن الموسوِس قد يكون من الناس. قال الحسن: هما شيطانان أما شيطان الجنّ فيوسوس في صدور الناس، وأما شيطان الإنس فيأتي علانية.
+= He informed that the whisperer may be from among people. Al-Ḥasan said: they are two devils. As for the devil of the jinn, he whispers in people's breasts; as for the devil of mankind, he comes openly.
 > وقال قتادة: إن من الجنّ شياطينَ، وإن من الإنس شياطين فتعوّذ بالله من شياطين الإنس والجنّ.
+= Qatāda said: among the jinn are devils, and among mankind are devils; so seek refuge with Allah from the devils of mankind and jinn.
 > وروي عن أبي ذرّ أنه قال لرجل: هل تعوّذت بالله من شياطين الإنس؟ فقال: أوَ مِن الإنس شياطين؟ قال: نعم لقوله تعالى:
-
+= It is narrated that Abū Dharr said to a man: "Have you sought refuge with Allah from the devils of mankind?" He said: "Are there devils among mankind?" He said: "Yes," because of His saying, Exalted:
 > [الأنعام: 112]... الآية. وذهب قوم إلى أن الناس هنا يراد بهم الجن. سموا ناساً كما سموا رجالاً في قوله:
-
+= [Sura 6:112: "And thus We have made for every prophet an enemy — devils from mankind and jinn…"] — the verse. A group held that "mankind (an-nās)" here means the jinn; they are called "people" just as they are called "men" in His saying:
 > [الجن: 6] ـ وقوماً ونفراً. فعلى هذا يكون «والناسِ» عطفاً على «الجِنةِ»، ويكون التكرير لاختلاف اللفظين.
+= [Sura 72:6: "And there were men from mankind who sought refuge in men from the jinn"] — and "a people" and "a band". On this view "and mankind" is joined to "the jinn", and the repetition is because of the difference of the two words.
+~ The verse says the whisperer can also be human. Al-Ḥasan: there are two devils — the jinn devil who whispers inside, and the human devil who comes openly. Qatāda: seek refuge from both. Abū Dharr asked a man whether he sought refuge from human devils, citing al-Anʿām 6:112. Some held "an-nās" here refers to jinn, who are elsewhere called "men" (al-Jinn 72:6), "a people" and "a band"; then the two words describe the same group.
+
 > وذكر عن بعض العرب أنه قال وهو يحدّث: جاء قوم من الجن فوقفوا. فقيل: مَن أَنتْم؟ فقالوا: ناس من الجن. وهو معنى قول الفرّاء. وقيل: الوسواس هو الشيطان.
+= It is mentioned of one of the Arabs that he said, while narrating: "A group of jinn came and stopped. It was said: Who are you? They said: People (nās) of the jinn." This is the meaning of al-Farrāʾ's saying. It is also said: the whisperer is the Shayṭān,
 > وقوله: «مِن الجِنةِ» بيان أنه من الجن «والناسِ» معطوف على الوسواس.
+= and His saying "from the jinn" explains that he is from the jinn, while "and mankind" is joined to "the whisperer".
 > والمعنى: قل أعوذ برب الناس من شر الوسواس، الذي هو من الجِنة، ومن شر الناس. فعلى هذا أمِر بأن يستعيذ من شر الإنس والجن. والجِنَّة: جمع جِنِّي كما يقال: إنس وإنسيّ. والهاء لتأنيث الجماعة. وقيل: إن إبليس يوسوس في صدور الجن، كما يوسوس في صدور الناس. فعلى هذا يكون «في صدور الناس» عاماً في الجميع. و«من الجِنة والناس» بيان لما يوسوس في صدره.
+= The meaning is: Say, I seek refuge with the Lord of mankind from the evil of the whisperer, who is from the jinn, and from the evil of mankind. On this view he was commanded to seek refuge from the evil of humans and jinn. Al-jinna is the plural of jinnī, as one says ins and insī; the hāʾ is for the feminine of the collective. It is also said that Iblīs whispers in the breasts of the jinn as he whispers in the breasts of people. On this view "in the breasts of mankind" is general for all, and "from the jinn and mankind" explains whose breast he whispers in.
 > وقيل: معنى «مِن شر الوسواسِ» أي الوسوسة التي تكون من الجنة والناس، وهو حديث النفس. وقد ثبت:عن النبيّ صلى الله عليه وسلم أنه قال:
-
+= It is also said: the meaning of "from the evil of the whisperer" is the whispering that comes from the jinn and mankind, which is the talk of the soul. It is established from the Prophet ﷺ that he said:
 > " إن الله عز وجل تجاوز لأمتي عما حدّثت به أنفسها ما لم تعمل أو تتكلم به "
-
+= "Allah, Mighty and Majestic, has overlooked for my community what their souls tell them, as long as they do not act on it or speak of it."
 > رواه أبو هريرة، أخرجه مسلم. فالله تعالى أعلم بالمراد من ذلك.
+= Abū Hurayra narrated it, and Muslim included it. And Allah the Exalted knows best what is meant by that.
+~ An Arab story tells of jinn calling themselves "people of the jinn", as al-Farrāʾ noted. Another reading: the whisperer is Shayṭān, "from the jinn" says what he is, and "and mankind" is a second thing to seek refuge from — so refuge is sought from both jinn and human evil (jinna being the plural of jinnī). Or Iblīs whispers in the breasts of jinn too, so "the breasts of mankind" covers both, and "from jinn and mankind" says whose breasts. Or the whispering is one's own inner talk — which, the Prophet ﷺ said in Muslim, Allah forgives as long as it is not acted on or spoken. Allah knows best which is meant.
 

@@ -1,61 +1,111 @@
 ### 1,2,3
 > افتتاحها بــــ { قلْ } للاهتمام بما بعد القول بأنه كلام يراد إبلاغه إلى الناس بوجه خاص منصوص فيه على أنه مرسل بقول يبلغه وإلا فإن القرآن كله مأمور بإبلاغه، ولهذه الآية نظائر في القرآن مفتتحة بالأمر بالقول في غير جوابٍ عن سؤال منها
-
+= Opening it with {Say} draws attention to what comes after the saying, as speech meant to be conveyed to people in a special way, explicitly stating that he is sent with a saying he is to convey — otherwise the whole Qurʾān is commanded to be conveyed. This verse has parallels in the Qurʾān opening with the command to say, not in answer to a question; among them:
 > في سورة الجمعة 6. والسور المفتتحة بالأمر بالقول خمس سور
-
+= [Sura 62:6: "Say: O you who are Jews…"] in Sūrat al-Jumuʿa 6. And the sūras opening with the command to say are five sūras:
 > الجن 1، وسورة الكافرون، وسورة الإخلاص، والمعوّذتان، فالثلاث الأول لقول يبلِّغه، والمعوّذتان لقول يقوله لتعويذ نفسه.
+= [Sura 72:1: "Say: It has been revealed to me…"] al-Jinn 1, Sūrat al-Kāfirūn, Sūrat al-Ikhlāṣ, and the two Muʿawwidhatayn. The first three are for a saying he conveys, and the two Muʿawwidhatayn for a saying he says to seek protection for himself.
 > والنداء موجه إلى الأربعة الذين قالوا للنبيء صلى الله عليه وسلم فلنعبد ما تعبد وتعبد ما نعبد، كما في خبر سبب النزول وذلك الذي يقتضيه قوله { ولا أنتم عابدون ما أعبد } كما سيأتي.
+= The address is directed to the four who said to the Prophet ﷺ: "Let us worship what you worship, and you worship what we worship," as in the report of the occasion of revelation; and that is what His words {nor are you worshippers of what I worship} require, as will come.
 > وابتدىء خطابهم بالنداء لإِبلاغهم، لأن النداء يستدعي إقبال أذهانهم على ما سيلقى عليهم.
+= The address to them was begun with a vocative to convey it to them, because the vocative calls for their minds to turn to what is about to be put to them.
 > ونُودوا بوصف الكافرين تحقيراً لهم وتأييداً لوجه التبرؤ منهم وإيذاناً بأنه لا يخشاهم إذا ناداهم بما يَكرهون مما يثير غضبهم لأن الله كفاه إياهم وعصمه من أذاهم.
+= They were called by the description "disbelievers" to belittle them, to support the aspect of disowning them, and to signal that he does not fear them when he calls them by what they hate, which provokes their anger — because Allah sufficed him against them and protected him from their harm.
+~ Opening with "Say" stresses that what follows is a message he is specifically sent to deliver (though the whole Qurʾān is to be delivered). Five sūras open with "Say" — al-Jinn, al-Kāfirūn, al-Ikhlāṣ (messages to convey) and the two Muʿawwidhatān (words to say for his own protection) — and there are other such verses, e.g. al-Jumuʿa 62:6. The address is to the four Qurayshī leaders who proposed "we worship your god and you worship ours", as the occasion of revelation and verse 3 show. The vocative grabs their attention; calling them "disbelievers" belittles them, marks his break with them, and shows he does not fear angering them, since Allah protects him.
+
+@ قل | qul | say
+@ يا أيها الكافرون | yā ayyuhā l-kāfirūn | O disbelievers
 > قال القرطبي قال أبو بكر بن الأنباري إن المعنى قل للذين كفروا يا أيها الكافرون أن يعتمدهم في ناديهم فيقول لهم يا أيها الكافرون، وهم يغضبون من أن ينسبوا إلى الكفر. فقوله { لا أعبد ما تعبدون } إخبار عن نفسه بما يحصل منها.
-
+= Al-Qurṭubī said: Abū Bakr ibn al-Anbārī said: The meaning is: Say to those who disbelieved, "O disbelievers" — that he should go to them in their assembly and say to them "O disbelievers", while they get angry at being associated with disbelief. So His words {I do not worship what you worship} are a statement about himself of what happens from him.
 > والمعنى لا تحصل مني عبادتي ما تعبدون في أزمنة في المستقبل تحقيقاً لأن المضارع يحتمل الحال والاستقبال فإذا دخل عليه لا النافية أفادت انتفاءه في أزمنة المستقبل كما درج عليه في «الكشاف»، وهو قول جمهور أهل العربية.
+= The meaning is: worship of what you worship will not occur from me at any times in the future — this definitely, because the imperfect verb can bear present and future, and when negating "lā" enters it, it gives its negation in future times, as the Kashshāf proceeds on, and it is the view of the majority of the scholars of Arabic.
 > ومن أجل ذلك كان حرف لَن مفيداً تأكيد النفي في المستقبل زيادة على مطلق النفي، ولذلك قال الخليل أصل لَن لا أنْ، فلما أفادت لا وحدها نفي المستقبل كان تقدير أنْ بعد لا مفيداً تأكيد ذلك النفي في المستقبل فمن أجل ذلك قالوا إن لن تفيد تأكيد النفي في المستقبل فعلمنا أن لا كانت مفيدة نفي الفعل في المستقبل.
+= For that reason the particle "lan" gives emphasis of negation in the future in addition to plain negation; and so al-Khalīl said: the origin of "lan" is "lā an"; since "lā" alone gave negation of the future, assuming "an" after "lā" gave emphasis to that negation in the future. For that reason they said "lan" gives emphasis of negation in the future, and we know that "lā" gave negation of the verb in the future.
 > وخالفهم ابن مالك كما في «مغني اللبيب»، وأبو حيان كما قال في هذه السورة، والسهيلي عند كلامه على نزول هذه السورة في «الروض الأنف».
+= Ibn Mālik disagreed with them, as in Mughnī al-Labīb; and Abū Ḥayyān, as he said on this sūra; and as-Suhaylī in discussing the revelation of this sūra in ar-Rawḍ al-Unuf.
 > ونفي عبادته آلهتهم في المستقبل يفيد نفي أن يعبدها في الحال بدلالة فحوى الخطاب، ولأنهم ما عرضوا عليه إلا أن يعبد آلهتهم بعد سنة مستقبلة.
+= The negation of his worshipping their gods in the future gives the negation of his worshipping them in the present by the implication of the discourse; and because they only offered him that he worship their gods for a coming year.
 > ولذلك جاء في جانب نفي عبادتهم لله بنفي اسم الفاعل الذي هو حقيقة في الحال بقوله { ولا أنتم عابدون } ، أي ما أنتم بمغيِّرين إشراككم الآن لأنهم عرضوا عليه أن يبتدِئوا هُم فيعبدوا الرب الذي يعبده النبي صلى الله عليه وسلم سنة.
-
+= That is why, on the side of negating their worship of Allah, the negation came with the active participle, which is properly for the present, in His words {nor are you worshippers} — i.e. you are not changing your shirk now — because they had offered him that they would begin, worshipping the Lord the Prophet ﷺ worships for a year.
 > وبهذا تعلم وجه المخالفة بين نظم الجملتين في أسلوب الاستعمال البليغ.
+= By this you know the reason for the difference in construction between the two clauses in the style of eloquent usage.
+~ Ibn al-Anbārī (via al-Qurṭubī): he was to go to them in their gathering and call them "disbelievers", a name they hated. "I do not worship (lā aʿbudu) what you worship" speaks of himself: with "lā", the imperfect is negated for the future (the Kashshāf and most grammarians; hence al-Khalīl derived "lan" from "lā an" as an emphatic future negative) — though Ibn Mālik, Abū Ḥayyān and as-Suhaylī disagreed. Denying it in the future implies denying it now, and they had proposed he worship their gods in the coming year. For them, the participle "nor are you worshippers" (a present sense) says they are not abandoning shirk now, since they offered to go first, worshipping his Lord for a year. Hence the two different constructions.
 
+@ لا أعبد | lā aʿbudu | I do not / will not worship
+@ لن | lan | will never (emphatic future negation)
 > وهذا إخباره إياهم بأنه يعلم أنهم غير فاعلين ذلك من الآن بإنباء الله تعالى نبيه صلى الله عليه وسلم بذلك فكان قوله هذا من دلائل نبوته نظير قوله تعالى
-
+= And this is his telling them that he knows they will not do that, from now on, by Allah, exalted, informing His Prophet ﷺ of it; so this saying of his was among the proofs of his prophethood, like His saying, exalted:
 > البقرة 24 فإن أولئك النفر الأربعة لم يُسلم منهم أحد فماتوا على شركهم.
+= [Sura 2:24: "But if you do not — and you will never do —"] al-Baqara 24; for of those four men, not one accepted Islam, and they died on their shirk.
 > ومَا صدقُ { ما أعبد } هو الله تعالى وعبر بــــ { ما } الموصولة لأنها موضوعة للعاقل وغيره من المختار وإنما تختص مَن بالعاقل، فلا مانع من إطلاق ما على العاقل إذا كان اللبس مأموناً.
+= What {what I worship} refers to is Allah, exalted; and it was expressed with the relative "mā" because, on the preferred view, it is set for the rational and others, and only "man" is specific to the rational; so there is no objection to using "mā" for the rational when confusion is safely avoided.
 > وقال السهيلي في «الروض الأنف» إن ما الموصولة يؤتى بها لقصد الإِبهام لتفيد المبالغة في التفخيم كقول العرب سبحان ما سَبَّح الرعد بحمده، وقوله تعالى
-
+= As-Suhaylī said in ar-Rawḍ al-Unuf that relative "mā" is brought in to intend vagueness, so as to give intensity of exaltation — as the Arabs say "Glory be to what (mā) the thunder glorifies with His praise", and His saying, exalted:
 > كما تقدم في سورة الشمس 5.
+= [Sura 91:5: "And by the sky and what (mā) built it"] as has come in Sūrat ash-Shams 5.
+~ He tells them, by revelation, that they will not do it — a proof of prophethood like "and you will never do it" (al-Baqara 2:24); none of the four became Muslim, and they died as idolaters. "What I worship" refers to Allah; "mā" (what) can be used for rational beings when there is no ambiguity, and as-Suhaylī notes its vagueness adds grandeur, as in "Glory to what the thunder glorifies" and "by the sky and what built it" (ash-Shams 91:5).
+
+@ ما | mā | "what" (relative pronoun)
 
 ### 4
 > عطف على
-
+= It is joined to
 > الكافرون 3 عطفَ الجملة على الجملة لمناسبة نفي أو يعبدوا الله فأردف بنفي أن يعبد هو آلهتهم، وعطفُه بالواو صارف عن أن يكون المقصود به تأكيدَ { لا أعبد ما تعبدون } فجاء به على طريقة { ولا أنتم عابدون ما أعبد } بالجملة الإسمية.
+= [Sura 109:3: "nor are you worshippers of what I worship"] al-Kāfirūn 3 — a joining of clause to clause, for the fitting connection of negating their worshipping Allah; so it was followed with negating his worshipping their gods. Its being joined with wāw turns it away from being meant as emphasis of {I do not worship what you worship}; so it came in the manner of {nor are you worshippers of what I worship}, with a nominal clause,
 > للدلالة على الثبات، وبكَون الخبر اسم فاعل دالاً على زمان الحال، فلما نفَى عن نفسه أن يعبد في المستقبل ما يعبدونه بقوله { لا أعبد ما تعبدون } كما تقدم آنفاً، صرح هنا بما تقتضيه دلالة الفحوى على نفي أن يعبد آلهتهم في الحال، بما هو صريح الدلالة على ذلك لأن المقام يقتضي مزيد البيان، فاقتضى الاعتمادَ على دلالة المنطوق إطناباً في الكلام، لتأييسهم مما راودوه عليه ولمقابلة كلامهم المردود بمثله في إفادة الثبات.
+= to indicate permanence, and with the predicate being an active participle indicating present time. So since he denied of himself that he would worship in the future what they worship, by his words {I do not worship what you worship}, as went before, he here stated explicitly what the implication of the discourse requires — denying that he worships their gods in the present — with what is explicit in indicating that; because the situation called for more clarity, so it required relying on the explicit statement, by way of fullness of speech, to make them despair of what they had tried to tempt him to, and to answer their rejected speech with its like in conveying permanence.
 > وحصل من ذلك تقرير المعنى السابق وتأكيده، تبعاً لمدلول الجملة لا لموقعها، لأن موقعها أنها عطف على جملة { ولا أنتم عابدون ما أعبد } وليست توكيداً لجملة { لا أعبد ما تعبدون } بمرادفها لأن التوكيد للفظ بالمرادف لا يعرف إلا في المفردات ولأن وجود الواو يُعيِّن أنها معطوفة إذ ليس في جملة { لا أعبد ما تعبدون } واو حتى يكون الواو في هذه الجملة مؤكداً لها.
+= From that there resulted a confirming and emphasizing of the earlier meaning, following from the content of the clause, not from its position; because its position is that it is joined to the clause {nor are you worshippers of what I worship}, and it is not an emphasis of the clause {I do not worship what you worship} by its synonym — because emphasis of an expression by a synonym is only known in single words; and because the presence of the wāw fixes that it is joined, since there is no wāw in the clause {I do not worship what you worship} for the wāw in this clause to be emphasizing it.
 > ولا يجوز الفصل بين الجملتين بالواو لأن الواو لا يفصل بها بين الجملتين في التوكيد اللفظي. والأجود الفصل بــــ ثم كما في «التسهيل» مقتصراً على ثُم.
+= And it is not permissible to separate the two clauses with wāw, because in verbal emphasis the clauses are not separated with wāw; the best is separation with "thumma", as in at-Tashīl, limiting it to "thumma".
 > وزاد الرضي الفَاء ولم يأت له بشاهد ولكنه قال «وقد تكون ثم والفاء لمجرد التدرج في الارتقاء وإن لم يكن المعطوف مترتباً في الذكر على المعطوف عليه وذلك إذا تكرر الأول بلفظه نحو بالله، فالله، ونحو واللَّهِ ثم واللَّهِ».
-
+= Ar-Raḍī added "fa-", without bringing a witness for it, but he said: "'Thumma' and 'fa-' may be for mere gradual ascent, even if the joined element is not consequent in mention on what it is joined to; and that is when the first is repeated in its wording, like 'bi-llāhi fa-llāhi' and 'wa-llāhi thumma wa-llāhi'."
 > وجيء بالفعل الماضي في قوله { ما عبدتم } للدلالة على رسوخهم في عبادة الأصنام من أزمان مضت، وفيه رمز إلى تنزهه صلى الله عليه وسلم من عبادة الأصنام من سالف الزمان وإلا لقال ولا أنا عابد ما كُنا نعبد.
+= The past verb was brought in His words {what you have worshipped} to indicate their being entrenched in worshipping idols from times gone by; and in it is a hint at his ﷺ being free of idol-worship from the past — otherwise He would have said "nor am I a worshipper of what we used to worship."
+~ "Nor am I a worshipper of what you have worshipped" is joined (by "wa") to verse 3, not a repetition of verse 2: having denied future worship of their gods, he now states plainly, with a nominal clause and participle conveying permanence and the present, that he does not worship them now either — to make them give up hope, matching their claim with an equally firm reply. It reinforces the meaning without being a grammatical restatement, since repetition-for-emphasis of whole clauses is not linked with "wa" (rather with "thumma", or per ar-Raḍī "fa-", as in "by Allah, then by Allah"). The past tense "you have worshipped" shows their long-rooted idolatry and hints that he never worshipped idols — otherwise he would have said "what we used to worship".
+
+@ تأكيد لفظي | taʾkīd lafẓī | verbal emphasis by repetition
 
 ### 5
 > عطف على جملة
-
+= It is joined to the clause
 > الكافرون 4 لبيان تمام الاختلاف بين حاله وحالهم وإخبار بأنهم لا يعبدون الله إخباراً ثانياً تنبيهاً على أن الله أعلمه بأنهم لا يعبدون الله، وتقويةً لدلالة هذين الإِخبار على نبوته صلى الله عليه وسلم فقد أخبر عنهم بذلك فماتَ أولئك كلهم على الكفر وكانت هذه السورة من دلائل النبوءة.
+= [Sura 109:4: "nor am I a worshipper of what you have worshipped"] al-Kāfirūn 4, to make clear the completeness of the difference between his state and theirs, and as a second report that they do not worship Allah, alerting that Allah informed him that they do not worship Allah, and strengthening the indication of these two reports on his prophethood ﷺ; for he told this about them, and all of them died in disbelief, and this sūra was among the proofs of prophethood.
 > وقد حصل من ذكر هذه الجملة بمثل نظيرتها السابقة توكيد للجملة السابقة توكيداً للمعنى الأصلي منها، وليس موقعها موقع التوكيد لوجود واو العطف كما علمت آنفاً في قوله { ولا أنا عابد ما عبدتم }.
+= From mentioning this clause in the like of its earlier counterpart there resulted an emphasis of the earlier clause, an emphasis of its basic meaning; but its position is not the position of emphasis, because of the presence of the conjunctive wāw, as you knew just now in His words {nor am I a worshipper of what you have worshipped}.
 > ولذلك فالواو في قوله هنا { ولا أنتم عابدون ما أعبد } عاطفة جملة على جملة لأجل ما اقتضته جملة { ولا أنتم عابدون ما أعبد } من المناسبة.
+= Therefore the wāw here in His words {nor are you worshippers of what I worship} joins clause to clause, because of the fitting connection required by the clause {nor are you worshippers of what I worship}.
 > ويجوز أن تكون جملة { ولا أنتم عابدون ما أعبد } تأكيداً لفظياً لنظيرتها السابقة بتمامها بما فيها من واو العطف في نظيرتها السابقة وتكون جملة { ولا أنا عابد ما عبدتم } معترضة بين التأكيد والمؤكد.
+= It is also possible that the clause {nor are you worshippers of what I worship} is a verbal emphasis of its earlier counterpart in its entirety, including the conjunctive wāw in its earlier counterpart, and that the clause {nor am I a worshipper of what you have worshipped} is parenthetical between the emphasis and what is emphasized.
 > والمقصود من التأكيد تحقيق تكذيبهم في عَرضهم أنهم يعبدون رب محمد صلى الله عليه وسلم
+= The purpose of the emphasis is to establish the lie in their offer that they would worship the Lord of Muḥammad ﷺ.
+~ Verse 5 is joined to verse 4 to show their states are completely opposed, and repeats that they will not worship Allah — a second prophecy, fulfilled when all four died as disbelievers. It emphasizes verse 3 in meaning, though grammatically it is joined, not a pure repetition. Alternatively, it may be a verbatim repetition of verse 3 (including its "wa"), with verse 4 in between. Either way it exposes the falsity of their offer to worship Muḥammad's Lord.
 
 ### 6
 > تذييل وفذلكة للكلام السابق بما فيه من التأكيدات، وقد أُرسل هذا الكلام إرسالَ المثل وهو أجمع وأوجز من قول قيس بن الخطيم
-
+= A concluding tail (tadhyīl) and summing-up of the foregoing speech with its emphases; and this speech has been sent forth like a proverb, and it is more comprehensive and concise than the saying of Qays ibn al-Khaṭīm: [verse not shown at the source]
 > ووقع في «تفسير الفخر» هنا «جرت عادة الناس بأن يتمثلوا بهذه الآية عند المتاركة وذلك غير جائز لأنه تعالى ما أنزل القرآن ليتمثل به بل ليتدبَّر فيه ثم يعمل بموجبه» ا هــــ.
+= It occurs in the Tafsīr of al-Fakhr here: "People have made a habit of quoting this verse as a proverb on parting company; that is not permissible, because Allah, exalted, did not send down the Qurʾān to be quoted as proverbs, but to be pondered and then acted upon." End quote.
 > وهذا كلام غير محرر لأن التمثل به لا ينافي العمل بموجبه وما التمثل به إلا من تمام بلاغته واستعداد للعمل به. وهذا المقدار من التفسير تركه الفخر في المسودة.
+= This is not carefully considered speech, because quoting it as a proverb does not contradict acting on what it requires; quoting it is nothing but part of the perfection of its eloquence and a readiness to act on it. And this amount of the tafsīr was left by al-Fakhr in the draft.
 > وقدم في كلتا الجملتين المسندُ على المسند إليه ليفيد قصر المسند إليه على المسند، أي دينكم مقصور على الكون بأنه لكم لا يتجاوزكم إلى الكون لي، وديني مقصور على الكون بأنه لا يتجاوزني إلى كونه لكم، أي لأنهم محقق عدم إسلامهم.
+= In both clauses the predicate was put before the subject to give restriction of the subject to the predicate; i.e. your religion is restricted to being yours, not going beyond you to being mine, and my religion is restricted to being mine, not going beyond me to being yours — i.e. because their not accepting Islam is certain.
 > فالقصر قصر إفراد، واللام في الموضعين لشِبه الملك وهو الاختصاص أو الاستحقاق.
+= So the restriction is a restriction of singling out (qaṣr ifrād); and the lām in both places is for something like ownership, which is specialness or entitlement.
 > والدين العقيدة والملة، وهو معلومات وعقائد يعتقدها المرء فتجري أعماله على مقتضاها، فلذلك سمي دِيناً لأن أصل معنى الدين المعاملة والجزاء.
+= Ad-dīn is creed and religion: knowledge and beliefs a person holds so that his deeds run according to them; that is why it was called dīn, because the original meaning of dīn is dealing and recompense.
+~ "To you your religion, and to me mine" sums up the sūra and has become proverbial — more concise than a famous line of Qays ibn al-Khaṭīm. Al-Fakhr (ar-Rāzī) objected to quoting it on parting ways, since the Qurʾān is for reflection and action; Ibn ʿĀshūr finds this ill-considered, for quoting it reflects its eloquence and does not conflict with acting on it (that part of Rāzī's tafsīr was in his draft). Putting "to you" and "to me" first restricts each religion to its holder: yours stays with you, mine with me, since they will certainly not accept Islam. "Dīn" is a creed that governs one's actions; the word originally means dealing and recompense.
 
+@ لكم دينكم ولي دين | lakum dīnukum wa-liya dīn | to you your religion, and to me mine
+@ قصر إفراد | qaṣr ifrād | restriction singling out one of two
+@ تذييل | tadhyīl | concluding statement that sums up
 > وقرأ الجمهور { دين } بدون ياء بعد النون على أن ياء المتكلم محذوفة للتخفيف مع بَقاء الكسرة على النون. وقرأه يعقوب بإثبات الياء في الوصل والوقف.
+= The majority read {dīn} without yāʾ after the nūn, with the first-person yāʾ elided for lightness while the kasra remains on the nūn. Yaʿqūb read it with the yāʾ, in continuous reading and in pausing.
 > وقد كتبت هذه الكلمة في المصحف بدون ياء اعتماداً على حفظ الحفاظ لأن الذي يُثبت الياء مثل يعقوب يُشبع الكسرة إذ ليست الياء إلا مَدّة للكسرة فعدم رسمها في الخط لا يقتضي إسقاطها في اللفظ.
+= This word was written in the Muṣḥaf without yāʾ, relying on the memorization of the memorizers; because one who keeps the yāʾ, like Yaʿqūb, lengthens the kasra, since the yāʾ is nothing but a lengthening of the kasra, so its not being drawn in the script does not require dropping it in pronunciation.
 > وقرأ نافع والبزي عن ابن كثير وهشام عن ابن عامر وحفص عن عاصم بفتح الياء من قوله { ولي }.
+= Nāfiʿ, al-Bazzī from Ibn Kathīr, Hishām from Ibn ʿĀmir and Ḥafṣ from ʿĀṣim read with the yāʾ of His word {wa-liya} with fatḥa.
 > وقرأه قنبل عن ابن كثير وابنُ ذكوان عن ابن عامر وأبو بكر عن عاصم وحمزة والكسائي وأبو جعفر ويعقوب وخلف بسكون الياء.
+= Qunbul from Ibn Kathīr, Ibn Dhakwān from Ibn ʿĀmir, Abū Bakr from ʿĀṣim, Ḥamza, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb and Khalaf read it with the yāʾ vowelless.
+~ Readings: most read "dīn" with the "my" ending dropped (kasra kept); Yaʿqūb pronounces "dīnī". The Muṣḥaf omits the yāʾ in writing, relying on oral memory, since the yāʾ is just a lengthened kasra. "Wa-liya" with fatḥa: Nāfiʿ, al-Bazzī, Hishām, Ḥafṣ; "wa-lī": Qunbul, Ibn Dhakwān, Shuʿba, Ḥamza, al-Kisāʾī, Abū Jaʿfar, Yaʿqūb, Khalaf.
 

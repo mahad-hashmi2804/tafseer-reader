@@ -1,160 +1,312 @@
 ### 1,2,3,4,5,6,7
 > يعني تعالى ذكره بقوله: { أرأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ } أرأيت يا محمد الذي يكذّب بثواب الله وعقابه، فلا يطيعه في أمره ونهيه. وبنحو الذي قلنا في ذلك قال أهل التأويل.
+= He, exalted be His mention, means by His words "Have you seen the one who denies the dīn?": Have you seen, O Muḥammad, the one who denies Allah's reward and punishment, and so does not obey Him in His command and prohibition? The people of interpretation said something like what we have said about that.
 > ذكر من قال ذلك: حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس، في قوله: { أرأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ } قال: الذي يكذّب بحكم الله عزّ وجلّ.
+= Mention of who said that: Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās, regarding His words "Have you seen the one who denies the dīn?": he said: the one who denies the judgement of Allah, Mighty and Majestic.
 > حدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، عن ابن جُرَيج { يُكَذِّبُ بِالدِّينِ } قال: بالحساب.
+= Al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us, from Ibn Jurayj: "denies the dīn" — he said: the Reckoning.
 > وذُكر أن ذلك في قراءة عبد الله: «أرأَيْتَ الَّذِي يُكَذِّبُ الدِّينَ» فالباء في قراءته صلة، دخولها في الكلام وخروجها واحد.
+= It is mentioned that in the reading of ʿAbd Allāh it is: "Have you seen the one who denies ad-dīn" (without bi-); so the bāʾ in his reading is an expletive — its entering the speech and leaving it are the same.
 > وقوله: { فَذِلَكَ الَّذِي يَدُعُّ الْيَتِيمَ } يقول: فهذا الذي يكذّب بالدين، هو الذي يدفع اليتيم عن حقه، ويظلمه. يقال منه: دَعَعْت فلاناً عن حقه، فأنا أدعُّه دعًّا. وبنحو الذي قلنا في ذلك قال أهل التأويل.
+= His words "That is the one who repels (yaduʿʿu) the orphan" — He says: this one who denies the Recompense is the one who pushes the orphan away from his right and wrongs him. One says of it: daʿaʿtu so-and-so from his right, adʿʿuhu daʿʿan. The people of interpretation said something like what we have said about that.
+~ "The one who denies the dīn": who denies Allah's reward and punishment and so does not obey Him — Ibn ʿAbbās: denies Allah's judgement; Ibn Jurayj: the Reckoning. (Ibn Masʿūd's reading drops the preposition, which makes no difference.) "Repels the orphan": pushes him away from his rights and wrongs him; daʿʿa means to shove off.
 
+@ الدين | ad-dīn | the Recompense, Judgement, Reckoning
+@ يدع | yaduʿʿu | shoves away roughly
 > ذكر من قال ذلك: حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس، { فَذِلكَ الَّذِي يَدُعُّ الْيَتِيمَ } قال: يدفع حق اليتيم.
+= Mention of who said that: Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās: "That is the one who repels the orphan" — he said: he pushes away the orphan's right.
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، في قول الله: { يَدُعُّ الْيَتِيمَ } قال: يدفع اليتيم فلا يُطعمه.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid, regarding Allah's words "repels the orphan": he said: he pushes the orphan away and does not feed him.
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { فَذَلِكَ الَّذِي يَدُعُّ الْيَتِيمَ }: أي يَقْهَره ويظلمه.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "That is the one who repels the orphan" — that is, he subdues him and wrongs him.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة { يَدُعُّ الْيَتِيمَ } قال: يقهره ويظلمه.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda: "repels the orphan" — he said: he subdues him and wrongs him.
 > حُدثت عن الحسين، قال: سمعت أبا معاذ يقول: ثنا عبيد، قال: سمعت الضحاك يقول في قوله: { يَدُعُّ الْيَتِيمَ } قال: يقهره.
+= I was told from al-Ḥusayn: I heard Abū Muʿādh say: ʿUbayd told us: I heard aḍ-Ḍaḥḥāk say regarding His words "repels the orphan": he said: he subdues him.
+~ Ibn ʿAbbās: he denies the orphan his right; Mujāhid: he drives him away without feeding him; Qatāda: he oppresses and wrongs him; aḍ-Ḍaḥḥāk: he oppresses him.
 
 > حدثنا ابن حُمَيد، قال: ثنا مهران، عن سفيان في قوله: { يَدُعُّ الْيَتِيمَ } قال: يدفعه.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, regarding His words "repels the orphan": he said: pushes him away.
 > وقوله: { وَلا يَحُضُّ على طَعامِ المِسْكِينِ } يقول تعالى ذكره: ولا يحثّ غيره على إطعام المحتاج من الطعام.
+= His words "and does not urge the feeding of the poor" — He, exalted be His mention, says: and he does not encourage others to feed the needy with food.
 > وقوله: { فَوَيْلٌ لِلْمُصَلِّينَ الَّذِين هُمْ عَنْ صَلاتِهِمْ ساهُونَ } يقول تعالى ذكره: فالوادي الذي يسيل من صديد أهل جهنم للمنافقين الذين يصلون، لا يريدون الله عزّ وجلّ بصلاتهم، وهم في صلاتهم ساهون إذا صلوها.
+= His words "So woe to those who pray, who are heedless of their prayer" — He, exalted be His mention, says: so the valley that flows with the pus of the people of Hell is for the hypocrites who pray, not intending Allah, Mighty and Majestic, by their prayer, and who are heedless in their prayer when they pray it.
 > واختلف أهل التأويل في معنى قوله: { عَنْ صَلاتِهِمْ ساهُونَ } فقال بعضهم: عُنِي بذلك أنهم يؤخِّرونها عن وقتها، فلا يصلونها إلا بعد خروج وقتها.
+= The people of interpretation differed about the meaning of His words "heedless of their prayer." Some of them said: what is meant by that is that they delay it beyond its time, and do not pray it except after its time has gone.
 > ذكر من قال ذلك: حدثنا ابن المثنى، قال: ثنا سكن بن نافع الباهلي، قال: ثنا شعبة، عن خلف بن حَوْشَبِ، عن طلحة بن مُصَرّف، عن مصعب بن سعد، قال: قلت لأبي، أرأيت قول الله عزّ وجلّ: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ }: أيه تركها؟ قال: لا، ولكن تأخيرها عن وقتها.
+= Mention of who said that: Ibn al-Muthannā told us: Sakan ibn Nāfiʿ al-Bāhilī told us: Shuʿba told us, from Khalaf ibn Ḥawshab, from Ṭalḥa ibn Muṣarrif, from Muṣʿab ibn Saʿd, who said: I said to my father: "Do you see Allah's words, Mighty and Majestic, 'who are heedless of their prayer' — is it abandoning it?" He said: "No, but delaying it beyond its time."
+~ Sufyān: pushes him away. "Does not urge feeding the poor": does not encourage others to feed the needy. "Woe to those who pray…": the valley of Hell that runs with its people's pus awaits the hypocrites who pray without meaning it for Allah and are heedless in it. What is "heedless of their prayer"? Some say delaying it past its time — Saʿd ibn Abī Waqqāṣ told his son it is not abandoning prayer but delaying it beyond its time.
 
+@ ويل | wayl | woe; (in some reports) a valley in Hell
+@ ساهون | sāhūn | heedless, neglectful
 > حدثني يعقوب بن إبراهيم، قال: ثنا ابن عُلَية، عن هشام الدَّسْتَوائي، قال: ثنا عاصم بن بهدلة.
+= Yaʿqūb ibn Ibrāhīm told me: Ibn ʿUlayya told us, from Hishām ad-Dastuwāʾī: ʿĀṣim ibn Bahdala told us,
 > عن مصعب بن سعد، قال: قلت لسعد: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ }: أهو ما يحدّث به أحدنا نفسه في صلاته؟ قال: لا، ولكن السهو أن يؤخِّرها عن وقتها.
+= from Muṣʿab ibn Saʿd, who said: I said to Saʿd: "'Who are heedless of their prayer' — is it what one of us tells himself in his prayer?" He said: "No; but heedlessness is to delay it beyond its time."
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن سفيان، عن عاصم، عن مصعب بن سعد { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } قال: السهو: الترك عن الوقت.
+= Abū Kurayb told us: Wakīʿ told us, from Sufyān, from ʿĀṣim, from Muṣʿab ibn Saʿd: "who are heedless of their prayer" — he said: heedlessness is leaving it past its time.
 > حدثنا عمرو بن عليّ، قال: ثنا عمران بن تمام البُنَانيّ، قال: ثنا أبو جمرة الضُّبَعِيّ نصر بن عمران، عن ابن عباس، في قوله: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } قال: الذين يؤخِّرونها عن وقتها.
+= ʿAmr ibn ʿAlī told us: ʿImrān ibn Tammām al-Bunānī told us: Abū Jamra aḍ-Ḍubaʿī, Naṣr ibn ʿImrān, told us, from Ibn ʿAbbās, regarding His words "who are heedless of their prayer": he said: those who delay it beyond its time.
 > وحدثنا ابن حميد، قال: ثنا يعقوب، عن جعفر، عن ابن أبزى: فويل للمصلين { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } قال: الذين يُؤِّخرون الصلاة المكتوبة، حتى تخرج من الوقت أو عن وقتها.
+= And Ibn Ḥumayd told us: Yaʿqūb told us, from Jaʿfar, from Ibn Abzā: "So woe to those who pray, who are heedless of their prayer" — he said: those who delay the prescribed prayer until it goes out of the time, or beyond its time.
+~ Saʿd also said it is not the stray thoughts one has in prayer, but delaying it beyond its time; Muṣʿab, Ibn ʿAbbās and Ibn Abzā say the same.
 
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن الأعمش، عن أبي الضحى، عن مسروق { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } قال: الترك لوقتها.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from al-Aʿmash, from Abū aḍ-Ḍuḥā, from Masrūq: "who are heedless of their prayer" — he said: leaving it past its time.
 > حدثني أبو السائب، قال: ثني أبو معاوية، عن الأَعمش، عن مسلم، عن مسروق، في قوله: { الَّذِينَ هُم عَنْ صْلاتِهِمْ ساهُونَ } قال: تضييع مِيقاتها.
+= Abū as-Sāʾib told me: Abū Muʿāwiya told me, from al-Aʿmash, from Muslim, from Masrūq, regarding His words "who are heedless of their prayer": he said: wasting its appointed time.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن الأعمش، عن أبي الضحى { عَنْ صَلاتِهِمْ ساهُونَ } قال: ترك المكتوبة لوقتها.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from al-Aʿmash, from Abū aḍ-Ḍuḥā: "heedless of their prayer" — he said: leaving the prescribed prayer past its time.
 > حدثنا ابن البرقي، قال: ثنا ابن أبي مريم، قال: ثنا يحيى بن أيوب، قال: أخبرني ابن زَحْر، عن الأعمش، عن مسلم بن صبيح { عَنْ صَلاتِهِمْ ساهُونَ } الذين يضيعونها عن وقتها. وقال آخرون: بل عُني بذلك أنهم يتركونها فلا يصلونها.
+= Ibn al-Barqī told us: Ibn Abī Maryam told us: Yaḥyā ibn Ayyūb told us: Ibn Zaḥr informed me, from al-Aʿmash, from Muslim ibn Ṣubayḥ: "heedless of their prayer" — those who waste it beyond its time. Others said: rather, what is meant by that is that they abandon it and do not pray it.
 > ذكر من قال ذلك: حدثني عليّ، قال: ثنا أبو صالح، قال: ثني معاوية، عن عليّ، عن ابن عباس، في قوله: { فَوَيْلٌ لِلْمُصَلِّينَ الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } فهم المنافقون كانوا يراؤون الناس بصلاتهم إذا حضروا، ويتركونها إذا غابوا، ويمنعونهم العارية بغضاً لهم، وهو الماعون.
+= Mention of who said that: ʿAlī told me: Abū Ṣāliḥ told us: Muʿāwiya told me, from ʿAlī, from Ibn ʿAbbās, regarding His words "So woe to those who pray, who are heedless of their prayer": they are the hypocrites, who used to show off to people with their prayer when present and abandon it when absent, and refuse them loaned goods out of hatred for them — and that is al-māʿūn.
+~ Masrūq, Abū aḍ-Ḍuḥā and Muslim ibn Ṣubayḥ: letting the prescribed prayer's time slip away. Others say abandoning it altogether: Ibn ʿAbbās — the hypocrites prayed for show when others were present and skipped it when alone, and refused to lend things out of hatred (that is the māʿūn).
 
 > حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } قال: هم المنافقون يتركون الصلاة في السرّ، ويصلون في العلانية.
+= Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās: "who are heedless of their prayer" — he said: they are the hypocrites who abandon prayer in secret and pray in public.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن ابن أبي نجيح، عن مجاهد { عَنْ صَلاتِهِمْ ساهُونَ } قال: الترك لها.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid: "heedless of their prayer" — he said: abandoning it.
 > وقال آخرون: بل عُني بذلك أنهم يتهاونون بها، ويتغافلون عنها ويَلْهُونَ.
+= Others said: rather, what is meant by that is that they take it lightly, neglect it and are distracted.
 > ذكر من قال ذلك: حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، قوله: { عَنْ صَلاتِهِمْ ساهُونَ } قال: لاهون.
+= Mention of who said that: Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid: His words "heedless of their prayer" — he said: distracted.
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ }: غافلون.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "who are heedless of their prayer": neglectful.
+~ Ibn ʿAbbās again: hypocrites who skip prayer in private and pray in public; Mujāhid: abandoning it. Others say taking it lightly, neglecting it, being distracted from it — Mujāhid: distracted; Qatāda: neglectful.
 
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة { عَنْ صَلاتِهِمْ ساهُونَ } قال: ساهٍ عنها، لا يبالي صلَّى أم لم يصلّ.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda: "heedless of their prayer" — he said: heedless of it, not caring whether he prayed or not.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قوله: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } يصلون، وليست الصلاة من شأنهم.
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding His words "who are heedless of their prayer": they pray, but prayer is not their concern.
 > حدثني أبو السائب، قال: ثنا ابن فضيل، عن ليث، عن مجاهد، في قوله: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } قال: يتهاونون.
+= Abū as-Sāʾib told me: Ibn Fuḍayl told us, from Layth, from Mujāhid, regarding His words "who are heedless of their prayer": he said: they take it lightly.
 > وأولى الأقوال في ذلك عندي بالصواب بقوله: { ساهُونَ }: لاهون يتغافلون عنها وفي اللهو عنها والتشاغل بغيرها، تضييعها أحياناً، وتضييع وقتها أخرى.
+= The most correct of the sayings in that, in my view, about His word "heedless" is: distracted, neglecting it; and in being distracted from it and occupied with other things, there is wasting it at times, and wasting its time at others.
 > وإذا كان ذلك كذلك صحّ بذلك قول من قال: عُنِي بذلك ترك وقتها، وقول من قال: عُنِي به تركها، لما ذكرت من أن في السهو عنها المعاني التي ذكرت.
+= That being so, the saying of whoever said that what is meant by that is leaving its time, and the saying of whoever said that what is meant by it is abandoning it, are both sound, because of what I mentioned — that heedlessness of it contains the meanings I mentioned.
+~ Qatāda: not caring whether he prays or not; Ibn Zayd: they pray, but prayer is no concern of theirs; Mujāhid: they treat it lightly. Ṭabarī: "sāhūn" means distracted and neglectful, which leads sometimes to dropping the prayer and sometimes to missing its time — so both views are right.
 
 > وقد رُوي عن رسول الله صلى الله عليه وسلم بذلك خبران يؤيدان صحة ما قلنا في ذلك: أحدهما ما: حدثني به زكريا بن أبان المصريّ، قال: ثنا عمرو بن طارق، قال: ثنا عكرِمة بن إبراهيم، قال: ثنا عبد الملك بن عُمَير، عن مصعب بن سعد، عن سعد بن أبي وقاص، قال: سألت النبيّ صلى الله عليه وسلم، عن { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ } قال:
-
+= Two reports have been narrated from the Messenger of Allah ﷺ about that which support the correctness of what we have said about it. One of them is what Zakariyyā ibn Abān al-Miṣrī told me: ʿAmr ibn Ṭāriq told us: ʿIkrima ibn Ibrāhīm told us: ʿAbd al-Malik ibn ʿUmayr told us, from Muṣʿab ibn Saʿd, from Saʿd ibn Abī Waqqāṣ, who said: I asked the Prophet ﷺ about "those who are heedless of their prayer." He said:
 > " هم الذين يؤخِّرون الصلاة عن وقتها "
-
+= "They are those who delay the prayer beyond its time."
 > والآخر منهما ما: حدثني به أبو كُرَيب، قال: ثنا معاوية بن هشام، عن شبيان النحويّ، عن جابر الجُعْفِيّ، قال: ثني رجل، عن أبي بَرْزة الأسلميّ، قال: قال رسول الله صلى الله عليه وسلم، لما نزلت هذه الآية: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ }:
-
+= And the other of them is what Abū Kurayb told me: Muʿāwiya ibn Hishām told us, from Shaybān an-Naḥwī, from Jābir al-Juʿfī: a man told me, from Abū Barza al-Aslamī, who said: The Messenger of Allah ﷺ said, when this verse "who are heedless of their prayer" was revealed:
 > " الله أكبرُ هذه خيرٌ لكم من أن لو أُعطيَ كلّ رجل منكم مثلَ جميع الدنيا هو الذي إن صلى لم يرجُ خير صلاته، وإن تركها لم يخف ربه "
-
+= "Allāhu akbar! This is better for you than if each man of you were given the like of the whole world. He is the one who, if he prays, does not hope for the good of his prayer, and if he leaves it, does not fear his Lord."
 > حدثني أبو عبد الرحيم البرقي، قال: ثنا عمرو بن أبي سلمة، قال: سمعت عمر بن سليمان يحدّث عن عطاء بن دينار أنه قال: الحمد لله الذي قال: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ }.
+= Abū ʿAbd ar-Raḥīm al-Barqī told me: ʿAmr ibn Abī Salama told us: I heard ʿUmar ibn Sulaymān narrate from ʿAṭāʾ ibn Dīnār that he said: Praise be to Allah who said "who are heedless of (ʿan) their prayer."
+~ Two reports from the Prophet ﷺ support this: Saʿd asked him and he said, "Those who delay prayer past its time"; and Abū Barza reports that when the verse came he said, "Allāhu akbar! This is better for you than the whole world — it is the one who prays without hoping for its good and leaves it without fearing his Lord." ʿAṭāʾ ibn Dīnār thanked Allah that it says "heedless of" their prayer (not "in" it).
+
 > وكلا المعنيين اللذين ذكرت في الخبرين اللذين روينا عن رسول الله صلى الله عليه وسلم محتمل عن معنى السهو عن الصلاة.
+= Both of the meanings I mentioned in the two reports we have narrated from the Messenger of Allah ﷺ are possible for the meaning of heedlessness of prayer.
 > وقوله: { الَّذِينَ هُمْ يُرَاءُونَ } يقول: الذين هم يراؤون الناس بصلاتهم إذا صَلَّوْا، لأنهم لا يصلُّون رغبةً في ثواب، ولا رهبةً من عقاب، وإنما يصلونها ليراهم المؤمنون فيظنونهم منهم، فيكفون عن سفك دمائهم، وَسبْي ذراريهم، وهم المنافقون الذين كانوا على عهد رسول الله صلى الله عليه وسلم، يستبطنون الكفر، ويُظهرون الإسلامَ، كذلك قال أهل التأويل.
+= His words "those who show off" — He says: those who show off to people with their prayer when they pray, because they do not pray out of desire for reward nor out of fear of punishment, but only pray so that the believers see them and think them of their number, and so refrain from shedding their blood and taking their children captive. They are the hypocrites who were in the time of the Messenger of Allah ﷺ, concealing disbelief and displaying Islam. So said the people of interpretation.
 > ذكر من قال ذلك: حدثنا ابن بشار، قال: ثنا أبو عامر ومؤمل، قالا: ثنا سفيان، عن ابن أبي نجيح، عن مجاهد: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ } ساهُونَ قال: هم المنافقون.
-
+= Mention of who said that: Ibn Bashshār told us: Abū ʿĀmir and Muʾammal told us: Sufyān told us, from Ibn Abī Najīḥ, from Mujāhid: "who are heedless of their prayer" — he said: they are the hypocrites.
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن سفيان، عن ابن أبي نجيح، عن مجاهد، مثله.
+= Abū Kurayb told us: Wakīʿ told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid, the same.
 > حدثنا ابن حميد، قال: ثنا مِهْران، عن سفيان، عن ابن أبي نجيح، عن مجاهد، مثله.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid, the same.
+~ Both meanings in these reports fit "heedless of prayer". "Those who show off": they pray only so that believers see them and count them as Muslims — not hoping for reward or fearing punishment — and so spare their lives and families. These were the hypocrites of the Prophet's ﷺ time, hiding disbelief behind outward Islam; Mujāhid (several chains) says they are the hypocrites.
+
+@ يراءون | yurāʾūn | they show off (pray to be seen)
 > حدثني يونس، قال: ثنا سفيان، عن ابن أبي نجيح، عن مجاهد، عن عليّ بن أبي طالب عليه السلام في قوله: { يُرَاءُونَ وَيمْنَعُونَ المَاعُونَ } قال: يراؤون بصلاتهم.
+= Yūnus told me: Sufyān told us, from Ibn Abī Najīḥ, from Mujāhid, from ʿAlī ibn Abī Ṭālib, peace be upon him, regarding His words "who show off and withhold al-māʿūn": he said: they show off with their prayer.
 > حُدثت عن الحسين، قال: سمعت أبا معاذ يقول: ثنا عبيد، قال: سمعت الضحاك يقول في قوله: { الَّذِينَ هُمْ عَنْ صَلاتِهِمْ ساهُونَ الَّذِينَ هُمْ يُرَاءُونَ } يعني المنافقين.
+= I was told from al-Ḥusayn: I heard Abū Muʿādh say: ʿUbayd told us: I heard aḍ-Ḍaḥḥāk say regarding His words "who are heedless of their prayer, who show off": meaning the hypocrites.
 > حدثني عليّ، قال: ثنا أبو صالح، قال: ثني معاوية، عن عليّ، عن ابن عباس، قال: هم المنافقون كانوا يراؤون الناس بصلاتهم إذا حضروا، ويتركونها إذا غابوا.
-
+= ʿAlī told me: Abū Ṣāliḥ told us: Muʿāwiya told me, from ʿAlī, from Ibn ʿAbbās, who said: they are the hypocrites, who used to show off to people with their prayer when present and abandon it when absent.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: ثني ابن زيد: ويصلون، وليس الصلاة من شأنهم رياء.
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd told me: and they pray, while prayer is not their concern — for show.
 > وقوله: { وَيَمْنَعُونَ المَاعُونَ } يقول: ويمنعون الناس منافع ما عندهم وأصل الماعون من كلّ شيء منفعته يقال للماء الذي ينزل من السحاب: ماعون ومنه قول أعشى بني ثعلبة.
+= His words "and withhold al-māʿūn" — He says: and they withhold from people the benefits of what they have. The root of al-māʿūn in everything is its benefit; the water that comes down from the clouds is called māʿūn; and from it is the saying of the Aʿshā of Banū Thaʿlaba: [verse not shown at the source]
+~ ʿAlī: they show off with their prayer; aḍ-Ḍaḥḥāk and Ibn ʿAbbās: the hypocrites, praying when seen and not when alone; Ibn Zayd: they pray for show though prayer means nothing to them. "Withhold al-māʿūn": they keep from people the benefit of what they have. "Māʿūn" at root is the usefulness of a thing — rain from the clouds is called māʿūn (as al-Aʿshā and others use it).
 
+@ الماعون | al-māʿūn | small help; useful things lent; (some) zakāt
 > وقال آخر يصف سحاباً:
-
+= And another said, describing clouds: [verse not shown at the source]
 > وقال عَبيد الراعي:
-
+= And ʿUbayd ar-Rāʿī said: [verse not shown at the source]
 > يعني بالماعون: الطاعة والزكاة. واختلف أهل التأويل في الذي عُنِي به من معاني الماعون في هذا الموضع، فقال بعضهم: عُنِيَ به الزكاة المفروضة.
+= — meaning by al-māʿūn: obedience and zakāt. The people of interpretation differed about which of the meanings of al-māʿūn is meant in this place. Some of them said: what is meant by it is the obligatory zakāt.
 > ذكر من قال ذلك: حدثني يعقوب بن إبراهيم، قال: ثنا ابن أبي نجيح، عن مجاهد، قال: قال عليّ رضي الله عنه، في قوله: { وَيَمْنَعُونَ المَاعُونَ } قال: الزكاة.
+= Mention of who said that: Yaʿqūb ibn Ibrāhīm told me: Ibn Abī Najīḥ told us, from Mujāhid, who said: ʿAlī, may Allah be pleased with him, said regarding His words "and withhold al-māʿūn": he said: zakāt.
 > حدثني ابن المثنى، قال: ثنا محمد بن جعفر، قال: ثنا شعبة، عن عبد الله بن أبي نجيح، عن مجاهد، قال: قال عليّ رضي الله عنه: { المَاعُونَ }: الزكاة.
+= Ibn al-Muthannā told me: Muḥammad ibn Jaʿfar told us: Shuʿba told us, from ʿAbd Allāh ibn Abī Najīḥ, from Mujāhid, who said: ʿAlī, may Allah be pleased with him, said: "al-māʿūn" is zakāt.
+~ Another poet uses it of clouds, and ar-Rāʿī uses it for obedience and zakāt. Interpreters differ on what it means here. Some say the obligatory zakāt — ʿAlī, by several chains:
+
 > حدثنا ابن بشار، قال: ثنا أبو عاصم، قال: ثنا سفيان وحدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن السديّ، عن أبي صالح، عن عليّ رضي الله عنه قال: { المَاعُونَ }: الزكاة.
+= Ibn Bashshār told us: Abū ʿĀṣim told us: Sufyān told us; and Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from as-Suddī, from Abū Ṣāliḥ, from ʿAlī, may Allah be pleased with him, who said: "al-māʿūn" is zakāt.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: أخبرنا سفيان، عن ابن أبي نجيح، عن مجاهد، عن عليّ رضي الله عنه { وَيَمْنَعُونَ المَاعُونَ } قال: يمنعون زكاة أموالهم.
-
+= Yūnus told me: Ibn Wahb informed us: Sufyān informed us, from Ibn Abī Najīḥ, from Mujāhid, from ʿAlī, may Allah be pleased with him: "and withhold al-māʿūn" — he said: they withhold the zakāt of their wealth.
 > حدثني محمد بن عمارة وأحمد بن هشام قالا: ثنا عبيد الله بن موسى، قال: أخبرنا إسرائيل، عن السديّ عن أبي صالح، عن عليّ رضي الله عنه { وَيَمْنَعُونَ المَاعُونَ } قال: الزكاة.
+= Muḥammad ibn ʿUmāra and Aḥmad ibn Hishām told me: ʿUbayd Allāh ibn Mūsā told us: Isrāʾīl informed us, from as-Suddī, from Abū Ṣāliḥ, from ʿAlī, may Allah be pleased with him: "and withhold al-māʿūn" — he said: zakāt.
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن ابن أبي نجيح، عن مجاهد، في قوله: { المَاعُونَ } قال: الزكاة.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from Ibn Abī Najīḥ, from Mujāhid, regarding His word "al-māʿūn": he said: zakāt.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن ابن أبي نجيح، عن مجاهد، عن عليّ، مثله.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid, from ʿAlī, the same.
+~ zakāt; they withhold the zakāt of their wealth. Mujāhid says the same, also from ʿAlī.
+
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، أن علياً رضي الله عنه كان يقول { المَاعُونَ }: الصدقة المفروضة.
-
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid, that ʿAlī, may Allah be pleased with him, used to say: "al-māʿūn" is the obligatory charity.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن ابن أبي نجيح، عن مجاهد { وَيَمنَعُونَ المَاعُونَ } أن علياً رضي الله عنه قال: هي الزكاة.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Ibn Abī Najīḥ, from Mujāhid: "and withhold al-māʿūn" — that ʿAlī, may Allah be pleased with him, said: it is zakāt.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن رجل، عن مجاهد، عن ابن عمر، قال: { المَاعُونَ }: الزكاة.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from a man, from Mujāhid, from Ibn ʿUmar, who said: "al-māʿūn" is zakāt.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن سلمة بن كهيل، عن أبي المُغيرة، قال: سأل رجل ابن عمر عن الماعون، قال: هو المال الذي لا يؤدَّى حقه قال: قلت: إن ابن أمّ عبد يقول: هو المتاع الذي يتعاطاه الناس بينهم، قال: هو ما أقول لك.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Salama ibn Kuhayl, from Abū al-Mughīra, who said: A man asked Ibn ʿUmar about al-māʿūn. He said: "It is wealth whose due is not paid." He said: I said: "Ibn Umm ʿAbd says it is the goods people lend among themselves." He said: "It is what I tell you."
 > حدثنا ابن المثنى، قال: ثنا وهب بن جرير، قال: ثنا شعبة، عن سلمة، قال: سمعت أبا المُغيرة قال: سألت ابن عمر، عن الماعون، فقال: هو منع الحقّ.
+= Ibn al-Muthannā told us: Wahb ibn Jarīr told us: Shuʿba told us, from Salama, who said: I heard Abū al-Mughīra say: I asked Ibn ʿUmar about al-māʿūn, and he said: "It is withholding what is due."
+~ ʿAlī again: the obligatory charity. Ibn ʿUmar: zakāt — wealth whose due is not paid; told that Ibn Masʿūd said it means household goods people lend each other, he insisted, "It is what I tell you": withholding what is due.
+
 > حدثنا عبد الحميد بن بيان، قال: أخبرنا محمد بن يزيد، عن إسماعيل، عن سلمة بن كهيل، قال: سُئل ابن عمر عن الماعون، فقال: هو الذي يُسأل حقَّ ماله ويمنعه، فقال: إن ابن مسعود يقول: هو القدر والدلو والفأس، قال: هو ما أقول لكم.
-
+= ʿAbd al-Ḥamīd ibn Bayān told us: Muḥammad ibn Yazīd informed us, from Ismāʿīl, from Salama ibn Kuhayl, who said: Ibn ʿUmar was asked about al-māʿūn, and he said: "It is the one who is asked for the due of his wealth and withholds it." He said: "Ibn Masʿūd says it is the pot, the bucket and the axe." He said: "It is what I tell you."
 > حدثني هارون بن إدريس الأصمّ، قال: ثنا عبد الرحمن بن محمد المحاربي، عن إسماعيل بن خالد، عن سلمة بن كهيل، أن ابن عمر سُئل عن قول الله: { وَيمْنَعُونَ المَاعُونَ } قال: الذي يُسأل مال الله فيمنعه، فقال الذي سأله، فإن ابن مسعود يقول: هو الفأس والقدر، قال ابن عمر: هو ما أقول لك.
+= Hārūn ibn Idrīs al-Aṣamm told me: ʿAbd ar-Raḥmān ibn Muḥammad al-Muḥāribī told us, from Ismāʿīl ibn Khālid, from Salama ibn Kuhayl, that Ibn ʿUmar was asked about Allah's words "and withhold al-māʿūn." He said: "The one who is asked for Allah's wealth and withholds it." The one who asked him said: "But Ibn Masʿūd says it is the axe and the pot." Ibn ʿUmar said: "It is what I tell you."
 > حدثنا ابن حميد، قال: ثنا مهران، عن إسماعيل بن خالد، عن سلمة بن كهيل، قال: سأل رجل ابن عمر عن الماعون، فذكر مثله.
+= Ibn Ḥumayd told us: Mihrān told us, from Ismāʿīl ibn Khālid, from Salama ibn Kuhayl, who said: A man asked Ibn ʿUmar about al-māʿūn — and he mentioned the like of it.
 > حدثني سليمان بن محمد بن معدي كرب الرُّعَيني، قال: ثنا بقية بن الوليد، قال: ثنا شعبة، قال: ثني سلمة بن كهيل، قال: سمعت أبا المغيرة: رجلاً من بني أسد، قال: سألت عبد الله بن عمر عن الماعون، قال: هو منع الحقّ، قلت: إن ابن مسعودٍ قال: هو منع الفأس والدلو قال: هو منع الحقّ.
+= Sulaymān ibn Muḥammad ibn Maʿdī Karib ar-Ruʿaynī told me: Baqiyya ibn al-Walīd told us: Shuʿba told us: Salama ibn Kuhayl told me: I heard Abū al-Mughīra, a man of Banū Asad, say: I asked ʿAbd Allāh ibn ʿUmar about al-māʿūn. He said: "It is withholding what is due." I said: "Ibn Masʿūd said it is withholding the axe and the bucket." He said: "It is withholding what is due."
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن سفيان، عن سلمة بن كهيل، عن أبي المغيرة، عن ابن عمر قال: هي الزكاة.
+= Abū Kurayb told us: Wakīʿ told us, from Sufyān, from Salama ibn Kuhayl, from Abū al-Mughīra, from Ibn ʿUmar, who said: it is zakāt.
+~ Several chains repeat this exchange: Ibn ʿUmar held it is refusing the due owed on one's wealth — Allah's wealth — and when told Ibn Masʿūd said pot, bucket and axe, he repeated his own view; another chain has him say plainly: zakāt.
+
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن السُّديّ، عن أبي صالح، عن عليّ، مثله.
-
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from as-Suddī, from Abū Ṣāliḥ, from ʿAlī, the same.
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا جابر بن زيد بن رفاعة، عن حسان بن مخارق، عن سعيد بن جُبير، قال: { المَاعُونَ }: الزكاة.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Jābir ibn Zayd ibn Rifāʿa told us, from Ḥassān ibn Mukhāriq, from Saʿīd ibn Jubayr, who said: "al-māʿūn" is zakāt.
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة والحسن: الماعون: الزكاة المفروضة.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda and al-Ḥasan: al-māʿūn is the obligatory zakāt.
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن إسماعيل، عن أبي عمر، عن ابن الحنفية رضي الله عنه قال: هي الزكاة.
-
+= Abū Kurayb told us: Wakīʿ told us, from Ismāʿīl, from Abū ʿUmar, from Ibn al-Ḥanafiyya, may Allah be pleased with him, who said: it is zakāt.
 > حُدثت عن الحسين، قال: سمعت أبا معاذ يقول: ثنا عبيد، قال: سمعت الضحاك يقول في قوله: { وَيَمْنَعُونَ المَاعُونَ } قال: الزكاة.
+= I was told from al-Ḥusayn: I heard Abū Muʿādh say: ʿUbayd told us: I heard aḍ-Ḍaḥḥāk say regarding His words "and withhold al-māʿūn": he said: zakāt.
+~ Zakāt also from ʿAlī (another chain), Saʿīd ibn Jubayr, Qatāda and al-Ḥasan (the obligatory zakāt), Ibn al-Ḥanafiyya and aḍ-Ḍaḥḥāk.
+
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قوله: { وَيَمْنَعُونَ المَاعُونَ } قال: هم المنافقون يمنعون زكاة أموالهم.
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding His words "and withhold al-māʿūn": he said: they are the hypocrites who withhold the zakāt of their wealth.
 > حدثنا ابن بشار، قال: ثنا عبد الأعلى، قال: ثنا سعيد، عن قتادة، قال: { المَاعُونَ }: الزكاة المفروضة.
+= Ibn Bashshār told us: ʿAbd al-Aʿlā told us: Saʿīd told us, from Qatāda, who said: "al-māʿūn" is the obligatory zakāt.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن سعيد، عن قتادة، مثله.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Saʿīd, from Qatāda, the same.
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا محمد بن عقبة، قال: سمعت الحسن يقول: { وَيَمْنَعُونَ المَاعُونَ } قال: منعوا صدقات أموالهم، فعاب الله عليهم.
-
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Muḥammad ibn ʿUqba told us: I heard al-Ḥasan say: "and withhold al-māʿūn" — he said: they withheld the charities of their wealth, so Allah faulted them.
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن مبارك، عن الحسن { الَّذِينَ هُمْ يُراءُونَ وَيَمْنَعُونَ المَاعُونَ } قال: هو المنافق الذي يمنع زكاة ماله، فإن صلى رأى، وإن فاتته لم يَأس عليها.
+= Abū Kurayb told us: Wakīʿ told us, from Mubārak, from al-Ḥasan: "who show off and withhold al-māʿūn" — he said: it is the hypocrite who withholds the zakāt of his wealth; if he prays he shows off, and if he misses it he does not grieve over it.
+~ Ibn Zayd: the hypocrites who withhold their zakāt; Qatāda again: the obligatory zakāt; al-Ḥasan: they withheld the charity due on their wealth and Allah faulted them — the hypocrite who withholds zakāt, prays for show and does not grieve when he misses prayer.
+
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن سلمة، عن الضحاك، قال: هي الزكاة.
+= Abū Kurayb told us: Wakīʿ told us, from Salama, from aḍ-Ḍaḥḥāk, who said: it is zakāt.
 > وقال آخرون: هو ما يتعاوَرُهُ النَّاس بينهم من مثل الدَّلو والقِدر ونحو ذلك.
+= Others said: it is what people lend one another among themselves, such as the bucket, the pot and the like.
 > ذكر من قال ذلك: حدثني زكريا بن يحيى بن أبي زائدة، قال: ثنا ابن أبي إدريس، عن الأعمش، عن الحكم بن يحيى بن الجزار، عن أبي العبيدين، أنه قال لعبد الله: أخبرني عن الماعون؟ قال: هو ما يتعاوره الناس بينهم.
+= Mention of who said that: Zakariyyā ibn Yaḥyā ibn Abī Zāʾida told me: Ibn Abī Idrīs told us, from al-Aʿmash, from al-Ḥakam, from Yaḥyā ibn al-Jazzār, from Abū al-ʿUbaydayn, that he said to ʿAbd Allāh: "Tell me about al-māʿūn." He said: "It is what people lend one another among themselves."
 > حدثنا ابن المثنى، قال: ثنا محمد بن جعفر، قال: ثنا شعبة، عن الحكم، قال: سمعت يحيى بن الجزار يحدّث عن أبي العبيدين: رجل من بني تميم ضرير البصر، وكان يسأل عبد الله بن مسعود، وكان ابن مسعود يعرف له، فسأل عبد الله عن الماعون، فقال عبد الله: إن من الماعون منع الفأس والقدر والدلو، خصلتان من هؤلاء الثلاث قال شعبة: الفأس ليس فيه شكّ.
-
+= Ibn al-Muthannā told us: Muḥammad ibn Jaʿfar told us: Shuʿba told us, from al-Ḥakam: I heard Yaḥyā ibn al-Jazzār narrate from Abū al-ʿUbaydayn — a blind man of Banū Tamīm who used to ask ʿAbd Allāh ibn Masʿūd, and Ibn Masʿūd recognised his standing — that he asked ʿAbd Allāh about al-māʿūn. ʿAbd Allāh said: "Part of al-māʿūn is withholding the axe, the pot and the bucket" — two items of these three. Shuʿba said: about the axe there is no doubt.
 > حدثنا ابن المثنى، قال: ثنا الوليد، قال: ثنا شعبة، عن الحكم بن عتيبة، عن يحيى بن الجزار، عن أبي العبيدين، عن عبد الله، مثله.
+= Ibn al-Muthannā told us: al-Walīd told us: Shuʿba told us, from al-Ḥakam ibn ʿUtayba, from Yaḥyā ibn al-Jazzār, from Abū al-ʿUbaydayn, from ʿAbd Allāh, the same.
+~ Aḍ-Ḍaḥḥāk again: zakāt. Others say it is the things people lend each other — bucket, pot and the like. Ibn Masʿūd, asked by the blind Abū al-ʿUbaydayn, said it is what people lend among themselves; another chain has him name refusing the axe, pot and bucket (the narrator was sure of the axe).
+
 > حدثني يعقوب بن إبراهيم، قال: ثنا ابن عليَة، قال: ثنا شعبة، عن الحكم بن عتيبة، عن يحيى بن الجزار، أن أبا العبيدين: رجلاً من بني تميم، كان ضرير البصر، سأل ابن مسعود عن الماعون، فقال: هو منع الفأس والدلو، أو قال: منع الفأس والقدر.
+= Yaʿqūb ibn Ibrāhīm told me: Ibn ʿUlayya told us: Shuʿba told us, from al-Ḥakam ibn ʿUtayba, from Yaḥyā ibn al-Jazzār, that Abū al-ʿUbaydayn — a man of Banū Tamīm who was blind — asked Ibn Masʿūd about al-māʿūn. He said: "It is withholding the axe and the bucket" — or he said: "withholding the axe and the pot."
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن الأعمش، عن الحكم، عن يحيى بن الجزار، أن أبا العبيدين سأل ابن مسعود، عن الماعون، قال: هو ما يتعاوره الناس بينهم، الفأس والقدر والدلو.
+= Abū Kurayb told us: Wakīʿ told us, from al-Aʿmash, from al-Ḥakam, from Yaḥyā ibn al-Jazzār, that Abū al-ʿUbaydayn asked Ibn Masʿūd about al-māʿūn. He said: "It is what people lend one another among themselves — the axe, the pot and the bucket."
 > حدثنا أحمد بن منصور الرمادي، قال: ثنا أبو الجوّاب، عن عمار بن رزيق، عن أبي إسحاق، عن حارثة بن مضرب، عن أبي العبيدين، عن عبد الله، كنا أصحاب محمد نحدَّث أن الماعون: القدر والفأس والدلو.
+= Aḥmad ibn Manṣūr ar-Ramādī told us: Abū al-Jawwāb told us, from ʿAmmār ibn Ruzayq, from Abū Isḥāq, from Ḥāritha ibn Muḍarrib, from Abū al-ʿUbaydayn, from ʿAbd Allāh: We Companions of Muḥammad used to say among ourselves that al-māʿūn is the pot, the axe and the bucket.
 > قال أبو بكر: قال أبو الجوّاب، وخالفه زهير بن معاوية فيما: حدثنا به الحسن الأشيب، قال: ثنا زُهَير، قال: ثنا أبو إسحاق، عن حارثة، عن أبي العبيدين، حدثني محمد بن عبيد، قال: ثنا أبو الأحوص، عن أبي إسحاق، عن حارثة، عن أبي العبيدين وسعيد بن عياض، عن عبد الله، قال: كنا أصحاب محمد صلى الله عليه وسلم نتحدّث أن الماعون: الدلو والفأس والقدر، لا يستغنى عنهنّ.
-
+= Abū Bakr said: Abū al-Jawwāb said — and Zuhayr ibn Muʿāwiya differed from him in what al-Ḥasan al-Ashyab told us: Zuhayr told us: Abū Isḥāq told us, from Ḥāritha, from Abū al-ʿUbaydayn; and Muḥammad ibn ʿUbayd told me: Abū al-Aḥwaṣ told us, from Abū Isḥāq, from Ḥāritha, from Abū al-ʿUbaydayn and Saʿīd ibn ʿIyāḍ, from ʿAbd Allāh, who said: We Companions of Muḥammad ﷺ used to say among ourselves that al-māʿūn is the bucket, the axe and the pot, which one cannot do without.
 > حدثنا ابن المثنى، قال: ثنا محمد بن جعفر، قال: ثنا شعبة، عن ابن أبي إسحاق، عن سعد بن عياض قال أبو موسى: هكذا قال غُنْدَر عن أصحاب النبيّ صلى الله عليه وسلم، قالوا: إن من الماعون: الفأس والدلو والقدر.
+= Ibn al-Muthannā told us: Muḥammad ibn Jaʿfar told us: Shuʿba told us, from Ibn Abī Isḥāq, from Saʿd ibn ʿIyāḍ — Abū Mūsā said: so Ghundar said — from the Companions of the Prophet ﷺ: they said: part of al-māʿūn is the axe, the bucket and the pot.
+~ More chains of Ibn Masʿūd: the axe and bucket, or axe and pot; what people lend each other. He said the Companions used to say among themselves that al-māʿūn is the pot, axe and bucket — things no one can do without; Saʿd ibn ʿIyāḍ reports the same from the Companions.
+
 > حدثنا ابن المثنى، قال: ثنا عبد الرحمن، قال: ثنا سفيان وحدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن أبي إسحاق، عن سعيد بن عياض، يحدّث عن أصحاب النبيّ صلى الله عليه وسلم بمثله.
+= Ibn al-Muthannā told us: ʿAbd ar-Raḥmān told us: Sufyān told us; and Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Abū Isḥāq, from Saʿīd ibn ʿIyāḍ, narrating from the Companions of the Prophet ﷺ the like of it.
 > قال: ثنا أبو داود، قال: ثنا شعبة، عن أبي إسحاق، قال: سمعت سعد بن عياض، يحدّث عن أصحاب النبيّ صلى الله عليه وسلم، مثله.
+= He said: Abū Dāwūd told us: Shuʿba told us, from Abū Isḥāq: I heard Saʿd ibn ʿIyāḍ narrate from the Companions of the Prophet ﷺ the like of it.
 > حدثنا خلاد، قال: أخبرنا النضر، قال: أخبرنا إسرائيل، قال: أخبرنا أبو إسحاق، عن حارثة بن مضرب، عن أبي العبيدين، قال: قال عبد الله: الماعون: القدر والفأس والدلو.
+= Khallād told us: an-Naḍr informed us: Isrāʾīl informed us: Abū Isḥāq informed us, from Ḥāritha ibn Muḍarrib, from Abū al-ʿUbaydayn, who said: ʿAbd Allāh said: al-māʿūn is the pot, the axe and the bucket.
 > حدثنا خلاد، قال: أخبرنا النضر، قال: أخبرنا المسعوديّ، قال: أخبرنا سلمة بن كهيل، عن أبي العبيدين، وكانت به زمانة، وكان عبد الله يعرف له ذلك، فقال: يا أبا عبد الرحمن ما الماعون؟
-
+= Khallād told us: an-Naḍr informed us: al-Masʿūdī informed us: Salama ibn Kuhayl informed us, from Abū al-ʿUbaydayn — who had a chronic ailment, and ʿAbd Allāh recognised that in him — that he said: "O Abū ʿAbd ar-Raḥmān, what is al-māʿūn?"
 > قال: ما يتعاطى الناس بينهم من الفأس والقدر والدلو وأشباه ذلك.
+= He said: "What people give one another among themselves — the axe, the pot, the bucket and the like."
+~ The same by more chains, and Ibn Masʿūd's reply to the ailing Abū al-ʿUbaydayn: what people hand to one another — axe, pot, bucket and so on.
+
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن سلمة بن كهيل، عن مسلم، عن أبي العبيدين، أنه سأل ابن مسعود، عن الماعون، فقال: ما يتعاطاه الناس بينهم.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Salama ibn Kuhayl, from Muslim, from Abū al-ʿUbaydayn, that he asked Ibn Masʿūd about al-māʿūn, and he said: "What people give one another among themselves."
 > قال: ثنا مهران، عن الحسن وسلمة بن كهيل، عن أبي العبيدين، عن ابن مسعود، قال: الفأس والدلو والقدر وأشباهه.
+= He said: Mihrān told us, from al-Ḥasan and Salama ibn Kuhayl, from Abū al-ʿUbaydayn, from Ibn Masʿūd, who said: the axe, the bucket, the pot and the like.
 > حدثنا أبو كُرَيب، قال: ثنا عبد الرحمن بن محمد المحاربيّ، عن المسعوديّ، عن سلمة بن كهيل، عن أبي العبيدين، أنه سأل ابن مسعود، عن قوله: { وَيَمْنَعُونَ المَاعُونَ } فذكر نحوه.
+= Abū Kurayb told us: ʿAbd ar-Raḥmān ibn Muḥammad al-Muḥāribī told us, from al-Masʿūdī, from Salama ibn Kuhayl, from Abū al-ʿUbaydayn, that he asked Ibn Masʿūd about His words "and withhold al-māʿūn" — and he mentioned something similar.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن الأعمش، عن إبراهيم التيمي، عن الحارث بن سويد، عن ابن مسعود، قال: الفأس والقدر والدلو.
-
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from al-Aʿmash, from Ibrāhīm at-Taymī, from al-Ḥārith ibn Suwayd, from Ibn Masʿūd, who said: the axe, the pot and the bucket.
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن الأعمش، عن إبراهيم التيميّ، عن الحارث بن سويد، عن عبد الله قال: { المَاعُونَ } منع الفأس والقدر والدلو.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from al-Aʿmash, from Ibrāhīm at-Taymī, from al-Ḥārith ibn Suwayd, from ʿAbd Allāh, who said: "al-māʿūn" is withholding the axe, the pot and the bucket.
+~ Further chains of Ibn Masʿūd (via Abū al-ʿUbaydayn and al-Ḥārith ibn Suwayd): the axe, pot and bucket and similar things people give each other.
+
 > حدثنا أبو السائب، قال: ثنا أبو معاوية، عن الأعمش، عن إبراهيم، عن الحارث بن سويد، عن عبد الله، أنه سُئل عن الماعون، قال: ما يتعاوره الناس بينهم: الفأس والدلو وشبهه.
+= Abū as-Sāʾib told us: Abū Muʿāwiya told us, from al-Aʿmash, from Ibrāhīm, from al-Ḥārith ibn Suwayd, from ʿAbd Allāh, that he was asked about al-māʿūn and said: what people lend one another among themselves — the axe, the bucket and the like.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن الأعمش، عن مالك بن الحارث، عن ابن مسعود، قال: الدلو والفأس والقدر.
-
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from al-Aʿmash, from Mālik ibn al-Ḥārith, from Ibn Masʿūd, who said: the bucket, the axe and the pot.
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن أبي إسحاق، عن سعيد بن عياض، عن أصحاب النبيّ صلى الله عليه وسلم قال: الماعون: الفأس والقدر والدلو.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from Abū Isḥāq, from Saʿīd ibn ʿIyāḍ, from the Companions of the Prophet ﷺ, who said: al-māʿūn is the axe, the pot and the bucket.
 > حدثني أبو السائب، قال: ثنا أبو معاوية، عن الأعمش، عن إبراهيم، قال: سُئل عبد الله عن الماعون، قال: ما يتعاوره الناس بينهم، الفأس والقدر والدلو وشبهه.
+= Abū as-Sāʾib told me: Abū Muʿāwiya told us, from al-Aʿmash, from Ibrāhīm, who said: ʿAbd Allāh was asked about al-māʿūn, and he said: what people lend one another among themselves — the axe, the pot, the bucket and the like.
 > حدثني يعقوب، قال: ثنا هشيم، قال: أخبرنا مغيرة، عن إبراهيم أنه قال: هو عارية الناس: الفأس والقدر والدلو ونحو ذلك، يعني الماعون.
+= Yaʿqūb told me: Hushaym told us: Mughīra informed us, from Ibrāhīm, that he said: it is people's loans — the axe, the pot, the bucket and the like — meaning al-māʿūn.
+~ Still more chains for Ibn Masʿūd and the Companions; Ibrāhīm an-Nakhaʿī: it is the things people borrow — axe, pot, bucket and the like.
+
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن الأعمش، عن إبراهيم، عن عبد الله، بمثله.
+= Abū Kurayb told us: Wakīʿ told us, from al-Aʿmash, from Ibrāhīm, from ʿAbd Allāh, the like of it.
 > قال: ثنا وكيع، عن الأعمش، عن سعيد بن جُبير، عن ابن عباس مثله، قال: الفأس والدلو.
-
+= He said: Wakīʿ told us, from al-Aʿmash, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, the like of it; he said: the axe and the bucket.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن حبيب بن أبي ثابت الأسديّ، عن سعيد بن جُبير، عن ابن عباس قال: { المَاعُونَ }: العارية.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Ḥabīb ibn Abī Thābit al-Asadī, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, who said: "al-māʿūn" is lending (al-ʿāriya).
 > حدثنا أبو كُرَيب، قال: ثنا وكيع وحدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن ابن أبي نجيح، عن مجاهد، عن ابن عباس، قال: هو العارية.
+= Abū Kurayb told us: Wakīʿ told us; and Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid, from Ibn ʿAbbās, who said: it is lending.
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن سفيان، عن ابن أبي نجيح، عن مجاهد، نحوه.
+= Abū Kurayb told us: Wakīʿ told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid, similarly.
+~ Ibn ʿAbbās (several chains): the axe and bucket; lending (ʿāriya). Mujāhid likewise.
+
+@ العارية | al-ʿāriya | an item lent for use
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن ابن أبي نجيح، عن مجاهد، عن ابن عباس، مثله.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Ibn Abī Najīḥ, from Mujāhid, from Ibn ʿAbbās, the like of it.
 > حدثنا محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، عن ابن عباس، في قوله: { الماعُونَ } قال: متاع البيت.
-
+= Muḥammad ibn ʿAmr told us: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid, from Ibn ʿAbbās, regarding His word "al-māʿūn": he said: household goods.
 > حدثنا أبو كُرَيب، قال: ثنا إسماعيل، عن ابن أبي نجيح، عن مجاهد، أراه عن ابن عباس «شكّ أبو كُرَيب» { وَيَمْنَعُونَ المَاعُونَ } قال: المتاع.
+= Abū Kurayb told us: Ismāʿīl told us, from Ibn Abī Najīḥ, from Mujāhid — I think from Ibn ʿAbbās (Abū Kurayb was unsure) — "and withhold al-māʿūn": he said: goods.
 > حدثني يعقوب، قال: ثنا ابن عُلَية، قال: أخبرنا ابن أبي نجيح، عن مجاهد، قال: قال ابن عباس هو متاع البيت.
+= Yaʿqūb told me: Ibn ʿUlayya told us: Ibn Abī Najīḥ informed us, from Mujāhid, who said: Ibn ʿAbbās said: it is household goods.
 > حدثني عليّ، قال: ثنا أبو صالح، قال: ثني معاوية، عن عليّ، عن ابن عباس، قال: يمنعونهم العارية، وهو الماعون.
+= ʿAlī told me: Abū Ṣāliḥ told us: Muʿāwiya told me, from ʿAlī, from Ibn ʿAbbās, who said: they refuse them loans — and that is al-māʿūn.
+~ Ibn ʿAbbās (further chains): household goods; refusing to lend things.
+
 > حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس { وَيَمْنَعُونَ المَاعُونَ } قال: اختلف الناس في ذلك، فمنهم من قال: يمنعون الزكاة، ومنهم من قال: يمنعون الطاعة، ومنهم من قال: يمنعون العارية.
+= Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās: "and withhold al-māʿūn" — he said: people differed about that; some of them said: they withhold zakāt; some said: they withhold obedience; and some said: they withhold loans.
 > حدثني يعقوب، قال: ثنا ابن عُلَية، عن ليث، عن مجاهد، عن ابن عباس، في قوله: { وَيَمْنَعُونَ المَاعُونَ } قال: لم يجىء أهلها بعد.
-
+= Yaʿqūb told me: Ibn ʿUlayya told us, from Layth, from Mujāhid, from Ibn ʿAbbās, regarding His words "and withhold al-māʿūn": he said: its people have not yet come.
 > حدثني ابن المثنى، قال: ثنا محمد، قال: ثنا شعبة، عن ابن أبي نجيح، عن مجاهد، قال: قال ابن عباس: { المَاعُونَ } ما يتعاطى الناس بينهم.
+= Ibn al-Muthannā told me: Muḥammad told us: Shuʿba told us, from Ibn Abī Najīḥ, from Mujāhid, who said: Ibn ʿAbbās said: "al-māʿūn" is what people give one another among themselves.
 > حدثنا يعقوب بن إبراهيم، قال: أخبرنا ابن عُلَية، قال: ثنا ليث، عن أبي إسحاق، عن الحارث، قال: قال عليّ رضي الله عنه: الماعون: منع الزكاة والفأس والدلو والقدر.
-
+= Yaʿqūb ibn Ibrāhīm told us: Ibn ʿUlayya informed us: Layth told us, from Abū Isḥāq, from al-Ḥārith, who said: ʿAlī, may Allah be pleased with him, said: al-māʿūn is withholding zakāt, and the axe, the bucket and the pot.
 > حدثنا ابن بشار، قال: ثنا أبو عاصم النبيل، قال: ثنا سفيان، عن حبيب بن أبي ثابت، عن سعيد بن جُبير قال: الماعون: العارية.
-> حدثني أبو حصين عبد الله بن أحمد بن يونس، قال: ثنا عبثر، قال: ثنا حصين، عن أبي مالك، في قول الله: { وَيَمْنَعُونَ المَاعُونَ } قال: الدلو والقدر والفأس.
-> حدثنا عمرو بن عليّ، قال: ثنا أبو داود، قال: ثنا أبو عوانة، عن عاصم بن بهدلة، عن أبي وائل، عن عبد الله، قال: كنا مع نبينا صلى الله عليه وسلم ونحن نقول: الماعون: منع الدلو وأشباه ذلك. وقال آخرون: الماعون: المعروف.
-> ذكر من قال ذلك: حدثنا محمد بن إبراهيم السلمي، قال: ثنا أبو عاصم، قال: ثنا محمد بن رفاعة، قال: سمعت محمد بن كعب يقول: الماعون: المعروف. وقال آخرون: الماعون: هو المال.
-> ذكر من قال ذلك: حدثني أحمد بن حرب، قال: ثنا موسى بن إسماعيل، قال: ثنا إبراهيم بن سعد، عن ابن شهاب، عن سعيد بن المسيب، قال: الماعون، بلسان قريش: المال.
+= Ibn Bashshār told us: Abū ʿĀṣim an-Nabīl told us: Sufyān told us, from Ḥabīb ibn Abī Thābit, from Saʿīd ibn Jubayr, who said: al-māʿūn is lending.
+~ Ibn ʿAbbās also noted people differ — zakāt, obedience or lending — and once said that those meant by the verse "have not yet come"; also: what people give one another. ʿAlī (via al-Ḥārith): withholding zakāt and the axe, bucket and pot. Saʿīd ibn Jubayr: lending.
 
+> حدثني أبو حصين عبد الله بن أحمد بن يونس، قال: ثنا عبثر، قال: ثنا حصين، عن أبي مالك، في قول الله: { وَيَمْنَعُونَ المَاعُونَ } قال: الدلو والقدر والفأس.
+= Abū Ḥuṣayn ʿAbd Allāh ibn Aḥmad ibn Yūnus told me: ʿAbthar told us: Ḥuṣayn told us, from Abū Mālik, regarding Allah's words "and withhold al-māʿūn": he said: the bucket, the pot and the axe.
+> حدثنا عمرو بن عليّ، قال: ثنا أبو داود، قال: ثنا أبو عوانة، عن عاصم بن بهدلة، عن أبي وائل، عن عبد الله، قال: كنا مع نبينا صلى الله عليه وسلم ونحن نقول: الماعون: منع الدلو وأشباه ذلك. وقال آخرون: الماعون: المعروف.
+= ʿAmr ibn ʿAlī told us: Abū Dāwūd told us: Abū ʿAwāna told us, from ʿĀṣim ibn Bahdala, from Abū Wāʾil, from ʿAbd Allāh, who said: We were with our Prophet ﷺ, and we used to say: al-māʿūn is withholding the bucket and the like of that. Others said: al-māʿūn is kindness (al-maʿrūf).
+> ذكر من قال ذلك: حدثنا محمد بن إبراهيم السلمي، قال: ثنا أبو عاصم، قال: ثنا محمد بن رفاعة، قال: سمعت محمد بن كعب يقول: الماعون: المعروف. وقال آخرون: الماعون: هو المال.
+= Mention of who said that: Muḥammad ibn Ibrāhīm as-Sulamī told us: Abū ʿĀṣim told us: Muḥammad ibn Rifāʿa told us: I heard Muḥammad ibn Kaʿb say: al-māʿūn is kindness. Others said: al-māʿūn is wealth.
+> ذكر من قال ذلك: حدثني أحمد بن حرب، قال: ثنا موسى بن إسماعيل، قال: ثنا إبراهيم بن سعد، عن ابن شهاب، عن سعيد بن المسيب، قال: الماعون، بلسان قريش: المال.
+= Mention of who said that: Aḥmad ibn Ḥarb told me: Mūsā ibn Ismāʿīl told us: Ibrāhīm ibn Saʿd told us, from Ibn Shihāb, from Saʿīd ibn al-Musayyab, who said: al-māʿūn, in the tongue of Quraysh, is wealth.
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن ابن أبي ذئب، عن الزهريّ، قال: الماعون: بلسان قريش: المال.
+= Abū Kurayb told us: Wakīʿ told us, from Ibn Abī Dhiʾb, from az-Zuhrī, who said: al-māʿūn, in the tongue of Quraysh, is wealth.
+~ Abū Mālik: bucket, pot and axe. Ibn Masʿūd: in the Prophet's ﷺ time we said it was refusing the bucket and such things. Others: every kindness (Muḥammad ibn Kaʿb). Others: wealth, in Quraysh's dialect (Saʿīd ibn al-Musayyab, az-Zuhrī).
+
 > وأولى الأقوال في ذلك عندنا بالصواب، إذ كان الماعون هو ما وصفنا قبل، وكان الله قد أخبر عن هؤلاء القوم، وأنهم يمنعونه الناس، خبراً عاماً، من غير أن يخصّ من ذلك شيئاً، أن يقال: إن الله وصفهم بأنهم يمنعون الناس ما يتعاورونه بينهم، ويمنعون أهل الحاجة والمسكنة ما أوجب الله لهم في أموالهم من الحقوق، لأن كلّ ذلك من المنافع التي ينتفع بها الناس بعضهم من بعض.
+= The most correct of the sayings in that, in our view — since al-māʿūn is what we described before, and Allah has informed about these people that they withhold it from people, as a general report without specifying anything of it — is to say: Allah described them as withholding from people what they lend one another among themselves, and withholding from the needy and poor the rights Allah has made obligatory for them in their wealth; because all of that is among the benefits people derive from one another.
+~ Ṭabarī: since "māʿūn" means anything useful and Allah did not specify, they are described as refusing both the everyday items people lend one another and the rights of the poor that Allah made due from their wealth — all of these are benefits people draw from one another.
 

@@ -1,148 +1,254 @@
 ### 1,2,3
 > القسم لتأكيد الخبر ردّاً على زعم المشركين أن الوحي انقطع عن النبي صلى الله عليه وسلم حين رأوه لم يقم الليل بالقرآن بضع ليال. فالتأكيد منصبٌ على التعريض المعرض به لإِبطال دعوى المشركين.
+= The oath is to emphasize the statement, rebutting the polytheists' claim that revelation had been cut off from the Prophet ﷺ when they saw that he did not stand at night with the Qurʾān for some nights. So the emphasis is directed at the implied reference made to nullify the polytheists' claim.
 > فالتأكيد تعريض بالمشركين وأما رسول الله صلى الله عليه وسلم فلا يتردد في وقوع ما يخبره الله بوقوعه.
+= So the emphasis is an implied jab at the polytheists; as for the Messenger of Allah ﷺ, he does not hesitate about the occurrence of what Allah tells him will occur.
 > ومناسبة القسم بــــ { الضحى والليل } أن الضحى وقتُ انبثاق نور الشمس فهو إيماء إلى تمثيل نزول الوحي وحصول الاهتداء به، وأن الليل وقت قيام النبي صلى الله عليه وسلم بالقرآن، وهو الوقت الذي كان يَسمع فيه المشركون قراءتَه من بيوتهم القريبة من بيته أو من المسجد الحرام. ولذلك قُيد { الليل } بظَرف { إذا سجى }. فلعل ذلك وقت قيام النبي صلى الله عليه وسلم قال تعالى
-
+= The fittingness of the oath by {the forenoon and the night} is that the forenoon is the time of the bursting forth of the sun's light, so it is an allusion to representing the descent of revelation and the attainment of guidance by it; and that the night is the time of the Prophet's ﷺ standing in prayer with the Qurʾān, the time when the polytheists used to hear his recitation from their houses near his house, or from the Sacred Mosque. That is why {the night} was qualified by the adverbial {when it is still}; perhaps that was the time of the Prophet's ﷺ standing. He, exalted, said:
 > المزمل2، 3. والضحى تقدم بيانه عند قوله تعالى
-
+= [Sura 73:2–3: "Stand [in prayer] the night, except a little — half of it, or subtract from it a little"] al-Muzzammil 2, 3. Aḍ-ḍuḥā was explained before at His words, exalted:
 > الشمس 1. وكتب في المصحف { والضحى } بألف في صورة الياء مع أن أصل ألفه الواو لأنهم راعوا المناسبة مع أكثر الكلمات المختومة بألف في هذه السورة فإن أكثرها مُنقلبَة الألِف عن الياء، ولأن الألف تجري فيها الإمالة في اللغات التي تُميل الألفَ التي من شأنها أن لا تُمال إذا وقعت مع ألفٍ تمال للمناسبة كما قال ابن مالك في «شرح كافيته».
+= [Sura 91:1: "By the sun and its brightness (ḍuḥāhā)"] ash-Shams 1. {Wa-ḍ-ḍuḥā} is written in the Muṣḥaf with an alif in the shape of yāʾ, though the origin of its alif is wāw, because they observed consistency with most of the words ending in alif in this sūra, most of which have an alif changed from yāʾ; and because the alif undergoes imāla in the dialects that incline an alif not normally inclined when it occurs together with an alif that is inclined, for consistency, as Ibn Mālik said in Sharḥ al-Kāfiya.
 > ويقال سجا الليل سَجْواً بفتح فسكون، وسُجُوا بضمتين وتشديد الواو، إذا امتد وطال مدة ظلامه مثل سجو المرء بالغطاء، إذا غطي به جميع جسده وهو واوي ورسم في المصحف بألف في صورة الياء للوجه المتقدم في كتابة { الضحى }.
+= One says sajā l-laylu sajwan (fatḥa then sukūn) and sujuwwan (two ḍammas and doubled wāw) when it extends and the duration of its darkness lengthens — like a man's sajw with a covering, when his whole body is covered with it. It is from wāw, and was written in the Muṣḥaf with an alif in the shape of yāʾ, for the reason given above in writing {aḍ-ḍuḥā}.
+~ The oath by the forenoon and the night emphasizes the reply to the idolaters, who claimed revelation had stopped when they saw him not rise at night with the Qurʾān for some nights; it is aimed at them, since the Prophet ﷺ never doubted Allah's word. The forenoon, when sunlight bursts out, mirrors revelation and the guidance it brings; the night "when it is still" is when he stood in prayer with the Qurʾān (al-Muzzammil 73:2–3), audible to neighbours and from the Sacred Mosque. "Ḍuḥā" (see ash-Shams 91:1) and "sajā" are written with alif in yāʾ form, though from w-roots, to match the sūra's other rhymes and allow imāla. "Sajā" means the night's darkness spreads and lingers, like covering oneself completely.
+
+@ والضحى | wa-ḍ-ḍuḥā | by the forenoon (morning brightness)
+@ إذا سجى | idhā sajā | when it grows still / covers all
 > وجملة { ما ودّعك ربك } الخ جواب القسم، وجواب القسم إذا كان جملة منفية لم تقترن باللام. والتوديع تحيةُ من يريد السفر.
+= The clause {Your Lord has not forsaken you} etc. is the answer of the oath; and the answer of an oath, when it is a negated clause, is not coupled with the lām. Tawdīʿ is the greeting of one who intends to travel.
 > واستعير في الآية للمفارقة بعد الاتصال تشبيهاً بفراق المسافر في انقطاع الصلة حيث شبه انقطاع صلة الكلام بانقطاع صلة الإقامة، والقرينة إسناد ذلك إلى الله الذي لا يتصل بالناس اتصالاً معهوداً. وهذا نفي لأن يكون الله قطع عنه الوحي.
+= In the verse it is borrowed for parting after connection, likened to the parting of a traveller in the severing of connection: the severing of the connection of speech is likened to the severing of the connection of residence; and the indicator is attributing that to Allah, who does not connect with people in a familiar way. This is a negation that Allah cut off revelation from him.
 > وقد عطف عليه { ومَا قلى } للإِتيان على إبطال مقالتي المشركين إذ قال بعضهم ودَّعه ربه، وقال بعضهم قَلاه ربه، يريدون التهكم. وجملة { وما قلى } عطف على جملة جواب القسم ولها حكمها.
-
+= {Nor has He hated} was joined to it to cover nullifying both sayings of the polytheists, since some of them said "His Lord has bid him farewell" and some said "His Lord hates him", intending sarcasm. The clause {nor has He hated} is joined to the answer clause of the oath and has its ruling.
 > والقليْ بفتح القاف مع سكون اللام والقِلَى بكسر القاف مع فتح اللام البغض الشديد، وسبب مقالة المشركين تقدم في صدر السورة.
+= Al-qaly (fatḥa on the qāf with vowelless lām) and al-qilā (kasra on the qāf with fatḥa on the lām) is intense hatred. The cause of the polytheists' saying was given at the beginning of the sūra.
 > والظاهر أن هذه السورة نزلت عقب فترة ثانية فتر فيها الوحي بعد الفترة التي نزلت إثرها سورة المدثر، فعن ابن عباس وابن جريج «احتبس الوحي عن رسول الله صلى الله عليه وسلم خمسة عشر يوماً أو نحوها. فقال المشركون إن محمداً ودَّعه ربه وقلاه، فنزلت الآية».
-
+= It appears that this sūra was revealed after a second lapse in which revelation paused, after the lapse after which Sūrat al-Muddaththir was revealed. From Ibn ʿAbbās and Ibn Jurayj: "Revelation was withheld from the Messenger of Allah ﷺ for fifteen days or so. The polytheists said: Muḥammad — his Lord has bid him farewell and hates him. So the verse was revealed."
 > واحتباس الوحي عن النبي صلى الله عليه وسلم وقع مرتين أولاهما قبل نزول سورة المدثر أو المزمل، أي بعد نزول سورتين من القرآن أو ثلاث على الخلاف في الأسبق من سورتي المزمل والمدثر، وتلك الفترة هي التي خشي رسول الله صلى الله عليه وسلم أن يكون قد انقطع عنه الوحي، وهي التي رأى عقبها جبريل على كرسي بين السماء والأرض كما تقدم في تفسير سورة المدثر،
+= Revelation was withheld from the Prophet ﷺ twice. The first of them was before the revelation of Sūrat al-Muddaththir or al-Muzzammil, i.e. after the revelation of two or three sūras of the Qurʾān, according to the disagreement over which of al-Muzzammil and al-Muddaththir came first. That lapse is the one in which the Messenger of Allah ﷺ feared that revelation had been cut off from him, and after which he saw Jibrīl on a chair between heaven and earth, as went before in the tafsīr of Sūrat al-Muddaththir.
+~ "Your Lord has not forsaken you" answers the oath (a negative answer takes no "la-"). "Tawdīʿ" is bidding farewell to a traveller, used here for breaking off contact — the stopping of revelation — and the verse denies it. "Nor has He hated (qalā)" answers the second taunt, since some idolaters said "His Lord has left him" and others "His Lord hates him". "Qaly/qilā" is intense hatred. The sūra seems to follow a second pause in revelation (Ibn ʿAbbās and Ibn Jurayj: about fifteen days). There were two pauses: the first, after the first two or three sūras and before al-Muddaththir or al-Muzzammil, when the Prophet ﷺ feared revelation had ended and then saw Jibrīl on a throne between heaven and earth.
+
+@ ما ودعك ربك | mā waddaʿaka rabbuka | your Lord has not forsaken (bid farewell to) you
+@ وما قلى | wa-mā qalā | nor has He hated (you)
+@ فترة الوحي | fatrat al-waḥy | the pause in revelation
 > وقد قيل إن مدة انقطاع الوحي في الفترة الأولى كانت أربعين يوماً ولم يشعر بها المشركون لأنها كانت في مبدإ نزول الوحي قبل أن يشيع الحديث بينهم فيه وقبل أن يقوم النبي صلى الله عليه وسلم بالقرآن ليلاً.
+= It has been said that the duration of the cutting off of revelation in the first lapse was forty days, and the polytheists did not perceive it, because it was at the beginning of revelation, before talk about it spread among them and before the Prophet ﷺ stood at night with the Qurʾān.
 > وثانيتهما فترة بعد نزول نحو من ثمانِ سور، أي السور التي نزلت بعد الفترة الأولى فتكون بعد تجمع عشر سور، وبذلك تكون هذه السورة حادية عشرة فيتوافق ذلك مع عددها في ترتيب نزول السور.
+= The second of them was a lapse after the revelation of about eight sūras — i.e. the sūras revealed after the first lapse — so it would be after ten sūras had gathered; and thus this sūra would be the eleventh, which agrees with its number in the order of revelation of the sūras.
 > والاختلاف في سبب نزول هذه السورة يدل على عدم وضوحه للرواة، فالذي نظنه أن احتباس الوحي في هذه المرة كان لمدة نحو من اثني عشر يوماً وأنه ما كان إلا للرفق بالنبي صلى الله عليه وسلم كي تسْتَجِمَّ نفسه وتعتاد قوته تحمُّل أعباء الوحي إذ كانت الفترة الأولى أربعين يوماً ثم كانت الثانية اثني عشر يوماً أو نحوها، فيكون نزول سورة الضحى هو النزول الثالث، وفي المرة الثالثة يحصل الارتياض في الأمور الشاقة ولذلك يكثر الأمر بتكرر بعض الأعمال ثلاثاً،
+= The disagreement about the cause of revelation of this sūra indicates its lack of clarity to the narrators. What we think is that the withholding of revelation this time was for about twelve days, and that it was only out of gentleness to the Prophet ﷺ, so that his soul might rest and his strength grow used to bearing the burdens of revelation; since the first lapse was forty days, then the second was twelve days or so, so the revelation of Sūrat aḍ-Ḍuḥā is the third descent; and at the third time habituation to hard matters is attained — that is why the command to repeat some acts three times is frequent.
 > وبهذا الوجه يجمع بين مختلف الأخبار في سبب نزول هذه السورة وسبب نزول سورة المدثر. وحُذف مفعول { قلى } لدلالة { ودعك } عليه كقوله تعالى
-
+= In this way the differing reports on the cause of revelation of this sūra and the cause of revelation of Sūrat al-Muddaththir are reconciled. The object of {qalā} was omitted because {waddaʿaka} indicates it, as in His words, exalted:
 > الأحزاب 35 وهو إيجاز لفظيّ لظهور المحذوف ومثله قوله
-
+= [Sura 33:35: "…and the men who remember Allah much and the women who remember (wa-dh-dhākirāt)…"] al-Aḥzāb 35; and it is verbal concision because what is omitted is evident. Like it are His words:
 > الضحى 6، فــــ
-
+= [Sura 93:6: "…and give refuge (fa-āwā)?"] aḍ-Ḍuḥā 6, and
 > الضحى 7
-
+= [Sura 93:7: "…and guide (fa-hadā)?"] aḍ-Ḍuḥā 7,
 > الضحى 8.
+= [Sura 93:8: "…and make rich (fa-aghnā)?"] aḍ-Ḍuḥā 8.
+~ The first pause is said to have lasted forty days, unnoticed by the idolaters since revelation was new and he did not yet recite at night. The second came after about eight more sūras, making this the eleventh sūra, matching its place in the order of revelation. Since reports on the cause differ, Ibn ʿĀshūr thinks this pause lasted about twelve days, a kindness to let him rest and grow strong enough to carry revelation: forty days, then about twelve, then this third descent — and a thing done a third time becomes habit, which is why many acts are repeated three times. This reconciles the reports about this sūra and al-Muddaththir. "Hated" has no stated object ("you" is understood from "forsaken you"), as with "the women who remember" (al-Aḥzāb 33:35) and "gave refuge… guided… enriched" (aḍ-Ḍuḥā 93:6–8).
 
 ### 4
 > عطف على جملة
-
+= It is joined to the clause
 > الضحى 1 فهو كلام مبتدأ به، والجملة معطوفة على الجمل الابتدائية وليست معطوفة على جملة جواب القسم بل هي ابتدائية فلما نُفي القِلى بُشّر بأن آخرته خير من أولاه، وأن عاقبته أحسن من بدأته، وأن الله خاتم له بأفضل مما قد أعطاه في الدنيا وفي الآخرة.
+= [Sura 93:1: "By the forenoon"] aḍ-Ḍuḥā 1; so it is a speech begun anew, and the clause is joined to the initial clauses and is not joined to the answer clause of the oath; rather it is initial. So when hatred was negated, he was given good tidings that his latter state is better than his former, that his end is better than his beginning, and that Allah will close for him with better than what He has given him in this world and in the Hereafter.
 > وما في تعريف «الآخرة» و { الأولى } من التعميم يجعل معنى هذه الجملة في معنى التذييل الشامل لاستمرار الوحي وغير ذلك من الخير.
+= What there is of generality in the definiteness of "al-ākhira" and {al-ūlā} makes the meaning of this clause in the sense of a concluding tail that includes the continuation of revelation and other good.
 > والآخرة مؤنث الآخرِ، و { الأولى } مؤنث الأوَّل، وغلب لفظ الآخرة في اصطلاح القرآن على الحياة الآخرة وعلى الدار الآخرة كما غلب لفظ الأولى على حياة الناس التي قبل انخرام هذا العالم، فيجوز أن يكون المراد هنا من كلا اللفظين كِلا معنييه فيفيد أن الحياة الآخرة خير له من هذه الحياة العاجلة تبشيراً له بالخيرات الأبدية، ويفيد أن حالاته تجري على الانتقال من حالة إلى أحسن منها، فيكون تأنيث الوصفين جارياً على حالتي التغليب وحالتي التوصيف،
+= Al-ākhira is the feminine of al-ākhir (the last), and {al-ūlā} the feminine of al-awwal (the first). The word al-ākhira predominated in the terminology of the Qurʾān for the Hereafter life and the Abode of the Hereafter, just as the word al-ūlā predominated for people's life before the breaking up of this world. So it may be that what is meant here by both words is both their meanings; so it conveys that the Hereafter life is better for him than this present life — good tidings of eternal good things — and conveys that his states proceed by moving from one state to a better one. So the feminine of the two descriptions runs on both the case of predominant usage and the case of description;
 > ويكون التأنيث في هذا المعنى الثاني لمراعاة معنى الحالة. ويومىء ذلك إلى أن عودة نزول الوحي عليه هذه المرة خير من العودة التي سبقت، أي تكفل الله بأن لا ينقطع عنه نزول الوحي من بعد.
+= and the feminine in this second meaning is in consideration of the sense of "state" (ḥāla). And that alludes that the return of revelation to him this time is better than the return that preceded it, i.e. Allah guaranteed that revelation would not be cut off from him afterwards.
 > فاللام في «الآخرة» و { الأولى } لام الجنس، أي كُلّ آجل أمره هو خير من عاجله في هذه الدنيا وفي الأخرى.
-
+= So the lām in "al-ākhira" and {al-ūlā} is the lām of genus, i.e. everything later in his affair is better than what is earlier, in this world and in the next.
 > واللام في قوله { لك } لام الاختصاص، أي خير مختص بك وهو شامل لكل ما له تعلق بنفس النبي صلى الله عليه وسلم في ذاته وفي دِينه وفي أمته، فهذا وعد من الله بأن ينشر دين الإِسلام وأن يمكِّن أمته من الخيرات التي يأملها النبي صلى الله عليه وسلم لهم.
+= The lām in His words {for you} is the lām of specificity, i.e. a good specific to you; and it includes everything connected with the Prophet ﷺ himself — in his person, his religion and his community. So this is a promise from Allah that He will spread the religion of Islam and enable his community to have the good things the Prophet ﷺ hopes for them.
 > وقد روى الطبراني والبيهقي في «دلائل النبوءة» عن ابن عباس قال
-
+= Aṭ-Ṭabarānī and al-Bayhaqī in Dalāʾil an-Nubuwwa narrated from Ibn ʿAbbās, who said:
 > " قال رسول الله صلى الله عليه وسلم عُرض عليّ ما هو مفتوح لأمتي بعدي فسرني فأنزل الله تعالى { وللآخرة خير لك من الأولى } "
+= "The Messenger of Allah ﷺ said: There was shown to me what will be opened for my community after me, and it pleased me. So Allah, exalted, revealed {And the latter is better for you than the former}."
+~ "And the latter is better for you than the former" is a fresh statement, not part of the oath's answer: having denied any hatred, Allah gives him good news that his end will surpass his beginning and Allah will give him even more in this world and the next. "Al-ākhira" and "al-ūlā" usually mean the Hereafter and this world, and may mean both senses here: the next life is better for him, and each stage of his life will be better than the last — including that this return of revelation is better than before, never to be cut off again. "For you" covers his person, his religion and his community: a promise to spread Islam and give his Umma the good he hopes for. Ibn ʿAbbās: he was shown the conquests his Umma would make after him and was pleased, and this verse came down.
+
+@ وللآخرة خير لك من الأولى | wa-la-l-ākhiratu khayrun laka mina l-ūlā | and the latter (Hereafter) is better for you than the former
 
 ### 5
 > هو كذلك عطف على جملة القسم كلها وحرف الاستقبال لإفادة أن هذا العطاء الموعود به مستمر لا ينقطع كما تقدم في قوله تعالى
-
+= It too is joined to the whole oath clause. The particle of the future is to convey that this promised giving is continuous and not cut off, as went before at His words, exalted:
 > في سورة يوسف 98 وقوله
-
+= [Sura 12:98: "He said: I will (sawfa) ask forgiveness for you from my Lord"] in Sūrat Yūsuf 98, and His words:
 > في سورة الليل 21. وحذف المفعول الثاني لـ { يعطيك } ليعمّ كل ما يرجوه صلى الله عليه وسلم من خير لنفسه ولأمته فكان مفاد هذه الجملة تعميم العطاء كما أفادت الجملة قبلها تعميم الأزمنة.
+= [Sura 92:21: "And he is going to (la-sawfa) be satisfied"] in Sūrat al-Layl 21. The second object of {will give you} is omitted so that it includes everything good the Prophet ﷺ hopes for for himself and his community; so what this clause conveys is the generality of the giving, just as the clause before it conveyed the generality of times.
 > وجيء بفاء التعقيب في { فترضى } لإفادة كون العطاءِ عاجلَ النفع بحيث يحصل به رضى المعطَى عند العطاء فَلا يترقب أن يحصل نفعه بعد تَربص.
+= The fā of sequence in {fa-tarḍā} was brought to convey that the giving is of immediate benefit, such that the satisfaction of the one given is attained at the giving, and its benefit is not awaited after a delay.
 > وتعريف { ربك } بالإضافة دون اسم الله العَلَم لما يؤذن به لفظ رب من الرأفة واللطف، وللتوسل إلى إضافته إلى ضمير المخاطب لما في ذلك من الإِشعار بعنايته برسوله وتشريفه بإضافة رَب إلى ضميره.
+= {Your Lord} was made definite by annexation, rather than the proper name Allah, because of what the word Rabb signals of compassion and gentleness, and as a means to annexing it to the pronoun of the one addressed, because of what that intimates of His care for His Messenger and honouring him by annexing Rabb to his pronoun.
 > وهو وعد واسع الشمول لما أعطيه النبي صلى الله عليه وسلم من النصر والظَفر بأعدائه يوم بدر ويوم فتح مكة، ودخول الناس في الدين أفواجاً وما فُتح على الخلفاء الراشدين ومَن بعدهم من أقطار الأرض شرقاً وغرباً. واعلم أن اللام في
+= It is a promise broad in scope for what the Prophet ﷺ was given of help and victory over his enemies on the day of Badr and the day of the conquest of Mecca, people's entering the religion in throngs, and what was opened to the Rightly Guided Caliphs and those after them of the regions of the earth, east and west. Know that the lām in
+~ "And your Lord is going to give you, and you will be satisfied": the future particle shows the giving goes on without end (compare Yūsuf 12:98; al-Layl 92:21). What He gives is unstated, to include every good he hopes for himself and his Umma — all gifts, as the previous verse covered all times. "And you will be satisfied" with "fa" means the gift pleases him at once, without waiting. "Your Lord" conveys tenderness and honour. The promise covers victory at Badr and Mecca, the people entering Islam in throngs, and the conquests of the Rightly Guided Caliphs and after them, east and west.
 
+@ ولسوف يعطيك ربك فترضى | wa-la-sawfa yuʿṭīka rabbuka fa-tarḍā | and your Lord is going to give you, and you will be satisfied
 > الضحى 4 وفي { ولسوف يعطيك } جزَم صاحب «الكشاف» بأنه لام الابتداء وقدر مبتدأ محذوفاً. والتقدير ولأنت سوف يعطيك ربك.
+= [Sura 93:4: "And the latter (wa-la-l-ākhiratu) is better for you…"] aḍ-Ḍuḥā 4 and in {wa-la-sawfa yuʿṭīka}: the author of the Kashshāf asserted that it is the lām of initiation (lām al-ibtidāʾ) and supposed an omitted subject; the implied meaning is "and you — your Lord is going to give you."
 > وقال إن لام القسم لا تدخل على المضارع إلا مع نون التوكيد وحيث تعين أن اللام لام الابتداء ولام الابتداء لا تدخل إلا على جملة من مبتدأ وخبر تعين تقدير المبتدأ.
+= He said that the lām of the oath does not enter the imperfect except with the nūn of emphasis; and since it is fixed that the lām is the lām of initiation, and the lām of initiation enters only on a clause of subject and predicate, supposing a subject is fixed.
 > واختار ابن الحاجب أن اللام في { ولسوف يعطيك ربك } لام التوكيد يعني لام جواب القسم.
+= Ibn al-Ḥājib chose that the lām in {wa-la-sawfa yuʿṭīka rabbuka} is the lām of emphasis, meaning the lām of the answer of an oath.
 > ووافقه ابن هشام في «مغني اللبيب» وأشعر كلامه أن وجود حرف التنفيس مانع من لحاق نون التَوكيد ولذلك تجب اللام في الجملة.
+= Ibn Hishām agreed with him in Mughnī al-Labīb, and his words intimated that the presence of the particle of futurity prevents the nūn of emphasis from being attached, and therefore the lām is required in the clause.
 > وأقول في كون وجود حرف التنفيس يوجب كون اللاّم لام جواب قسم محلّ نظر.
+= And I say: there is room for doubt in the presence of the particle of futurity requiring that the lām be the lām of the answer of an oath.
+~ On the "la-" in verse 4 and in "la-sawfa": az-Zamakhsharī calls it the lām of initiation with an implied subject ("and you — your Lord will give you"), since an oath's lām only takes an imperfect verb with the emphatic -n. Ibn al-Ḥājib, followed by Ibn Hishām, takes it as an oath lām, the future particle blocking the -n so the lām is required. Ibn ʿĀshūr doubts that the future particle settles the question.
+
+@ لام الابتداء | lām al-ibtidāʾ | emphatic "la-" of initiation
 
 ### 6,7,8
 > استئناف مسوق مساق الدليل على تحقق الوعد، أي هو وعد جار على سنن ما سبق من عناية الله بك من مبدإ نشأتك ولطفه في الشدائد باطراد بحيث لا يحتمل أن يكون ذلك من قبيل الصدف لأن شأن الصدف أن لا تتكرر فقد علم أن اطراد ذلك مراد لله تعالى.
+= A new sentence driven in the manner of a proof of the realization of the promise; i.e. it is a promise running on the pattern of what preceded of Allah's care for you from the beginning of your upbringing, and His gentleness in hardships consistently, such that it cannot be of the nature of coincidences, because coincidences are such as not to recur; so it is known that the consistency of that is willed by Allah, exalted.
 > والمقصود من هذا إيقاع اليقين في قلوب المشركين بأن ما وعده الله به محقق الوقوع قياساً على ما ذكره به من ملازمة لطفه به فيما مضى وهم لا يجهلون ذلك عسى أن يقلعوا عن العناد ويُسرعوا إلى الإيمان وإلا فإن ذلك مساءة تبقى في نفوسهم وأشباح رعب تخالج خواطرهم.
+= The purpose of this is to cast certainty into the hearts of the polytheists that what Allah promised him will certainly occur, by analogy with what He reminded him of — the constancy of His gentleness to him in the past — which they were not ignorant of; perhaps they would desist from obstinacy and hasten to faith; otherwise it is a vexation that remains in their souls and spectres of fear that stir their thoughts.
 > ويحصل مع هذا المقصود امتنان على النبي صلى الله عليه وسلم وتقوية لاطمئنان نفسه بوعد الله تعالى إياه.
+= Along with this purpose there is a bestowal of favour on the Prophet ﷺ, and a strengthening of his soul's reassurance by Allah's promise to him, exalted.
 > والاستفهام تقريري، وفعل { يجدك } مضارع وجَد بمعنى ألفى وصادف، وهوالذي يتعدى إلى مفعول واحد ومفعوله ضمير المخاطب. و { يتيماً } حال، وكذلك { ضالاً } و { عائلاً }.
+= The question is one of affirmation. The verb {yajidka} is the imperfect of wajada in the sense of found and came upon, which takes one object, its object being the pronoun of the one addressed; and {yatīman} is a circumstantial, and likewise {ḍāllan} and {ʿāʾilan}.
 > والكلام تمثيل لحالة تيسير المنافع لِلذي تعسرت عليه بحالة من وجَد شخصاً في شدة يتطلع إلى من يعينه أو يغيثه.
-
+= The speech is a representation of the state of making benefits easy for one for whom they were hard, by the state of one who found a person in difficulty looking for someone to help or rescue him.
 > واليتيم الصبي الذي مات أبوه وقد كان أبو النبي صلى الله عليه وسلم توفي وهو جنين أو في أول المدة من ولادته.
+= The yatīm is the boy whose father has died; and the Prophet's ﷺ father died while he was a foetus, or in the first period after his birth.
+~ Verses 6–8 prove the promise will be kept: Allah's care has followed him consistently since childhood, through every hardship — too consistent to be chance. The aim is to convince the idolaters, who knew his story, that the promise is certain, in hope they would drop their stubbornness and believe — or else be left uneasy and afraid; it also reminds the Prophet ﷺ of Allah's favour and reassures him. "Did He not find you" (a question expecting "yes") pictures someone coming upon a person in difficulty and rescuing him. An orphan is a child whose father has died; the Prophet's ﷺ father died before he was born or soon after.
+
+@ ألم يجدك يتيما فآوى | a-lam yajidka yatīman fa-āwā | did He not find you an orphan and give refuge?
 > والإيواء مصدر أوَى إلى البيت، إذا رجع إليه، فالإيواء الإِرجاع إلى المسكن، فهمزته الأولى همزة التعدية، أي جعله آوياً، وقد أطلق الإِيواء على الكفالة وكفاية الحاجة مجازاً أو استعارة، فالمعنى أنشأك على كمال الإِدراك والاستقامة وكنتَ على تربية كاملة مع أن شأن الأيتام أن ينشأوا على نقائص لأنهم لا يجدون من يُعنى بتهذيبهم وتعهدِ أحوالهم الخُلقية. وفي الحديث
-
+= Al-īwāʾ is the verbal noun of awā ilā l-bayt, when he returned to it; so īwāʾ is bringing back to a dwelling, its first hamza being the hamza of transitivity, i.e. He made him one who takes shelter. Īwāʾ is applied to guardianship and meeting needs, by figure or metaphor. So the meaning is: He raised you upon perfection of understanding and uprightness, and you were under a complete upbringing, although orphans tend to grow up with deficiencies, because they find no one who cares to refine them and look after their moral states. And in the hadith:
 > " أدبني ربي فأحسن تأديبي "
-
+= "My Lord trained me in manners, and made my training excellent."
 > فكان تكوين نفسه الزكية على الكمال خيراً من تربية الأبوين.
+= So the forming of his pure soul upon perfection was better than the upbringing of parents.
 > والضّلال عدم الاهتداء إلى الطريق الموصل إلى مكان مقصود سواء سلك السائر طريقاً آخر يبلغ إلى غير المقصود أم وقف حائراً لا يعرف أيَّ طريق يسلك، وهو المقصود هنا لأن المعنى أنك كنت في حيرة من حال أهل الشرك من قومك فأراكه الله غير محمود وكرَّهه إليك ولا تدري ماذا تتبع من الحق، فإن الله لما أنشأ رسوله صلى الله عليه وسلم على ما أراد من إعداده لتلقي الرسالة في الإبان، ألْهَمَه أن ما عليه قومه من الشرك خطأ وألقى في نفسه طلب الوصول إلى الحق ليتهيأ بذلك لقبول الرسالة عن الله تعالى.
+= Ḍalāl is not being guided to the road leading to an intended place, whether the traveller takes another road reaching somewhere other than the intended, or stands perplexed not knowing which road to take; and that is what is meant here. Because the meaning is that you were in perplexity about the state of the people of shirk among your people; Allah showed it to you as not praiseworthy and made it hateful to you, and you did not know what truth to follow. For when Allah raised His Messenger ﷺ according to what He willed of preparing him to receive the message in its time, He inspired him that the shirk his people were upon was error, and cast into his soul the seeking to reach the truth, so that he might be prepared by that to accept the message from Allah, exalted.
 > وليس المراد بالضلال هنا اتباع الباطل، فإن الأنبياء معصومون من الإِشراك قبل النبوءة باتفاق علمائنا، وإنما اختلفوا في عصمتهم من نوع الذنوب الفواحش التي لا تختلف الشرائع في كونها فواحش وبقطع النظر عن التنافي بين اعتبار الفعل فاحشة وبَيْن الخلوّ عن وجود شريعة قبل النبوءة، فإن المحققين من أصحابنا نزهوهم عن ذلك والمعتزلة منعوا ذلك بناء على اعتبار دليل العقل كافياً في قبح الفواحش عَلَى إرسال كلامهم في ضابط دلالة العقل.
-
+= What is meant by ḍalāl here is not following falsehood; for the prophets are protected from shirk before prophethood by the agreement of our scholars. They only differed about their protection from the kind of indecent sins which the laws do not differ in considering indecencies — leaving aside the conflict between considering an act an indecency and the absence of any law before prophethood. The verifiers among our school declared them free of that; and the Muʿtazila precluded it on the basis of considering the proof of reason sufficient for the ugliness of indecencies, according to how they set out their rule on the indication of reason.
 > ولم يختلف أصحابنا أن نبينا صلى الله عليه وسلم لم يصدر منه ما ينافي أصول الدين قبل رسالته ولم يزل علماؤنا يجعلون ما تواتر من حال استقامته ونزاهته عن الرذائل قبل نبوءته دليلاً من جملة الأدلة على رسالته، بل قد شافَهَ القرآن به المشركين بقوله
+= Our school did not differ that our Prophet ﷺ did nothing contrary to the foundations of religion before his mission; and our scholars have always made what is mass-transmitted of his uprightness and freedom from vices before his prophethood a proof among the proofs of his message. Indeed, the Qurʾān confronted the polytheists with it in His words:
+~ "Gave refuge" (from returning home) means took care of and provided for: He raised him with perfect understanding and integrity, though orphans often grow up unrefined for lack of care — "My Lord taught me manners and taught me well" — better than any parents' upbringing. "Ḍāll" here is not following falsehood but being lost — not knowing which way to go: he was troubled by his people's idolatry, which Allah made hateful to him, yet he did not know what truth to follow. Allah inspired in him the sense that idolatry was wrong and a longing for the truth, preparing him for the message. Our scholars agree prophets are protected from idolatry before prophethood; they differ only about grave sins all laws condemn — the verifiers of our school say they are protected, and the Muʿtazila say reason alone shows such acts are vile. All agree our Prophet ﷺ never violated religion's fundamentals before his mission; his well-known integrity is a proof of his prophethood, which the Qurʾān put to the idolaters:
 
+@ ضالا فهدى | ḍāllan fa-hadā | lost (without a way), and He guided
+@ عصمة الأنبياء | ʿiṣmat al-anbiyāʾ | the protection of prophets from sin
 > يونس 16 وقوله
-
+= [Sura 10:16: "…for I had remained among you a lifetime before it. Then will you not reason?"] Yūnus 16, and His words:
 > المؤمنون 69، ولأنه لم يؤثر أن المشركين أفحموا النبي صلى الله عليه وسلم فيما أنكر عليهم من مساوي أعمالهم بأن يقولوا فقد كنت تفعل ذلك معنا. والعائل الذي لا مال له، والفقر يسمى عَيْلَة، قال تعالى
-
+= [Sura 23:69: "Or did they not know their Messenger, so they deny him?"] al-Muʾminūn 69; and because it is not reported that the polytheists silenced the Prophet ﷺ, in what he condemned of their bad deeds, by saying "You used to do that with us." Al-ʿāʾil is one who has no wealth; poverty is called ʿayla. He, exalted, said:
 > التوبة 28 وقد أغناه الله غناءين أعظمهما غنى القلب إذ ألقى في قلبه قلة الاهتمام بالدنيا، وغنى المال حين ألهم خديجة مقارضته في تجارتها.
+= [Sura 9:28: "…and if you fear poverty (ʿaylatan), Allah will enrich you from His bounty"] at-Tawba 28. Allah enriched him with two riches, the greater of them riches of the heart, since He cast into his heart little concern for the world; and riches of wealth, when He inspired Khadīja to enter a trade partnership with him.
 > وحذفت مفاعيل { فآوى } ، { فهدى } ، { فأغنى } للعلم بها من ضمائر الخطاب قبلها، وحدفُها إيجاز، وفيه رعاية على الفواصل.
+= The objects of {fa-āwā}, {fa-hadā} and {fa-aghnā} were omitted because they are known from the pronouns of address before them; and their omission is concision, and in it is a regard for the rhymes.
+~ "I lived among you a lifetime before it" (Yūnus 10:16); "did they not know their Messenger?" (al-Muʾminūn 23:69). And the idolaters never silenced him with "You used to do the same." "ʿĀʾil" is one without wealth (ʿayla, poverty, at-Tawba 9:28). Allah enriched him twice: with a rich heart, unconcerned with worldly things, and with wealth, by inspiring Khadīja to take him as her trading partner. "You" is left out after "gave refuge", "guided" and "enriched" because it is obvious — concise, and it keeps the rhyme.
+
+@ عائلا فأغنى | ʿāʾilan fa-aghnā | poor, and He enriched
 
 ### 9,10,11
 > الفاء الأولى فصيحة. وأما تفيد شرطاً مقدراً تقديره مهما يكن من شيء، فكان مفادها مشعراً بشرط آخر مقدر هوالذي اجتلبت لأجله فاء الفصيحة، وتقدير نظم الكلام إذ كنت تعلم ذلك وأقررت به فعليك بشكر ربك، وبيّن له الشكر بقوله { أمّا اليتيم فلا تقهر } الخ.
+= The first fā is the fā of eloquence (faṣīḥa). And ammā conveys an implied condition whose supposition is "whatever may be the case"; so its import intimates another implied condition, which is what the fā of eloquence was brought for. The supposed order of the speech is: since you know that and have acknowledged it, then you must thank your Lord; and He made clear to him the thanks by His words {So as for the orphan, do not oppress} etc.
 > وقد جُعل الشكر هنا مناسباً للنعمة المشكور عليها وإنما اعتبر تقدير إذا أردتَ الشكر، لأن شكر النعمة تنساق إليه النفوس بدافع المروءة في عرف الناس، وصُدر الكلام بـــ أما التفصيلية لأنه تفصيل لمجمل الشكر على النعمة. ولما كانت أمَّا بمعنى ومهما يكن شيء، قرن جوابها بالفاء. واليتيم مفعول لفعل { فلا تقهر }.
+= Here the thanks was made fitting to the blessing being thanked for. It was considered as supposing "if you want to give thanks" because thanking for a blessing is what souls are driven to by the impulse of manliness in people's custom. The speech was begun with the detailing ammā because it is a detailing of the summary of thanks for the blessing. And since ammā is in the sense of "whatever may be", its answer is coupled with the fā. And the orphan is the object of the verb {do not oppress}.
 > وقدم للاهتمام بشأنه ولهذا القصد لم يؤت به مرفوعاً وقد حصل مع ذلك الوفاء باستعمال جواب أما أن يكون مفصولاً عن أما بشيء كراهية موالاة فاء الجواب لحرف الشرط.
+= It was put first out of concern for his matter, and for this purpose it was not brought in the nominative. Along with that, the usage of the answer of ammā being separated from ammā by something — out of dislike of the fā of the answer following directly on the conditional particle — was fulfilled.
 > ويظهر أنهم ما التزموا الفصل بين أما وجوابها بتقديم شيء من علائق الجواب إلا لإِرادة الاهتمام بالمقدم لأن موقع أما لا يخلو عن اهتمام بالكلام اهتماماً يرتكز في بعض أجزاء الكلام، فاجتلاب أما في الكلام أثر للاهتمام وهو يقتضي أن مثار الاهتمام بعض متعلِّقات الجملة، فذلك هو الذي يعتنون بتقديمه وكذلك القول في تقديم { السائل } وتقديم { بنعمة ربك } على فعليهما.
+= It appears that they only kept to separating between ammā and its answer by putting first something connected with the answer out of the wish to give importance to what is put first; because the position of ammā is not free of a concern for the speech that centres on some parts of the speech; so bringing in ammā is a trace of concern, and it requires that the source of the concern be some of the complements of the clause; that is what they take care to put first. And the same is said about putting {the one who asks} and {the blessing of your Lord} before their verbs.
 > وقد قوبلت النعم الثلاث المتفرع عليها هذا التفصيل بثلاثة أعمال تقابلها. فيجوز أن يكون هذا التفصيل على طريقة اللف والنشر المرتب.
+= The three blessings, from which this detailing branches, were matched with three actions corresponding to them. So this detailing may be by way of ordered "folding and unfolding" (laff wa-nashr murattab).
+~ "So as for…": the "fa" implies "since you know and acknowledge this, then thank your Lord", and "ammā" lays out what that thanks consists of: "as for the orphan, do not oppress him…" — each thanks suited to its blessing, as decent people naturally repay a kindness. "Ammā" needs "fa" in its answer, and a word placed between them, which is why "the orphan" (an object) comes first, also for emphasis; likewise "the one who asks" and "the favour of your Lord". The three favours are answered by three duties, perhaps in matching order (laff wa-nashr).
 
+@ فأما اليتيم فلا تقهر | fa-ammā l-yatīma fa-lā taqhar | so as for the orphan, do not oppress him
+@ لف ونشر | laff wa-nashr | "folding and unfolding": items later answered in order
 > وذلك ما درج عليه الطيبي، ويجري على تفسير سفيان بن عيينة { السائل } بالسائل عن الدين والهدى، فقوله { فأما اليتيم فلا تقهر } مقابل لقوله
-
+= That is what aṭ-Ṭībī proceeded on, and it runs with the interpretation of Sufyān ibn ʿUyayna of {the one who asks} as one who asks about religion and guidance. So His words {So as for the orphan, do not oppress} are inevitably the counterpart of His words:
 > الضحى 6 لا محالة، أي فكما آواك ربك وحفظك من عوارض النقص المعتاد لليُتم، فكن أنت مُكرماً للأيتام رفيقاً بهم، فجمع ذلك في النهي عن قهره، لأن أهل الجاهلية كانوا يقهرون الأيتام ولأنه إذا نهى عن قهر اليتيم مع كثرة الأسباب لقهره لأن القهر قد يصدر من جراء القلق من مطالب حاجاته فإن فلتات اللسان سريعة الحصول كما قال تعالى
-
+= [Sura 93:6: "Did He not find you an orphan and give refuge?"] aḍ-Ḍuḥā 6; i.e. just as your Lord gave you refuge and preserved you from the deficiencies customary to orphanhood, so be honouring to orphans and gentle with them. He gathered that in forbidding oppressing him, because the people of the Jāhiliyya used to oppress orphans; and because if he forbade oppressing the orphan, despite the many causes for oppressing him — for oppression may issue from vexation at the demands of his needs, and slips of the tongue happen quickly, as He, exalted, said:
 > الإسراء 23 وقال
-
+= [Sura 17:23: "…say not to them 'uff', and do not repel them…"] al-Isrāʾ 23; and He said:
 > الإسراء 28. والقهر الغلبة والإذلال وهو المناسب هنا، وتكون هذه المعاني بالفِعل كالدَّعّ والتحقير بالفعل وتكون بالقول قال تعالى
-
+= [Sura 17:28: "And if you turn away from them… then speak to them a gentle word"] al-Isrāʾ 28. Qahr is overpowering and humiliating, and that is what fits here. These meanings may be by action, like repulsing and belittling by action; and they may be by word — He, exalted, said:
 > النساء 5، وتكون بالإِشارة مثل عُبوس الوجه، فالقهر المنهي عنه هو القهر الذي لا يعامَل به غير اليتيم في مثل ذلك فأما القهر لأجل الاستصلاح كضرب التأديب فهو من حقوق التربية قال تعالى
-
+= [Sura 4:5: "…and speak to them words of kindness"] an-Nisāʾ 5 — and they may be by gesture, like frowning. So the oppression forbidden is oppression with which someone other than an orphan would not be treated in a like case; as for compulsion for the sake of reform, like disciplinary striking, that is among the rights of upbringing. He, exalted, said:
 > البقرة 220. وقوله { وأما السائل فلا تنهر } مقابل قوله
+= [Sura 2:220: "…And they ask you about orphans. Say: Improvement for them is best"] al-Baqara 220. And His words {And as for the one who asks, do not repel} are the counterpart of His words:
+~ So aṭ-Ṭībī, with Sufyān ibn ʿUyayna's reading of "the one who asks" as one asking about religion and guidance. "Do not oppress the orphan" answers "He found you an orphan and sheltered you": as Allah protected you from an orphan's usual lacks, honour orphans and be kind to them — against the pre-Islamic habit of oppressing them, and since caring for an orphan's needs can provoke impatience and hasty words (compare al-Isrāʾ 17:23, 28). "Qahr" is overpowering and humiliating — by deed (pushing away, belittling), by word (an-Nisāʾ 4:5), or by look (frowning) — treating an orphan in a way one would not treat others. Correction for his good, like disciplinary smacking, is part of upbringing ("improvement for them is best", al-Baqara 2:220). "As for the one who asks, do not repel him" answers
 
+@ وأما السائل فلا تنهر | wa-ammā s-sāʾila fa-lā tanhar | and as for the one who asks, do not repel him
 > الضحى 7 لأن الضلال يستعدي السؤال عن الطريق، فالضال معتبر من نصف السائلين.
-
+= [Sura 93:7: "And He found you lost and guided"] aḍ-Ḍuḥā 7, because being lost prompts asking about the road; so the lost one is counted among the askers.
 > والسائل عن الطريق قد يتعرض لحماقة المسؤول كما قال كعب
-
+= And one who asks about the road may be exposed to the folly of the one asked, as Kaʿb said: [verse not shown at the source]
 > فجعل الله الشكر عن هدايته إلى طريق الخير أن يوسع باله للسائلين.
+= So Allah made the thanks for His guiding him to the road of good that he give the askers ample room.
 > فلا يختص السائلُ بسائل العطاء بل يشمل كل سائل وأعظم تصرفات الرسول صلى الله عليه وسلم بإرشاد المسترشدين، وروي هذا التفسير عن سفيان بن عيينة.
+= So the asker is not limited to one who asks for a gift, but includes every asker; and the greatest of the Messenger's ﷺ dealings is guiding those who seek guidance. This interpretation is narrated from Sufyān ibn ʿUyayna.
 > روى الترمذي عن أبي سعيد الخدري أن رسول الله صلى الله عليه وسلم قال
-
+= At-Tirmidhī narrated from Abū Saʿīd al-Khudrī that the Messenger of Allah ﷺ said:
 > " إن الناس لكم تبع وإن رجالاً يأتونكم من أقطار الأرض يتفقهون فإذا أتوكم فاستَوْصوا بهم خيراً "
+= "People will follow you, and men will come to you from the regions of the earth seeking understanding of the religion; so when they come to you, treat them well."
+~ "He found you lost and guided you": one who is lost asks the way, and may meet a foolish answer (as Kaʿb's verse says), so thanks for guidance is patience with those who ask. "The one who asks" includes every questioner, not just beggars — and guiding seekers was the Prophet's ﷺ greatest work (Sufyān ibn ʿUyayna). Abū Saʿīd reports the Prophet ﷺ: "People will follow you, and men will come from all over the earth to learn the religion; treat them well."
 
 > قال هارون العبدي كنا إذا أتيْنا أبا سعيد يقول مرحباً بوصية رسول الله صلى الله عليه وسلم.
+= Hārūn al-ʿAbdī said: When we came to Abū Saʿīd, he would say: Welcome to the bequest of the Messenger of Allah ﷺ.
 > والتعريف في { السائل } تعريف الجنس فيعم كل سائل، أي عمّا يُسال النبي صلى الله عليه وسلم عن مثله. ويكون النشر على ترتيب اللف. فإن فسر { السائل } بسائل معروف كان مقابل قوله
-
+= The definiteness in {the one who asks} is the definiteness of genus, so it includes every asker — i.e. about such things as the Prophet ﷺ is asked about. And the unfolding is in the order of the folding. But if {the one who asks} is interpreted as one asking for a favour, it is the counterpart of His words:
 > الضحى 8 وكان من النشر المشوش، أي المخالف لترتيب اللف، وهو ما درج عليه «الكشاف». والنهر الزجر بالقول مثل أن يقول إليك عني.
+= [Sura 93:8: "And He found you poor and enriched"] aḍ-Ḍuḥā 8, and it is of jumbled unfolding, i.e. contrary to the order of the folding; and that is what the Kashshāf proceeded on. Nahr is rebuking by word, like saying "Get away from me."
 > ويستفاد من النهي عن القهر والنهر النهي عما هو أشد منهما في الأذى كالشتم والضرب والاستيلاء على المال وتركه محتاجاً وليس من النهر نهي السائل عن مخالفة آداب السؤال في الإِسلام. وقوله { وأما بنعمة ربك فحدث } مقابل قوله
-
+= And from the prohibition of oppression and repelling is derived the prohibition of what is harsher than them in harm, like reviling, beating, seizing wealth and leaving him in need. And forbidding the asker from violating the etiquette of asking in Islam is not part of repelling. And His words {And as for the blessing of your Lord, proclaim} are the counterpart of His words:
 > الصحى 8. فإن الإغناء نعمة فأمره الله أن يظهر نعمة الله عليه بالحديث عنها وإعلان شكرها.
+= [Sura 93:8: "And He found you poor and enriched"] aḍ-Ḍuḥā 8; for enriching is a blessing, so Allah commanded him to show Allah's blessing on him by speaking of it and announcing thanks for it.
 > وليس المراد بنعمة ربك نعمة خاصة وإنما أريد الجنس فيفيد عموماً في المقام الخَطابي، أي حدث ما أنعم الله به عليك من النعم، فحصل في ذلك الأمر شكر نِعمة الإِغناء، وحصل الأمر بشكر جميع النعم لتكون الجملة تذييلاً جامعاً.
-> فإن جعل قوله { وأما السائل فلا تنهر } مقابل قوله { ووجدك عائلاً فأغنى } على طريقة اللف والنشر المشوش كان قوله { وأما بنعمة ربك فحدث } مقابل قوله
+= What is meant by the blessing of your Lord is not a specific blessing; rather the genus is meant, so it conveys generality in the rhetorical setting; i.e. speak of the blessings Allah bestowed on you. So in that command there is thanks for the blessing of enriching, and there is the command to thank for all blessings, so that the clause is a comprehensive concluding tail.
+~ Abū Saʿīd would greet students: "Welcome to the bequest of the Messenger of Allah ﷺ." "The one who asks" covers every questioner about such matters, in matching order. If it means a beggar, it answers "found you poor and enriched you", in reversed order (as in the Kashshāf). "Nahr" is driving away with words ("Get away from me!"); worse harm — insults, blows, taking his money — is forbidden all the more, though correcting someone who breaks Islam's etiquette of asking is not "repelling". "As for the favour of your Lord, speak of it" answers the gift of wealth: show it by speaking of it and openly giving thanks. But "favour" here means every favour, so it is also a closing command to give thanks for all blessings.
 
+@ وأما بنعمة ربك فحدث | wa-ammā bi-niʿmati rabbika fa-ḥaddith | and as for the favour of your Lord, speak (of it)
+> فإن جعل قوله { وأما السائل فلا تنهر } مقابل قوله { ووجدك عائلاً فأغنى } على طريقة اللف والنشر المشوش كان قوله { وأما بنعمة ربك فحدث } مقابل قوله
+= And if His words {And as for the one who asks, do not repel} are made the counterpart of His words {And He found you poor and enriched}, by way of jumbled folding and unfolding, then His words {And as for the blessing of your Lord, proclaim} are the counterpart of His words:
 > الضحى 7 على طريقة اللف والنشر المشوش أيضاً. وكان المراد بنعمة ربه نعمة الهداية إلى الدين الحق.
+= [Sura 93:7: "And He found you lost and guided"] aḍ-Ḍuḥā 7, by way of jumbled folding and unfolding too; and what is meant by the blessing of his Lord is the blessing of guidance to the true religion.
 > والتحديث الإِخبار، أي أخْبِر بما أنعم الله عليك اعترافاً بفضله، وذلك من الشكر، والقول في تقديم المجرور وهو { بنعمة ربك } على متعلَّقه كالقول في تقديم { فأما اليتيم فلا تقهر وأما السائل فلا تنهر }.
+= Taḥdīth is informing; i.e. inform of what Allah bestowed on you, in acknowledgement of His favour, and that is part of thanks. What is said about putting the prepositional phrase {of the blessing of your Lord} before what it attaches to is like what is said about putting first in {So as for the orphan, do not oppress, and as for the one who asks, do not repel}.
 > والخطاب للنبيء صلى الله عليه وسلم فمقتضى الأمر في المواضع الثلاثة أن تكون خاصة به، وأصل الأمر الوجوب، فيعلم أن النبي صلى الله عليه وسلم واجب عليه ما أمر به، وأما مخاطبة أمته بذلك فتجري على أصل مساواة الأمة لنبيها فيما فرض عليه ما لم يدلّ دليل على الخصوصية، فأما مساواة الأمة له في منع قهر اليتيم ونهر السائل فدلائله كثيرة مع ما يقتضيه أصل المساواة.
+= The address is to the Prophet ﷺ, so what the command requires in the three places is that it be specific to him; and the basic meaning of a command is obligation, so it is known that what he was commanded is obligatory on the Prophet ﷺ. As for addressing his community with that, it runs on the principle of the community's equality with its Prophet in what was made obligatory on him, as long as no proof indicates specificity. As for the community's equality with him in the prohibition of oppressing the orphan and repelling the asker, its proofs are many, along with what the principle of equality requires.
 > وأما مساواة الأمة له في الأمر بالتحدث بنعمة الله فإن نعم الله على نبيه صلى الله عليه وسلم شتّى منها ما لا مطمع لغيره من الأمة فيه مثل نعمة الرسالة ونعمة القرآن ونحو ذلك من مقتضيات الاصطفاء الأكبر، ونعمة الرب في الآية مُجملة.
+= As for the community's equality with him in the command to speak of Allah's blessing: Allah's blessings on His Prophet ﷺ are various; among them are those which no one else of the community can hope for, like the blessing of the message, the blessing of the Qurʾān, and the like of what the supreme election entails; and the blessing of the Lord in the verse is unspecified.
+~ If "the one who asks" answers "poor", then "the favour of your Lord" answers "lost and guided", meaning the favour of guidance to the true religion. "Speak" means declare what Allah gave you, acknowledging His grace — a form of thanks; "your Lord's favour" comes first for emphasis, as above. The commands are addressed to the Prophet ﷺ and binding on him; the Umma shares them unless there is proof otherwise. Abundant proofs show the Umma shares the duties toward orphans and questioners. "Speaking of Allah's favour" is more complex: some of his favours — the message, the Qurʾān, his supreme selection — no one else can have, and the verse names no particular favour.
 
 > فنعم الله التي أنعم بها على نبيه صلى الله عليه وسلم كثيرة منها ما يجب تحديثه به وهو تبليغه الناس أنه رسول من الله وأن الله أوحى إليه وذلك داخل في تبليغ الرسالة وقد كان يُعلم الناسَ الإِسلام فيقول لمن يخاطبه أن تشهد أن لا إلٰه إلا الله وأني رسول الله.
+= For the blessings Allah bestowed on His Prophet ﷺ are many: among them is what he is obliged to speak of, namely conveying to people that he is a messenger from Allah and that Allah revealed to him — and that falls under conveying the message. He used to teach people Islam, saying to whomever he addressed: that you bear witness that there is no god but Allah and that I am the Messenger of Allah.
 > ومنها تعريفه الناس ما يجب له من البر والطاعة كقوله لمن قال له
-
+= And among them is acquainting people with the piety and obedience due to him, like his saying to the one who said to him
 > " اعدل يا رسول الله فقال أيأمنُني الله على وحيه ولا تأمنوني "
-
+= "'Be just, O Messenger of Allah!' He said: Does Allah trust me with His revelation, and you do not trust me?"
 > ، ومنها ما يدخل التحديث به في واجب الشكر على النعمة فهذا وجوبه على النبي صلى الله عليه وسلم خالص من عُروض المعارض لأن النبي صلى الله عليه وسلم معصوم من عروض الرياء ولا يظن الناس به ذلك فوجوبه عليه ثابت.
+= And among them is that whose being spoken of falls under the obligation of thanks for the blessing; this one's obligation on the Prophet ﷺ is free of the occurrence of any opposing factor, because the Prophet ﷺ is protected from the occurrence of showing off, and people do not suspect him of it; so its obligation on him is firm.
 > وأما الأمة فقد يكون التحديث بالنعمة منهم محفوفاً برياء أو تفاخر. وقد ينكسر له خاطر من هو غير واجد مثل النعمة المتحدث بها.
+= As for the community, speaking of a blessing from them may be surrounded by showing off or boasting; and the heart of one who does not have the like of the blessing spoken of may be broken by it.
 > وهذا مجال للنظر في المعارضة بين المقتضي والمانع، وطريقة الجمع بينهما إن أمكن أو الترجيح لأحدهما.
+= This is a field for considering the conflict between what requires and what prevents, and the way of reconciling them if possible, or preferring one of them.
+~ Some of his favours he had to proclaim: that he is Allah's Messenger receiving revelation — part of conveying the message ("bear witness that there is no god but Allah and that I am the Messenger of Allah"); the reverence and obedience owed him — "Does Allah trust me with His revelation and you do not trust me?" to one who demanded he be just; and others as part of thanks, which for him was purely obligatory, since he was immune from showing off and no one suspected him of it. For the Umma, speaking of blessings may involve showing off or boasting, or hurt someone who lacks them; so one must weigh what calls for it against what forbids it, reconciling them or preferring one.
+
 > وفي «تفسير الفخر» سئل أمير المؤمنين علي رضي الله عنه عن الصحابة فأثنى عليهم فقالوا له فحدثنا عن نفسك فقال مهلاً فقد نهى الله عن التزكية، فقيل له أليس الله تعالى يقول { وأما بنعمة ربك فحدث } فقال فإني أُحدِّث كنتُ إذا سُئلتُ أعطيت. وإذا سُكِت ابتديت، وبين الجوانح علم جَم فاسألوني.
+= In the Tafsīr of al-Fakhr: The Commander of the Faithful ʿAlī, may Allah be pleased with him, was asked about the Companions and praised them. They said to him: Then tell us about yourself. He said: Gently — Allah has forbidden self-praise. It was said to him: Does not Allah, exalted, say {And as for the blessing of your Lord, proclaim}? He said: Then I will proclaim: when I was asked, I gave; and when people were silent, I began; and between the ribs is abundant knowledge, so ask me.
 > فمن العلماء من خَص النعمة في قوله { بنعمة ربك } بنعمة القرآن ونعمة النبوءة وقاله مجاهد. ومن العلماء من رأى وجوب التحدث بالنعمة. رواه الطبري عن أبي نضرة.
-
+= Some scholars restricted the blessing in His words {the blessing of your Lord} to the blessing of the Qurʾān and the blessing of prophethood; Mujāhid said that. And some scholars held the obligation of speaking of blessing; aṭ-Ṭabarī narrated it from Abū Naḍra.
 > وقال القرطبي الخطاب للنبيء صلى الله عليه وسلم والحكم عام له ولغيره. قال عياض في «الشفاء» «وهذا خاص له عام لأمته».
+= Al-Qurṭubī said: The address is to the Prophet ﷺ, and the ruling is general for him and others. ʿIyāḍ said in ash-Shifāʾ: "This is specific to him and general for his community."
 > وعن عَمرو بن ميمون إذا لقي الرجل من إخوانه من يثق به يقول له رزق الله من الصلاة البارحةَ كذا وكذا، وعن عبد الله بن غالب أنه كان إذا أصبح يقول لقد رزقني الله البارحةَ كَذا، قرأتُ كذا، صليت كذا، ذكرت الله كذا، فقلنا له يا أبا فراس إن مثلك لا يقول هذا، قال يقول الله تعالى { وأما بنعمة ربك فحدث } وتقولون أنتم لا تحدث بنعمة الله.
+= From ʿAmr ibn Maymūn: when a man met one of his brothers whom he trusted, he would say to him: Allah granted me of prayer last night such-and-such. And from ʿAbd Allāh ibn Ghālib: when he woke he would say: Allah granted me last night such-and-such: I recited such-and-such, prayed such-and-such, remembered Allah such-and-such. We said to him: O Abū Firās, the like of you does not say this. He said: Allah, exalted, says {And as for the blessing of your Lord, proclaim}, and you say: do not speak of Allah's blessing!
 > وذكر ابن العربي عن أيوب قال دخلت على أبي رجاء العطاردي فقال لقد رزق الله البارحة صليت كذا، وسبحت كذا، قال أيوب فاحتملت ذلك لأبي رجاء.
+= Ibn al-ʿArabī mentioned from Ayyūb, who said: I went in to Abū Rajāʾ al-ʿUṭāridī, and he said: Allah granted me last night: I prayed such-and-such and glorified such-and-such. Ayyūb said: I tolerated that from Abū Rajāʾ.
 > وعن بعض السلف أن التحدث بالنعمة تكون للثقة من الإخوان ممن يثق به قال ابن العربي إن التحدث بالعمل يكون بإخلاص من النية عند أهل الثقة فإنه ربما خرج إلى الرياء وإسَاءة الظن بصاحبه.
-> وذكر الفخر والقرطبي عن الحسن بن علي إذا أصبتَ خيراً أوعملتَ خيراً فحدث به الثقة من إخوانك.
+= From some of the Salaf: speaking of blessing is to a trusted one among one's brothers whom one trusts. Ibn al-ʿArabī said: speaking of one's deeds is with sincerity of intention to people of trust, for it may go out into showing off and others thinking ill of the one who does it.
+~ Ar-Rāzī relates that ʿAlī, asked about himself after praising the Companions, said Allah forbade self-praise; reminded of this verse, he said: "Then I will speak: when asked, I gave; when people fell silent, I spoke first; and my breast holds much knowledge — so ask me." Mujāhid limited the favour to the Qurʾān and prophethood; Abū Naḍra (via aṭ-Ṭabarī) held speaking of blessings obligatory. Al-Qurṭubī and ʿIyāḍ: addressed to him, binding on the Umma too. ʿAmr ibn Maymūn would tell a trusted friend how much he had prayed the night before; ʿAbd Allāh ibn Ghālib did the same each morning, citing this verse when rebuked; Ayyūb let it pass from Abū Rajāʾ al-ʿUṭāridī. Some early scholars said to speak only to trusted friends; Ibn al-ʿArabī: speak of your deeds sincerely and only to the trustworthy, since it can slide into showing off and invite suspicion.
 
+> وذكر الفخر والقرطبي عن الحسن بن علي إذا أصبتَ خيراً أوعملتَ خيراً فحدث به الثقة من إخوانك.
+= Al-Fakhr and al-Qurṭubī mentioned from al-Ḥasan ibn ʿAlī: If you attain some good or do some good, tell it to the trusted one among your brothers.
 > قال الفخر إلا أن هذا إنما يحسن إذا لم يتضمن رياء وظن أن غيره يقتدي به.
+= Al-Fakhr said: Except that this is only good when it does not involve showing off and he thinks that someone else will follow his example.
+~ Al-Ḥasan ibn ʿAlī: tell a trusted brother of good you received or did. Ar-Rāzī: that is good only when free of showing off and likely to inspire others to follow.
 

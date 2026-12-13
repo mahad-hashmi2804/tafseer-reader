@@ -1,88 +1,144 @@
 ### 1
 > افتتاح السورة بالتبات مشعر بأنها نزلت لتوبيخ ووعيد، فذلك براعة استهلال مثل ما تفتتح أشعار الهجاء بما يؤذن بالذم والشتم ومنه قوله تعالى
-
+= Opening the sūra with "perishing" (tabāb) signals that it was revealed for rebuke and threat; that is "excellence of opening" (barāʿat al-istihlāl), like how satirical poems open with what announces blame and abuse. Of it is His words, exalted:
 > المطففين 1 إذ افتتحت السورة المشتملة على وعيد المطففين للفظ الويل ومن هذا القبيل قول عبد الرحمان بن الحكم من شعراء «الحماسة»
-
+= [Sura 83:1: "Woe to those who give less"] al-Muṭaffifīn 1, where the sūra containing the threat to those who give short measure was opened with the word "woe". Of this kind is the saying of ʿAbd ar-Raḥmān ibn al-Ḥakam, of the poets of the Ḥamāsa: [verse not shown at the source]
 > وقول أبي تمام في طالعةِ هجاء
-
+= And the saying of Abū Tammām at the opening of a satire: [verse not shown at the source]
 > ومنه أخذ أبو بكر بن الخازن قوله في طالع قصيدة هناء بمولد
-
+= And from it Abū Bakr ibn al-Khāzin took his saying at the opening of an ode of congratulation on a birth: [verse not shown at the source]
 > والتَّبُّ الخسران والهلاك، والكلام دعاء وتقريع لأبي لهب دافع الله به عن نبيه بمثل اللفظ الذي شَتَم به أبو لهب محمداً صلى الله عليه وسلم جزاءً وفاقاً.
+= Tabb is loss and perdition. The speech is an imprecation and rebuke of Abū Lahab, with which Allah defended His Prophet, with the like of the very word with which Abū Lahab had reviled Muḥammad ﷺ — a fitting requital.
 > وإسناد التبّ إلى اليدين لِما روي من أن أبا لهب لما قال للنبي «تباً لك سائرَ اليوم ألهذا جمعتنا» أخذ بيده حجراً ليرميه به.
+= Attributing perishing to the two hands is because of what was narrated: that when Abū Lahab said to the Prophet "May you perish (tabban laka) for the rest of the day! Is it for this you gathered us?", he took a stone in his hand to throw at him.
+~ "Perish the hands of Abū Lahab": opening with "perish" signals rebuke and threat from the start — a fitting opening, as satirical poems begin with abuse and al-Muṭaffifīn opens with "Woe" (examples from ʿAbd ar-Raḥmān ibn al-Ḥakam, Abū Tammām and Abū Bakr ibn al-Khāzin). "Tabb" is loss and ruin: a curse on Abū Lahab in the very words he used against the Prophet ﷺ — "May you perish for the rest of the day! Is this why you gathered us?" — fitting retribution. The "hands" because he picked up a stone to throw at him.
+
+@ تبت | tabbat | perished; may (they) perish
+@ براعة الاستهلال | barāʿat al-istihlāl | an opening that hints at the theme
 > وروي عن طارق المحاربي قال «بينا أنا بسوق ذي المجاز إذا أنا برجل حديث السن يقول أيها الناس قولوا لا إلٰه إلا الله تفلحوا، وإذا رجل خلفَه يرميه قد أدمى ساقيه وعرقوبيه ويقول «يا أيها الناس إنه كذاب فلا تصدقوه». فقلت من هذا؟
+= It is narrated from Ṭāriq al-Muḥāribī, who said: "While I was in the market of Dhū al-Majāz, there was a young man saying: O people, say 'There is no god but Allah' and you will prosper. And there was a man behind him pelting him, who had bloodied his shins and heels, saying: 'O people, he is a liar, so do not believe him.' I said: Who is this?
 > فقالوا هذا محمد يزعم أنه نبي، وهذا عمه أبو لهب، فوقع الدعاء على يديه لأنهما سبب أذى النبي صلى الله عليه وسلم كما يقال للذي يتكلم بمكروه «بفيك الحجارة أو بفيك الكثكث». وقول النابغة
-
+= They said: This is Muḥammad, who claims he is a prophet, and this is his uncle Abū Lahab." So the imprecation fell on his hands because they were the means of harming the Prophet ﷺ — as one says to someone who speaks something hateful, "Stones in your mouth!" or "Dust in your mouth!" And the saying of an-Nābigha: [verse not shown at the source]
 > ويقال بضد ذلك للذي يقول كلاماً حسناً لا فُضَّ فُوك، وقال أعرابي من بني أسد
-
+= And conversely one says to someone who says something good, "May your mouth not be broken!" And a Bedouin of Banū Asad said: [verse not shown at the source]
 > لأنه دعاه لِما نابه من العدوِّ للنَّصر، والنصر يكون بعمل اليد بالضرب أو الطعن.
+= — because he called on him for help against the enemy that befell him, and help is by the work of the hand, striking or stabbing.
 > وأبو لهب هو عبد العزى بن عبد المطلب وهو عمّ النبي صلى الله عليه وسلم وكنيته أبو عتبة تكنية باسم ابنه، وأمّا كنيته بأبي لهب في الآية فقيل كان يكنّى بذلك في الجاهلية لحسنه وإشراقِ وجهه وأنه اشتهر بتلك الكنية كما اقتضاه حديث طارق المحاربي، ومثله حديث عن ربيعة بن عباد الديلي في «مسند أحمد»، فسماه القرآن بكنيته دون اسمه لأن في اسمه عبادة العزى، وذلك لا يُقره القرآن، أو لأنه كان بكنيته أشهر منه باسمه العَلَمِ،
+= Abū Lahab is ʿAbd al-ʿUzzā ibn ʿAbd al-Muṭṭalib, the uncle of the Prophet ﷺ; his kunya was Abū ʿUtba, from the name of his son. As for his being called Abū Lahab in the verse, it is said he was called that in the Jāhiliyya for his handsomeness and the brightness of his face, and that he became famous by that kunya, as the hadith of Ṭāriq al-Muḥāribī requires; and like it is a hadith from Rabīʿa ibn ʿAbbād ad-Dīlī in the Musnad of Aḥmad. So the Qurʾān named him by his kunya rather than his name, because his name contains worship of al-ʿUzzā, which the Qurʾān does not endorse; or because he was better known by his kunya than by his proper name;
 > أو لأن في كنيته ما يتأتى به التوجيه بكونه صائراً إلى النار، وذلك كناية عن كونه جهنمياً، لأن اللهب ألسنةُ النار إذا اشتعلت وزال عنها الدخان.
+= or because in his kunya there is what allows the double-meaning (tawjīh) of his ending up in the Fire — that being a metonym for his being of Hell, because lahab is the tongues of fire when it blazes and the smoke has left it.
+~ Ṭāriq al-Muḥāribī saw, at the Dhū al-Majāz market, a young man calling "Say: there is no god but Allah and you will prosper", while a man behind him stoned him till his legs bled, shouting "He is a liar!" — Muḥammad ﷺ and his uncle Abū Lahab. So the curse falls on the hands that harmed him, as one says "stones in your mouth" to a foul speaker (or "may your mouth not be broken" to a fine one), and hands stand for help, which comes by striking. Abū Lahab was ʿAbd al-ʿUzzā ibn ʿAbd al-Muṭṭalib, the Prophet's ﷺ uncle, also called Abū ʿUtba. "Abū Lahab" ("father of flame") was a pre-Islamic nickname for his handsome glowing face. The Qurʾān uses it because his name honours the idol al-ʿUzzā, because he was better known by it, or because it hints at his fate in the blazing Fire.
+
+@ أبو لهب | abū lahab | "father of flame": nickname of ʿAbd al-ʿUzzā
+@ لهب | lahab | flame
 > والأبُ يطلق على ملازم ما أضيف إليه كقولهم «أبوها وَكيَّالها» وكما كني إبراهيم عليه السلام أبا الضيفان وكنَّى النبي صلى الله عليه وسلم عبدَ الرحمان بن صَخْر الدَّوْسي أبا هريرة لأنه حمل هِرَّةً في كم قميصه، وكُني شهرُ رمضان أبَا البَركات، وكني الذئب أبا جَعدةٍ والجعدة سخلة المعز لأنه يلازم طلبها لافتراسها،
+= "Abū" (father) is applied to one who is inseparable from what it is annexed to, as they say "her father and her measurer", and as Ibrāhīm, peace be upon him, was called "father of guests", and the Prophet ﷺ called ʿAbd ar-Raḥmān ibn Ṣakhr ad-Dawsī "Abū Hurayra" because he carried a kitten (hirra) in his shirt-sleeve; and the month of Ramaḍān was called "father of blessings", and the wolf was called "Abū Jaʿda" — the jaʿda being a goat kid — because he keeps after it to prey on it.
 > فكانت كنية أبي لهب صالحة موافقة لحاله من استحقاقه لهب جهنم فصار هذا التوجيه كناية عن كونه جهنمياً لينتقل من جعل أبي لهب بمعنى ملازم اللهب إلى لازم تلك الملازمة في العرف، وهو أنه من أهل جهنم وهو لزوم ادعائي مبني على التفاؤل بالأسماء ونحوها كما أشار إليه التفتزاني في مبحث العَلَمِيَّة من «شرح المفتاح» وأنشد قول الشاعر
-
+= So Abū Lahab's kunya was fit and suited to his condition of deserving the flame of Hell. So this double-meaning became a metonym for his being of Hell, moving from making Abū Lahab mean "one inseparable from flame" to the customary entailment of that inseparability, namely that he is of the people of Hell. And that is a claimed entailment based on taking omens from names and the like, as at-Taftāzānī pointed out in the discussion of proper names in his Sharḥ al-Miftāḥ, and he recited the poet's saying: [verse not shown at the source]
 > وقد يكون أبو لهب كنيته الحطب كما أنبأ عنه ما روي عن أبي هريرة
-
+= And Abū Lahab may have been nicknamed "Firewood", as reported in what is narrated from Abū Hurayra:
 > " إن ابنة أبي لهب قالت للنبي صلى الله عليه وسلم إن الناس يصيحون بي ويقولون إني ابنةُ حطب النار "
-
+= "The daughter of Abū Lahab said to the Prophet ﷺ: People shout at me and say I am the daughter of the firewood of the Fire"
 > الحديث. وقرأ الجمهور لفظ { لهب } بفتح الهاء، وقرأه ابن كثير بسكون الهاء وهو لغة لأنهم كثيراً ما يسكنون عين الكلمة المتحركة مع الفاء، وقد يكون ذلك لأن { لهب } صار جزءَ عَلَم والعرب قد يغيرون بعض حركات الاسم إذا نقلوه إلى العلمية كما قالوا شُمْس بضم الشين، لشَمْس بن مالك الشاعر الذي ذكره تأبط شراً في قوله
-
+= — the hadith. The majority read the word {lahab} with fatḥa on the hāʾ, and Ibn Kathīr read it with the hāʾ vowelless; and that is a dialect, because they often make vowelless the middle radical of a word whose first radical is voweled. It may also be because {lahab} became part of a proper name, and the Arabs sometimes change some vowels of a noun when they transfer it to being a proper name — as they said Shums with ḍamma on the shīn, for Shams ibn Mālik, the poet whom Taʾabbaṭa Sharran mentioned in his saying: [verse not shown at the source]
 > قال أبو الفتح بن جنّيّ في كتاب «إعراب الحماسة» «يجوز أن يكون ضم الشين على وجه تغيير الأعلام نحو مَعدِ يكرب.
+= Abū al-Fatḥ ibn Jinnī said in the book Iʿrāb al-Ḥamāsa: "It is possible that the ḍamma on the shīn is by way of changing proper names, like Maʿdīkarib,
+~ "Abū" can mean someone always attached to something — "father of guests" for Ibrāhīm, Abū Hurayra for the man with the kitten, Ramaḍān "father of blessings", the wolf "father of the kid" it stalks. So "father of flame" suits one bound for Hell's flame — a figurative link drawn from the omen in a name (at-Taftāzānī). He may also have been called "Firewood": his daughter told the Prophet ﷺ people jeered at her as "daughter of the Fire's firewood". Ibn Kathīr reads "Lahb": a dialect form, or a change made because it is part of a name, as with "Shums" for the poet Shams ibn Mālik (Ibn Jinnī cites Maʿdīkarib,
+
 > وتَهْلُك ومَوْهَب وغُيِّر ذلك مما غُيِّر عن حال نظائره لأجل العلمية الحادثة فيه اهــــ.
+= Tahluk, Mawhab, and other things changed from the state of their counterparts because of the proper-name status that arose in them." End quote.
 > وكما قالوا أبو سُلْمى بضم السين كُنية والدِ زهير بن أبي سُلمى لأنهم نقلوا اسم سَلمى بفتح السين من أسماء النساء إلى جعله اسم رجل يكنى به لأنهم لا يكنون بأسماء النساء غالباً.
+= And as they said Abū Sulmā, with ḍamma on the sīn, the kunya of the father of Zuhayr ibn Abī Sulmā, because they transferred the name Salmā, with fatḥa on the sīn, from women's names to make it the name by which a man is called, since they mostly do not take kunyas from women's names.
 > ولذلك لم يسكن ابن كثير الهاء من قوله تعالى { ذات لهب } وقراءةُ ابن كثير قراءة أهل مكة فلعل أهل مكة اشتهرت بينهم كنية أبي لهب بسكون الهاء تحقيقاً لكثرة دورانها على الألسنة في زمانه.
+= That is why Ibn Kathīr did not make the hāʾ vowelless in His words, exalted, {dhāta lahab}. And Ibn Kathīr's reading is the reading of the people of Mecca; so perhaps the kunya Abū Lahb with a vowelless hāʾ became well known among the people of Mecca, as a lightening because of how much it circulated on tongues in his time.
 > وجملة { وتبّ } إما معطوفة على جملة { تبت يدا أبي لهب } عطف الدعاء على الدعاء إذا كان إسناد التبات إلى اليدين لأنهما آلة الأذى بالرمي بالحجارة كما في خبر طارق المحاربي، فأعيد الدعاء على جميعه إغلاظاً له في الشتم والتقريع، وتفيدُ بذلك تأكيداً لجملة { تبت يدا أبي لهب } لأنها بمعناها، وإنما اختلفتا بالكلية والجزئية، وذلك الاختلاف هو مقتضِي عطفها، وإلا لكان التوكيد غير معطوف لأن التوكيد اللفظي لا يعطف بالواو كما تقدم في سورة الكافرون.
-
+= The clause {wa-tabb} is either joined to the clause {Perish the hands of Abū Lahab}, joining imprecation to imprecation — if attributing perishing to the two hands is because they are the instrument of harm by pelting with stones, as in the report of Ṭāriq al-Muḥāribī — so the imprecation was repeated on all of him, as severity in abuse and rebuke. By that it gives emphasis to the clause {Perish the hands of Abū Lahab}, because it has its meaning; they only differ in whole and part, and that difference is what requires joining it; otherwise the emphasis would not be joined, because verbal emphasis is not joined with wāw, as went before in Sūrat al-Kāfirūn.
 > وإمّا أن تكون في موضع الحال، والواو واوَ الحال ولا تكون دعاء إنما هي تحقيق لحصول ما دُعي عليه به كقول النابغة
-
+= Or it is in the position of a circumstantial clause, the wāw being the wāw of circumstance, and it is not an imprecation but rather a confirming that what was invoked against him has happened — as an-Nābigha said: [verse not shown at the source]
 > فيكون الكلام قبله مستعملاً في الذم والشماتة به أو لطلب الازدياد، ويؤيد هذا الوجه قراءة عبد الله بن مسعود «وقد تَب» فيتمحض الكلام قبله لمعنى الذم والتحقير دون معنى طلب حصول التبات له، وذلك كقول عبد الله بن رواحة حين خروجه إلى غزوة مُؤتة التي استشهد فيها
-
+= So the speech before it would be used for blame and gloating over him, or for asking for increase. This view is supported by the reading of ʿAbd Allāh ibn Masʿūd, "wa-qad tabb" ("and he has already perished"); so the speech before it is purely in the sense of blame and contempt, not the sense of asking for perishing to befall him — like the saying of ʿAbd Allāh ibn Rawāḥa when he set out for the expedition of Muʾta in which he was martyred: [verse not shown at the source]
 > يعني ويقولوا وقد رشدا، فيصير قوله أرشدك الله من غازٍ، لمجرد الثناء والغبطة بما حصّله من الشهادة.
+= He means: and they would say, "and he was rightly guided"; so his saying "May Allah guide you aright, O warrior!" becomes merely praise and admiration for the martyrdom he attained.
+~ Tahluk, Mawhab), or "Abū Sulmā" for Zuhayr's father, from the woman's name Salmā. Ibn Kathīr keeps "dhāta lahab" (verse 3) unchanged, so his Meccan reading probably reflects how the nickname was pronounced locally from frequent use. "Wa-tabb" ("and he perished") is either a second curse on his whole person after the curse on his hands — joined by "and" because it adds the whole to the part (pure repetition would not take "and") — or a statement that the curse has come true, as Ibn Masʿūd's reading "and he has already perished" supports, making the first clause pure scorn, like Ibn Rawāḥa's verse on leaving for Muʾta (a prayer for guidance that is really praise of one already guided to martyrdom).
 
 ### 2
 > استئناف ابتدائي للانتقال من إنشاء الشتم والتوبيخ إلى الإِعلام بأنه آيس من النجاة من هذا التبات، ولا يغنيه ماله، ولا كسبه، أي لا يغني عنه ذلك في دفع شيء عنه في الآخرة.
+= An initial new sentence, to move from voicing abuse and rebuke to announcing that he has no hope of escape from this perishing, and that neither his wealth nor his earnings will avail him; i.e. that will not avail him in warding anything off him in the Hereafter.
 > والتعبير بالماضي في قوله { ما أغنى } لتحقيق وقوع عدم الإِغناء. و { ما } نافية، ويجوز أن تكون استفهامية للتوبيخ والإِنكار.
+= The past tense in His words {did not avail} is for the certainty of the non-availing occurring. {Mā} is negating; and it may be interrogative, for rebuke and denial.
 > والمال الممتلكات المتمولة، وغلب عند العرب إطلاقه على الإِبل، ومن كلام عمر «لولاَ المال الذي أحمل عليه في سبيل الله» الخ في اتقاء دعوة المظلوم، من «الموطأ»، وقال زهير
-
+= Māl is possessions taken as wealth; among the Arabs its use predominated for camels. Of ʿUmar's speech: "Were it not for the wealth (māl) on which I mount men in the path of Allah…" etc., on guarding against the prayer of the wronged, from the Muwaṭṭaʾ. And Zuhayr said: [verse not shown at the source]
 > وأهل المدينة وخيبر والبحرين يغلب عندهم على النخيل، وقد تقدم عند قوله تعالى
-
+= And among the people of Medina, Khaybar and al-Baḥrayn it predominates for date palms. It went before at His words, exalted:
 > في سورة النساء 29 وفي مواضع. { وما كَسَبَ } موصول وصلته والعائد محذوف جوازاً لأنه ضمير نصب، والتقدير وما كسبه، أي ما جمعه.
+= [Sura 4:29: "…do not consume one another's wealth unjustly"] in Sūrat an-Nisāʾ 29, and in other places. {Wa-mā kasab} is a relative and its clause, the returning pronoun being elided, permissibly, because it is an accusative pronoun; the implied meaning is "and what he earned", i.e. what he amassed.
 > والمراد به ما يملكه من غير النعَم من نقود وسلاح وربْع وعُروض وطعام، ويجوز أن يراد بماله جميع ماله، ويكون عطف { وما كسب } من ذكر الخاص بعد العام للاهتمام به، أي ما أغنى عنه ماله التالد وهو ما ورثه عن أبيه عبد المطلب وما كسبه هو بنفسه وهو طريفُه.
+= What is meant by it is what he owns other than livestock — coin, weapons, dwellings, goods and food. And it may be that by his wealth all his wealth is meant, and the joining of {and what he earned} is mentioning the particular after the general out of concern for it: i.e. neither his inherited wealth — what he inherited from his father ʿAbd al-Muṭṭalib — nor what he earned himself, his newly acquired wealth, availed him.
 > وروي عن ابن مسعود أن أبا لهب قال «إن كان ما يقول ابن أخي حقاً فأنا أفتدي نفسي يوم القيامة بمالي وولدي» فأنزل الله { ما أغنى عنه ماله وما كسب } وقال ابن عباس { ما كسب } هو ولده فإن الولد من كسب أبيه.
+= It is narrated from Ibn Masʿūd that Abū Lahab said: "If what my nephew says is true, I will ransom myself on the Day of Resurrection with my wealth and my children." So Allah revealed {His wealth did not avail him, nor what he earned}. And Ibn ʿAbbās said: {what he earned} is his children, for a child is of his father's earning.
+~ Verse 2 moves from curse to verdict: nothing will save him — neither wealth nor earnings will avail him in the Hereafter (past tense for certainty; "mā" negates, or asks in reproach). "Māl" mostly meant camels to the Arabs (ʿUmar in the Muwaṭṭaʾ; Zuhayr), but date palms in Medina, Khaybar and al-Baḥrayn. "What he earned" means other property — money, weapons, houses, goods — or, if "wealth" is all he owned, it singles out his own acquisitions besides what he inherited from ʿAbd al-Muṭṭalib. Ibn Masʿūd: Abū Lahab boasted he would ransom himself with wealth and children if his nephew was right. Ibn ʿAbbās: "what he earned" is his children, a father's earning.
+
+@ ما أغنى عنه | mā aghnā ʿanhu | did not avail him
+@ ما كسب | mā kasab | what he earned/acquired
 
 ### 3
 > بيان لجملة { ما أغنى عنه ماله وما كسب } أي لا يغني عنه شيء من عذاب جهنم. ونزل هذا القرآن في حياة أبي لهب.
+= An explanation of the clause {His wealth did not avail him, nor what he earned}: i.e. nothing will avail him against the punishment of Hell. This Qurʾān was revealed in Abū Lahab's lifetime,
 > وقد مات بعد ذلك كافراً، فكانت هذه الآية إعلاماً بأنه لا يُسلم وكانت من دلائل النبوة. والسين للتحقيق مثل قوله تعالى
-
+= and he died after that a disbeliever; so this verse was an announcement that he would not accept Islam, and it was among the proofs of prophethood. The sīn is for certainty, like His words, exalted:
 > يوسف 98. و«يصلى ناراً» يُشوَى بها ويحس بإحراقها. وأصل الفعل صلاهُ بالنار، إذا شواه، ثم جاء منه صَلي كأفعال الإِحساس مثل فرِح ومرِض. ونُصب { ناراً } على نزع الخافض.
+= [Sura 12:98: "He said: I will (sawfa) ask forgiveness for you from my Lord"] Yūsuf 98. "Yaṣlā nāran": he will be roasted by it and feel its burning. The origin of the verb is ṣalāhu bi-n-nār, when he roasted him; then ṣaliya came from it, like verbs of sensation such as fariḥa and mariḍa. {Nāran} is in the accusative by removal of the preposition.
 > ووصف النار بــــ { ذات لهب } لزيادة تقرير المناسبة بين اسمه وبين كفره إذ هو أبو لهب والنار ذات لهب.
+= Describing the fire as {of flame (dhāta lahab)} is to increase establishing the fittingness between his name and his disbelief, since he is "father of flame" and the fire is "possessed of flame".
 > وهو ما تقدم الإِيماء إليه بذكر كنيته كما قدمناه آنفاً، وفي وصف النار بذلك زيادة كشف لحقيقة النار وهو مِثل التأكيد. وبين لَفضي { لهب } الأول و { لهب } الثاني الجناس التام.
+= That is what was alluded to earlier by mentioning his kunya, as we set out just now. And in describing the fire so there is more disclosure of the reality of the fire, and it is like emphasis. Between the words {lahab} the first and {lahab} the second there is complete paronomasia (jinās tāmm).
+~ "He will burn in a fire of flame" explains why nothing will avail him. Revealed in his lifetime, and he died a disbeliever, it foretold he would never accept Islam — a proof of prophethood. The "sa-" marks certainty (compare Yūsuf 12:98). "Yaṣlā" is to roast and feel the burn. "Of flame" matches the fire to the "father of flame", as his nickname foreshadowed, and adds vividness; the two "lahab"s make a perfect pun.
+
+@ سيصلى | sa-yaṣlā | he will burn (in)
+@ جناس تام | jinās tāmm | a full pun (same word, different sense)
 
 ### 4,5
 > أعقب ذم أبي لهب ووعيدهُ بمثل ذلك لامرأته لأنها كانت تشاركه في أذى النبي صلى الله عليه وسلم وتعينه عليه. وامرأته أي زوجُه، قال تعالى في قصة إبراهيم
-
+= The blame and threat of Abū Lahab is followed by the like of that for his wife, because she shared with him in harming the Prophet ﷺ and helped him in it. "Imraʾatuhu" means his wife (zawj); He, exalted, said in the story of Ibrāhīm:
 > هود 71 وفي قصة لوط
-
+= [Sura 11:71: "And his wife (imraʾatuhu) was standing…"] Hūd 71; and in the story of Lūṭ:
 > الأعراف 83 وفي قصة نسوة يوسف
-
+= [Sura 7:83: "…except his wife; she was of those who remained behind"] al-Aʿrāf 83; and in the story of the women of Yūsuf:
 > يوسف 30. وامرأة أبي لهب هي أم جَميل، واسمها أرْوَى بنتُ حرب بن أمية وهي أخت أبي سفيان ابن حرب، وقيل اسمها العَوراء، فقيل هو وصف وأنها كانت عوراء، وقيل اسمها، وذكر بعضهم أن اسمها العَوَّاء بهمزة بعد الواو.
+= [Sura 12:30: "…The wife of al-ʿAzīz is seeking to seduce her slave boy"] Yūsuf 30. Abū Lahab's wife is Umm Jamīl, and her name is Arwā bint Ḥarb ibn Umayya, the sister of Abū Sufyān ibn Ḥarb. It is said her name was al-ʿAwrāʾ; it is said that is a description, that she was one-eyed; and it is said it is her name; and some mentioned that her name was al-ʿAwwāʾ, with a hamza after the wāw.
 > وكانت أم جميل هذه تحمل حطب العضاه والشوككِ فتضعه في الليل في طريق النبي صلى الله عليه وسلم الذي يسلك منه إلى بيته ليعقِر قدميه.
+= This Umm Jamīl used to carry the firewood of thorny trees and thorns, and put it at night on the path of the Prophet ﷺ by which he went to his house, to wound his feet.
 > فلما حصل لأبي لهب وعيد مقتبس من كنيته جُعل لامرأته وعيد مقتبَس لفظُه من فِعلها وهو حَمْل الحطب في الدنيا، فأُنذرت بأنها تحمل الحطب في جهنم ليوقَد به على زوجها، وذلك خزي لها ولزوجها إذ جعل شدة عذابه على يد أحب الناس إليه، وجعلها سبباً لعذاب أعز الناس عليها. فقوله { وامرأته } عطف على الضمير المستتر في
+= So since Abū Lahab got a threat drawn from his kunya, his wife was given a threat whose wording is drawn from her deed — carrying firewood in this world; so she was warned that she will carry firewood in Hell to kindle it on her husband. That is a disgrace for her and her husband, since the severity of his punishment was put in the hand of the person dearest to him, and she was made a cause of the punishment of the person dearest to her. So His words {and his wife} are joined to the pronoun implied in
+~ His wife, who joined in harming the Prophet ﷺ, is threatened likewise. "Imraʾa" means wife, as in Hūd 11:71, al-Aʿrāf 7:83, Yūsuf 12:30. She was Umm Jamīl, Arwā bint Ḥarb ibn Umayya, sister of Abū Sufyān (some call her al-ʿAwrāʾ — her name, or because she was one-eyed — or al-ʿAwwāʾ). She used to scatter thorny firewood at night on the Prophet's ﷺ path home to hurt his feet. As his threat came from his nickname, hers comes from her deed: she will carry firewood in Hell to fuel the fire for her husband — a disgrace for both, the one dearest to each becoming the cause of the other's torment.
 
+@ امرأته | imraʾatuhu | his wife
+@ حمالة الحطب | ḥammālata l-ḥaṭab | carrier of firewood
 > المسد 3 أي وتصلى امرأته ناراً. وقوله { حمالةُ الحطب } قرأه الجمهور برفع { حمّالةُ } على أنه صفة لامرأته فيَحتمل أنها صفتها في جهنم ويحتمل أنها صفتها التي كانت تعمل في الدّنيا بجلب حطب العضاه لتضعه في طريق النبي صلى الله عليه وسلم على طريقة التوجيه والإِيماء إلى تعليل تعذيبها بذلك. وقرأه عاصم بنصب { حمالة } على الحال من { امرأته }. وفيه من التوجيه والإِيماء ما في قراءة الرفع.
+= [Sura 111:3: "He will burn in a fire of flame"] al-Masad 3; i.e. and his wife will burn in a fire. And His words {ḥammālatu l-ḥaṭab}: the majority read {ḥammālatu} in the nominative as an attribute of "his wife"; so it may be her description in Hell, and it may be her description of what she used to do in this world — bringing firewood of thorny trees to put on the path of the Prophet ﷺ — by way of double-meaning and allusion to the cause of her punishment by it. ʿĀṣim read {ḥammālata} in the accusative, as a circumstantial of "his wife"; and it has the same double-meaning and allusion as the nominative reading.
 > وجملة { في جيدها حبل من مسد } صفة ثانية أو حال ثانية وذلك إخبار بما تعامل به في الآخرة، أي جعل لها حبل في عنقها تحمِل فيه الحطب في جهنم لإِسعار النار على زوجها جزاء مماثلاً لعملها في الدنيا الذي أغضب الله تعالى عليها.
+= The clause {around her neck is a rope of masad} is a second attribute or a second circumstantial; and it is a statement of how she will be treated in the Hereafter: i.e. a rope is placed on her neck in which she carries the firewood in Hell to stoke the fire on her husband — a requital matching her deed in this world, which angered Allah, exalted, against her.
 > والجِيد العُنق، وغلَب في الاستعمال على عنق المرأة وعلى محل القلادة منه فَقَلّ أن يذكر العُنق في وصف النساء في الشعر العربي إلا إذا كان عُنُقاً موصوفاً بالحسن وقد جمعهما امرؤ القيس في قوله
-
+= Al-jīd is the neck; its use predominated for a woman's neck and the place of the necklace on it. So it is rare that ʿunuq (neck) is mentioned in describing women in Arabic poetry, except when it is a neck described with beauty; and Imruʾ al-Qays combined them in his saying: [verse not shown at the source]
 > قال السهيلي في «الروض» «والمعروف أن يذكر العنق إذا ذكر الحَلي أو الحُسن فإنما حَسُن هنا ذِكر الجيد في حكم البلاغة لأنها امرأة والنساء تحلي أجيادَهن وأم جميل لا حلي لها في الآخرة إلا الحَبل المجعول في عنقها فلما أقيم لها ذلك مقام الحَلي ذُكر الجيد معه، ألا ترى إلى قول الأعشى
-
+= As-Suhaylī said in ar-Rawḍ: "What is customary is that the neck is mentioned when ornaments or beauty are mentioned; but mentioning the jīd here is fine by the rule of eloquence, because she is a woman, and women adorn their necks; and Umm Jamīl will have no ornament in the Hereafter except the rope placed on her neck. So since that was set for her in the place of ornament, the jīd was mentioned with it. Do you not see the saying of al-Aʿshā: [verse not shown at the source]
 > ولم يقل عن عنق، وقول الآخر
-
+= — and he did not say 'from a neck (ʿunuq)'; and the saying of another: [verse not shown at the source]
 > ولم يقل عنقها ولو قال لكان غثاً من الكلام. ا هــــ. قلت وأما قول المعري
+= — and he did not say 'her ʿunuq'; and had he said it, it would have been feeble speech." End quote. I say: As for the saying of al-Maʿarrī: [verse not shown at the source]
+~ "And his wife" joins the "he" of "he will burn" (al-Masad 111:3): she too will burn. "Ḥammālatu" (most readers, nominative) describes her in Hell, or her deeds in life hinting at why she is punished; ʿĀṣim reads "ḥammālata" (accusative), with the same double sense. "Around her neck a rope of palm fibre": in Hell she will carry firewood with a rope on her neck to stoke her husband's fire, matching what she did on earth. "Jīd" is the neck, especially a woman's as the place for a necklace; poets use "ʿunuq" for women only when praising its beauty (Imruʾ al-Qays). As-Suhaylī: "jīd" fits because women adorn their necks, and her only "necklace" in the Hereafter is this rope — compare al-Aʿshā and others, where "ʿunuq" would sound clumsy. As for al-Maʿarrī's use of "ʿunuq",
 
+@ جيدها | jīdihā | her neck (where a necklace goes)
+@ حبل من مسد | ḥablun min masad | a rope of twisted palm fibre
 > فإنما حسنه ما بين العقد والعنق من الجناس إتماماً للمجانسة التي بين الحَجْل والرجل، والتاج والحجاج، وهو مقصود الشاعر.
+= — what made it good is only the paronomasia between ʿiqd (necklace) and ʿunuq, completing the paronomasia between ḥajl (anklet) and rijl (leg), and tāj (crown) and ḥijāj (brow); and that is the poet's intent.
 > والحبْل ما يربط به الأشياء التي يراد اتصالُ بعضها ببعض وتقيدُ به الدابة والمسجون كيلا يبرح من المكان، وهو ضفير من الليف أو من سُيور جلد في طول متفاوت على حسب قوة ما يشد به أو يربط في وتدٍ أو حلقة أو شجرة بحيث يمنع المربوط به من مغادرة موضعه إلى غيره على بعد يراد، وتربط به قلوع السفن وتشد به السفن في الأرض في الشواطىء، وتقدم في قوله تعالى
-
+= Al-ḥabl is what things that are meant to be connected to each other are tied with, and with which the riding animal and the prisoner are tethered lest they leave the place. It is a plait of palm fibre or leather thongs, of varying length according to the strength of what is bound with it or tied to a peg, a ring or a tree, so as to prevent what is tied from leaving its place to another beyond an intended distance. Ships' sails are tied with it, and ships are made fast with it to land on the shores. It went before at His words, exalted:
 > في سورة آل عمران 103 وقوله
-
+= [Sura 3:103: "And hold firmly to the rope of Allah all together"] in Sūrat Āl ʿImrān 103, and His words:
 > في سورة آل عمران 112، ويقال حبله إذا ربطه. والمسدّ ليف من ليف اليمن شديد، والحِبال التي تفتل منه تكون قوية وصُلبة.
+= [Sura 3:112: "…except with a rope from Allah and a rope from the people"] in Sūrat Āl ʿImrān 112. One says ḥabalahu when he tied him. Al-masad is a strong palm fibre of the fibres of Yemen, and the ropes twisted from it are strong and hard.
 > وقدم الخبر من قوله { في جيدها } للاهتمام بوصف تلك الحالة الفظيعة التي عوضت فيها بحبل في جيدها عن العقد الذي كانت تحلي به جيدها في الدنيا فتربط به إذ قد كانت هي وزوجها من أهل الثراء وسادة أهل البطحاء، وقد ماتت أم جميل على الشرك.
+= The predicate in His words {around her neck} was put first out of concern for describing that horrid state in which she was given, in exchange for the necklace with which she used to adorn her neck in this world, a rope on her neck with which she is tied — since she and her husband were of the people of wealth and the chiefs of the people of al-Baṭḥāʾ. And Umm Jamīl died in shirk.
+~ — it works only because of the pun with "ʿiqd" (necklace), matching his other puns (ḥajl/rijl, tāj/ḥijāj). A "ḥabl" is a rope for tying things, tethering animals or prisoners, fastening sails and mooring ships — plaited palm fibre or leather (compare Āl ʿImrān 3:103, 112). "Masad" is tough Yemeni palm fibre making strong ropes. "Around her neck" comes first to dwell on the horror: in place of the necklace she wore as a rich lady of Mecca's elite, a rope to bind her. Umm Jamīl died an idolater.
 

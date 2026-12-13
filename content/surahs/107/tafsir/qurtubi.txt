@@ -1,95 +1,168 @@
 ### 1,2,3,4,5,6,7
 > فيه ست مسائل: الأولى: قوله تعالى: { أَرَأَيْتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ } أي بالجزاء والحساب في الآخرة وقد تقدّم في «الفاتحة».
+= There are six issues in it. The first: His words, Exalted: "Have you seen the one who denies the dīn?" — that is, the recompense and reckoning in the Hereafter; this has passed in al-Fātiḥa.
 > و { أَرَأَيْتَ } بإثبات الهمزة الثانية إذ لا يُقال في أرأيت: رَيْت، ولكن ألف الاستفهام سهلت الهمزة ألفاً ذكره الزَّجاج.
+= "Araʾayta" is with the second hamza kept, since one does not say "rayta" for "araʾayta"; but the interrogative alif made the hamza light, turning it into an alif; az-Zajjāj mentioned it.
 > وفي الكلام حذف والمعنى: أرأيت الذي يكذب بالدين: أَمُصيب هو أم مُخْطىء.
+= There is an ellipsis in the speech; the meaning is: Have you seen the one who denies the dīn — is he right or wrong?
 > واختلِف فيمن نزل هذا فيه فذكر أبو صالح عن ابن عباس قال: نزلت في العاص بن وائل السَّهْمِيّ وقاله الكلبيّ ومقاتل. وروى الضحاك عنه قال: نزلت في رجل من المنافقين. وقال السُّدّيّ: نزلت في الوليد بن المغيرة. وقيل في أبي جهل. الضحاك: في عمرو بن عائذ.
+= There is disagreement about whom this was revealed concerning. Abū Ṣāliḥ mentioned from Ibn ʿAbbās: it was revealed about al-ʿĀṣ ibn Wāʾil as-Sahmī; al-Kalbī and Muqātil said this. Aḍ-Ḍaḥḥāk narrated from him: it was revealed about a man of the hypocrites. As-Suddī said: it was revealed about al-Walīd ibn al-Mughīra. It is also said: about Abū Jahl. Aḍ-Ḍaḥḥāk: about ʿAmr ibn ʿĀʾidh.
 > قال ابن جريج: نزلت في أبي سفيان، وكان ينحر في كل أسبوع جَزُوراً، فطلب منه يتيم شيئاً، فقَرعه بعصاه فأنزل الله هذه السورة. و { يَدُعُّ } أي يدفع، كما قال:
+= Ibn Jurayj said: it was revealed about Abū Sufyān. He used to slaughter a camel every week; an orphan asked him for something, and he struck him with his stick, so Allah revealed this sūrah. "Yaduʿʿu" means pushes, as He said:
+~ Qurṭubī lists six issues. First: "the one who denies the dīn" means the Judgement and reckoning. ("Araʾayta" keeps its second hamza, softened after the question-alif, says az-Zajjāj; and an implied "is he right or wrong?" completes the question.) Reports differ on who was meant: al-ʿĀṣ ibn Wāʾil (Ibn ʿAbbās, al-Kalbī, Muqātil), a hypocrite, al-Walīd ibn al-Mughīra, Abū Jahl, or ʿAmr ibn ʿĀʾidh; Ibn Jurayj said Abū Sufyān, who slaughtered a camel weekly yet struck an orphan who asked for some. "Yaduʿʿu" means pushes away, as in
 
 > [الطور: 13] وقد تقدّم. وقال الضحاك عن ابن عباس. { فَذَلِكَ ٱلَّذِي يَدُعُّ ٱلْيَتِيمَ } أي يدفعه عن حَقّه. قتادة: يقهره ويظلمه. والمعنى متقارِب.
+= [Sura 52:13: "The Day they are thrust (yudaʿʿūn) toward the fire of Hell with a violent thrust"] — and this has passed. Aḍ-Ḍaḥḥāk said from Ibn ʿAbbās: "That is the one who repels the orphan" — that is, pushes him away from his right. Qatāda: subdues him and wrongs him. The meaning is close.
 > وقد تقدّم في سورة «النساء» أنهم كانوا لا يُوَرّثون النساء ولا الصغار، ويقولون: إنما يحوز المال من يَطْعُن بالسنان، ويضرب بالحُسام. ورُوِي عن النبيّ صلى الله عليه وسلم أنه قال:
-
+= It has passed in Sūrat an-Nisāʾ that they did not let women or minors inherit, saying: "Wealth is only acquired by one who thrusts with the spear and strikes with the sword." And it is narrated that the Prophet ﷺ said:
 > " مَنْ ضمَّ يتيماً من المسلمين حتى يسْتَغْنِي، فقد وجبتْ له الجنة "
-
+= "Whoever takes an orphan among the Muslims into his care until he becomes independent, Paradise is due for him."
 > وقد مضى هذا المعنى في غير موضع. الثانية: قوله تعالى: { وَلاَ يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ } أي لا يأمْرُ به، من أجل بخله وتكذيبه بالجزاء. وهو مِثل قوله تعالى في سورة الحاقة:
-
+= This meaning has passed in more than one place. The second: His words, Exalted: "and does not urge the feeding of the poor" — that is, does not command it, because of his stinginess and his denial of the recompense. It is like His words, Exalted, in Sūrat al-Ḥāqqa:
 > [الحاقة: 34] وقد تقدّم. وليس الذم عامّا حتى يتناول من تركه عجزاً، ولكنهم كانوا يَبْخَلُون ويعتذرون لأنفسهم، ويقولون:
+= [Sura 69:34: "and he did not encourage the feeding of the poor"] — and this has passed. The censure is not general so as to include one who leaves it out of incapacity; but they were stingy and made excuses for themselves, saying:
+~ aṭ-Ṭūr 52:13. Ibn ʿAbbās: he pushes the orphan off his rightful share; Qatāda: crushes and wrongs him. The pre-Islamic Arabs denied women and children inheritance, saying wealth belongs to those who fight; while the Prophet ﷺ promised Paradise to whoever cares for a Muslim orphan until he is independent. Second issue: "does not urge feeding the poor" — he does not tell others to, out of stinginess and disbelief in the Recompense, as in al-Ḥāqqa 69:34. This blame does not cover someone unable to help, but those who were stingy and excused themselves, saying
 
 > [يۤس: 47]، فنزلت هذه الآية فيهم، وتوجه الذم إليهم. فيكون معنى الكلام: لا يفعلونه إن قَدَرُوا، ولا يحثُّون عليه إن عسِروا.
+= [Sura 36:47: "Should we feed one whom, if Allah had willed, He would have fed?"], so this verse came down about them, and the censure was directed at them. So the meaning of the speech is: they do not do it if they are able, and do not urge it if they are in difficulty.
 > الثالثة: قوله تعالى: { فَوَيْلٌ لِّلْمُصَلِّينَ } أي عذاب لهم. وقد تقدّم في غير موضع.
+= The third: His words, Exalted: "So woe to those who pray" — that is, punishment for them. This has passed in more than one place.
 > { ٱلَّذِينَ هُمْ عَن صَلاَتِهِمْ سَاهُونَ } ، فروى الضحاك عن ابن عباس قال: هو المصلَّي الذي إن صلى لم يَرْج لها ثواباً، وإن تركها لم يخشَ عليها عقاباً. وعنه أيضاً: الذين يؤخرونها عن أوقاتها. وكذا رَوى المغيرة عن إبراهيم، قال: سَاهونَ بإضاعة الوقت.
+= "Who are heedless (sāhūn) of their prayer": aḍ-Ḍaḥḥāk narrated from Ibn ʿAbbās: he is the one who prays, who if he prays does not hope for reward for it, and if he leaves it does not fear punishment for it. Also from him: those who delay it beyond its times. And likewise al-Mughīra narrated from Ibrāhīm: heedless by wasting the time.
 > وعن أبي العالية: لا يصلونها لِمَوَاقِيتِهَا، ولا يُتِمُّون ركوعها ولا سجودها. قلت: ويدل على هذا قوله تعالى:
-
+= From Abū al-ʿĀliya: they do not pray it at its times, and do not complete its bowing and prostration. I say: His words, Exalted, indicate this:
 > [مريم: 59] حَسْبَ ما تقدّم بيانه في سورة «مريم» عليها السلام.
+= [Sura 19:59: "But there came after them successors who neglected prayer and followed desires"], according to what has been explained in Sūrat Maryam, upon her be peace.
+~ (Yā Sīn 36:47) "why should we feed those Allah could feed?" — they neither give when able nor urge giving when hard up. Third issue: "woe" means punishment for those who pray yet are "heedless of their prayer". Ibn ʿAbbās: they pray without hoping for reward and skip it without fearing punishment; or they delay it past its time (also Ibrāhīm). Abū al-ʿĀliya: they miss its times and do not complete rukūʿ and sujūd — as Maryam 19:59 describes successors who "neglected prayer".
+
+@ ساهون | sāhūn | heedless, neglectful
 > وروي عن إبراهيم أيضاً: أنه الذي إذا سجد قام برأسه هكذا ملتفتاً. وقال قطرب: هو ألا يقرأ ولا يذكر الله.
-
+= It is also narrated from Ibrāhīm: it is the one who, when he prostrates, raises his head like this, turning around. Quṭrub said: it is not reciting and not remembering Allah.
 > وفي قراءة عبد الله «الَّذِينَ هُمْ عَنْ صَلاَتِهِمْ لاَهُون». وقال سعد بن أبي وقَّاص:
-
+= In the reading of ʿAbd Allāh: "those who are distracted (lāhūn) from their prayer". Saʿd ibn Abī Waqqāṣ said:
 > " قال النبي صلى الله عليه وسلم في قوله: { فَوَيْلٌ لِّلْمُصَلِّينَ * ٱلَّذِينَ هُمْ عَن صَلاَتِهِمْ سَاهُونَ } ـ قال ـ «الذينَ يؤخِّرون الصلاة عن وقتها، تهاوناً بها» "
-
+= "The Prophet ﷺ said about His words 'So woe to those who pray, who are heedless of their prayer' — he said — 'those who delay the prayer beyond its time, taking it lightly.'"
 > وعن ابن عباس أيضاً: هم المنافقون يتركون الصلاة سِرًّا، يصلونها علانية
-
+= Also from Ibn ʿAbbās: they are the hypocrites, who leave the prayer in secret and pray it in public:
 > [النساء: 142]... الآية. ويدل على أنها في المنافقين قوله: { ٱلَّذِينَ هُمْ يُرَآءُونَ } ، وقاله ابن وهب عن مالك. قال ابن عباس: ولو قال في صلاتهم ساهون لكانت في المؤمنين.
+= [Sura 4:142: "… and when they stand for prayer, they stand lazily, showing off to people…"] — the verse. What shows that it concerns the hypocrites is His saying "those who show off"; Ibn Wahb said this from Mālik. Ibn ʿAbbās said: had He said "heedless in their prayer", it would have been about the believers.
+~ Ibrāhīm also said it is the one who lifts his head from sujūd glancing about; Quṭrub: one who prays without reciting or remembering Allah. Ibn Masʿūd's reading has "distracted from their prayer". Saʿd ibn Abī Waqqāṣ reports the Prophet ﷺ explaining it as delaying prayer past its time out of carelessness. Ibn ʿAbbās also said they are hypocrites who skip prayer in private and pray in public, as an-Nisāʾ 4:142 describes; "who show off" confirms this (Mālik). Had it said "heedless in their prayer", it would describe believers.
+
 > وقال عطاء: الحمد لله الذي قال: «عَنْ صلاتِهِم» ولم يقل في صلاتهم.
+= ʿAṭāʾ said: Praise be to Allah who said "of (ʿan) their prayer" and did not say "in their prayer".
 > قال الزَمَخْشَرِيُّ: فإن قلت: أيّ فرق بين قوله: «عن صلاتِهِم»، وبين قولك: في صلاتهم؟
+= Az-Zamakhsharī said: If you say: what difference is there between His saying "ʿan ṣalātihim" and your saying "fī ṣalātihim"?
 > قلتُ: معنى «عن» أنهم ساهون عنها سهو تركٍ لها وقلةِ التفات إليها، وذلك فعل المنافقين، أو الفَسَقة الشُّطَّار من المسلمين.
+= I say: the meaning of "ʿan" is that they are heedless of it with the heedlessness of abandoning it and paying little attention to it, and that is the act of the hypocrites, or the profligate rogues among the Muslims.
 > ومعنى «في» أن السهو يعتريهم فيها، بوسوسة شيطان، أو حديث نفس، وذلك لا يكاد يخلو منه مسلم.
-
+= The meaning of "fī" is that heedlessness comes upon them during it, through Shayṭān's whispering or the talk of the soul, and hardly any Muslim is free of that.
 > وكان رسول الله صلى الله عليه وسلم يقع له السهو في صلاته، فضلاً عن غيره ومِن ثمّ أثبت الفقهاء باب سجود السهو في كتبهم.
+= The Messenger of Allah ﷺ himself had lapses in his prayer, let alone others; hence the jurists established a chapter on the prostration of forgetfulness in their books.
+~ ʿAṭāʾ thanked Allah that it says "heedless of" not "in" their prayer. Az-Zamakhsharī explains: "heedless of" means neglecting and not caring about prayer — the way of hypocrites or reckless sinners — whereas lapses "in" prayer from Shayṭān's whispers or wandering thoughts happen to nearly every Muslim. Even the Prophet ﷺ had lapses in prayer, which is why fiqh books have a chapter on the prostration of forgetfulness.
+
 > قال ابن العَرَبيّ: لأن السلامة من السهو محال، وقد سها رسول الله صلى الله عليه وسلم في صلاته والصحابة.
+= Ibn al-ʿArabī said: because being free of lapses is impossible; the Messenger of Allah ﷺ had a lapse in his prayer, and so did the Companions.
 > وكل من لا يسهو في صلاته، فذلك رجل لا يتدبَّرُها، ولا يعقِل قراءتها، وإنما همه في أعدادها وهذا رجل يأكل القشور، ويرمِي اللب.
+= And anyone who never has a lapse in his prayer is a man who does not reflect on it nor understand its recitation; his only concern is its number of units. This is a man who eats the husks and throws away the kernel.
 > وما كان النبيّ صلى الله عليه وسلم يسهو في صلاته إلا لفكرته في أعظم منها اللهم إلا أنه قد يسهو في صلاته من يقبل على وسواس الشيطان إذا قال له: اذكر كذا، اذكر كذا لِما لم يكن يذكر، حتى يضِلّ الرجل أن يدري كم صلى.
+= The Prophet ﷺ only lapsed in his prayer because of his thinking about something greater than it. Except that one may lapse in his prayer who attends to Shayṭān's whispering when he says to him, "Remember such-and-such, remember such-and-such" — things he had not been remembering — until the man is led astray from knowing how much he has prayed.
 > الرابعة: قوله تعالى: { ٱلَّذِينَ هُمْ يُرَآءُونَ } أي يُرِي الناس أنه يصلي طاعة وهو يصلي تَقِيَّة كالفاسق، يري أنه يصلي عبادة وهو يصلي ليقال: إنه يصلي.
-
+= The fourth: His words, Exalted: "Those who show off" — that is, he shows people that he prays out of obedience, while he prays out of caution, like the profligate; he shows that he prays as worship, while he prays so that it will be said: he prays.
 > وحقيقة الرياء طلب ما في الدنيا بالعبادة، وأصله طلب المنزلة في قلوب الناس.
+= The reality of showing off (riyāʾ) is seeking what is in this world through worship; its root is seeking standing in people's hearts.
+~ Ibn al-ʿArabī: no one is free of lapses — the Prophet ﷺ and the Companions had them — and someone who never has one is not reflecting on his prayer, only counting rakʿas: he eats the husk and throws away the kernel. The Prophet's ﷺ lapses came from thinking about something greater; others lapse by listening to Shayṭān's "remember this, remember that" until they lose count. Fourth issue: "those who show off" pray to be seen as devout, or out of fear of others, so that people will say "he prays". Riyāʾ is seeking worldly gain through worship; at root, seeking a place in people's hearts.
+
+@ رياء | riyāʾ | showing off, doing worship to be seen
 > وأولها تحسين السَّمْت وهو من أجزاء النبوّة، ويريد بذلك الجاهَ والثناء.
+= Its first kind is improving one's bearing — which is one of the parts of prophethood — while wanting by that rank and praise.
 > وثانيها: الرياء بالثياب القصار والخشِنة ليأخذ بذلك هيئة الزهد في الدنيا.
+= Its second: showing off with short, coarse clothes, to take on by that the appearance of renunciation of the world.
 > وثالثها: الرياء بالقول، بإظهار التسخط على أهل الدنيا وإظهار الوعظ والتأسف على ما يفوت من الخير والطاعة.
+= Its third: showing off in speech, by displaying displeasure with the people of the world, and displaying admonition and grief at what is missed of good and obedience.
 > ورابعها: الرياء بإظهار الصلاة والصدقة أو بتحسين الصلاة لأجل رؤية الناس وذلك يطول، وهذا دليله قاله ابن العربي.
-
+= Its fourth: showing off by displaying prayer and charity, or by beautifying prayer for the sake of people seeing. That is lengthy, and this is its proof; Ibn al-ʿArabī said this.
 > قلت: قد تقدم في سورة «النساء وهود وآخر الكهف» القول في الرياء وأحكامه وحقيقته بما فيه كفاية. والحمد لله.
+= I say: the discussion of showing off, its rulings and its reality, has passed sufficiently in the sūrahs an-Nisāʾ, Hūd and the end of al-Kahf. And praise be to Allah.
+~ Ibn al-ʿArabī lists four forms: a dignified bearing (itself a prophetic trait) put on for status and praise; short, rough clothing to look ascetic; talk condemning worldly people and lamenting missed good deeds; and making a show of prayer and charity, or praying more beautifully when watched. Qurṭubī refers to his fuller discussion under an-Nisāʾ, Hūd and the end of al-Kahf.
+
 > الخامسة: ولا يكون الرجل مرائياً بإظهار العمل الصالح إن كان فريضة فمن حق الفرائض الإعلان بها وتشهيرها، لقوله عليه السلام:
-
+= The fifth: A man is not a show-off by displaying a righteous deed if it is obligatory, for the right of obligations is to announce them and make them public, because of his saying, peace be upon him:
 > " ولا غُمة في فرائض الله "
-
+= "There is no concealment in the obligations of Allah,"
 > لأنها أعلام الإسلام، شعائر الدين، ولأن تاركها يستحق الذم والمقت فوجب إماطة التهمة بالإظهار، وإن كان تطوّعاً فحقه أن يُخْفَى لأنه لا يلام بتركه ولا تهمة فيه، فإن أظهره قاصداً للاقتداء به كان جميلاً.
+= because they are the landmarks of Islam and the rites of the religion, and because whoever leaves them deserves censure and detestation, so it is obligatory to remove suspicion by displaying them. If it is voluntary, its right is to be concealed, because one is not blamed for leaving it and there is no suspicion in it; but if he displays it intending to be imitated, it is fine.
 > وإنما الرياء أن يقصد بالإظهار أن تراه الأعين، فتثني عليه بالصلاح.
+= Showing off is only intending by the display that eyes see him and praise him for righteousness.
 > وعن بعضهم أنه رأى رجلاً في المسجد قد سجد سجدة الشكر فأطالها فقال: ما أحسن هذا لو كان في بيتك. وإنما قال هذا لأنه توسم فيه الرياء والسمعة.
+= It is reported of one of them that he saw a man in the mosque who had made a prostration of thanks and lengthened it, and said: "How good this would be if it were in your house!" He only said this because he sensed showing off and seeking reputation in him.
 > وقد مضى هذا المعنى في سورة «البقرة» عند قوله تعالى: «إِن تبدوا الصدقاتِ»، وفي غير موضع. والحمد لله على ذلك.
+= This meaning has passed in Sūrat al-Baqara at His words, Exalted, "If you disclose charities," and in other places. And praise be to Allah for that.
+~ Fifth: openly doing an obligatory act is not showing off; obligations should be done publicly — "there is no concealment in Allah's obligations" — because they are Islam's public signs and dropping them invites suspicion. Voluntary acts are better hidden, though showing them so others follow is good. Riyāʾ is showing a deed so that people praise one's piety. Someone who saw a man make a long prostration of thanks in the mosque said, "How lovely this would be at home!", sensing showing off. (See also al-Baqara on giving charity openly.)
+
 > السادسة: قوله تعالى: { وَيَمْنَعُونَ ٱلْمَاعُونَ } فيه اثنا عشر قولاً: الأول: أنه زكاة أموالهم. كذا روى الضحاك عن ابن عباس. ورُوِي عن عليّ رضي الله عنه مثل ذلك، وقاله مالك. والمراد به المنافق يمنعها.
-
+= The sixth: His words, Exalted: "and withhold al-māʿūn." There are twelve sayings about it. The first: that it is the zakāt of their wealth; so aḍ-Ḍaḥḥāk narrated from Ibn ʿAbbās. The like of that is narrated from ʿAlī, may Allah be pleased with him, and Mālik said it. What is meant is the hypocrite who withholds it.
 > وقد رَوَى أبو بكر بن عبد العزيز عن مالك قال: بلغني أن قول الله تعالى: { فَوَيْلٌ لِّلْمُصَلِّينَ * ٱلَّذِينَ هُمْ عَن صَلاَتِهِمْ سَاهُونَ * ٱلَّذِينَ هُمْ يُرَآءُونَ * وَيَمْنَعُونَ ٱلْمَاعُونَ } قال: إن المنافق إذا صلَّى صلَّى رياء، وإن فاتته لم يندم عليها، «ويمنعون الماعون» الزكاة التي فرض الله عليهم.
+= Abū Bakr ibn ʿAbd al-ʿAzīz narrated from Mālik: he said: It has reached me that the words of Allah the Exalted, "So woe to those who pray, who are heedless of their prayer, who show off, and withhold al-māʿūn" — he said: the hypocrite, when he prays, prays for show, and if he misses it does not regret it; "and withhold al-māʿūn": the zakāt Allah made obligatory on them.
 > قال زيد بن أسلم: لو خَفِيت لهم الصلاة كما خفيت لهم الزكاة ما صلوا.
+= Zayd ibn Aslam said: Had the prayer been hidden for them as zakāt was hidden for them, they would not have prayed.
 > القول الثاني: أن «الماعون» المال، بلسان قريش قاله ابن شهاب وسعيد بن المسيب.
+= The second saying: that al-māʿūn is wealth, in the tongue of Quraysh; Ibn Shihāb and Saʿīd ibn al-Musayyab said this.
 > وقول ثالث: أنه اسم جامع لمنافع البيت كالفأس والقدر والنار وما أشبه ذلك قاله ابن مسعود، وروي عن ابن عباس أيضاً. قال الأعشى:
+= A third saying: that it is a comprehensive name for household utilities such as the axe, the pot, fire and the like; Ibn Masʿūd said this, and it is also narrated from Ibn ʿAbbās. Al-Aʿshā said: [verse not shown at the source]
+~ Sixth: "māʿūn" has twelve explanations. (1) Zakāt — Ibn ʿAbbās, ʿAlī, Mālik — withheld by the hypocrite; Mālik: the hypocrite prays for show, does not regret missing it, and holds back the zakāt Allah required. Zayd ibn Aslam: had prayer been as easy to hide as zakāt, they would not have prayed. (2) Wealth, in Quraysh's dialect (Ibn Shihāb, Saʿīd ibn al-Musayyab). (3) Household items lent between neighbours — axe, pot, fire (Ibn Masʿūd, Ibn ʿAbbās), supported by a line of al-Aʿshā (not shown at the source).
 
+@ الماعون | al-māʿūn | small help: lent household items; also zakāt, help, obedience
 > الرابع: ذكر الزجاج وأبو عُبيد والمبرّد أن الماعون في الجاهلية كل ما فيه منفعة، حتى الفأس والقدر والدلو والقدّاحة، وكل ما فيه منفعة من قليل وكثير وأنشدوا بيت الأعشى.
+= The fourth: az-Zajjāj, Abū ʿUbayd and al-Mubarrad mentioned that al-māʿūn in the Jāhiliyya was everything with benefit in it, even the axe, the pot, the bucket and the fire-steel, and everything with benefit, little or much; and they recited al-Aʿshā's line.
 > قالوا: والماعون في الإسلام: الطاعة والزكاة وأنشدوا قول الراعي:
-
+= They said: and al-māʿūn in Islam is obedience and zakāt; and they recited the saying of ar-Rāʿī: [verse not shown at the source]
 > يعني الزكاة. الخامس: أنه العارِيَّة روي عن ابن عباس أيضاً. السادس: أنه المعروف كله الذي يتعاطاه الناس فيما بينهم قاله محمد بن كعب والكلبيّ. السابع: أنه الماء والكَلأَ. الثامن: الماء وحده.
+= He means zakāt. The fifth: that it is a loan of goods (ʿāriya); also narrated from Ibn ʿAbbās. The sixth: that it is all the kindness people exchange among themselves; Muḥammad ibn Kaʿb and al-Kalbī said this. The seventh: that it is water and pasture. The eighth: water alone.
 > قال الفراء: سمِعت بعض العرب يقول: الماعون: الماء وأنشدني فيه:
-
+= Al-Farrāʾ said: I heard one of the Arabs say: al-māʿūn is water; and he recited to me about it: [verse not shown at the source]
 > الصَّبير: السحاب. التاسع: أنه منع الحق قاله عبد الله بن عمر.
+= Aṣ-ṣabīr is cloud. The ninth: that it is withholding what is due; ʿAbd Allāh ibn ʿUmar said this.
+~ (4) Before Islam it meant anything useful, large or small — axe, pot, bucket, fire-steel; in Islam, obedience and zakāt (az-Zajjāj, Abū ʿUbayd, al-Mubarrad, citing al-Aʿshā and ar-Rāʿī). (5) Lending items (Ibn ʿAbbās). (6) Every kindness people exchange (Muḥammad ibn Kaʿb, al-Kalbī). (7) Water and pasture. (8) Water alone — al-Farrāʾ heard an Arab say so, citing a verse with "ṣabīr" (cloud). (9) Withholding what is due (Ibn ʿUmar).
+
 > العاشر: أنه المستغل من منافع الأموال مأخوذ من المَعْن وهو القليل حكاه الطبريّ وابن عباس. قال قطرب: أصل الماعون من القلة.
+= The tenth: that it is the yield of the benefits of wealth, taken from al-maʿn, which is little; aṭ-Ṭabarī and Ibn ʿAbbās related it. Quṭrub said: the root of al-māʿūn is from littleness.
 > والمعن: الشيء القليل تقول العرب: ماله سَعْنة ولا معنة أي شيء قليل.
+= Al-maʿn is a small thing. The Arabs say: "He has neither saʿna nor maʿna" — that is, a little thing.
 > فسمى الله تعالى الزكاة والصدقة ونحوهما من المعروف ماعوناً لأنه قليل من كثير.
-
+= So Allah the Exalted called zakāt, charity and the like of kindness māʿūn, because it is a little out of much.
 > ومن الناس من قال: الماعون: أصله مَعُونة، والألف عوض من الهاء حكاه الجوهريّ.
+= Some people said: al-māʿūn is originally maʿūna (help), the alif compensating for the hāʾ; al-Jawharī related it.
 > ابن العربيّ: الماعون: مفعول من أعان يعين، والعَوْن: هو الإمداد بالقوّة والآلات والأسباب الميسرة للأمر. الحادي عشر: أنه الطاعة والانقياد.
+= Ibn al-ʿArabī: al-māʿūn is a mafʿūl form from aʿāna yuʿīnu (to help); and al-ʿawn is supplying with strength, tools and means that make a matter easy. The eleventh: that it is obedience and compliance.
+~ (10) The small yield of wealth, from "maʿn" (a little thing) — so zakāt and charity are "māʿūn" as a little out of much (aṭ-Ṭabarī, Ibn ʿAbbās, Quṭrub). Others derive it from "maʿūna", help (al-Jawharī), or from "aʿāna", to help — giving strength, tools and means (Ibn al-ʿArabī). (11) Obedience and compliance.
+
 > حكى الأخفش عن أعرابي فصيح: لو قد نزلنا لصنعت بناقتك صنيعاً تعطيك الماعون أي تنقاد لك وتطيعك. قال الراجز:
-
+= Al-Akhfash related from an eloquent Bedouin: "If we stop, I will do something to your she-camel that will make her give you al-māʿūn" — that is, she will comply with you and obey you. The rajaz poet said: [verse not shown at the source]
 > وقيل: هو ما لا يحل منعه، كالماء والملح والنار لأن
-
+= It is also said: it is what may not lawfully be withheld, such as water, salt and fire, because
 > " عائشة رضوان الله عليها قالت: قلت: يا رسول الله، ما الشيء الذي لا يحل منعه؟
+= ʿĀʾisha, may Allah's good pleasure be upon her, said: I said: "O Messenger of Allah, what is the thing that may not lawfully be withheld?"
 > قال: «الماء والنار والملح» قلت: يا رسول الله هذا الماء، فما بال النار والملح؟
+= He said: "Water, fire and salt." I said: "O Messenger of Allah, this is water — what about fire and salt?"
 > فقال: «يا عائشة من أعطى ناراً فكأنما تصدّق بجميع ما طبخ بتلك النار، ومن أعطى ملحاً فكأنما تصدق بجميع ما طيب به ذلك الملح، ومن سَقى شَربة من الماء حيث يوجد الماء، فكأنما أعتق ستين نسمة.
-> ومن سقَى شربة من الماء حيث لا يوجد، فكأنما أحيا نَفْساً، ومن أحياها فكأنما أحيا الناس جميعاً» "
+= He said: "O ʿĀʾisha, whoever gives fire, it is as if he gave in charity all that was cooked with that fire; whoever gives salt, it is as if he gave in charity all that was seasoned with that salt; and whoever gives a drink of water where water is found, it is as if he freed sixty slaves.
+~ A Bedouin told al-Akhfash that he would make a camel "give you māʿūn", meaning obey you. (12) What may never be refused: water, fire and salt. ʿĀʾisha asked the Prophet ﷺ what may not be withheld; he said water, fire and salt, explaining that giving fire is like donating everything cooked on it, giving salt like donating everything it seasons, and giving a drink where water is available like freeing sixty slaves,
 
+> ومن سقَى شربة من الماء حيث لا يوجد، فكأنما أحيا نَفْساً، ومن أحياها فكأنما أحيا الناس جميعاً» "
+= And whoever gives a drink of water where it is not found, it is as if he gave life to a soul; and whoever gives life to it, it is as if he gave life to all people."
 > ذكره الثعلبيّ في تفسيره، وخرّجه ابن ماجه في سننه. وفي إسناده لِين وهو القول الثاني عشر. الماورديّ: ويحتمل أنه المعونة بما خف فعله وقد ثقله الله. والله أعلم.
+= Ath-Thaʿlabī mentioned it in his Tafsīr, and Ibn Māja included it in his Sunan; there is weakness in its chain. This is the twelfth saying. Al-Māwardī: it may be help with what is light to do, which Allah has made heavy (for them). And Allah knows best.
 > وقيل لعِكرمة مولى ابن عباس: من منع شيئاً من المتاع كان له الويل؟
+= It was said to ʿIkrima, the client of Ibn ʿAbbās: "Does whoever withholds anything of household goods get woe?"
 > فقال: لا، ولكن من جمع ثلاثهن فله الويل يعني: ترك الصلاة، والرياء، والبُخْل بالماعون.
+= He said: "No; but whoever combines the three of them gets woe" — meaning: abandoning prayer, showing off, and stinginess with al-māʿūn.
 > قلت: كونها في المنافقين أشبه، وبهم أَخْلَق لأنهم جمعوا الأوصاف الثلاثة: ترك الصلاة، والرياء، والبخل بالمال قال الله تعالى:
+= I say: its being about the hypocrites is more fitting and more suited to them, because they combined the three qualities: abandoning prayer, showing off, and stinginess with wealth. Allah the Exalted said:
+~ and where water is scarce, like saving a life — which is like saving all mankind. Ath-Thaʿlabī and Ibn Māja report it, with a weak chain. Al-Māwardī adds it may be easy help that they make out to be hard. ʿIkrima was asked whether refusing any household item earns "woe"; he said only someone who combines all three — dropping prayer, showing off and refusing māʿūn. Qurṭubī thinks the verses fit the hypocrites best, since they combine all three, as Allah says:
 
 > [النساء: 142]، وقال:
-
+= [Sura 4:142: "Indeed, the hypocrites… when they stand for prayer, they stand lazily, showing off to people, and they do not remember Allah except a little"], and He said:
 > [التوبة: 54]. وهذه أحوالهم، ويبعد أن توجد من مسلم محقق، وإن وجد بعضها فيلحقه جزء من التوبيخ، وذلك في منع الماعون إذا تعين كالصلاة إذا تركها. والله أعلم. إنما يكون منعاً قبيحاً في المروءة في غير حال الضرورة. والله أعلم.
+= [Sura 9:54: "… and they do not come to prayer except while lazy, and they do not spend except while unwilling"]. These are their states, and it is unlikely they would be found in a true Muslim; and if some of them are found, he incurs part of the rebuke — and that is in withholding al-māʿūn when it is specifically due, as with prayer if he leaves it. And Allah knows best. It is only an ugly withholding against manly virtue when not in a state of necessity. And Allah knows best.
+~ (an-Nisāʾ 4:142 and at-Tawba 9:54) — lazy in prayer, praying for show, spending reluctantly. A sincere Muslim is unlikely to have these traits; if he has some, he shares part of the blame — for example refusing help when it is clearly owed, as with skipping prayer. Otherwise, refusing small help is simply ungenerous, unless one is in real need oneself.
 

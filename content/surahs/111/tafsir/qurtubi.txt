@@ -1,194 +1,309 @@
 ### 1
 > فيه ثلاث مسائل: الأولى: قوله تعالى: { تَبَّتْ يَدَآ أَبِي لَهَبٍ } في الصحيحين وغيرهما واللفظ لمسلم عن ابن عباس قال: لما نزلت
-
+= There are three issues in it. The first: His words, Exalted: "Perish the hands of Abū Lahab." In the two Ṣaḥīḥs and elsewhere — the wording is Muslim's — from Ibn ʿAbbās, who said: When there was revealed
 > [الشعراء: 214]. «ورهطك منهم المخلصين»
-
+= [Sura 26:214: "And warn your nearest kindred"] — "and your clan among them, the sincere ones" —
 > " خرج رسول الله صلى الله عليه وسلم حتى صَعِد الصَّفا، فهتَفَ: يا صباحاه! فقالوا: من هذا الذي يهتف؟ قالوا: محمد. فاجتمعوا إليه.
+= "the Messenger of Allah ﷺ went out until he climbed aṣ-Ṣafā and called out: 'Yā ṣabāḥāh!' They said: 'Who is this calling out?' They said: 'Muḥammad.' So they gathered to him.
 > فقال: «يا بَني فُلان، يا بني فلان، يا بني فُلان، يا بني عبد مناف، يا بني عبدِ المطلب!» فاجتمعوا إليه.
+= He said: 'O sons of so-and-so, O sons of so-and-so, O sons of so-and-so, O sons of ʿAbd Manāf, O sons of ʿAbd al-Muṭṭalib!' So they gathered to him.
 > فقال: «أَرَأَيْتَكُمْ لو أخبرتكم أن خيلاً تخرج بسفح هذا الجبل أكنتم مُصَدِّقِي؟» قالوا: ما جربنا عليك كذباً. قال «فإنِّي نذيرٌ لَكُمْ بينَ يَديّ عَذاب شَدِيد» "
+= He said: 'Do you see — if I told you that horsemen were coming out at the foot of this mountain, would you believe me?' They said: 'We have never experienced a lie from you.' He said: 'Then I am a warner to you before a severe punishment.'"
+~ Three issues. First, the occasion: when "Warn your nearest kin" was revealed, the Prophet ﷺ climbed aṣ-Ṣafā and shouted the alarm. When the clans gathered he asked whether they would believe him if he warned of cavalry behind the hill; they said he had never lied to them, and he said he was warning them of a severe punishment ahead.
 
 > فقال أبو لهب: تَبْاً لك، أما جمعتنا إلاَّ لهذا! ثم قام، فنزلت هذه السورة { تَبَّتْ يَدَآ أَبِي لَهَبٍ وَتَبَّ } كذا قرأ الأعمش إلى آخر السورة.
+= Abū Lahab said: "Ruin to you! Did you gather us only for this?" Then he stood up, and this sūrah came down: "Perish the hands of Abū Lahab, and he has perished (wa qad tabba)" — so al-Aʿmash read it — to the end of the sūrah.
 > زاد الحميدي وغيره: فلما سمعت امرأته ما نزل في زوجها وفيها من القرآن، أتت رسول الله صلى الله عليه وسلم وهو جالس في المسجد عند الكعبة، ومعه أبو بكر رضي الله عنه، وفي يدها فِهر من حجارة، فلما وقفتْ عليه أخذ الله بصرها عن رسول الله صلى الله عليه وسلم، فلا ترى إلا أبا بكر.
+= Al-Ḥumaydī and others added: When his wife heard what had been revealed of the Qurʾān about her husband and herself, she came to the Messenger of Allah ﷺ while he was sitting in the mosque by the Kaʿba, with Abū Bakr, may Allah be pleased with him, and in her hand was a stone the size of a fist. When she stood over him, Allah took away her sight from the Messenger of Allah ﷺ, so she saw only Abū Bakr.
 > فقالت: يا أبا بكر، إن صاحبك قد بلغني أنه يهجوني، والله لو وجدته لضربت بهذا الفِهر فاه، والله إني لشاعرة:
-
+= She said: "O Abū Bakr, I have heard that your companion is satirising me. By Allah, if I found him I would strike his mouth with this stone. By Allah, I am a poet": [verse not shown at the source]
 > ثم انصرفت. فقال أبو بكر: يا رسول الله، أما تراها رأتك؟ قال: «ما رأتني، لقد أخذ الله بصرها عني».
+= Then she left. Abū Bakr said: "O Messenger of Allah, do you not think she saw you?" He said: "She did not see me; Allah took away her sight from me."
 > وكانت قريش إنما تسمي رسول الله صلى الله عليه وسلم مُذَمَّماً، يسبونه، وكان يقول:
+= Quraysh used to call the Messenger of Allah ﷺ only "Mudhammam" (the blamed one), insulting him. And he would say:
+~ Abū Lahab said "Ruin to you — is this why you called us?" and walked off, and the sūrah came down (al-Aʿmash read "and he has perished"). Others add that his wife, hearing the sūrah, came to the Kaʿba with a stone to smash the Prophet's mouth for "satirising" her; Allah hid him from her, she saw only Abū Bakr, recited a verse of her own and left. Quraysh insultingly called him "Mudhammam", the blamed one, and he would say:
 
 > " ألا تعجبون لِما صرف الله عني من أذى قريش، يَسُبّون ويهجون مذمماً وأنا محمد "
-
+= "Are you not amazed at how Allah turns away from me the harm of Quraysh? They insult and satirise Mudhammam, while I am Muḥammad."
 > وقيل: إن سبب نزولها ما حكاه عبد الرحمن بن زيد
-
+= It is also said that the occasion of its revelation is what ʿAbd ar-Raḥmān ibn Zayd related:
 > " أن أبا لهب أتى النبيّ صلى الله عليه وسلم فقال: ماذا أُعْطَى إن آمنتُ بك يا محمد؟ فقال: «كما يُعْطَى المسلمون» قال ما لي عليهم فضل؟!.
+= that Abū Lahab came to the Prophet ﷺ and said: "What will I be given if I believe in you, O Muḥammad?" He said: "As the Muslims are given." He said: "I have no superiority over them?!"
 > قال: «وأيّ شيء تَبْغي؟» قال: تبًّا لهذا من دين، أن أكون أنا وهؤلاء سواء فأنزل الله تعالى فيه: { تَبَّتْ يَدَآ أَبِي لَهَبٍ وَتَبَّ } "
-
+= He said: "And what do you want?" He said: "Ruin to this religion, that I and these should be equal!" So Allah the Exalted revealed about him: "Perish the hands of Abū Lahab, and perish he."
 > وقول ثالث حكاه عبد الرحمن بن كيسان قال: كان إذا وفد على النبيّ صلى الله عليه وسلم وفد انطلق إليهم أبو لهب، فيسألونه عن رسول الله صلى الله عليه وسلم ويقولون له: أنت أعلم به منا. فيقول لهم أبو لهب: إنه كَذَّاب ساحر. فيرجعون عنه ولا يَلْقونه.
+= A third saying, related by ʿAbd ar-Raḥmān ibn Kaysān: whenever a delegation came to the Prophet ﷺ, Abū Lahab would go out to them. They would ask him about the Messenger of Allah ﷺ and say to him: "You know him better than we do." Abū Lahab would say to them: "He is a liar and a sorcerer." So they would go back without meeting him.
+~ "Are you not amazed how Allah spares me Quraysh's abuse? They curse Mudhammam, and I am Muḥammad." A second account (ʿAbd ar-Raḥmān ibn Zayd): Abū Lahab asked what he would get for believing; told "the same as the Muslims", he scorned a religion that made him equal to them, and the sūrah came. A third (Ibn Kaysān): he would meet visiting delegations and tell them his nephew was a lying sorcerer, so they left without seeing him.
+
 > فأتى وفد، ففعل معهم مثل ذلك، فقالوا: لا ننصرف حتى نراه، ونسمع كلامه. فقال لهم أبو لهب: إنا لم نزل نعالجه فتَبًّا له وتَعْساً.
-
+= A delegation came, and he did the same with them; they said: "We will not leave until we see him and hear his speech." Abū Lahab said to them: "We have been treating him all along; ruin and wretchedness to him!"
 > فأُخبِر بذلك رسول الله صلى الله عليه وسلم، فاكتأب لذلك فأنزل الله تعالى { تَبَّتْ يَدَآ أَبِي لَهَبٍ }...» السورة.
+= The Messenger of Allah ﷺ was told of that and was grieved by it; so Allah the Exalted revealed "Perish the hands of Abū Lahab…" — the sūrah.
 > وقيل: إن أبا لهب أراد أن يرمي النبي صلى الله عليه وسلم بحجر، فمنعه الله من ذلك، وأنزل الله تعالى: { تَبَّتْ يَدَآ أَبِي لَهَبٍ وَتَبَّ } للمنع الذي وقع به. ومعنى «تَبّتْ»: خَسِرت قاله قتادة. وقيل: خابت قال ابن عباس. وقيل: ضلّت قاله عطاء. وقيل: هلكت قاله ابن جبير. وقال يمان بن رِئاب: صَفِرت من كل خبر.
+= It is also said that Abū Lahab wanted to throw a stone at the Prophet ﷺ, and Allah prevented him, and Allah the Exalted revealed "Perish the hands of Abū Lahab, and perish he" for the prevention that befell him. The meaning of "tabbat" is: they lost — Qatāda said this. It is also said: they failed — Ibn ʿAbbās said this. It is also said: they went astray — ʿAṭāʾ said this. It is also said: they perished — Ibn Jubayr said this. Yamān ibn Riʾāb said: they became empty of all good.
 > حكى الأصمعيّ عن أبي عمرو بن العلاء أنه لما قتل عثمان رحمه الله سمع الناس هاتفاً يقول:
-
+= Al-Aṣmaʿī related from Abū ʿAmr ibn al-ʿAlāʾ that when ʿUthmān, may Allah have mercy on him, was killed, people heard an unseen voice saying: [verse not shown at the source]
 > وخص اليدين بالتباب، لأن العمل أكثر ما يكون بهما أي خسرتا وخسر هو. وقيل: المراد باليدين نفسه. وقد يعبَّر عن النفس باليد. كما قال الله تعالى:
+= He singled out the two hands for perishing, because action is mostly done with them — that is, they lost and he lost. It is also said: what is meant by the two hands is himself; the self is sometimes expressed by the hand, as Allah the Exalted said:
+~ When one delegation insisted on meeting him, Abū Lahab said "we have been trying to cure him — damn him", and the Prophet ﷺ was hurt by it, so the sūrah came. Or it came after Allah stopped Abū Lahab from throwing a stone at him. "Tabbat" means lost (Qatāda), failed (Ibn ʿAbbās), went astray (ʿAṭāʾ), perished (Ibn Jubayr), or emptied of all good (Yamān); a voice heard after ʿUthmān's murder used the word in a verse. "Hands" are named because most deeds are done with them, or "hands" means the whole self,
 
+@ تبت | tabbat | perished, lost, failed, were ruined
 > [الحج: 10] أي نفسك. وهذا مَهْيَع كلامِ العرب تعبِّر ببعض الشيء عن كله تقول: أصابته يد الدهر، ويد الرزايا والمنايا أي أصابه كل ذلك. قال الشاعر:
-
+= [Sura 22:10: "That is for what your hands have put forth"] — that is, yourself. This is the broad way of Arabic speech: it expresses the whole by a part of a thing; you say: "the hand of time struck him," "the hand of calamities and deaths" — that is, all of that struck him. The poet said: [verse not shown at the source]
 > { وَتَبَّ } قال الفرّاء: التبُّ الأول: دعاء والثاني خبر، كما يقال: أهلكه الله وقد هلك. وفي قراءة عبد الله وأبيّ «وَقَدْ تَبَّ».
+= "And perish he": al-Farrāʾ said: the first tabb is an imprecation and the second a statement, as one says: "May Allah destroy him — and he has been destroyed." In the reading of ʿAbd Allāh and Ubayy: "and he has perished (wa qad tabba)."
 > وأبو لهب اسمه عبد العُزَّى، وهو ابن عبد المطلب عمّ النبيّ صلى الله عليه وسلم.
+= Abū Lahab's name was ʿAbd al-ʿUzzā; he was the son of ʿAbd al-Muṭṭalib, the uncle of the Prophet ﷺ.
 > وامرأته العوراء أم جميل، أخت أبي سفيان بن حرب، وكلاهما، كان شديد العداوة للنبيّ صلى الله عليه وسلم.
+= His wife was the one-eyed Umm Jamīl, sister of Abū Sufyān ibn Ḥarb; both of them were intensely hostile to the Prophet ﷺ.
 > قال طارق بن عبد الله المحاربيّ: إني بسوق ذي المجَاز، إذ أنا بإنسان يقول:
+= Ṭāriq ibn ʿAbd Allāh al-Muḥāribī said: I was in the market of Dhū al-Majāz when I came upon a person saying:
+~ as in "for what your hands have put forth" (al-Ḥajj 22:10) — Arabic often names a part for the whole, like "the hand of time". Al-Farrāʾ: the first "tabbat" is a curse and the second a report — "may Allah destroy him, and destroyed he is"; Ibn Masʿūd and Ubayy read "and he has perished". Abū Lahab was ʿAbd al-ʿUzzā son of ʿAbd al-Muṭṭalib, the Prophet's uncle; his wife Umm Jamīl, Abū Sufyān's one-eyed sister, was as hostile as he was. Ṭāriq al-Muḥāribī saw at the Dhū al-Majāz market a man calling:
 
 > " يا أيها الناس، قولُوا لا إلٰه إلاّ الله تُفْلِحُوا "
-
+= "O people, say: There is no god but Allah, and you will succeed,"
 > ، وإذا رجل خلفه يرميه، قد أدمى ساقيه وعرقوبيه ويقول: يا أيها الناس، إنه كذاب فلا تصدقوه. فقلت: مَنْ هذا؟ فقالوا: محمد، زعم أنه نبي. وهذا عمه أبو لهب يزعم أنه كذاب. وروى عطاء عن ابن عباس قال: قال أبو لهب: سَحَركم محمد!
+= and a man behind him was pelting him, and had made his shins and heels bleed, saying: "O people, he is a liar, so do not believe him." I said: "Who is this?" They said: "Muḥammad, who claims he is a prophet; and this is his uncle Abū Lahab, who claims he is a liar." ʿAṭāʾ narrated from Ibn ʿAbbās, who said: Abū Lahab said: "Muḥammad has bewitched you!
 > إن أحدنا ليأكل الجَذَعة، ويشرب العُسّ من اللبن فلا يشبع، وإن محمداً قد أشبعكم من فخِذ شاة، وأرواكم من عُسّ لبن.
+= One of us eats a whole young camel and drinks a big bowl of milk and is not full, while Muḥammad has filled you from the thigh of a sheep and quenched you from one bowl of milk."
 > الثانية: قوله تعالى: { أَبِي لَهَبٍ } قيل: سمي باللَّهب لحسنه، وإشراق وجهه.
+= The second: His words, Exalted: "Abū Lahab" — it is said he was named after flame (lahab) because of his handsomeness and the radiance of his face.
 > وقد ظن قوم أن في هذا دليلاً على تكنِية المشرك وهو باطل، وإنما كناه الله بأبي لهب ـ عند العلماء ـ لمعان أربعة: الأول: أنه كان اسمه عبد العزى، والعُزَّى: صنم، ولم يضف الله في كتابه العبودية إلى صنم. الثاني: أنه كان بكنيته أشهر منه باسمه فصرح بها.
+= Some have thought there is evidence in this for addressing an associator by his kunya; this is false. Allah gave him the kunya Abū Lahab — according to the scholars — for four reasons. The first: his name was ʿAbd al-ʿUzzā, and al-ʿUzzā is an idol, and Allah does not in His Book attribute servanthood to an idol. The second: he was better known by his kunya than by his name, so He stated it explicitly.
+~ "Say there is no god but Allah and you will succeed", while a man behind him threw stones until his legs bled, shouting that he was a liar — his uncle Abū Lahab. Ibn ʿAbbās reports Abū Lahab claiming the Prophet ﷺ had "bewitched" people, since he fed a crowd from a sheep's leg and a bowl of milk. Second issue: he was called "father of flame" for his handsome, glowing face. Using his kunya is not a way of honouring an idolater; scholars give four reasons: his real name, ʿAbd al-ʿUzzā, means servant of an idol, which the Qurʾān never uses; and he was better known by the kunya.
+
+@ كنية | kunya | a name of the form Abū X / Umm X ("father/mother of")
 > الثالث: أن الاسم أشرف من الكنية، فحطه الله عز وجل عن الأشرف إلى الأنقص إذا لم يكن بُدٌّ من الإخبار عنه، ولذلك دعا الله تعالى الأنبياء بأسمائهم، ولم يَكْنِ عن أحد منهم.
-
+= The third: the name is more honourable than the kunya, so Allah, Mighty and Majestic, lowered him from the more honourable to the lesser, since there was no avoiding speaking of him. For that reason Allah the Exalted called the prophets by their names and did not use a kunya for any of them.
 > ويدلك على شرف الاسم على الكنية: أن الله تعالى يُسَمَّى ولا يُكنَّى، وإن كان ذلك لظهوره وبيانه واستحالة نسبة الكنية إليه، لتقدّسه عنها.
+= What shows you the honour of the name over the kunya is that Allah the Exalted is named and not given a kunya — even if that is because of His manifestness and clarity and the impossibility of attributing a kunya to Him, as He is transcendent above it.
 > الرابع: أن الله تعالى أراد أن يحقق نسبته بأن يدخله النار، فيكون أبا لها تحقيقاً للنسب، وإمضاء للفأل والطيرة التي اختارها لنفسه. وقد قيل: اسمه كنيته.
+= The fourth: Allah the Exalted wanted to make his relation real by entering him into the Fire, so that he would be its "father" (abā lahā) — realising the relation, and carrying out the omen and portent he had chosen for himself. It has also been said: his name was his kunya.
 > فكان أهله يسمونه أبا لهب، لتلهب وجهه وحسنه فصرفهم الله عن أن يقولوا: أبو النُّور، وأبو الضياء، الذي هو المشترك بين المحبوب والمكروه، وأجرى على ألسنتهم أن يضيفوه إلى لَهَبٍ الذي هو مخصوص بالمكروه المذموم، وهو النار. ثم حقق ذلك بأن يجعلها مقرّه. وقرأ مجاهد وحميد وابن كثير وابن مُحَيْصِن. «أَبِي لَهبٍ» بإسكان الهاء.
+= His family used to call him Abū Lahab because of the flaming of his face and his handsomeness. So Allah turned them from saying "Abū an-Nūr" or "Abū aḍ-Ḍiyāʾ" (father of light/brightness), which is shared between the loved and the disliked, and made it run on their tongues to attach him to lahab (flame), which is specific to the disliked and blameworthy — namely the Fire. Then He made that real by making it his abode. Mujāhid, Ḥumayd, Ibn Kathīr and Ibn Muḥayṣin read "Abī Lahb" with the hāʾ quiescent.
 > ولم يختلفوا في «ذَاتَ لَهَبٍ» أنها مفتوحة لأنهم راعَوْا فيها رؤوس الآي.
-> الثالثة: قال ابن عباس: لما خلق الله عز وجل القلم قال له: اكتب ما هو كائن وكان فيما كتب { تَبَّتْ يَدَآ أَبِي لَهَبٍ }.
+= They did not differ that "dhāta lahab" has fatḥa, because they observed the verse-endings in it.
+~ Third, a real name is more honourable than a kunya — the prophets are always named, and Allah has names but no kunya — so using the kunya lowers him. Fourth, Allah meant to make the name come true by putting him in the flame, so he would truly be "father" of it — fulfilling the omen he chose. Some say the kunya was his actual name: his family called him "father of flame" for his glowing face, and Allah steered them away from "father of light" toward "flame", a word tied to the Fire, then made the Fire his home. Some read "Abī Lahb"; all read "dhāti lahab" to keep the rhyme.
 
+> الثالثة: قال ابن عباس: لما خلق الله عز وجل القلم قال له: اكتب ما هو كائن وكان فيما كتب { تَبَّتْ يَدَآ أَبِي لَهَبٍ }.
+= The third: Ibn ʿAbbās said: When Allah, Mighty and Majestic, created the Pen, He said to it: "Write what will be." And among what it wrote was "Perish the hands of Abū Lahab."
 > وقال منصور: سُئِلَ الحسن عن قوله تعالى: { تَبَّتْ يَدَآ أَبِي لَهَبٍ } هل كان في أم الكتاب؟ وهل كان أبو لهب يستطيع ألا يَصْلَى النار؟
+= Manṣūr said: al-Ḥasan was asked about His words "Perish the hands of Abū Lahab": was it in the Mother of the Book? And was Abū Lahab able not to burn in the Fire?
 > فقال: والله ما كان يستطيع ألاّ يصلاها، وإنها لفي كتاب الله من قبل أن يُخْلَق أبو لهب وأبواه.
+= He said: "By Allah, he was not able not to burn in it, and it was in the Book of Allah before Abū Lahab and his parents were created."
 > ويؤيده قول موسى لآدم:أنت الذي خلقَكَ اللَّهُ بيده، ونفخ فيك من رُوحه، وأسكنك جَنَّته، وأسْجَدَ لك ملائكته، خَيَّبْتَ الناس، وأَخْرجتهم من الجنة.
+= It is supported by Mūsā's saying to Ādam: "You are the one whom Allah created with His hand, breathed into you of His spirit, settled you in His Garden and made His angels prostrate to you — you disappointed people and brought them out of the Garden."
 > قال آدم: وأنت موسى الذي اصطفاك بكلامه، وأعطاك التوراة، تَلُومني على أمر كتبه الله عليّ قبل أن يخلق الله السموات والأرض. قال النبيّ صلى الله عليه وسلم:
+= Ādam said: "And you are Mūsā, whom He chose for His speech and gave the Torah — you blame me for a matter Allah wrote upon me before Allah created the heavens and the earth?" The Prophet ﷺ said:
+~ Third issue, destiny: Ibn ʿAbbās said the Pen, when first created, wrote "Perish the hands of Abū Lahab" among all that would be. Al-Ḥasan, asked whether Abū Lahab could have escaped the Fire, said no — it was written before he and his parents were created. Compare Mūsā blaming Ādam for bringing people out of Paradise, and Ādam replying that it was written for him before the heavens and earth were made;
 
 > " فحجَّ آدمُ مُوسَى "
-
+= "So Ādam defeated Mūsā in argument."
 > ، وقد تقدّم هذا. وفي حديث هَمَّام عن أبي هريرة أن آدم قال لموسى:
-
+= This has passed before. In the hadith of Hammām from Abū Hurayra, Ādam said to Mūsā:
 > " بِكَمْ وجدتَ الله كَتَبَ التوراةَ قبلَ أَنْ يَخْلُقَنِي "
-
+= "How long before He created me did you find Allah wrote the Torah?"
 > ؟ قال:
-
+= He said:
 > " بألفي عام "
+= "Two thousand years."
+~ the Prophet ﷺ said Ādam won the argument. In Hammām's version Ādam asks how long before his creation the Torah was written; Mūsā says two thousand years.
 
 > قال:
-
+= He said:
 > " فهل وجدت فيها: وعَصَى آدمُ رَبَّهُ فَغَوَى "
-
+= "Did you find in it: 'And Ādam disobeyed his Lord and erred'?"
 > قال:
-
+= He said:
 > " نعم "
-
+= "Yes."
 > قال:
+= He said:
+~ Ādam asks whether it contains "Ādam disobeyed his Lord and erred"; Mūsā says yes;
 
 > " أفتلومني على أمر وكتب الله عليّ أن أفعله من قبل أن أخلق بألفي عام ".
-
+= "Then do you blame me for a matter Allah wrote upon me that I would do, two thousand years before I was created?"
 > فحَجَّ آدمُ موسى. وفي حديث طاوُوس وابن هُرْمز والأعرج عن أبي هريرة:
-
+= So Ādam defeated Mūsā in argument. And in the hadith of Ṭāwūs, Ibn Hurmuz and al-Aʿraj from Abū Hurayra:
 > " بأربعين عاما "
+= "Forty years."
+~ Ādam asks how he can be blamed for something written two thousand years before his creation, and so wins. Other narrations of Abū Hurayra say forty years.
 
 ### 2
 > أي ما دَفعَ عنه عذاب الله ما جمع من المال، ولا ما كسب من جاه. وقال مجاهد: من الولد ووَلد الرجل من كَسْبه. وقرأ الأعمش «وَمَا اكْتَسَبَ» ورواه عن ابن مسعود.
+= That is: what he amassed of wealth and what he earned of standing did not ward off Allah's punishment from him. Mujāhid said: of children — a man's child is part of his earning. Al-Aʿmash read "wa mā iktasab," and narrated it from Ibn Masʿūd.
 > وقال أبو الطُّفَيل: جاء بنو أبي لهب يختصمون عند ابن عباس، فاقتتلوا، فقام ليحْجُزَ بينهم، فدفعه بعضهم، فوقع على الفِراش، فغضب ابن عباس وقال: أَخرجوا عني الكسبَ الخبيثَ يعني ولده.
+= Abū aṭ-Ṭufayl said: the sons of Abū Lahab came disputing before Ibn ʿAbbās and fought; he stood up to separate them, one of them pushed him and he fell on the bed. Ibn ʿAbbās grew angry and said: "Take the foul earnings away from me" — meaning his children.
 > وعن عائشة رضي الله عنها: أن رسول الله صلى الله عليه وسلم قال:
-
+= From ʿĀʾisha, may Allah be pleased with her: the Messenger of Allah ﷺ said:
 > " إن أطيب ما أكل الرجل من كسبه، وإن ولدي من كسبه "
-
+= "The best of what a man eats is from his earnings, and his child is of his earnings."
 > خرّجه أبو داود. وقال ابن عباس: لما أنذر رسول الله صلى الله عليه وسلم عشيرته بالنار، قال أبو لهب: إن كان ما يقول ابن أخي حقاً فإني أفدي نفسي بمالي وولدي فنزل: { مَآ أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ }.
+= Abū Dāwūd included it. Ibn ʿAbbās said: When the Messenger of Allah ﷺ warned his clan of the Fire, Abū Lahab said: "If what my nephew says is true, I will ransom myself with my wealth and my children." So there came down: "His wealth did not avail him, nor what he earned."
 > و«ما» في قوله: { مَآ أَغْنَىٰ }: يجوز أن تكون نفياً، ويجوز أن تكون استفهاماً أي أيّ شيء أغنى عنه؟
+= The "mā" in His words "mā aghnā" may be negation, or it may be interrogative — that is, what did it avail him?
 > و«ما» الثانية: يجوز أن تكون بمعنى الذي، ويجوز أن تكون مع الفعل مصدراً أي ما أغنى عنه ماله وكسبه.
+= The second "mā" may mean "that which", or it may, with the verb, form a verbal noun — that is, his wealth and his earning did not avail him.
+~ His wealth and status could not shield him from Allah's punishment; Mujāhid says "what he earned" means his children, since a child is part of a man's earnings (as in the hadith in Abū Dāwūd). When Abū Lahab's sons once brawled in front of Ibn ʿAbbās and knocked him over, he said, "Get these foul earnings away from me." Ibn ʿAbbās: Abū Lahab said that if his nephew's warning was true he would ransom himself with his wealth and sons, so this verse came. "Mā aghnā" can mean "it did not avail" or "what did it avail?"; the second "mā" means "what he earned" or "his earning".
 
 ### 3
 > أي ذات اشتعال وتلهُّب. وقد مضى في سورة «المرسلات» القول فيه. وقراءة العامة: «سَيَصْلَى» بفتح الياء. وقرأ أبو رجاء والأعمش: بضم الياء.
+= That is, possessed of blazing and flaming. The discussion of it has passed in Sūrat al-Mursalāt. The reading of the majority is "sa-yaṣlā" with fatḥa on the yāʾ. Abū Rajāʾ and al-Aʿmash read it with ḍamma on the yāʾ.
 > ورواها محبوب عن إسماعيل عن ابن كثير، وحسين عن أبي بكر عن عاصم، ورويت عن الحسن.
+= Maḥbūb narrated it from Ismāʿīl from Ibn Kathīr, and Ḥusayn from Abū Bakr from ʿĀṣim; and it is narrated from al-Ḥasan.
 > وقرأ أشهب العُقيلي وأبو سَمَّال العَدَوي ومحمد بن السَّمَيْقع «سَيُصْلَى» بضم الياء، وفتح الصاد، وتشديد اللام ومعناها سَيُصْليه الله من قوله:
-
+= Ashhab al-ʿUqaylī, Abū Sammāl al-ʿAdawī and Muḥammad ibn as-Samayqaʿ read "sa-yuṣallā" with ḍamma on the yāʾ, fatḥa on the ṣād and doubling of the lām; its meaning is "Allah will roast him," from His saying:
 > [الواقعة: 94]. والثانية من الإصلاء أي يصليه الله من قوله:
-
+= [Sura 56:94: "and burning (taṣliya) in Hellfire"]. The second (reading) is from al-iṣlāʾ, i.e. Allah will make him burn, from His saying:
 > [النساء: 30]. والأُولَى هي الاختيار لإجماع الناس عليها وهي من قوله:
-
+= [Sura 4:30: "We will drive him into (nuṣlīhi) a Fire"]. The first is the preferred reading because people agree on it, and it is from His saying:
 > [الصافات: 163].
+= [Sura 37:163: "except he who is to burn (ṣāli) in Hellfire"].
+~ "A fire of flame" means a blazing fire (see al-Mursalāt). Most read "sa-yaṣlā" (he will burn); some read "sa-yuṣlā" (he will be made to burn, as in an-Nisāʾ 4:30) or "sa-yuṣallā" (he will be roasted, as in al-Wāqiʿa 56:94). The first is preferred, being the common reading, and matches aṣ-Ṣāffāt 37:163.
 
 ### 4
 > قوله تعالى: { وَٱمْرَأَتُهُ } أم جميل. وقال ابن العربيّ: العوراء أم قبيح، وكانت عَوْراء.
+= His words, Exalted: "and his wife" — Umm Jamīl. Ibn al-ʿArabī said: al-ʿAwrāʾ Umm Qabīḥ; she was one-eyed.
 > { حَمَّالَةَ ٱلْحَطَبِ } قال ابن عباس ومجاهد وقتادة والسُّدّيّ: كانت تمشي بالنميمة بين الناس تقول العرب: فلان يَحْطِب على فلان: إذا وَرَّشَ عليه. قال الشاعر:
-
+= "The carrier of firewood": Ibn ʿAbbās, Mujāhid, Qatāda and as-Suddī said: she used to go about with slander between people. The Arabs say: "So-and-so gathers firewood against so-and-so" when he stirs up trouble against him. The poet said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > يعني: لم تمش بالنمائم، وجعل الحطبَ رطْباً ليدل على التدخين، الذي هو زيادة في الشرّ. وقال أكثم بن صَيْفِيّ لبنيه: إياكُمْ والنَّميمة!
+= — meaning she did not go about with slanders; and he made the firewood green to indicate smoke, which is an increase in evil. Aktham ibn Ṣayfī said to his sons: "Beware of slander!
 > فإنها نارٌ مُحْرِقَة، وإنّ النمَّام ليَعْمل في ساعة ما لا يَعْمَل الساحر في شهر. أخذه بعض الشعراء فقال:
+= For it is a burning fire, and the slanderer does in an hour what the sorcerer does not do in a month." One of the poets took it and said: [verse not shown at the source]
+~ His wife is Umm Jamīl; Ibn al-ʿArabī calls her "the one-eyed, mother of ugliness". "Carrier of firewood" means she spread malicious gossip (Ibn ʿAbbās, Mujāhid, Qatāda, as-Suddī) — Arabs say someone "gathers wood against" another when stirring trouble, and poets speak of green wood for the extra smoke. Aktham ibn Ṣayfī told his sons that gossip is a burning fire, and a talebearer does in an hour what a sorcerer cannot do in a month.
 
+@ حمالة الحطب | ḥammālat al-ḥaṭab | carrier of firewood: a figure for spreading slander and discord
+@ نميمة | namīma | malicious talebearing to set people against each other
 > ولذلك قيل: نار الحقد لا تخبو. وثَبَتَ عن النبيّ صلى الله عليه وسلم:
-
+= Hence it is said: the fire of rancour does not die down. It is established from the Prophet ﷺ:
 > " لا يَدْخُلُ الجنة نَمَّام "
-
+= "A talebearer will not enter Paradise."
 > وقال:
-
+= And he said:
 > " ذُو الوَجْهَين لا يكون عند الله وجيهاً "
-
+= "The two-faced one will not be honoured with Allah."
 > وقال عليه الصلاة والسلام:
+= And he, upon him be blessings and peace, said:
+~ Hence "the fire of hatred never goes out". The Prophet ﷺ said that a talebearer will not enter Paradise, that a two-faced person has no standing with Allah,
 
 > " مِنْ شَرّ الناسِ ذُو الوَجْهَيْنِ: الَّذِي يَأَتِي هَؤُلاَءِ بوَجْهٍ، وهَأُلاَءِ بِوَجْهٍ "
-
+= "Among the worst of people is the two-faced one, who comes to these with one face and to those with another face."
 > وقال كعب الأحبار: أصاب بني إسرائيل قحط، فخرج بهم موسى عليه السلام ثلاث مرات يَسْتَسْقُون فلم يُسْقَوا.
+= Kaʿb al-Aḥbār said: drought struck the Children of Isrāʾīl, and Mūsā, peace be upon him, went out with them three times praying for rain, and they were not given rain.
 > فقال موسى: «إلهي عبادُك» فأوحى الله إليه: «إني لا أستجيب لك ولا لمن معك، لأن فيهم رجلاً نماماً، قد أَصَرَّ على النميمة». فقال موسى: «يا رَبِّ مَنْ هُوَ حتّى نخرجه من بيننا»؟
+= Mūsā said: "My God, Your servants!" Allah revealed to him: "I will not answer you nor those with you, because among them is a talebearing man who has persisted in talebearing." Mūsā said: "O Lord, who is he, so that we may expel him from among us?"
 > فقال: «يا موسى، أنهاك عن النميمةِ وأكونَ نماماً» قال: فتابوا بأجمعهم، فسُقوا.
+= He said: "O Mūsā, I forbid you talebearing, and then I should be a talebearer?" He said: so they all repented, and they were given rain.
 > والنميمة من الكبائر، لا خلاف في ذلك حتى قال الفُضَيل بن عِياض: ثلاث تهدّ العمل الصالح ويُفْطِرن الصائم، وينقُضْن الوضوء: الغِيبة، والنميمة، والكذب.
+= Talebearing is among the major sins, with no disagreement about that — so much so that al-Fuḍayl ibn ʿIyāḍ said: "Three things demolish righteous deeds, break the fast and invalidate ablution: backbiting, talebearing and lying."
+~ and that among the worst people is the one who shows one face to some and another face to others. Kaʿb al-Aḥbār tells that Mūsā prayed for rain three times without answer; Allah said a persistent talebearer was among them, and when Mūsā asked who, Allah said He would not tell tales after forbidding it — so all of them repented, and rain came. Talebearing is agreed to be a major sin; al-Fuḍayl said backbiting, gossip and lying destroy good deeds, spoil the fast and break wuḍūʾ.
+
 > وقال عطاء بن السائب: ذكرت للشعبيّ قول النبيّ صلى الله عليه وسلم:
-
+= ʿAṭāʾ ibn as-Sāʾib said: I mentioned to ash-Shaʿbī the saying of the Prophet ﷺ:
 > " لا يَدْخُلُ الجَنَّةَ سافكُ دمٍ، ولا مشاء بنميمة، ولا تاجر يُرْبِي "
-
+= "No shedder of blood, no one who goes about with talebearing, and no merchant who deals in usury will enter Paradise."
 > فقلت: يا أبا عمرو، قَرَن النمام بالقاتل وآكل الربا؟ فقال: وهل تسفك الدماء، وتنتهب الأموال، وتهيج الأمور العظام، إلا من أجل النميمة.
+= I said: "O Abū ʿAmr, he joined the talebearer with the killer and the consumer of usury?" He said: "Are blood shed, wealth plundered and great matters stirred up except because of talebearing?"
 > وقال قتادة وغيره: كانت تُعَيِّر رسول الله صلى الله عليه وسلم بالفقر.
+= Qatāda and others said: she used to taunt the Messenger of Allah ﷺ with poverty.
 > ثم كانت مع كثرة مالها تحمل الحطب على ظهرها لشدة بخلها، فعُيِّرَتْ بالبخل.
+= Then, despite her great wealth, she used to carry firewood on her back because of the intensity of her stinginess; so she was taunted with stinginess.
+~ When ʿAṭāʾ wondered why a hadith ranks the talebearer with the murderer and the usurer, ash-Shaʿbī replied that bloodshed, looting and great upheavals all start with talebearing. Qatāda says she mocked the Prophet ﷺ for being poor, while she herself, though rich, carried firewood on her back out of stinginess — so the verse shames her for meanness.
+
 > وقال ابن زيد والضحاك: كانت تحمل العِضاه والشوك، فتطرحه بالليل على طريق النبيّ صلى الله عليه وسلم وأصحابه وقاله ابن عباس.
+= Ibn Zayd and aḍ-Ḍaḥḥāk said: she used to carry thorny shrubs and thorns and throw them at night on the path of the Prophet ﷺ and his Companions; Ibn ʿAbbās said this too.
 > قال الربيع: فكان النبيّ صلى الله عليه وسلم يَطأُه كما يطأُ الحرير.
-
+= Ar-Rabīʿ said: the Prophet ﷺ used to tread on it as one treads on silk.
 > وقال مُرَّة الهَمْدَانيّ: كانت أم جميل تأتي كل يوم بإبالة من الحَسَك، فتطرحها على طريق المسلمين، فبينما هي حاملة ذات يوم حُزْمة أَعْيَتْ، فقعدت على حجر لتستريح، فجذبها المَلكَ من خلفها فأهكلها.
-
+= Murra al-Hamdānī said: Umm Jamīl used to bring a bundle of caltrops every day and throw it on the path of the Muslims. One day, while carrying a bundle, she grew tired and sat on a stone to rest, and the angel pulled her from behind and destroyed her.
 > وقال سعيد بن جُبير: حمالة الخطايا والذنوب من قولهم: فلان يحتطب على ظهره دليله قوله تعالى:
-
+= Saʿīd ibn Jubayr said: the carrier of sins and wrongs, from their saying "So-and-so gathers firewood on his back"; its proof is His saying, Exalted:
 > [الأنعام: 31]. وقيل: المعنى حمالة الحطب في النار وفيه بُعْد.
+= [Sura 6:31: "… while they bear their burdens on their backs"]. It is also said: the meaning is the carrier of firewood in the Fire — and there is remoteness in it.
+~ Ibn Zayd, aḍ-Ḍaḥḥāk and Ibn ʿAbbās: she strewed thorns at night on the path of the Prophet ﷺ and his Companions, yet he walked on them as if on silk (ar-Rabīʿ). Murra says she brought thorns daily until one day, resting on a stone under her bundle, an angel pulled her back and killed her. Saʿīd ibn Jubayr: she carries her sins, as people "carry burdens on their backs" (al-Anʿām 6:31). Some say she carries firewood in Hell, which is unlikely.
+
 > وقراءة العامة «حمَّالَةُ» بالرفع، على أن يكون خبراً «وامرأته» مبتدأ.
+= The reading of the majority is "ḥammālatu" in the nominative, as the predicate with "and his wife" as the subject.
 > ويكون في «جِيدِها حبلٌ من مَسَدِ» جملة في موضع الحال من المضمر في «حَمّالة». أو خبراً ثانياً. أو يكون «حمالة الحطب» نعتاً لامرأته.
+= And "around her neck a rope of palm fibre" is a clause in the position of a circumstantial clause from the pronoun in "ḥammāla", or a second predicate; or "the carrier of firewood" is an attribute of "his wife",
 > والخبر { فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ } فيوقف على هذا على «ذَاتَ لَهَبٍ».
+= and the predicate is "around her neck a rope of palm fibre" — on this one pauses at "dhāta lahab".
 > ويجوز أن يكون «وامرأَته» معطوفة على المضمر في «سَيَصْلَى» فلا يوقف على «ذَاتَ لَهَبٍ» ويوقف على «وامْرَأَته» وتكون «حَمَّالة الحَطَبَ» خبر ابتداء محذوف.
-
+= It is also possible that "and his wife" is joined to the pronoun in "sa-yaṣlā", so one does not pause at "dhāta lahab" but pauses at "wa-mraʾatuh", and "ḥammālat al-ḥaṭab" is the predicate of an omitted subject.
 > وقرأ عاصم «حمالة الحَطَب» بالنصب على الذم، كأنها اشتهرتْ بذلك، فجاءت الصفة للذم لا للتخصيص، كقوله تعالى:
-
+= ʿĀṣim read "ḥammālata al-ḥaṭab" in the accusative, as censure — as if she was famous for that, so the description came for censure, not for specification, like His saying, Exalted:
 > [الأحزاب: 61]. وقرأ أبو قِلابة «حامِلَةَ الحَطَب».
+= [Sura 33:61: "Accursed wherever they are found…"]. Abū Qilāba read "ḥāmilata al-ḥaṭab".
+~ Grammar: most read "ḥammālatu" as the predicate ("his wife is the firewood-carrier"), with "around her neck…" describing her state or as a second predicate; or "firewood-carrier" describes her and "around her neck…" is the predicate (pause after "flame"). Or "and his wife" joins "he will burn" (pause after "his wife"), with "firewood-carrier" a new phrase. ʿĀṣim reads "ḥammālata" as a term of censure — she is notorious for it — like "accursed" in al-Aḥzāb 33:61; Abū Qilāba read "ḥāmilata".
 
 ### 5
 > قوله تعالى: { فِي جِيدِهَا } أي عنقِها. وقال امرؤ القيس:
-
+= His words, Exalted: "around her neck (jīdihā)" — that is, her neck. Imruʾ al-Qays said: [verse not shown at the source]
 > { حَبْلٌ مِّن مَّسَدٍ } أي من لِيف قال النابغة:
-
+= "A rope of masad" — that is, of palm fibre. An-Nābigha said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > وقد يكون من جلود الإبل، أو من أوبارها قال الشاعر:
-
+= It may be of camels' hides or of their hair. The poet said: [verse not shown at the source]
 > وجمع الجيد أجياد، والمسدِ أمساد. أبو عبيدة: هو حَبْل يكون من صوف.
-> قال الحسن: هي حبال من شجر تَنبتُ باليمن تسمى المَسَد، وكانت تُفْتل.
-> قال الضحاك وغيره: هذا في الدنيا فكانت تُعَيِّر النبيّ صلى الله عليه وسلم بالفقر وهي تحتطب في حبل تجعله في جيدها من ليف، فخنقها الله جل وعزّ به فأهلكها وهو في الآخرة حبْل من نار.
-> وقال ابن عباس في رواية أبي صالح: { فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ } قال: سلسلة ذرْعُها سبعون ذراعاً ـ وقاله مجاهد وعروة بن الزبير: تَدْخُل مِنْ فيها، وتَخْرُج من أسفلها، ويُلْوَى سائِرها على عنقها. وقال قتادة. «حبْل مِن مَسَدٍ» قال: قِلادة من وَدَع. الوَدَع: خرز بيض تخرج من البحر، تتفاوت في الصغر والكبر. قال الشاعر:
+= The plural of jīd is ajyād, and of masad amsād. Abū ʿUbayda: it is a rope made of wool.
+~ "Jīd" is the neck (Imruʾ al-Qays). "Masad" is palm fibre (an-Nābigha and others), or camel hide or hair, or wool (Abū ʿUbayda); plurals ajyād and amsād.
 
+@ مسد | masad | twisted palm fibre; a tightly twisted rope
+> قال الحسن: هي حبال من شجر تَنبتُ باليمن تسمى المَسَد، وكانت تُفْتل.
+= Al-Ḥasan said: they are ropes of a tree that grows in Yemen called al-masad, which used to be twisted.
+> قال الضحاك وغيره: هذا في الدنيا فكانت تُعَيِّر النبيّ صلى الله عليه وسلم بالفقر وهي تحتطب في حبل تجعله في جيدها من ليف، فخنقها الله جل وعزّ به فأهلكها وهو في الآخرة حبْل من نار.
+= Aḍ-Ḍaḥḥāk and others said: this is in this world. She used to taunt the Prophet ﷺ with poverty while she gathered firewood with a rope of fibre she put on her neck; Allah, Majestic and Mighty, strangled her with it and destroyed her. In the Hereafter it is a rope of fire.
+> وقال ابن عباس في رواية أبي صالح: { فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ } قال: سلسلة ذرْعُها سبعون ذراعاً ـ وقاله مجاهد وعروة بن الزبير: تَدْخُل مِنْ فيها، وتَخْرُج من أسفلها، ويُلْوَى سائِرها على عنقها. وقال قتادة. «حبْل مِن مَسَدٍ» قال: قِلادة من وَدَع. الوَدَع: خرز بيض تخرج من البحر، تتفاوت في الصغر والكبر. قال الشاعر:
+= Ibn ʿAbbās said in the narration of Abū Ṣāliḥ: "around her neck a rope of masad" — he said: a chain seventy cubits long; Mujāhid and ʿUrwa ibn az-Zubayr said this too: it enters by her mouth and comes out from her lower end, and the rest of it is wound around her neck. Qatāda said: "a rope of masad" — he said: a necklace of cowrie shells. Cowries are white beads that come out of the sea, varying in smallness and largeness. The poet said: [verse not shown at the source]
 > والجمع: وَدَعات. الحسن: إنما كان خَرَزاً في عنقها. سعيد بن المسيب: كانت لها قِلادة فاخرة من جوهر، فقالت: واللاتِ والعُزَّى لأنفِقنها في عداوة محمد. ويكون ذلك عذاباً في جيدها يوم القيامة.
+= The plural is wadaʿāt. Al-Ḥasan: it was only beads on her neck. Saʿīd ibn al-Musayyab: she had a splendid necklace of jewels, and she said: "By al-Lāt and al-ʿUzzā, I will spend it in enmity against Muḥammad." That will be a punishment on her neck on the Day of Resurrection.
 > وقيل: إن ذلك إشارة إلى الخِذلان يعني أنها مربوطة عن الإيمان بما سبق لها من الشقاء، كالمربوط في جيده بحبل من مسد. والمَسَد: الفتل. يقال: مَسَد حَبْلَه يَمْسِده مَسْداً أي أجاد فتله. قال:
+= It is also said that this is a reference to abandonment — meaning she is tied away from faith by the wretchedness that preceded for her, like one tied at the neck with a rope of masad. Al-masad is twisting; one says masada ḥablahu yamsiduhu masdan, i.e. he twisted it well. A poet said: [verse not shown at the source]
+~ Al-Ḥasan: ropes twisted from a Yemeni tree called masad. Aḍ-Ḍaḥḥāk: in this world she gathered wood with a fibre rope round her neck while mocking the Prophet ﷺ for poverty, and Allah strangled her with it; in the next it is a rope of fire. Ibn ʿAbbās, Mujāhid and ʿUrwa: a chain seventy cubits long, entering her mouth, passing through her body and wound round her neck. Qatāda: a necklace of cowrie shells; al-Ḥasan: beads; Ibn al-Musayyab: a jewelled necklace she swore by al-Lāt and al-ʿUzzā to spend against Muḥammad, which becomes her torment. Or it pictures her being held back from faith by her destined misery, as if tied by the neck. "Masad" is also the act of twisting a rope tightly.
 
 > يقول: إن البقل يقوّي ظهر هذا الحمار ويشدّه. ودابة مَمْسودة الخَلْق: إذا كانت شديدة الأَسْر. قال الشاعر:
-
+= He says: herbage strengthens and tightens this donkey's back. And an animal is mamsūdat al-khalq when it is firmly built. The poet said: [verse not shown at the source]
 > ويروى:
-
+= And it is narrated (in a variant): [verse not shown at the source]
 > قال الفراء: هو مرفوع والشعر مُكْفأ. يقول: بل مخهن مكتنِز رفعه على الابتداء. قال: ولا يجوز أن يريد ولا ضعافٍ زاهقٍ مخهنّ. كما لا يجوز أن تقول: مررت برجل أبوه قائمٍ بالخفض.
+= Al-Farrāʾ said: it is nominative, and the verse has iqwāʾ. He says: rather their marrow is packed — he made it nominative as a subject. He said: and it is not permissible that he means "nor weak ones whose marrow is departing (zāhiqin)" in the genitive, just as you may not say "I passed by a man whose father is standing (qāʾimin)" with the genitive.
 > وقال غيره: الزاهق هنا: بمعنى الذاهب كأنه قال: ولا ضعافً مُخَّهُنَّ، ثم ردّ الزاهق. على الضعاف. ورجل ممسود: أي مجدول الخلق.
+= Others said: az-zāhiq here means "departing", as if he said: nor weak ones in their marrow; then he returned "az-zāhiq" to "the weak ones". And a man is mamsūd: of well-knit build.
 > وجارية حسنة المَسْد والعَصْبِ والجَدْلِ والأَرْم وهي ممسودة ومعصوبة ومجدولة ومَأرومة.
+= A girl is "fine of masd, ʿaṣb, jadl and arm" — she is mamsūda, maʿṣūba, majdūla and maʾrūma (all meaning firmly and finely built).
+~ A poet says fodder "twists tight" a donkey's back, and a strong-bodied animal is "mamsūd". Al-Farrāʾ and others discuss the grammar of a related verse. A well-built man is "mamsūd", and a shapely girl is described with several synonyms for being finely knit.
+
 > والمِساد، على فِعال: لغة في المِسَاب، وهي نِحى السمن، وسِقاء العسل. قال جميعه الجوهريّ.
+= Al-misād, on the pattern fiʿāl, is a dialect form of al-misāb, which is a skin for clarified butter and a skin for honey. Al-Jawharī said all of it.
 > وقد اعْتُرِض فقيل: إن كان ذلك حبلها الذي تحتطب به، فكيفَ يبقى في النار؟ وأجيب عنه بأن الله عزّ وجلّ قادر على تجديده كلما احترق.
-
+= An objection has been raised: if that is her rope with which she gathered firewood, how will it remain in the Fire? It is answered that Allah, Mighty and Majestic, is able to renew it every time it burns.
 > والحكم ببقاء أبي لهب وامرأته في النار مشروط ببقائهما على الكفر إلى الموافاة فلما ماتا على الكفر صدق الإخبار عنهما. ففيه معجزة للنبيّ صلى الله عليه وسلم.
+= The ruling that Abū Lahab and his wife will remain in the Fire is conditional on their remaining in disbelief until death; when they died in disbelief, the report about them was proven true. So in it is a miracle of the Prophet ﷺ.
 > فامرأته خنقها الله بحبلها، وأبو لهب رماه الله بالعَدَسة بعد وقعة بدر بسبع ليال، بعد أن شَجَّتْه أمّ الفضل.
+= As for his wife, Allah strangled her with her rope; and Abū Lahab, Allah struck him with al-ʿadasa (a pestilential pustule) seven nights after the battle of Badr, after Umm al-Faḍl had cracked his head.
 > وذلك أنه لما قدم الحَيْسُمانُ مكةَ يخبر خبر بدر، قال له أبو لهب: أَخْبرني خبر الناس.
-> قال: نعم، والله ما هو إلا أَن لقِينا القوم، فمنحناهم أكتافنا، يضعون السلاح منا حيث شاؤوا، ومع ذلك ما لَمَسْتُ الناس.
-> لقِينا رجالاً بِيضاً على خيل بُلْق، لا والله ما تُبْقِي منا يقول: ما تُبْقِي شيئاً.
+= That was because when al-Ḥaysumān came to Mecca with news of Badr, Abū Lahab said to him: "Tell me the news of the people."
+~ "Misād" is also a dialect word for a butter or honey skin (al-Jawharī). If it is the rope she gathered wood with, how does it survive the Fire? Allah renews it whenever it burns. The prediction that both would be in the Fire depended on their dying as disbelievers; they did, so the sūrah is a miracle of the Prophet ﷺ. She was strangled by her rope, and Abū Lahab died of a plague-like pustule (ʿadasa) a week after Badr, after Umm al-Faḍl split his head. When al-Ḥaysumān brought the news of Badr, Abū Lahab asked what had happened.
 
+@ العدسة | al-ʿadasa | a deadly pustular disease, feared like plague
+> قال: نعم، والله ما هو إلا أَن لقِينا القوم، فمنحناهم أكتافنا، يضعون السلاح منا حيث شاؤوا، ومع ذلك ما لَمَسْتُ الناس.
+= He said: "Yes. By Allah, it was nothing but that we met the people and gave them our shoulders (i.e. fled); they put their weapons in us wherever they wished. Yet with that, I do not blame the people.
+> لقِينا رجالاً بِيضاً على خيل بُلْق، لا والله ما تُبْقِي منا يقول: ما تُبْقِي شيئاً.
+= We met white men on piebald horses — no, by Allah, it leaves nothing of us" — he means: it leaves nothing.
 > قال أبو رافع: وكنت غلاماً للعباس أَنحِت الأَقداح في صُفَّةِ زمزم، وعندي أمّ الفضل جالسة، وقد سرنا ما جاءنا من الخبر، فرفعت طُنُبَ الحجرة، فقلت: تلك والله الملائكة.
+= Abū Rāfiʿ said: I was a slave of al-ʿAbbās, carving arrow-shafts in the shelter of Zamzam, and Umm al-Faḍl was sitting with me, and the news that had come to us had pleased us. I lifted the edge of the room's tent and said: "Those, by Allah, were the angels."
 > قال: فرفع أبو لهب يده، فضرب وجهي ضَرْبة مُنْكرة، وثَاوَرْتُهُ، وكنت رجلاً ضعيفاً، فاحتملني، فضرب بي الأرض، وبَرَك على صدري يضْربني.
+= He said: Abū Lahab raised his hand and struck my face a terrible blow. I leapt at him, but I was a weak man; he lifted me, threw me to the ground, and knelt on my chest beating me.
 > وتقدّمت أمّ الفضل إلى عمود من عُمُد الحُجْرة، فتأخذه وتقول: استضعفتَه أن غاب عنه سيده! وتضربه بالعمود على رأسه فتفلِقُه شَجَّةٌ مُنْكَرة.
+= Umm al-Faḍl went to one of the posts of the room, took it, and said: "You thought him weak because his master is absent!" She struck him on the head with the post and split it with a terrible wound.
+~ He said they had turned and run while the Muslims struck at will — though he did not blame his side, for they faced white men on piebald horses who spared no one. Abū Rāfiʿ, al-ʿAbbās's slave, said aloud, "Those were the angels!" Abū Lahab hit him and pinned him down, until Umm al-Faḍl — "you bully him because his master is away!" — struck Abū Lahab on the head with a tent pole and split it open.
+
 > فقام يجر رجليه ذليلاً، ورماه الله بالعَدَسة، فمات، وأقام ثلاثة أيام لم يُدْفن حتى أنتن ثم إن ولده غَسّلوه بالماء، قَذْفاً من بعيد، مخافة عَدْوَى العَدَسة. وكانت قريشٌ تَتَّقيها كما يُتَّقَى الطاعون.
+= He got up dragging his feet in humiliation, and Allah struck him with al-ʿadasa, and he died. He lay three days unburied until he stank. Then his sons washed him with water thrown from a distance, fearing the contagion of al-ʿadasa; Quraysh used to avoid it as plague is avoided.
 > ثم احتملوه إلى أعلى مكة، فأسندوه إلى جدار، ثم رَضموا عليه الحجارة.
+= Then they carried him to the upper part of Mecca, propped him against a wall, and piled stones over him.
+~ He slunk away humiliated, caught the ʿadasa and died. He lay unburied for three days until he rotted; his sons, fearing infection — Quraysh shunned the disease like plague — splashed water on him from a distance, carried him to upper Mecca, propped him against a wall and heaped stones over him.
 

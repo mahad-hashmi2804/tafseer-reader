@@ -1,71 +1,118 @@
 ### 1,2,3
 > يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: إذا جاءك نصر الله يا محمد على قومك من قريش، والفتح: فتح مكة { ورأَيْتَ النَّاسَ } من صنوف العرب وقبائلها أهل اليمن منهم، وقبائل نزار { يَدْخُلُونَ فِي دِينِ اللّهِ أفْوَاجاً } يقول: في دين الله الذي ابتعثك به، وطاعتك التي دعاهم إليها { أفواجاً } ، يعني: زُمَراً، فوجاً فوجاً. وبنحو الذي قلنا في ذلك قال أهل التأويل.
+= He, exalted be His mention, says to His Prophet Muḥammad ﷺ: When the help of Allah comes to you, O Muḥammad, against your people of Quraysh, and the victory — the conquest of Mecca — "and you see the people" of the various kinds and tribes of the Arabs — the people of Yemen among them, and the tribes of Nizār — "entering the religion of Allah in crowds" — He says: into the religion of Allah with which He sent you, and obedience to you to which He called them — "in crowds," meaning: in throngs, crowd after crowd. The people of interpretation said something like what we have said about that.
 > ذكر من قال ما قلنا في قوله: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ }: حدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، عن ابن أبي نجيح، عن مجاهد، في قول الله: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ }: فتح مكة.
+= Mention of who said what we said about His words "When the help of Allah comes, and the victory": al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us, from Ibn Abī Najīḥ, from Mujāhid, regarding Allah's words "When the help of Allah comes, and the victory": the conquest of Mecca.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قول الله: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } النصر حين فتح الله عليه ونصره.
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding Allah's words "When the help of Allah comes, and the victory": the help is when Allah gave him victory and helped him.
 > حدثني إسماعيل بن موسى، قال: أخبرنا الحسين بن عيسى الحنفيّ، عن مَعْمر، عن الزهريّ، عن أبي حازم، عن ابن عباس، قال: بينا رسول الله صلى الله عليه وسلم بالمدينة، إذ قال:
-
+= Ismāʿīl ibn Mūsā told me: al-Ḥusayn ibn ʿĪsā al-Ḥanafī informed us, from Maʿmar, from az-Zuhrī, from Abū Ḥāzim, from Ibn ʿAbbās, who said: While the Messenger of Allah ﷺ was in Medina, he said:
 > " اللّهُ أكْبَرُ، اللّهُ أكْبَرُ، جاءَ نَصْرُ اللّهِ وَالْفَتْحُ، جاءَ أهْلُ اليَمَنِ "
+= "Allāhu akbar, Allāhu akbar! The help of Allah and the victory have come; the people of Yemen have come."
+~ When Allah's help against Quraysh comes, and the victory — the conquest of Mecca — and you see the Arab tribes, Yemenis and Nizār alike, entering the religion He sent you with, crowd after crowd. Mujāhid: the victory is the conquest of Mecca; Ibn Zayd: the help is Allah's granting him victory. Ibn ʿAbbās reports the Prophet ﷺ in Medina exclaiming, "Allāhu akbar! Allah's help and the victory have come; the people of Yemen have come."
 
+@ أفواجا | afwājan | in crowds, throng after throng
 > ، قيل: يا رسول الله، وما أهل اليمن؟ قال:
-
+= It was said: "O Messenger of Allah, and who are the people of Yemen?" He said:
 > " قَوْمٌ رَقِيقَةٌ قُلُوبِهُمْ، لَيِّنَةٌ طِباعُهُم، الإيمَانُ يُمَانٍ، والْفِقْهُ يَمانٍ، والْحكْمَةُ يَمانِيَةٌ "
-
+= "A people whose hearts are tender and whose natures are gentle. Faith is Yemeni, understanding is Yemeni, and wisdom is Yemeni."
 > حدثنا ابن المثنى، قال: ثني عبد الأعلى، قال: ثنا داود، عن عامر، عن مسروق، عن عائشة، قالت: كان رسول الله صلى الله عليه وسلم يُكثر من قول: سبحان الله وبحمده، وأستغفر الله وأتوب إليه قالت: فقلت: يا رسول الله أراك تُكثر قول: سبحان الله وبحمده، وأستغفر الله وأتوب إليه، فقال:
-
+= Ibn al-Muthannā told us: ʿAbd al-Aʿlā told me: Dāwūd told us, from ʿĀmir, from Masrūq, from ʿĀʾisha, who said: The Messenger of Allah ﷺ used to say often: "Glory be to Allah and with His praise; I seek Allah's forgiveness and repent to Him." She said: I said: "O Messenger of Allah, I see you saying often: Glory be to Allah and with His praise; I seek Allah's forgiveness and repent to Him." He said:
 > " خَبَّرَنِي رَبِّي أنّي سأَرَى عَلامَةً فِي أُمَّتِي، فإذَا رأيْتُها أكْثرْتُ مِنْ قَوْلِ سُبْحانَ اللّهِ وبِحَمْدِهِ، وأسْتَغْفِرُهُ وأتُوبُ إلَيْهِ، فَقَدْ رأيْتُها إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ فتْحُ مَكَّة ورأَيْتُ النَّاسَ يَدْخُلُونَ فِي دِينِ اللّهِ أفْوَاجاً فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إنَّهُ كانَ تَوَّابا "
-
+= "My Lord told me that I would see a sign in my community; when I saw it, I would say often: Glory be to Allah and with His praise; I seek His forgiveness and repent to Him. I have seen it: 'When the help of Allah comes, and the victory' — the conquest of Mecca — 'and you see the people entering the religion of Allah in crowds, then glorify the praise of your Lord and seek His forgiveness; indeed, He is ever accepting of repentance.'"
 > حدثنا ابن وكيع، قال: ثنا عبد الأعلى، قال: ثنا داود، عن الشعبيّ، عن مسروق، عن عائشة، عن النبيّ صلى الله عليه وسلم، بنحوه.
+= Ibn Wakīʿ told us: ʿAbd al-Aʿlā told us: Dāwūd told us, from ash-Shaʿbī, from Masrūq, from ʿĀʾisha, from the Prophet ﷺ, similarly.
+~ Asked who the Yemenis were, he said: tender-hearted, gentle-natured people — faith, understanding and wisdom are Yemeni. ʿĀʾisha asked why he kept saying "Glory and praise be to Allah; I seek His forgiveness and repent to Him"; he said his Lord had promised a sign in his community, and he had now seen it: the conquest of Mecca and people entering Islam in crowds. Another chain gives the same.
+
 > حدثنا ابن المثنى، قال: ثنا عبد الوهاب، قال: ثنا داود، عن عامر، عن عائشة، قالت: كان نبيّ الله صلى الله عليه وسلم يُكثر قبل موته من قول سبحان الله وبحمده ثم ذكر نحوه.
+= Ibn al-Muthannā told us: ʿAbd al-Wahhāb told us: Dāwūd told us, from ʿĀmir, from ʿĀʾisha, who said: The Prophet of Allah ﷺ, before his death, used to say often "Glory be to Allah and with His praise," then he mentioned something similar.
 > حدثني إسحاق بن شاهين، قال: ثنا خالد، عن داود، عن عامر، عن مسروق، عن عائشة، عن النبيّ صلى الله عليه وسلم، بنحوه.
+= Isḥāq ibn Shāhīn told me: Khālid told us, from Dāwūd, from ʿĀmir, from Masrūq, from ʿĀʾisha, from the Prophet ﷺ, similarly.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن عكرِمة قال: لما نزلت: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } قال النبيّ صلى الله عليه وسلم:
-
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from ʿIkrima, who said: When "When the help of Allah comes, and the victory" was revealed, the Prophet ﷺ said:
 > " جاءَ نَصْرُ اللّهِ وَالْفَتْحُ، وَجَاءَ أهْلُ اليَمَنِ "
-
+= "The help of Allah and the victory have come, and the people of Yemen have come."
 > ، قالوا: يا نبيّ الله، وما أهل اليمن؟ قال:
+= They said: "O Prophet of Allah, and who are the people of Yemen?" He said:
+~ More chains of ʿĀʾisha's report say he did this before his death. ʿIkrima: when the sūrah came he said, "Allah's help and the victory have come, and the people of Yemen have come." Asked who they were, he said:
 
 > " رَقِيقَةٌ قُلُوبُهُمْ، لَيِّنَةٌ طِباعُهُمْ، الإيمَانُ يمانِ، والْحِكْمَةُ يَمَانِيَةٌ "
-
+= "Their hearts are tender and their natures gentle; faith is Yemeni, and wisdom is Yemeni."
 > وأمَّا قوله { أفْوَاجاً } فقد تقدّم ذكره في معنى أقوال أهل التأويل.
+= As for His words "in crowds," the mention of it has preceded in the meaning of the sayings of the people of interpretation.
 > وقد: حدثني الحارث، قال: ثنا بشر، قال: ثنا يزيد، قال: ثنا الحسن، قال: ثنا ورقاء، عن ابن أبي نجيح، عن مجاهد { فِي دِينِ اللّهِ أفْواجاً } قال: زُمراً زُمراً.
+= And al-Ḥārith told me: Bishr told us: Yazīd told us: al-Ḥasan told us: Warqāʾ told us, from Ibn Abī Najīḥ, from Mujāhid: "into the religion of Allah in crowds" — he said: throng after throng.
 > وقوله: { فَسَبَّحْ بِحَمْدِ رَبِّكَ } يقول: فسبح ربَّك وعظمه بحمده وشكره، على ما أنجز لك من وعده.
+= His words "then glorify the praise of your Lord" — He says: then glorify your Lord and magnify Him with His praise and thanks for His fulfilling for you His promise;
 > فإنك حينئذٍ لاحق به، وذائق ما ذاق مَنْ قَبْلك من رُسله من الموت. وبنحو الذي قلنا في ذلك قال أهل التأويل.
+= for you will then be joining Him, and tasting what the messengers before you tasted of death. The people of interpretation said something like what we have said about that.
+~ "Tender hearts, gentle natures; faith and wisdom are Yemeni." "Afwājan" was explained above; Mujāhid: throng after throng. "Glorify the praise of your Lord": glorify and magnify Him with praise and thanks for keeping His promise to you — for then you will be joining Him and tasting death as the messengers before you did.
+
 > ذكر من قال ذلك: حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن حبيب، عن سعيد بن جُبير، عن ابن عباس، أن عمر بن الخطاب رضي الله عنه، سألهم عن قول الله تعالى: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } قالوا: فتح المدائن والقصور، قال: فأنت يا بن عباس ما تقول: قلت: مَثَلٌ ضرب لمحمد صلى الله عليه وسلم نُعِيتْ إليه نفسه.
-
+= Mention of who said that: Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from Ḥabīb, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, that ʿUmar ibn al-Khaṭṭāb, may Allah be pleased with him, asked them about Allah the Exalted's words "When the help of Allah comes, and the victory." They said: "The conquest of the cities and palaces." He said: "And you, O Ibn ʿAbbās, what do you say?" I said: "A likeness struck for Muḥammad ﷺ: his death was announced to him."
 > حدثنا ابن بشار، قال: ثنا محمد بن جعفر، قال: ثنا شعبة، عن أبي بشر، عن سعيد بن جُبير، عن ابن عباس، أن عمر بن الخطاب رضي الله عنه كان يُدنيه، فقال له عبد الرحمن: إن لنا أبناءً مثلَه، فقال عمر: إنه من حيث تعلم، قال: فسأله عمر عن قول الله: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } السورة، فقال ابن عباس: أجله، أعلمه الله إياه، فقال عمر: ما أعلم منها إلا مثل ما تعلم.
+= Ibn Bashshār told us: Muḥammad ibn Jaʿfar told us: Shuʿba told us, from Abū Bishr, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, that ʿUmar ibn al-Khaṭṭāb, may Allah be pleased with him, used to bring him close. ʿAbd ar-Raḥmān said to him: "We have sons like him." ʿUmar said: "He is from where you know." He said: ʿUmar asked him about Allah's words "When the help of Allah comes, and the victory" — the sūrah. Ibn ʿAbbās said: "His term, which Allah made known to him." ʿUmar said: "I know nothing of it but the like of what you know."
 > حدثنا ابن حُميد، قال: ثنا مهران، عن سفيان، عن عاصم، عن أبي رزين، عن ابن عباس، قال: قال عمر رضي الله عنه: ما هي؟
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from ʿĀṣim, from Abū Razīn, from Ibn ʿAbbās, who said: ʿUmar, may Allah be pleased with him, said: "What is it?" —
 > يعني { إذا جاء نَصْرُ اللّهِ وَالفَتْحُ } قال ابن عباس: { إذَا جاءَ نَصُرُ اللّهِ } حتى بلغ: { وَاسْتغْفِرْهُ } إنك ميت { إنَّهُ كانَ تَوَّاباً } فقال عمر: ما نعلم منها إلا ما قلت.
+= meaning "When the help of Allah comes, and the victory." Ibn ʿAbbās said: "When the help of Allah comes…" until he reached "and seek His forgiveness" — "you are going to die" — "indeed, He is ever accepting of repentance." ʿUmar said: "We know nothing of it except what you have said."
 > قال: ثنا مهران، عن سفيان عن عاصم، عن أبي رزين، عن ابن عباس قال: لما نزلت { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } علم النبيّ أنه نُعِيتْ إليه نفسه، فقيل له: إذا جاء نصر الله والفتح إلى آخر السورة.
+= He said: Mihrān told us, from Sufyān, from ʿĀṣim, from Abū Razīn, from Ibn ʿAbbās, who said: When "When the help of Allah comes, and the victory" was revealed, the Prophet knew that his death had been announced to him; it was said to him: "When the help of Allah comes, and the victory," to the end of the sūrah.
+~ Ibn ʿAbbās reports that ʿUmar asked about this sūrah; others said it meant the conquest of cities and palaces, but Ibn ʿAbbās said it was a sign announcing the Prophet's death. When ʿAbd ar-Raḥmān objected to ʿUmar's favouring the young Ibn ʿAbbās, ʿUmar said he knew of it only what Ibn ʿAbbās knew. In another chain Ibn ʿAbbās recited it, glossing "seek His forgiveness" as "you are going to die", and ʿUmar agreed. Ibn ʿAbbās also said the Prophet ﷺ himself understood from it that his death had been announced.
+
 > حدثنا أبو كرَيب وابن وكيع، قالا: ثنا ابن فضيل، عن عطاء بن السائب، عن سعيد بن جُبير، عن ابن عباس، قال: لما نزلت { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } قال رسول الله صلى الله عليه وسلم:
-
+= Abū Kurayb and Ibn Wakīʿ told us: Ibn Fuḍayl told us, from ʿAṭāʾ ibn as-Sāʾib, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, who said: When "When the help of Allah comes, and the victory" was revealed, the Messenger of Allah ﷺ said:
 > " نُعِيَتْ إليَّ نَفْسِي، كأنِّي مَقْبُوضٌ فِي تِلكَ السَّنَةِ "
-
+= "My death has been announced to me; it is as if I will be taken in that year."
 > حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس، في قوله: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } قال: ذاك حين نَعَى له نفسه يقول: إذا { رأَيْتَ النَّاسَ يَدْخُلونَ فِي دِينِ اللّهِ أفْوَاجاً } يعني إسلام الناس، يقول: فذاك حين حضر أجلُك { فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إنَّهُ كانَ تَوَّاباً }.
-
+= Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās, regarding His words "When the help of Allah comes, and the victory": he said: that was when He announced his death to him. He says: When "you see the people entering the religion of Allah in crowds" — meaning the people's embracing Islam — He says: then that is when your term has come: "then glorify the praise of your Lord and seek His forgiveness; indeed, He is ever accepting of repentance."
 > حدثني أبو السائب وسعيد بن يحيى الأموي، قالا: ثنا أبو معاوية، عن الأعمش، عن مسلم، عن مسروق، عن عائشة قالت كان رسول الله صلى الله عليه وسلم يُكثر أن يقول قبل أن يموت: «سبحانك اللهمّ وبحمدك، أستغفرك وأتوب إليك» قالت: فقلت: يا رسول الله ما هذه الكلمات التي أراك قد أحدثَتها تقولها؟ قال:
-
+= Abū as-Sāʾib and Saʿīd ibn Yaḥyā al-Umawī told me: Abū Muʿāwiya told us, from al-Aʿmash, from Muslim, from Masrūq, from ʿĀʾisha, who said: The Messenger of Allah ﷺ used to say often before he died: "Glory be to You, O Allah, and with Your praise; I seek Your forgiveness and repent to You." She said: I said: "O Messenger of Allah, what are these words I see you have newly taken to saying?" He said:
 > " قَدْ جُعِلَتْ لي عَلامَةٌ فِي أُمَّتِي إذَا رَأيْتُها قُلْتُها { إذَا جاءَ نَصْرُ اللّهِ والْفَتْحُ } إلى آخر السورة "
+= "A sign has been made for me in my community; when I see it, I say them: 'When the help of Allah comes, and the victory' to the end of the sūrah."
+~ Ibn ʿAbbās reports the Prophet ﷺ saying, "My death has been announced to me; it seems I will be taken this year", and explains: when people embrace Islam in crowds, your term has come, so glorify and seek forgiveness. ʿĀʾisha asked about the new words "Glory be to You, O Allah, and praise; I seek Your forgiveness and repent to You"; he said a sign had been set for him in his community, and this sūrah described it.
 
 > حدثني يحيى بن إبراهيم المسعوديّ، قال: ثني أبي، عن أبيه، عن جدّه، عن الأعمش، عن مسلم، عن مسروق، قال: قالت عائشة: ما سمعت رسول الله صلى الله عليه وسلم منذ أُنزلت عليه هذه السورة { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } لا يقول قبلها: سبحانك ربنا وبحمدك، اللهمّ اغفر لي.
+= Yaḥyā ibn Ibrāhīm al-Masʿūdī told me: my father told me, from his father, from his grandfather, from al-Aʿmash, from Muslim, from Masrūq, who said: ʿĀʾisha said: I did not hear the Messenger of Allah ﷺ, since this sūrah "When the help of Allah comes, and the victory" was revealed to him, fail to say, before it: "Glory be to You, our Lord, and with Your praise; O Allah, forgive me."
 > حدثنا ابن وكيع، قال: ثنا ابن نمير، عن الأعمش، عن مسلم، عن مسروق، عن عائشة، عن النبيّ صلى الله عليه وسلم، مثله.
+= Ibn Wakīʿ told us: Ibn Numayr told us, from al-Aʿmash, from Muslim, from Masrūq, from ʿĀʾisha, from the Prophet ﷺ, the same.
 > حدثنا ابن وكيع، قال: ثنا جرير، عن منصور، عن أبي الضحى، عن مسروق، عن عائشة قالت: كان رسول الله صلى الله عليه وسلم يُكثر أن يقول في ركوعه وسجوده: «سبحانك اللهمّ وبحمدك، اللهمّ اغفر لي»، يتأوّل القرآن.
+= Ibn Wakīʿ told us: Jarīr told us, from Manṣūr, from Abū aḍ-Ḍuḥā, from Masrūq, from ʿĀʾisha, who said: The Messenger of Allah ﷺ used to say often in his bowing and prostration: "Glory be to You, O Allah, and with Your praise; O Allah, forgive me" — acting on the Qurʾān.
 > حدثني يعقوب بن إبراهيم، قال: ثنا ابن عُلَية، عن داود، عن الشعبيّ، قال داود: لا أعلمه إلا عن مسروق، وربما قال عن مسروق، عن عائشة قالت: كان رسول الله صلى الله عليه وسلم يُكثر أن يقول: «سبحان الله وبحمده، أستغفر الله وأتوب إليه»، فقلت: إنك تُكثر من هذا، فقال:
-
+= Yaʿqūb ibn Ibrāhīm told me: Ibn ʿUlayya told us, from Dāwūd, from ash-Shaʿbī — Dāwūd said: I only know it to be from Masrūq, and sometimes he said: from Masrūq — from ʿĀʾisha, who said: The Messenger of Allah ﷺ used to say often: "Glory be to Allah and with His praise; I seek Allah's forgiveness and repent to Him." I said: "You say this often." He said:
 > " إنَّ رَبِّي قَدْ أخْبَرنِي أنِّي سأَرَى عَلامَةً فِي أُمَّتِي، وأمَرَنِي إذَا رأَيْتُ تِلكَ الْعَلامَةَ أنْ أُسَبِّحَ بحَمْدِهِ، وأسْتَغْفِرَهُ إنَّهُ كانَ تَوَّاباً، فَقَدْ رأيْتُها إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ "
+= "My Lord has told me that I will see a sign in my community, and commanded me, when I see that sign, to glorify His praise and seek His forgiveness — He is ever accepting of repentance. I have seen it: 'When the help of Allah comes, and the victory.'"
+~ ʿĀʾisha also said that after this sūrah he never failed to say "Glory be to You, our Lord, and praise; O Allah, forgive me", and said it often in rukūʿ and sujūd, putting the Qurʾān into practice. Another chain: his Lord had told him he would see a sign and ordered him to glorify and seek forgiveness when he saw it — and the sign was this victory.
 
 > حدثنا أبو السائب، قال: ثنا حفص، قال: ثنا عاصم، عن الشعبيّ، عن أمّ سلمة، قالت: كان رسول الله صلى الله عليه وسلم في آخر أمره لا يقوم ولا يقعد، ولا يذهب ولا يجيء إلا قال: «سبحان الله وبحمده»، فقلت: يا رسول الله، إنك تُكثر من سبحان الله وبحمده، لا تذهب ولا تجيء، ولا تقوم ولا تقعد إلا قلت: سبحان الله وبحمده، قال:
-
+= Abū as-Sāʾib told us: Ḥafṣ told us: ʿĀṣim told us, from ash-Shaʿbī, from Umm Salama, who said: The Messenger of Allah ﷺ, at the end of his life, did not stand, sit, go or come without saying "Glory be to Allah and with His praise." I said: "O Messenger of Allah, you say 'Glory be to Allah and with His praise' often; you do not go or come, stand or sit without saying 'Glory be to Allah and with His praise.'" He said:
 > " إنّي أُمِرْتُ بِها "
-
+= "I have been commanded to do so."
 > ، فقال: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } إلى آخر السورة.
+= And he said: "When the help of Allah comes, and the victory" to the end of the sūrah.
 > حدثنا ابن حميد، قال: ثنا سلمة، قال: ثني ابن إسحاق، عن بعض أصحابه، عن عطاء بن يسار، قال: نزلت سورة { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } كلها بالمدينة بعد فتح مكة، ودخولها الناس في الدين، يَنْعي إليه نفسه.
-
+= Ibn Ḥumayd told us: Salama told us: Ibn Isḥāq told me, from one of his companions, from ʿAṭāʾ ibn Yasār, who said: The sūrah "When the help of Allah comes, and the victory" was revealed, all of it, in Medina after the conquest of Mecca and people's entering the religion, announcing his death to him.
 > قال: ثنا جرير، عن مُغيرة، عن زياد بن الحصين، عن أبي العالية، قال: لما نزلت: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } ونُعَيتْ إلى النبيّ صلى الله عليه وسلم نفسُه، كان لا يقوم من مجلس يجلس فيه حتى يقولَ: «سبحانك اللهمّ وبحمدك، أشهد أن لا إله إلا أنت، أستغفرك وأتوب إليك».
-> قال: ثنا الحكم بن بشير، قال: ثنا عمرو، قال: لما نزلت: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } كان النبيّ صلى الله عليه وسلم مما يكثر أن يقول: «سبحانك اللهمّ وبحمدك، ربّ اغفر لي وتب عليّ، إنك أنت التوّاب الرحيم».
-> حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } قرأها كلها قال ابن عباس: هذه السورة عَلَم وحَدّ حدّه الله لنبيه صلى الله عليه وسلم، ونَعَى له نفسَه. أي إنك لن تعيشَ بعدها إلا قليلاً.
-> قال قتادة: والله ما عاش بعد ذلك إلا قليلاً، سنتين، ثم توفي صلى الله عليه وسلم.
-> حدثنا ابن حُميد، قال: ثنا مهران، عن أبي معاذ عيسى بن أبي يزيد، عن أبي إسحاق، عن أبي عبيدة، عن ابن مسعود، قال: لما نزلت: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } كان يُكثر أن يقول: «سبحانك اللهمّ وبحمدك، اللهمّ اغفر لي، سبحانك ربنا وبحمدك، اللهمّ اغفر لي، إنك أنت التوّاب الغفور».
+= He said: Jarīr told us, from Mughīra, from Ziyād ibn al-Ḥuṣayn, from Abū al-ʿĀliya, who said: When "When the help of Allah comes, and the victory" was revealed and the Prophet's ﷺ death was announced to him, he would not rise from a gathering in which he sat without saying: "Glory be to You, O Allah, and with Your praise; I bear witness that there is no god but You; I seek Your forgiveness and repent to You."
+~ Umm Salama: at the end of his life, whenever he stood, sat, came or went he said "Glory and praise be to Allah", explaining that he had been commanded to, and recited this sūrah. ʿAṭāʾ ibn Yasār: the whole sūrah came down in Medina after the conquest of Mecca and the mass conversions, announcing his death. Abū al-ʿĀliya: after it, he never rose from a gathering without saying "Glory be to You, O Allah, and praise; I bear witness there is no god but You; I seek Your forgiveness and repent to You."
 
+> قال: ثنا الحكم بن بشير، قال: ثنا عمرو، قال: لما نزلت: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } كان النبيّ صلى الله عليه وسلم مما يكثر أن يقول: «سبحانك اللهمّ وبحمدك، ربّ اغفر لي وتب عليّ، إنك أنت التوّاب الرحيم».
+= He said: al-Ḥakam ibn Bashīr told us: ʿAmr told us: When "When the help of Allah comes, and the victory" was revealed, the Prophet ﷺ was one who often said: "Glory be to You, O Allah, and with Your praise; my Lord, forgive me and turn to me; indeed, You are the Accepter of repentance, the Merciful."
+> حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } قرأها كلها قال ابن عباس: هذه السورة عَلَم وحَدّ حدّه الله لنبيه صلى الله عليه وسلم، ونَعَى له نفسَه. أي إنك لن تعيشَ بعدها إلا قليلاً.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "When the help of Allah comes, and the victory" — he recited all of it — Ibn ʿAbbās said: This sūrah is a sign and a limit that Allah set for His Prophet ﷺ, and He announced his death to him — that is: you will not live after it except a little.
+> قال قتادة: والله ما عاش بعد ذلك إلا قليلاً، سنتين، ثم توفي صلى الله عليه وسلم.
+= Qatāda said: By Allah, he did not live after that except a little — two years — then he ﷺ died.
+> حدثنا ابن حُميد، قال: ثنا مهران، عن أبي معاذ عيسى بن أبي يزيد، عن أبي إسحاق، عن أبي عبيدة، عن ابن مسعود، قال: لما نزلت: { إذَا جاءَ نَصْرُ اللّهِ وَالْفَتْحُ } كان يُكثر أن يقول: «سبحانك اللهمّ وبحمدك، اللهمّ اغفر لي، سبحانك ربنا وبحمدك، اللهمّ اغفر لي، إنك أنت التوّاب الغفور».
+= Ibn Ḥumayd told us: Mihrān told us, from Abū Muʿādh ʿĪsā ibn Abī Yazīd, from Abū Isḥāq, from Abū ʿUbayda, from Ibn Masʿūd, who said: When "When the help of Allah comes, and the victory" was revealed, he used to say often: "Glory be to You, O Allah, and with Your praise; O Allah, forgive me. Glory be to You, our Lord, and with Your praise; O Allah, forgive me; indeed, You are the Accepter of repentance, the Forgiving."
 > حُدثت عن الحسين، قال: سمعت أبا معاذ يقول: ثنا عبيد، قال: سمعت الضحاك يقول في قول الله: { إذَا جاءَ نَصْرُ اللّهِ وَالفْتْحُ }: كانت هذه السورة آية لموت رسول الله صلى الله عليه وسلم.
+= I was told from al-Ḥusayn: I heard Abū Muʿādh say: ʿUbayd told us: I heard aḍ-Ḍaḥḥāk say regarding Allah's words "When the help of Allah comes, and the victory": this sūrah was a sign of the death of the Messenger of Allah ﷺ.
+~ Other reports give his words as "Glory be to You, O Allah, and praise; my Lord, forgive me and accept my repentance, You are the Accepter of repentance, the Merciful" (ʿAmr) or similar (Ibn Masʿūd). Ibn ʿAbbās (via Qatāda): the sūrah was a marker Allah set for His Prophet ﷺ, telling him he had little time left — and Qatāda adds he lived only about two years more. Aḍ-Ḍaḥḥāk: the sūrah was a sign of his death.
+
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، في قول الله: { وَاسْتَغْفِرْهُ إنَّهُ كانَ تَوَّاباً } قال: اعلم أنك ستموت عند ذلك. وقوله: { وَاسْتَغْفِرْهُ } يقول: وسَلْه أن يغفر ذنوبَك.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid, regarding Allah's words "and seek His forgiveness; indeed, He is ever accepting of repentance": he said: know that you will die at that. His words "and seek His forgiveness" — He says: and ask Him to forgive your sins.
 > { إنَّهُ كانَ تَوَّاباً }: يقول: إنه كان ذا رجوع لعبده، المطيع إلى ما يحبّ. والهاء من قوله «إنه» من ذكر الله عزّ وجلّ.
+= "Indeed, He is ever accepting of repentance (tawwāb)" — He says: He is ever one who returns to His obedient servant with what he loves. The hāʾ in His words "innahu" refers to Allah, Mighty and Majestic.
+~ Mujāhid: it tells him he will die then. "Seek His forgiveness": ask Him to forgive your sins. "He is ever tawwāb": He keeps turning back to His obedient servant with what he loves; "He" refers to Allah.
+
+@ تواب | tawwāb | ever-turning (in mercy), accepting of repentance
 

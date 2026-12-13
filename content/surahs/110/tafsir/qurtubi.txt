@@ -1,86 +1,135 @@
 ### 1
 > النصر: العَوْن مأخوذ من قولهم: قد نَصَرَ الغيثُ الأرض: إذا أعان على نباتها، من قَحْطِها. قال الشاعر:
-
+= An-naṣr is help, taken from their saying: "The rain has helped (naṣara) the land" — when it helped its plants out of their drought. The poet said: [verse not shown at the source]
 > ويروى:
-
+= And it is narrated (in a variant): [verse not shown at the source]
 > يقال: نصره على عدوّه ينصره نصراً أي أعانه. والاسم النُّصْرة. واستنصره على عدوّه: أي سأله أن ينصره عليه. وتناصروا: نصر بعضهم بعضاً. ثم قيل: المراد بهذا النصر نصر الرسول على قريش الطبريّ. وقيل: نصره على من قاتله من الكفار فإن عاقبة النصر كانت له. وأما الفتح فهو فتح مكة عن الحسن ومجاهد وغيرهما. وقال ابن عباس وسعيد بن جبير: هو فتح المدائن والقصور. وقيل: فتح سائر البلاد. وقيل: ما فتحه عليه من العلوم. و«إذا» بمعنى قد أي قد جاء نصر الله لأن نزولها بعد الفتح.
+= One says: he helped him against his enemy, yanṣuruhu naṣran — that is, he aided him; the noun is an-nuṣra. Istanṣarahu ʿalā ʿaduwwihi: he asked him to help him against him. Tanāṣarū: they helped one another. Then it is said: what is meant by this help is the help of the Messenger against Quraysh — aṭ-Ṭabarī. It is also said: his help against those disbelievers who fought him, for the final outcome of help was his. As for the victory (al-fatḥ), it is the conquest of Mecca, from al-Ḥasan, Mujāhid and others. Ibn ʿAbbās and Saʿīd ibn Jubayr said: it is the conquest of the cities and palaces. It is also said: the conquest of all lands. It is also said: what He opened to him of knowledge. And "idhā" (when) has the sense of "qad" (has) — that is, Allah's help has come — because its revelation was after the conquest.
 > ويمكن أن يكون معناه إذا يجيئك.
+= It is possible that its meaning is "when it comes to you".
+~ "Naṣr" means help, as rain is said to "help" parched land grow (lines of poetry cited, not shown at the source). Aṭ-Ṭabarī says it is Allah's help against Quraysh; others, against all the disbelievers who fought him. "Al-fatḥ" is the conquest of Mecca (al-Ḥasan, Mujāhid), or of the Persian cities and palaces (Ibn ʿAbbās, Saʿīd ibn Jubayr), or of all lands, or the opening of knowledge to him. "Idhā" may mean "now that" Allah's help has come, if the sūrah came after the conquest, or "when it comes".
+
+@ نصر | naṣr | help, aid leading to victory
+@ الفتح | al-fatḥ | the opening/conquest (generally Mecca)
 
 ### 2
 > قوله تعالى: { وَرَأَيْتَ ٱلنَّاسَ } أي العرب وغيرهم. { يَدْخُلُونَ فِي دِينِ ٱللَّهِ أَفْوَاجاً } أي جماعات: فوجاً بعد فوج.
+= His words, Exalted: "And you see the people" — that is, the Arabs and others — "entering the religion of Allah in crowds (afwājan)" — that is, groups: crowd after crowd.
 > وذلك لما فتحت مكة قالت العرب: أمّا إذا ظفِر محمد بأهل الحرم، وقد كان الله أجارهم من أصحاب الفيل، فليس لكم به يدان. فكانوا يُسْلِمون أفْواجاً: أمّةً أمّةً. قال الضحاك: والأمّة: أربعون رجلاً. وقال عكرمة ومقاتل: أراد بالناس أهل اليمن. وذلك أنه ورد من اليمن سبعمائة إنسان مؤمنين طائعين.
+= That was because when Mecca was conquered, the Arabs said: "Now that Muḥammad has overcome the people of the Sanctuary — whom Allah had protected from the people of the Elephant — you have no power against him." So they became Muslims in crowds, nation by nation. Aḍ-Ḍaḥḥāk said: a nation (umma) is forty men. ʿIkrima and Muqātil said: by "the people" He meant the people of Yemen; that is because seven hundred people came from Yemen, believing and obedient,
 > بعضهم يؤذنون، وبعضهم يقرؤون القرآن وبعضهم يُهَلِّلون فسُرّ النبيّ صلى الله عليه وسلم بذلك، وبكى عمر وابن عباس.
+= some of them calling the adhān, some reciting the Qurʾān, and some saying tahlīl; so the Prophet ﷺ was delighted by that, and ʿUmar and Ibn ʿAbbās wept.
 > ورَوى عكرمة عن ابن عباس: أن النبيّ صلى الله عليه وسلم قرأ: { إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ } وجاء أهل اليَمَنِ رَقيقةً أَفْئِدَتُهُمْ، لَيِّنةً طِباعهم، سَخِية قُلوبهم، عظيمةً خشيتُهم، فدخلوا في دين الله أفواجاً.
+= ʿIkrima narrated from Ibn ʿAbbās that the Prophet ﷺ recited "When the help of Allah comes, and the victory," and the people of Yemen came, tender of heart, gentle of nature, generous of soul, great in their fear of Allah, and entered the religion of Allah in crowds.
 > وفي صحيح مسلم عن أبي هريرة قال: قال رسول الله صلى الله عليه وسلم:
+= In Ṣaḥīḥ Muslim, from Abū Hurayra: the Messenger of Allah ﷺ said:
+~ "People entering in crowds" means Arabs and others coming group after group. After Mecca fell, the Arabs reasoned that if Muḥammad had beaten the people of the Sanctuary, whom Allah had saved from the Elephant, no one could resist him, so whole tribes accepted Islam (aḍ-Ḍaḥḥāk: an "umma" is forty men). ʿIkrima and Muqātil said "the people" are the Yemenis: seven hundred arrived, some calling the adhān, some reciting, some praising Allah, and the Prophet ﷺ rejoiced while ʿUmar and Ibn ʿAbbās wept. The Prophet ﷺ described them as soft-hearted, gentle, generous and deeply God-fearing.
 
+@ أفواجا | afwājan | in crowds, group after group
 > " أتاكم أهل اليمن، هم أضعف قلوباً، وأرق أفئدة، الفِقه يَمَانٍ، والحكمة يَمَانِية "
-
+= "The people of Yemen have come to you; they are the weakest of hearts and the tenderest of souls. Understanding is Yemeni, and wisdom is Yemeni."
 > وروي أنه صلى الله عليه وسلم قال:
-
+= And it is narrated that he ﷺ said:
 > " إني لأجدُ نَفَس ربكم مِن قِبلِ اليَمَنْ "
-
+= "I find the breath (nafas) of your Lord from the direction of Yemen."
 > وفيه تأويلان: أحدهما: أنه الفرج لتتابع إسلامهم أفواجاً. والثاني: معناه أن الله تعالى نَفَّس الكرب عن نبيه صلى الله عليه وسلم بأهل اليمن، وهم الأنصار.
+= There are two interpretations of it. One: that it is relief, because of their Islam following crowd after crowd. The second: its meaning is that Allah the Exalted relieved (naffasa) distress from His Prophet ﷺ by the people of Yemen — and they are the Anṣār.
 > وروى جابر بن عبد الله قال: سمعت رسول الله صلى الله عليه وسلم يقول:
+= Jābir ibn ʿAbd Allāh narrated: I heard the Messenger of Allah ﷺ say:
+~ In Muslim he said the Yemenis are the softest of heart, and that understanding and wisdom are Yemeni. He is also reported to have said he found "the breath of your Lord" from Yemen — meaning either the relief of their mass conversion, or that Allah eased his distress through people of Yemeni origin, the Anṣār. Jābir reported him saying:
 
 > " إن الناس دخلوا في دين الله أفواجاً، وسيخرجون منه أفواجاً "
-
+= "People have entered the religion of Allah in crowds, and they will leave it in crowds."
 > ذكره الماورديّ، ولفظ الثعلبيّ: وقال أبو عمار حدّثني جار لجابر، قال: سألني جابر عن حال الناس، فأخبرته عن حال اختلافهم وفُرْقتهم فجعل يبكي ويقول: سمعت رسول الله صلى الله عليه وسلم يقول:
-
+= Al-Māwardī mentioned it. In ath-Thaʿlabī's wording: Abū ʿAmmār said: a neighbour of Jābir told me: Jābir asked me about the state of the people, and I told him about the state of their disagreement and division, and he began to weep and say: I heard the Messenger of Allah ﷺ say:
 > " إن الناسَ دَخَلُوا في دين الله أفواجاً، وسيَخْرُجونَ من دينِ اللَّهِ أَفْواجاً "
+= "People have entered the religion of Allah in crowds, and they will leave the religion of Allah in crowds."
+~ "People have entered Allah's religion in crowds and will leave it in crowds." In ath-Thaʿlabī's version, Jābir wept on hearing of the Muslims' divisions and quoted this hadith.
 
 ### 3
 > قوله تعالى: { فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ } أي إذا صليت فأكثر من ذلك. وقيل: معنى سبح: صَلّ عن ابن عباس. «بِحَمْدِ ربك» أي حامداً له على ما آتاك من الظفر والفتح. «واسْتَغْفِرْهُ» أي سلِ الله الغفران.
+= His words, Exalted: "Then glorify the praise of your Lord and seek His forgiveness" — that is, when you pray, do much of that. It is also said: the meaning of "glorify" is "pray", from Ibn ʿAbbās. "With the praise of your Lord": that is, praising Him for the triumph and victory He has given you. "And seek His forgiveness": that is, ask Allah for forgiveness.
 > وقيل: «فسبح» المراد به: التنزيه أي نزهه عما لا يجوز عليه مع شكرك له. «واسْتَغْفِرْه» أي سَلِ الله الغفران مع مداومة الذكر. والأوّل أظهر. روى الأئمة واللفظ للبخاريّ عن عائشة رضي الله عنها قالت:
-
+= It is also said: what is meant by "glorify" is declaring His transcendence — that is, declare Him free of what is not fitting for Him, together with your thanking Him. "And seek His forgiveness": ask Allah for forgiveness together with constant remembrance. The first is more apparent. The imāms narrated — the wording is al-Bukhārī's — from ʿĀʾisha, may Allah be pleased with her, who said:
 > " ما صلى رسول الله صلى الله عليه وسلم صلاة بعد أن نزلت عليه سورة { إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ } إلا يقول: «سُبْحانَكَ رَبَّنا وبِحَمْدك، اللَّهُمَّ اغْفِرْ لي» "
-
+= "The Messenger of Allah ﷺ did not pray any prayer after 'When the help of Allah comes, and the victory' was revealed to him without saying: 'Glory be to You, our Lord, and with Your praise; O Allah, forgive me.'"
 > وعنها قالت:
-
+= And from her, she said:
 > " كان رسول الله صلى الله عليه وسلم يُكْثر أن يقول في ركوعه وسجوده: «سُبحانكَ اللَّهُمَّ رَبَّنَا وبِحَمدِك، اللَّهُمَّ اغفِرْ لِي» "
+= "The Messenger of Allah ﷺ used to say often in his bowing and prostration: 'Glory be to You, O Allah our Lord, and with Your praise; O Allah, forgive me'" —
+~ "Glorify the praise of your Lord" means: in your prayers say this often — or, per Ibn ʿAbbās, "glorify" means pray — praising Him for the victory and asking forgiveness. Others say it means declaring Allah above every imperfection while thanking Him, with continual remembrance; the first view is clearer. ʿĀʾisha reports that after this sūrah the Prophet ﷺ never prayed without saying, often in rukūʿ and sujūd, "Glory be to You, our Lord, and praise; O Allah, forgive me" —
 
 > يتأوّل القرآن. وفي غير الصحيح: وقالت أمّ سَلَمة: كان النبيّ صلى الله عليه وسلم آخر أمره لا يقوم ولا يقعد ولا يجيء ولا يذهب إلا قال:
-
+= acting on the Qurʾān. And outside the Ṣaḥīḥ: Umm Salama said: the Prophet ﷺ at the end of his life did not stand, sit, come or go without saying:
 > " سُبْحانَ اللَّهِ وبحمدِهِ، أسْتَغْفِرُ اللَّهَ وأَتُوبُ إليه ـ قال ـ فإنّي أُمِرت بها ـ ثم قرأ { إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ } "
-
+= "'Glory be to Allah and with His praise; I seek Allah's forgiveness and repent to Him' — he said — 'for I have been commanded to do so' — then he recited 'When the help of Allah comes, and the victory'"
 > إلى آخرها. وقال أبو هريرة: اجتهدَ النبيّ صلى الله عليه وسلم بعد نزولها، حتى تَوَرَّمت قدماه، ونَحَل جسمه، وقل تبسمه، وكثر بكاؤه.
+= to its end. Abū Hurayra said: the Prophet ﷺ strove hard after its revelation until his feet swelled, his body grew thin, his smiling lessened and his weeping increased.
 > وقال عِكرمة: لم يكن النبيّ صلى الله عليه وسلم قَطُّ أشد اجتهاداً في أمور الآخرة ما كان منه عند نزولها. وقال مقاتل:
-
+= ʿIkrima said: the Prophet ﷺ was never more strenuous in matters of the Hereafter than he was when it was revealed. Muqātil said:
 > " لما نزلت قرأها النبيّ صلى الله عليه وسلم على أصحابه، ومنهم أبو بكر وعمر وسعد بن أبي وقاص، ففرِحوا واستبشروا، وبكى العباس فقال له النبيّ صلى الله عليه وسلم: «ما يُبْكيكَ يا عَمُّ؟» قال: نُعِيَتْ إليكَ نَفْسُك. قال: «إنه لكما تقول» "
+= "When it was revealed, the Prophet ﷺ recited it to his Companions, among them Abū Bakr, ʿUmar and Saʿd ibn Abī Waqqāṣ, and they were glad and rejoiced; but al-ʿAbbās wept. The Prophet ﷺ said to him: 'What makes you weep, O uncle?' He said: 'Your death has been announced to you.' He said: 'It is as you say.'"
+~ putting the Qurʾān into practice. Umm Salama said that at the end of his life, whenever he stood, sat, came or went, he said "Glory and praise be to Allah; I seek Allah's forgiveness and repent to Him", saying he had been commanded to, and recited this sūrah. Abū Hurayra says after it came he worshipped so hard his feet swelled, he grew thin, smiled less and wept more; ʿIkrima says he never strove harder for the Hereafter. Muqātil reports that when he recited it, Abū Bakr, ʿUmar and Saʿd rejoiced, but al-ʿAbbās wept, saying it announced his death, and the Prophet ﷺ agreed.
 
 > فعاش بعدها ستين يوماً، ما رُئِي فيها ضاحكاً مستبشراً. وقيل: نزلت في مِنًى بعد أيام التشريق، في حِجة الوداع، فبكى عُمر والعباس، فقيل لهما: إن هذا يوم فرح، فقالا: بل فيه نَعْي النبيّ صلى الله عليه وسلم. فقال النبيّ صلى الله عليه وسلم:
-
+= He lived sixty days after it, in which he was not seen laughing and rejoicing. It is also said: it was revealed at Minā after the days of tashrīq, in the Farewell Pilgrimage, and ʿUmar and al-ʿAbbās wept. It was said to them: "This is a day of joy." They said: "Rather, in it is the announcement of the Prophet's ﷺ death." The Prophet ﷺ said:
 > " صَدَقتما، نُعِيت إليّ نفسي "
-
+= "You have both spoken truly; my death has been announced to me."
 > وفي البخاريّ وغيره عن ابن عباس قال: كان عمر بن الخطاب يأذن لأهل بدر، ويأذن لي معهم.
+= In al-Bukhārī and elsewhere, from Ibn ʿAbbās, who said: ʿUmar ibn al-Khaṭṭāb used to admit the people of Badr, and admit me with them.
 > قال: فوجِد بعضهم من ذلك، فقالوا: يأذن لهذا الفتى معنا ومن أبنائنا من هو مثله! فقال لهم عمر: إنه من قد علمتم.
+= He said: some of them were upset by that and said: "He admits this youth with us, while among our sons are those like him!" ʿUmar said to them: "He is one whom you know."
 > قال: فأذن لهم ذات يوم، وأذن لي معهم، فسألهم عن هذه السورة { إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ } فقالوا: أمر الله جل وعز نبيه صلى الله عليه وسلم إذا فتح عليه أن يستغفره، وأن يتوب إليه.
+= He said: one day he admitted them and admitted me with them, and asked them about this sūrah, "When the help of Allah comes, and the victory." They said: "Allah, Majestic and Mighty, commanded His Prophet ﷺ, when He gave him victory, to seek His forgiveness and repent to Him."
+~ He lived sixty days more and was not seen laughing. Another report places its revelation at Minā during the Farewell Pilgrimage, where ʿUmar and al-ʿAbbās wept and the Prophet ﷺ confirmed it foretold his death. In al-Bukhārī, ʿUmar included the young Ibn ʿAbbās among the Badr veterans and, when some objected, asked them about this sūrah; they said it commands seeking forgiveness at victory.
 
 > فقال: ما تقول يا ابن عباس؟ قلت: ليس كذلك، ولكن أخبر الله نبيه صلى الله عليه وسلم حضورَ أجله، فقال: { إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ } ، فذلك علامة موتك.
+= He said: "What do you say, O Ibn ʿAbbās?" I said: "It is not so; rather Allah informed His Prophet ﷺ of the arrival of his term. He said, 'When the help of Allah comes, and the victory' — that is the sign of your death —
 > { فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ إِنَّهُ كَانَ تَوَّابَا }. فقال عمر رضي الله عنه: تلومونني عليه؟ وفي البخاريّ فقال عمر: ما أعلم منها إلا ما تقول.
+= 'then glorify the praise of your Lord and seek His forgiveness; indeed He is ever accepting of repentance.'" ʿUmar, may Allah be pleased with him, said: "Do you blame me for him?" And in al-Bukhārī: ʿUmar said: "I know nothing of it except what you say."
 > ورواه الترمذيّ، قال: كان عمر يسألني مع أصحاب النبيّ صلى الله عليه وسلم، فقال له عبد الرحمن بن عوف: أتسأله ولنا بنون مثله؟ فقال له عمر: إنه من حيث نعلم.
+= At-Tirmidhī narrated it: he said: ʿUmar used to ask me along with the Companions of the Prophet ﷺ. ʿAbd ar-Raḥmān ibn ʿAwf said to him: "Do you ask him, when we have sons like him?" ʿUmar said to him: "He is from where we know."
 > فسأله عن هذه الآية: { إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ }.
+= So he asked him about this verse: "When the help of Allah comes, and the victory."
 > فقلت: إنما هو أجل رسوِل الله صلى الله عليه وسلم، أعلمه إياه وقرأ السورة إلى آخرها. فقال له عمر: والله ما أعلم منها إلا ما تعلم. قال: هذا حديث حسن صحيح.
+= I said: "It is only the term of the Messenger of Allah ﷺ, which He made known to him," and he recited the sūrah to its end. ʿUmar said to him: "By Allah, I know nothing of it except what you know." He said: this is a ḥasan ṣaḥīḥ hadith.
+~ Ibn ʿAbbās said it was Allah telling the Prophet ﷺ that his death was near — the victory being its sign — and ʿUmar said, "Do you blame me for including him? I know of it only what he says." At-Tirmidhī's version names ʿAbd ar-Raḥmān ibn ʿAwf as the objector and grades it ḥasan ṣaḥīḥ.
 
 > فإن قيل: فماذا يغفر للنبيّ صلى الله عليه وسلم حتى يؤمر بالاستغفار؟ قيل له: كان النبيّ صلى الله عليه وسلم يقول في دعائه:
-
+= If it is said: then what would be forgiven the Prophet ﷺ, that he should be commanded to seek forgiveness? It is said to him: the Prophet ﷺ used to say in his supplication:
 > " رَبِّ اغفرْ لِي خَطيئتَي وجَهْلِي، وإسْرافِي في أَمْرِي كُلِّه، وما أنت أعلم به مني.
+= "My Lord, forgive me my error and my ignorance, and my excess in all my affairs, and what You know better than I.
 > اللهم اغفْر لي خَطَئي وعَمْدِي، وجهلِي وهَزْلي، وكل ذلك عندي.
+= O Allah, forgive me my mistakes and my deliberate acts, my ignorance and my jesting — and all of that is in me.
 > اللهم اغفر لي ما قدّمت وما أخرتُ، وما أعلَنْت وما أسْرَرْت، أنت المقدِّم وأنت المُوَخِّر، إنكَ على كلِّ شيءٍ قَدِير "
-
+= O Allah, forgive me what I have sent forward and what I have left behind, what I have done openly and what I have done secretly. You are the One who brings forward and You are the One who puts back, and You have power over all things."
 > فكان صلى الله عليه وسلم يستقصر نفسه لعظم ما أنعم الله به عليه، ويرى قصوره عن القيام بحق ذلك ذُنُوباً.
+= He ﷺ regarded himself as falling short because of the greatness of what Allah had blessed him with, and saw his falling short of fulfilling its due as sins.
+~ Why would the Prophet ﷺ need forgiveness? He himself prayed for forgiveness for his errors, ignorance, excesses, mistakes, jests, what came before and after, open and hidden. Because Allah's blessings on him were so immense, he counted any shortfall in thanking Him as a sin.
+
 > ويحتمل أن يكون بمعنى: كُنْ متعَلقاً به، سائلاً راغباً، متضرعاً على رؤية التقصير في أداء الحقوق لئلا ينقطع إلى رؤية الأعمال. وقيل: الاستغفار تَعَبُّد يجب إتيانه، لا للمغفرة، بل تعبداً. وقيل: ذلك تنبيه لأمته، لكيلا يأمنوا ويتركوا الاستغفار. وقيل: «واستغفره» أي استغفر لأمتك.
+= It may mean: be attached to Him, asking and desiring, humbly imploring, seeing your shortcoming in fulfilling rights, lest you be cut off by looking at your deeds. It is also said: seeking forgiveness is an act of worship that must be done, not for forgiveness but as worship. It is also said: it is an alert to his community, so that they do not feel secure and abandon seeking forgiveness. It is also said: "and seek His forgiveness" means seek forgiveness for your community.
 > { إِنَّهُ كَانَ تَوَّابَا }: أي على المسبحين والمستغفرين، يتوب عليهم ويرحمهم، ويقبل توبتهم.
+= "Indeed He is ever accepting of repentance (tawwāb)": that is, towards those who glorify and seek forgiveness — He turns to them, has mercy on them and accepts their repentance.
 > وإذا كان عليه السلام وهو معصوم يؤمر بالاستغفار، فما الظن بغيره؟ روى مسلم عن عائشة قالت:
-
+= If he, peace be upon him, while protected from sin, is commanded to seek forgiveness, what then of anyone else? Muslim narrated from ʿĀʾisha, who said:
 > " كان رسول الله صلى الله عليه وسلم يُكْثر من قول: «سُبحَانَ اللَّهِ وبِحَمْدِهِ، أسْتغفِرُ اللَّهَ وأَتُوبُ إليهِ».
+= "The Messenger of Allah ﷺ used to say often: 'Glory be to Allah and with His praise; I seek Allah's forgiveness and repent to Him.'
 > قالت: فقلت يا رسول الله، أراك تكثر من قول «سُبْحان اللَّهِ وبِحَمْدِه، أستغفر الله وأتوب إليه»؟
+= She said: I said: 'O Messenger of Allah, I see you saying often "Glory be to Allah and with His praise; I seek Allah's forgiveness and repent to Him"?'
+~ Other explanations: it means clinging to Allah in humble need, aware of one's shortcomings rather than relying on one's deeds; or it is simply an act of worship; or a lesson so that his community never feels safe and stops asking forgiveness; or it means asking forgiveness for his community. "He is ever accepting of repentance" toward all who glorify Him and seek forgiveness. If even the protected Prophet ﷺ was told to seek forgiveness, how much more everyone else? ʿĀʾisha asked why he so often said "Glory and praise be to Allah; I seek Allah's forgiveness and repent to Him".
+
 > فقال: «خَبَّرَنِي رَبِّي أني سأرى علامة في أمتي، فإذا رأَيتها أكثرت من قول سُبْحان اللَّهِ وبِحَمْدِهِ، أستغفر الله وأتوب إليه، فقد رأيتها: { إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ } ـ فتح مكة ـ { وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِي دِينِ ٱللَّهِ أَفْوَاجاً * فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ إِنَّهُ كَانَ تَوَّابَا } » "
-
+= He said: 'My Lord told me that I would see a sign in my community, and when I saw it I should say often "Glory be to Allah and with His praise; I seek Allah's forgiveness and repent to Him." I have seen it: "When the help of Allah comes, and the victory" — the conquest of Mecca — "and you see the people entering the religion of Allah in crowds, then glorify the praise of your Lord and seek His forgiveness; indeed He is ever accepting of repentance."'"
 > وقال ابن عمر: نزلت هذه السورة بِمِنًى في حِجَّة الوداع، ثم نزلت
-
+= Ibn ʿUmar said: this sūrah came down at Minā in the Farewell Pilgrimage; then there came down
 > [المائدة: 3] فعاش بعدهما النبي صلى الله عليه وسلم ثمانين يوماً. ثم نزلت آية الكَلاَلة، فعاش بعدها خمسين يوماً. ثم نزل:
-
+= [Sura 5:3: "This day I have perfected for you your religion…"]; the Prophet ﷺ lived eighty days after them both. Then the verse of al-kalāla came down, and he lived fifty days after it. Then there came down:
 > [التوبة: 128] فعاش بعدها خمسة وثلاثين يوماً. ثم نزل
-
+= [Sura 9:128: "There has certainly come to you a Messenger from among yourselves…"], and he lived thirty-five days after it. Then there came down
 > [البقرة: 281] فعاش بعدها أحداً وعشرين يوماً. وقال مقاتل سبعة أيام. وقيل غير هذا مما تقدّم في «البقرة» بيانه، والحمد لله.
+= [Sura 2:281: "And fear a Day when you will be returned to Allah…"], and he lived twenty-one days after it — Muqātil said seven days. Other things have been said, whose explanation has preceded in "al-Baqara". And praise be to Allah.
+~ He answered that Allah had promised him a sign in his community and told him to say this when he saw it; the sign was the conquest of Mecca and the crowds entering Islam. Ibn ʿUmar dates the sūrah to Minā in the Farewell Pilgrimage, followed by "Today I have perfected your religion" (he lived eighty days after), the kalāla verse (fifty days), at-Tawba 9:128 (thirty-five days), and al-Baqara 2:281 (twenty-one days, or seven per Muqātil).
+
+@ تواب | tawwāb | ever accepting of repentance, often turning in mercy
 

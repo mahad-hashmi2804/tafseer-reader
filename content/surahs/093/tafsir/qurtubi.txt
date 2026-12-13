@@ -1,182 +1,278 @@
 ### 1,2,3
 > قوله تعالى: { وَٱلضُّحَىٰ * وَٱللَّيْلِ إِذَا سَجَىٰ } قد تقدّم القول في «الضحى»، والمراد به النهار لقوله { وَٱللَّيْلِ إِذَا سَجَىٰ } فقابله بالليل. وفي سورة الأعراف
-
+= His words, Exalted: "By the forenoon (aḍ-ḍuḥā), and the night when it is still (sajā)" — the discussion of aḍ-ḍuḥā has preceded; what is meant by it is the day, because of His words "and the night when it is still," so He set it opposite the night. And in Sūrat al-Aʿrāf:
 > [الأعراف: 97 ـ 98] أي نهاراً. وقال قتادة ومقاتل وجعفر الصادق: أقسم بالضحى الذي كلم الله فيه موسى، وبليلة المِعراج. وقيل: هي الساعة التي خرّ فيها السَّحَرة سجداً. بيانه قوله تعالى:
-
+= [Sura 7:97–98: "Did the people of the towns feel secure that Our punishment would not come to them at night while they were asleep? Or did they feel secure that it would not come to them in the forenoon (ḍuḥā) while they were at play?"] — that is, by day. Qatāda, Muqātil and Jaʿfar aṣ-Ṣādiq said: He swore by the forenoon in which Allah spoke to Mūsā, and by the night of the Miʿrāj. It is also said: it is the hour in which the sorcerers fell down in prostration; its explanation is His saying, Exalted:
 > [طه: 59]. وقال أهل المعاني فيه وفي أمثاله: فهي إضمار، مجازه ورب الضحى. و { سَجَىٰ } معناه: سكن قاله قتادة ومجاهد وابن زيد وعكرمة. يقال: ليلة ساجية أي ساكنة. ويقال للعين إذا سكن طرفها: ساجية. يقال: سجا الليل يسجو سَجْواً: إذا سكن. والبحر إذا سجا: سكن. قال الأعشى:
-
+= [Sura 20:59: "Your appointment is the day of the festival, and let the people be gathered at forenoon (ḍuḥā)"]. The scholars of meanings said of it and its like: there is an implied word; its sense is "by the Lord of the forenoon." "Sajā" means: became still; Qatāda, Mujāhid, Ibn Zayd and ʿIkrima said this. One says "a sājiya night", i.e. a still one; and an eye is called sājiya when its gaze is still. One says: sajā al-laylu yasjū sajwan when it becomes still; and the sea when it sajā: became calm. Al-Aʿshā said: [verse not shown at the source]
 > وقال الراجز:
-
+= And the rajaz poet said: [verse not shown at the source]
 > وقال جرير:
+= And Jarīr said: [verse not shown at the source]
+~ "Aḍ-ḍuḥā" here means the daytime, contrasted with night, as in al-Aʿrāf where punishment comes "at night" or "in the forenoon". Some say it is the forenoon when Allah spoke to Mūsā, matched with the night of the Ascension; or the hour Pharaoh's sorcerers fell prostrate (Ṭā Hā 20:59). Some read an implied "by the Lord of the forenoon". "Sajā" means became still (Qatāda, Mujāhid, Ibn Zayd, ʿIkrima): a still night, a calm sea, a steady gaze — as poets use it.
 
+@ الضحى | aḍ-ḍuḥā | the forenoon, the bright part of the morning; by extension the day
+@ سجى | sajā | became still/calm; covered, settled darkly
 > وقال الضحاك: «سجا» غطَّى كل شيء. قال الأصمعيّ: سَجْو الليل: تغطيته النهار مثلما يُسَجَّى الرجل بالثوب. وقال الحسن: غشى بظلامه وقاله ابن عباس. وعنه: إذا ذهب. وعنه أيضاً: إذا أظلم. وقال سعيد بن جبير: أقبل وروي عن قتادة أيضاً. وروى ابن أبي نَجيح عن مجاهد: «سجا» استوى. والقول الأوّل أشهر في اللغة: «سجا» سكن أي سكن الناس فيه. كما يقال: نهار صائم، وليل قائم. وقيل: سكونه استقرار ظلامه واستواؤه. ويقال: «والضحى.
+= Aḍ-Ḍaḥḥāk said: "sajā" — covered everything. Al-Aṣmaʿī said: the sajw of night is its covering of the day, as a man is covered (yusajjā) with a cloth. Al-Ḥasan said: covered with its darkness; Ibn ʿAbbās said this too. And from him: when it goes. And from him also: when it grows dark. Saʿīd ibn Jubayr said: advanced; and it is narrated from Qatāda too. Ibn Abī Najīḥ narrated from Mujāhid: "sajā" — became level. The first saying is better known in the language: "sajā" means became still, i.e. people became still in it — as one says "a fasting day" and "a standing night". It is also said: its stillness is its darkness settling and becoming even. And it is said: "By the forenoon,
 > والليلِ إذا سَجَا»: يعني عباده الذين يعبدونه في وقت الضحى، وعباده الذين يعبدونه بالليلِ إذا أظلم. ويقال: «الضحى»: يعني نور الجنة إذا تنوّر. «والليل إذا سجا»: يعني ظلمة الليل إذا أظلم.
+= and the night when it is still" means His servants who worship Him at the time of the forenoon, and His servants who worship Him at night when it is dark. And it is said: "the forenoon" means the light of Paradise when it shines; "and the night when it is still" means the darkness of night when it grows dark.
 > ويقال: «والضحى»: يعني النور الذي في قلوب العارفين كهيئة النهار.
+= And it is said: "the forenoon" means the light in the hearts of the knowers, like the day;
 > «والليلِ إذا سجا»: يعني السواد الذي في قلوب الكافرين كهيئة الليل فأقسم الله عز وجل بهذه الأشياء. { مَا وَدَّعَكَ رَبُّكَ }: هذا جواب القسم.
+= "and the night when it is still" means the blackness in the hearts of the disbelievers, like the night. So Allah, Mighty and Majestic, swore by these things. "Your Lord has not taken leave of you": this is the answer to the oath.
 > وكان جبريل عليه السلام أبطأ على النبيّ صلى الله عليه وسلم، فقال المشركون: قلاه الله وودّعه فنزلت الآية. وقال ابن جريج: احتبس عنه الوحي اثني عشر يوماً. وقال ابن عباس: خمسة عشر يوماً. وقيل: خمسة وعشرين يوماً. وقال مقاتل: أربعين يوماً.
+= Jibrīl, peace be upon him, was slow in coming to the Prophet ﷺ, and the associators said: "Allah has detested him and taken leave of him." So the verse came down. Ibn Jurayj said: revelation was held back from him twelve days. Ibn ʿAbbās said: fifteen days. It is also said: twenty-five days. Muqātil said: forty days.
+~ Other meanings: covered everything, as a man is covered with a sheet (aḍ-Ḍaḥḥāk, al-Aṣmaʿī); spread its darkness (al-Ḥasan, Ibn ʿAbbās), departed, grew dark, approached, or became level. "Still" is best known: night is when people are still, as one says "a fasting day". Symbolic readings: worshippers of the morning and of the night; the light of Paradise against night's darkness; the light in the hearts of those who know Allah against the darkness in disbelievers' hearts. "Your Lord has not taken leave of you" answers the oath. Jibrīl delayed — twelve, fifteen, twenty-five or forty days, by different reports — and the idolaters said Allah had dropped and come to hate him.
 
 > فقال المشركون: إن محمداً ودّعه ربه وقلاه، ولو كان أمره من الله لتابع عليه، كما كان يفعل بمن كان قبله من الأنبياء.
+= The associators said: "Muḥammad's Lord has taken leave of him and detested him; if his affair were from Allah, He would have kept it coming to him, as He used to do with the prophets before him."
 > وفي البخاريّ عن جندب بن سفيان قال: اشتكى رسول الله صلى الله عليه وسلم، فلم يقُم ليلتين أو ثلاثاً فجاءت امرأة فقالت: يا محمد، إني لأرجو أن يكون شيطانك قد تركك، لم أره قرِبَك منذ ليلتين أو ثلاث فأنزل الله عز وجل: { وَٱلضُّحَىٰ * وَٱللَّيْلِ إِذَا سَجَىٰ * مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ }.
-
+= In al-Bukhārī, from Jundub ibn Sufyān, who said: The Messenger of Allah ﷺ fell ill and did not get up (for night prayer) for two or three nights. A woman came and said: "O Muḥammad, I hope that your devil has left you; I have not seen him near you for two or three nights." So Allah, Mighty and Majestic, revealed: "By the forenoon, and the night when it is still, your Lord has not taken leave of you, nor has He detested you."
 > وفي الترمذيّ
-
+= And in at-Tirmidhī
 > " عن جندب البجليّ قال: كنت مع النبيّ صلى الله عليه وسلم في غار فدمِيت إصبعه، فقال النبيّ صلى الله عليه وسلم: «هَلْ أَنْتِ إِلاَّ إِصْبَعٌ دَمِيتِ، وفِي سَبِيلِ اللَّهِ مَا لَقِيتِ» قال: وأبطأ عليه جبريل فقال المشركون: قد وُدِّعَ محمد فأنزل الله تبارك وتعالى: { مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ } "
-
+= from Jundub al-Bajalī, who said: "I was with the Prophet ﷺ in a cave, and his finger bled. The Prophet ﷺ said: 'Are you anything but a finger that has bled? And in the path of Allah is what you have met.' He said: Jibrīl was slow in coming to him, and the associators said: 'Muḥammad has been bidden farewell.' So Allah, Blessed and Exalted, revealed: 'Your Lord has not taken leave of you, nor has He detested you.'"
 > هذا حديث حسن صحيح. لم يذكر الترمذي:
+= This is a ḥasan ṣaḥīḥ hadith. At-Tirmidhī did not mention:
+~ They said that if his message were really from Allah, it would keep coming as it did for earlier prophets. In al-Bukhārī, Jundub says the Prophet ﷺ was ill and missed his night prayer for two or three nights, and a woman taunted him that his "devil" had abandoned him; then the sūrah came. At-Tirmidhī's version (ḥasan ṣaḥīḥ): his finger bled in a cave and he said, "You are only a finger that bled, and for Allah's sake is what you met"; Jibrīl then delayed and the pagans said he had been abandoned. At-Tirmidhī omits
 
 > " فلم يَقُم ليلتين أو ثلاثاً "
-
+= "so he did not get up for two or three nights."
 > أسقطه الترمذيّ. وذكره البخاري، وهو أصح ما قيل في ذلك. والله أعلم. وقد ذكره الثعلبي أيضاً عن جندب بن سفيان البجلي، قال:
-
+= At-Tirmidhī dropped it; al-Bukhārī mentioned it, and it is the most correct of what has been said on that; and Allah knows best. Ath-Thaʿlabī also mentioned it from Jundub ibn Sufyān al-Bajalī, who said:
 > " رُمِي النبيّ صلى الله عليه وسلم في إصبعه بحجر، فدمِيت، فقال: «هل أنتِ إلاَّ إِصْبَعٌ دَمِيتِ، وفي سبيلِ اللَّهِ ما لَقِيتِ» فمكث ليلتين أو ثلاثاً لا يقوم الليل.
+= "The Prophet ﷺ was struck on his finger with a stone, and it bled. He said: 'Are you anything but a finger that has bled? And in the path of Allah is what you have met.' He stayed two or three nights not standing in prayer at night.
 > فقالت له أم جميل امرأة أبي لهب: ما أرى شيطانك إلا قد تركك، لم أره قرِبك منذ ليلتين أو ثلاث فنزلت { وَٱلضُّحَىٰ } "
-
+= Umm Jamīl, the wife of Abū Lahab, said to him: 'I see only that your devil has left you; I have not seen him near you for two or three nights.' So 'By the forenoon' came down."
 > وروى عن أبي عِمران الجَواني، قال:
+= And he narrated from Abū ʿImrān al-Jawnī, who said:
+~ the missed nights, which al-Bukhārī includes, and that is the soundest account. Ath-Thaʿlabī's version combines them: a stone struck his finger, he missed night prayer for two or three nights, and Abū Lahab's wife Umm Jamīl made the taunt. Abū ʿImrān al-Jawnī reports:
 
 > " أبطأ جبريل على النبيّ صلى الله عليه وسلم حتى شق عليه فجاء وهو واضع جبهته على الكعبة يدعو فنكت بين كتِفيه، وأنزل عليه: { مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ }.
+= "Jibrīl was slow in coming to the Prophet ﷺ until it weighed on him. Then he came while he had his forehead against the Kaʿba, supplicating, and tapped him between his shoulders, and revealed to him: 'Your Lord has not taken leave of you, nor has He detested you.'"
 > وقالت خولة ـ وكانت تخدُم النبيّ صلى الله عليه وسلم ـ: إن جَرْواً دخل البيت، فدخل تحت السرير فمات، فمكث نبيّ الله صلى الله عليه وسلم أياماً لا ينزل عليه الوحي. فقال: «يا خولة، ما حدث في بيتي؟
+= Khawla — who used to serve the Prophet ﷺ — said: "A puppy came into the house and went under the bed and died. The Prophet of Allah ﷺ stayed some days without revelation coming down to him. He said: 'O Khawla, what has happened in my house?
 > ما لجبريل لا يأتيني» قالت خولة فقلت: لو هيأت البيت وكنسته فأهويت بالمِكنسة تحت السرير، فإذا جَرْوٌ ميت، فأخذته فألقيته خلف الجدار فجاء نبيّ الله ترعد لِحْيَاه ـ وكان إذا نزل عليه الوحي استقبلته الرِّعدة ـ فقال: «يا خولة دثرِيني» فأنزل الله هذه السورة.
+= Why does Jibrīl not come to me?' Khawla said: I said: 'If I tidied the house and swept it…' I reached with the broom under the bed, and there was a dead puppy. I took it and threw it behind the wall. Then the Prophet of Allah ﷺ came with his jaws trembling — when revelation came upon him, trembling would seize him — and said: 'O Khawla, cover me.' So Allah revealed this sūrah.
 > ولما نزل جبريل سأله النبيّ صلى الله عليه وسلم عن التأخر فقال: «أما علمت أنا لا ندخل بيتاً فيه كلب ولا صُورة» "
-
+= When Jibrīl came down, the Prophet ﷺ asked him about the delay, and he said: 'Did you not know that we do not enter a house in which there is a dog or an image?'"
 > وقيل:
+= It is also said:
+~ Jibrīl's delay weighed on him until, as he prayed with his forehead against the Kaʿba, Jibrīl tapped his shoulders and brought this verse. Khawla, who served him, reports that a puppy had crept under his bed and died; revelation stopped for days until she swept it out, then revelation came with his usual trembling and he asked her to cover him. Jibrīl explained that angels do not enter a house with a dog or an image in it. Another account:
 
 > " لما سألته اليهود عن الروح وذي القرنين وأصحاب الكهف قال: «سأخبركم غداً» ولم يقل إن شاء الله.
+= "When the Jews asked him about the spirit, Dhū al-Qarnayn and the people of the Cave, he said: 'I will tell you tomorrow,' and did not say 'If Allah wills.'
 > فاحتبس عنه الوحي، إلى أن نزل جبريل عليه بقوله: { وَلاَ تَقْولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذٰلِكَ غَداً إِلاَّ أَن يَشَآءَ ٱللَّهُ } [الكهف: 23 ـ 24] فأخبره بما سئل عنه "
-
+= So revelation was held back from him until Jibrīl came down to him with His words: 'And never say of anything, "I will do that tomorrow," except "if Allah wills"' [al-Kahf: 23–24], and informed him of what he had been asked about."
 > وفي هذه القصة نزلت { مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ }. وقيل:
-
+= And about this story "Your Lord has not taken leave of you, nor has He detested you" came down. It is also said:
 > " إن المسلمين قالوا: يا رسول الله، ما لك لا ينزل عليك الوحي؟
+= "The Muslims said: 'O Messenger of Allah, why does revelation not come down to you?'
 > فقال: «وكيف ينزل عليّ وأنتم لا تنقون رواجِبكم ـ وفي رواية براجِمكم ـ ولا تقصون أظفاركم ولا تأخذون من شواربكم».
+= He said: 'And how should it come down to me when you do not clean your finger-joints — in one version, your knuckles — nor trim your nails, nor take from your moustaches?'
+~ when asked by the Jews about the spirit, Dhū al-Qarnayn and the Sleepers of the Cave, he promised an answer "tomorrow" without saying "in shā' Allāh"; revelation paused until al-Kahf 18:23–24 came with the answers, and this sūrah relates to that episode. Another: the Muslims asked why revelation had stopped, and he said, how could it come when they did not clean between their knuckles, trim their nails or clip their moustaches?
+
 > فنزل جبريل بهذه السورة فقال النبيّ صلى الله عليه وسلم: «ما جئت حتى اشتقت إليك» فقال جبريل: «وأنا كنت أشدّ إليك شوقاً، ولكني عبد مأمور» ثم أنزِل عليه { وَمَا نَتَنَزَّلُ إِلاَّ بِأَمْرِ رَبِّكَ } [مريم: 64] "
-
+= So Jibrīl came down with this sūrah. The Prophet ﷺ said: 'You did not come until I longed for you.' Jibrīl said: 'And I was more intensely longing for you; but I am a servant under command.' Then there was revealed to him: 'And we do not descend except by the command of your Lord' [Maryam: 64]."
 > «ودّعك» بالتشديد: قراءة العامة، من التوديع، وذلك كتوديع المُفارق.
+= "Waddaʿaka" with doubling is the reading of the majority, from tawdīʿ (bidding farewell), and that is like the farewell of one departing.
 > وروي عن ابن عباس وابن الزبير أنهما قرأاهُ «وَدَعك» بالتخفيف، ومعناه: تركك. قال:
-
+= It is narrated from Ibn ʿAbbās and Ibn az-Zubayr that they read it "wadaʿaka" without doubling, meaning: left you. A poet said: [verse not shown at the source]
 > واستعماله قليل. يقال: هو يدع كذا، أي يتركه. قال المبرد محمد بن يزيد: لا يكادون يقولون وَدَعَ ولا وَذَرَ، لضعف الواو إذا قدمت، واستغنوا عنها بترك. قوله تعالى: { وَمَا قَلَىٰ } أي ما أبغضك ربك منذ أحبك. وترك الكاف، لأنه رأس آية.
+= Its use is rare. One says: "he yadaʿu such-and-such," i.e. leaves it. Al-Mubarrad Muḥammad ibn Yazīd said: they hardly say waddaʿa or wadhara (in the past tense), because of the weakness of the wāw when it comes first, and they made do with taraka instead. His words, Exalted: "nor has He detested (qalā)" — that is, your Lord has not hated you since He loved you. He omitted the "you" (ka) because it is the end of a verse.
 > والقِلَى: البغض فإن فتحت القاف مددت تقول قلاه يقلِيه قِلًى وقَلاَء. كما تقول قريت الضيف أقرِيه قِرًى وقَرَاء. ويقلاه: لغة طيء. وأنشد ثعلب:
+= Al-qilā is hatred; if you open the qāf you lengthen it. You say: qalāhu yaqlīhi qilan and qalāʾan — as you say qaraytu aḍ-ḍayfa aqrīhi qiran and qarāʾan. And "yaqlāhu" is a dialect of Ṭayyiʾ. Thaʿlab recited: [verse not shown at the source]
+~ Jibrīl came with this sūrah; the Prophet ﷺ said he had missed him, and Jibrīl said he had missed him more but could only come when commanded — and Maryam 19:64 was revealed. Most read "waddaʿaka" (bid you farewell); Ibn ʿAbbās and Ibn az-Zubayr read "wadaʿaka" (left you), a rare form, since Arabs usually say "taraka" (al-Mubarrad). "Qalā" means hate: He has not hated you since He loved you; the "you" is dropped for the rhyme. "Qilā" (hatred) has variant forms, and "yaqlāhu" is a Ṭayyiʾ dialect.
 
+@ ودعك | waddaʿaka | bid you farewell, left you
+@ قلى | qalā | hated, detested
 > أي لا نُبغضها. ونَقْلِي أي نُبغض. وقال:
-
+= — that is, we do not hate it. "Naqlī" means we hate. And he said: [verse not shown at the source]
 > وقال امرؤ القيس:
-
+= And Imruʾ al-Qays said: [verse not shown at the source]
 > وتأويل الآية: ما ودّعك ربك وما قلاك. فترك الكاف لأنه رأس آية كما قال عز وجل:
-
+= The interpretation of the verse is: Your Lord has not taken leave of you and has not detested you; He omitted the "you" because it is the end of a verse, as He, Mighty and Majestic, said:
 > [الأحزاب: 35] أي والذاكراتِ الله.
+= [Sura 33:35: "… and the men who remember Allah often and the women who remember (adh-dhākirāt)"] — that is, the women who remember Allah.
+~ More poetic examples follow (not shown at the source). The verse means "nor has He hated you", with the object left out at the verse-end, just as al-Aḥzāb 33:35 says "the women who remember" meaning "who remember Allah".
 
 ### 4,5
 > روى مسلمة عن ابن إسحاق قال: { وَلَلآخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلأُولَىٰ } أي ما عندي في مرجعك إليّ يا محمد، خير لك مما عجلت لك من الكرامة في الدنيا.
+= Maslama narrated from Ibn Isḥāq: "And the Hereafter is better for you than the first" — that is, what is with Me at your return to Me, O Muḥammad, is better for you than the honour I hastened for you in this world.
 > وقال ابن عباس: أُرِي النبيّ صلى الله عليه وسلم ما يفتح الله على أمته بعده فسُرّ بذلك فنزل جبريل بقوله: { وَلَلآخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلأُولَىٰ * وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ }. قال ابن إسحاق: الفَلْجُ في الدنيا، والثواب في الآخرة. وقيل: الحوض والشفاعة. وعن ابن عباس: ألفُ قَصْر من لؤلؤ أبيض ترابه المِسك.
+= Ibn ʿAbbās said: the Prophet ﷺ was shown what Allah would open to his community after him, and he was pleased with that; so Jibrīl came down with His words: "And the Hereafter is better for you than the first, and your Lord is going to give you, and you will be content." Ibn Isḥāq said: victory in this world and reward in the Hereafter. It is also said: the Pool and intercession. And from Ibn ʿAbbās: a thousand palaces of white pearl, whose soil is musk.
 > رفعه الأوزاعيّ، قال: حدثني إسماعيل بن عبيد الله، عن علي بن عبد الله بن عباس، عن أبيه قال: أرِي النبي صلى الله عليه وسلم ما هو مفتوح على أمّته، فسر بذلك فأنزل الله عز وجل: { وَٱلضُّحَىٰ } ـ إلى قوله تعالى ـ: { وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ } ، فأعطاه الله جل ثناؤه ألف قصر في الجنة، ترابها المسك في كل قصر ما ينبغي له من الأزواج والخدم. وعنه قال: رضِي محمد ألا يدخل أحد من أهل بيته النار. وقال السدي. وقيل: هي الشفاعة في جميع المؤمنين.
+= Al-Awzāʿī traced it to the Prophet: he said: Ismāʿīl ibn ʿUbayd Allāh told me, from ʿAlī ibn ʿAbd Allāh ibn ʿAbbās, from his father, who said: The Prophet ﷺ was shown what would be opened to his community, and he was pleased with that. So Allah, Mighty and Majestic, revealed "By the forenoon" — up to His words — "and your Lord is going to give you, and you will be content." So Allah, Majestic in His praise, gave him a thousand palaces in Paradise, whose soil is musk, in each palace what befits it of spouses and servants. And from him: Muḥammad was content that none of his household should enter the Fire. As-Suddī said it. It is also said: it is intercession for all the believers.
 > وعن عليّ رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم:
-
+= From ʿAlī, may Allah be pleased with him: the Messenger of Allah ﷺ said:
 > " يشفعنِي الله في أُمّتي حتى يقول الله سبحانه لي: رضيت يا محمد؟ فأقول يا رب رضِيت "
+= "Allah will accept my intercession for my community until Allah, glory be to Him, says to me: 'Are you content, O Muḥammad?' and I say: 'O Lord, I am content.'"
+~ "The Hereafter is better for you": what awaits you on your return to Allah is better than the honour you have in this world (Ibn Isḥāq). Ibn ʿAbbās says he was shown the conquests his community would make and was glad, and the verses came. "Your Lord will give you" means victory here and reward there; or the Pool and intercession; or a thousand pearl palaces with soil of musk, each with its spouses and servants; or that none of his family should enter the Fire; or intercession for all believers. ʿAlī reports the Prophet ﷺ saying Allah will accept his intercession until He asks, "Are you content, Muḥammad?" and he says, "I am content."
 
 > وفي صحيح مسلم عن عبد الله بن عمرو بن العاص:
-
+= In Ṣaḥīḥ Muslim, from ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ:
 > " أن النبيّ صلى الله عليه وسلم تلا قول الله تعالى في إبراهيم: { فَمَن تَبِعَنِي فَإِنَّهُ مِنِّي وَمَنْ عَصَانِي فَإِنَّكَ غَفُورٌ رَّحِيمٌ } [إبراهيم: 36] وقول عيسى: { إِن تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ } [المائدة: 118]، فرفع يديه وقال: «اللهم أمتي أمتي» وبكى.
+= that the Prophet ﷺ recited the words of Allah the Exalted about Ibrāhīm: "So whoever follows me — he is of me; and whoever disobeys me — indeed, You are Forgiving and Merciful" [Ibrāhīm: 36], and the words of ʿĪsā: "If You punish them, they are Your servants" [al-Māʾida: 118]. He raised his hands and said: "O Allah, my community, my community," and wept.
 > فقال الله تعالى لجبريل: «اذهب إلى محمد، وربك أعلم، فسله ما يبكيك» فأتى جبريل النبيّ صلى الله عليه وسلم، فسأله فأخبره.
+= Allah the Exalted said to Jibrīl: "Go to Muḥammad — and your Lord knows best — and ask him what makes him weep." Jibrīl came to the Prophet ﷺ and asked him, and he told him.
 > فقال الله تعالى لجبريل: «اذهب إلى محمد، فقل له: إن الله يقول لك: إنا سنرضيك في أمتك ولا نَسوءك» "
-
+= Allah the Exalted said to Jibrīl: "Go to Muḥammad and say to him: Allah says to you: We will make you content concerning your community and will not grieve you."
 > وقال عليّ رضي الله عنه لأهل العراق: إنكم تقولون إن أرجى آية في كتاب الله تعالى:
+= ʿAlī, may Allah be pleased with him, said to the people of Iraq: "You say that the most hopeful verse in the Book of Allah the Exalted is:
+~ In Muslim, the Prophet ﷺ recited Ibrāhīm's and ʿĪsā's words of intercession for their people, raised his hands, wept and said "My community, my community!" Allah sent Jibrīl to ask why, though He knew, and then to tell him: "We will make you content about your community and will not grieve you." ʿAlī told the Iraqis: you say the most hopeful verse is
 
 > [الزمر: 53] قالوا: إنا نقول ذلك. قال: ولكنا أهل البيت نقول: إن أرجى آية في كتاب الله قوله تعالى: { وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ }.
+= [Sura 39:53: "Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allah"]." They said: "We do say that." He said: "But we, the People of the House, say: the most hopeful verse in the Book of Allah is His words, Exalted: 'And your Lord is going to give you, and you will be content.'"
 > وفي الحديث: لما نزلت هذه الآية قال النبيّ صلى الله عليه وسلم:
-
+= And in the hadith: when this verse came down, the Prophet ﷺ said:
 > " إذاً واللَّهِ لا أرضَى وواحد من أمتي في النار "
+= "Then, by Allah, I will not be content while one of my community is in the Fire."
+~ "Do not despair of Allah's mercy" (az-Zumar 39:53), but the Prophet's family say it is "your Lord will give you and you will be content" — for, as a hadith says, when it came down he said he would never be content while a single member of his community remained in the Fire.
 
 ### 8
 > أي فقيراً لا مال لك. { فَأَغْنَىٰ } أي فأغناك بخديجة رضي الله عنها يقال: عال الرجل يعِيل عَيلة: إذا افتقر. وقال أُحَيحة بن الجُلاح:
-
+= That is, poor, with no wealth. "And enriched you": that is, He enriched you through Khadīja, may Allah be pleased with her. One says: ʿāla ar-rajulu yaʿīlu ʿaylatan when he becomes poor. Uḥayḥa ibn al-Julāḥ said: [verse not shown at the source]
 > أي يفتقر. وقال مقاتل: فرضَّاك بما أعطاك من الرزق. وقال الكلبِيّ: قنعك بالرزق. وقال ابن عطاء: ووجدك فقير النفس، فأغنى قلبك. وقال الأخفش: وجدك ذا عيال دليله «فأغنى». ومنه قول جرير:
-
+= — that is, becomes poor. Muqātil said: He made you content with the provision He gave you. Al-Kalbī said: He made you satisfied with provision. Ibn ʿAṭāʾ said: He found you poor in soul and enriched your heart. Al-Akhfash said: He found you with a family (dependants) — its proof is "and enriched". And from it is Jarīr's saying: [verse not shown at the source]
 > وقيل: وجدك فقيراً من الحُجَج والبراهين، فأغناك بها. وقيل: أغناك بما فتح لك من الفتوح، وأفاءه عليك من أموال الكفار.
+= It is also said: He found you poor in proofs and evidences, and enriched you with them. It is also said: He enriched you with the conquests He opened for you and the property of the disbelievers He gave you as fayʾ.
 > القشيرِي: وفي هذا نظر لأن السورة مكية، وإنما فرض الجهاد بالمدينة. وقراءة العامة «عائلاً». وقرأ ابن السميقع «عَيِّلا» بالتشديد مثل طيب وهين.
+= Al-Qushayrī: there is a problem with this, because the sūrah is Meccan, and jihād was only made obligatory in Medina. The reading of the majority is "ʿāʾilan". Ibn as-Samayqaʿ read "ʿayyilan" with doubling, like ṭayyib and hayyin.
+~ "Found you poor and enriched you": through Khadīja's wealth; or made you content with what you had (Muqātil, al-Kalbī); or found your soul poor and made your heart rich (Ibn ʿAṭāʾ); or found you with dependants (al-Akhfash); or poor in proofs and gave you them. Some say through conquests and spoils, but al-Qushayrī objects that the sūrah is Meccan and fighting came only in Medina. Most read "ʿāʾilan"; Ibn as-Samayqaʿ read "ʿayyilan".
+
+@ عائل | ʿāʾil | poor, needy (also: one with many dependants)
 
 ### 9,10,11
 > فيه أربع مسائل: الأولى: قوله تعالى: { فَأَمَّا ٱلْيَتِيمَ فَلاَ تَقْهَرْ } أي لا تَسَلَّطْ عليه بالظلم، ادفع إليه حقه، واذكر يتمك قاله الأخفش. وقيل: هما لغتان بمعنى. وعن مجاهد «فلا تقهر» فلا تَحْتَقِرْ.
+= There are four issues in it. The first: His words, Exalted: "So as for the orphan, do not oppress (taqhar) him" — that is, do not dominate him with injustice; give him his right, and remember your own orphanhood; al-Akhfash said this. It is also said: they are two dialect forms with one meaning. From Mujāhid: "do not taqhar" — do not despise.
 > وقرأ النخَعِيّ والأشهب العُقَيليّ «تَكْهر» بالكاف، وكذلك هو في مصحف ابن مسعود. فعلى هذا يحتمل أن يكون نهياً عن قهره، بظلمه وأخذ ماله.
+= An-Nakhaʿī and al-Ashhab al-ʿUqaylī read "takhar" with kāf, and so it is in the codex of Ibn Masʿūd. On this, it may be a prohibition of subduing him by wronging him and taking his property.
 > وخص اليتيم لأنه لا ناصر له غير الله تعالى فغلَّظ في أمره، بتغليظ العقوبة على ظالمه. والعرب تعاقب بين الكاف والقاف. النحاس: وهذا غلط، إنما يقال كَهَره: إذا اشتدّ عليه وغَلَّظ.
+= He singled out the orphan because he has no helper but Allah the Exalted, so He made his matter severe by making severe the punishment of the one who wrongs him. The Arabs interchange kāf and qāf. An-Naḥḥās: this is a mistake; one only says kaharahu when he is harsh and rough with him.
 > وفي صحيح مسلم من حديث معاوية بن الحكم السلمِي، حين تكلم في الصلاة بردّ السلام، قال: فبأبي هو وأمي!
+= In Ṣaḥīḥ Muslim, from the hadith of Muʿāwiya ibn al-Ḥakam as-Sulamī, when he spoke in prayer by returning a greeting, he said: "May my father and mother be his ransom!
 > ما رأيت معلماً قبله ولا بعده أحسن تعليماً منه ـ يعني رسول الله صلى الله عليه وسلم ـ فوالله ما كَهَرَني، ولا ضربني، ولا شتمني... الحديث. وقيل: القهر الغلبة. والكَهْر: الزجر.
+= I have never seen a teacher before him or after him who taught better than he" — meaning the Messenger of Allah ﷺ — "By Allah, he did not rebuke me harshly (kaharanī), nor strike me, nor revile me…" — the hadith. It is also said: qahr is overpowering, and kahr is scolding.
+~ Four issues. First: "do not oppress the orphan" — do not lord it over him unjustly; give him his due and remember you were an orphan (al-Akhfash); Mujāhid: do not look down on him. Ibn Masʿūd's codex reads "takhar" — do not be harsh with him. The orphan is singled out because he has only Allah to defend him, so wronging him is punished severely. Some say kāf and qāf interchange; an-Naḥḥās says "kahara" specifically means to treat harshly, as in Muʿāwiya ibn al-Ḥakam's praise of the Prophet ﷺ after he spoke during prayer: "he did not scold me, hit me or insult me." Qahr is overpowering; kahr is scolding.
 
+@ قهر / كهر | qahara / kahara | to overpower, oppress / to scold harshly
 > الثانية: ودلت الآية على اللطف باليتيم، وبِره والإحسان إليه حتى قال قتادة: كن لليتيم كالأب الرحيم. وروِي عن أبي هريرة:
-
+= The second: The verse indicates gentleness with the orphan, kindness and doing good to him — so much so that Qatāda said: be to the orphan like a merciful father. It is narrated from Abū Hurayra
 > " أن رجلاً شكا إلى النبيّ صلى الله عليه وسلم قسوة قلبه فقال: «إن أردت أن يلين، فامسح رأس اليتيم، وأطعم المسكين» "
-
+= that a man complained to the Prophet ﷺ of the hardness of his heart, and he said: "If you want it to soften, wipe the head of the orphan and feed the poor."
 > وفي الصحيح عن أبي هريرة:
-
+= And in the Ṣaḥīḥ, from Abū Hurayra,
 > " أن رسول الله صلى الله عليه وسلم قال: «أنا وكافل اليتيم له أو لغيره كهاتين»وأشار بالسبابة والوُسطى "
-
+= that the Messenger of Allah ﷺ said: "I and the one who looks after an orphan, whether his own or someone else's, are like these two" — and he pointed with his index and middle fingers.
 > ومن حديث ابن عمر أن رسول الله صلى الله عليه وسلم قال:
+= And from the hadith of Ibn ʿUmar, the Messenger of Allah ﷺ said:
+~ Second: the verse calls for gentleness and generosity to orphans; Qatāda said be like a loving father to him. The Prophet ﷺ told a man complaining of a hard heart to stroke an orphan's head and feed the poor, and said that he and the guardian of an orphan will be as close as his two fingers in Paradise. Ibn ʿUmar reports:
 
 > " إن اليتيم إذا بكى اهتز لبكائه عرش الرحمن، فيقول الله تعالى لملائكته: يا ملائكتي، من ذا الذي أبكى هذا اليتيم الذي غيبت أباه في التراب، فتقول الملائكة ربنا أنت أعلم، فيقول الله تعالى لملائكته: يا ملائكتي، اشهدوا أن من أَسْكَتَه وأرضاه؟ أن أرضِيه يوم القيامة "
-
+= "When an orphan weeps, the Throne of the Most Merciful shakes at his weeping. Allah the Exalted says to His angels: 'O My angels, who has made this orphan weep, whose father I have hidden in the dust?' The angels say: 'Our Lord, You know best.' Allah the Exalted says to His angels: 'O My angels, bear witness that whoever quiets him and pleases him, I will please him on the Day of Resurrection.'"
 > فكان ابن عمر إذا رأى يتيماً مسح برأسه، وأعطاه شيئاً. وعن أنس قال: قال رسول الله صلى الله عليه وسلم:
-
+= So whenever Ibn ʿUmar saw an orphan, he would wipe his head and give him something. From Anas: the Messenger of Allah ﷺ said:
 > " من ضم يتيماً فكان في نفقته، وكفاه مؤونته، كان له حجاباً من النار يوم القيامة، ومن مسح برأس يتيم كان له بكل شعرة حسنة "
-
+= "Whoever takes an orphan in, so that he is in his maintenance and he provides for his needs, he will be a screen for him from the Fire on the Day of Resurrection; and whoever wipes the head of an orphan will have for every hair a good deed."
 > وقال أكثم بن صَيفِيّ: الأذلاّء أربعة: النمام، والكذاب، والمديون، واليتيم.
+= Aktham ibn Ṣayfī said: The abased are four: the talebearer, the liar, the debtor and the orphan.
 > الثالثة: قوله تعالى: { وَأَمَّا ٱلسَّآئِلَ فَلاَ تَنْهَرْ } أي لا تزجره فهو نهي عن إغلاظ القول.
+= The third: His words, Exalted: "And as for the one who asks, do not repel (tanhar) him" — that is, do not scold him; it is a prohibition of harsh speech.
+~ When an orphan cries, the Throne shakes; Allah asks the angels who made him cry, and promises to please on Judgement Day whoever comforts him — so Ibn ʿUmar would stroke any orphan's head and give him something. Anas: whoever takes in and provides for an orphan has a shield from the Fire, and stroking an orphan's head earns a good deed for every hair. Aktham ibn Ṣayfī counted the orphan among the four most humbled people. Third: "do not repel the one who asks" forbids rough words.
+
+@ نهر | nahara | to scold, rebuff harshly
 > ولكن رُدَّه ببذل يسير، أو ردّ جميل، واذكر فقرك قاله قتادة وغيره. وروي عن أبي هريرة: أن رسول الله صلى الله عليه وسلم قال:
-
+= But turn him away with a small gift or a kind refusal, and remember your own poverty; Qatāda and others said this. It is narrated from Abū Hurayra that the Messenger of Allah ﷺ said:
 > " لا يمنعن أحدُكم السائلَ، وأن يعطِيه إذا سأل، ولو رأى في يده قُلْبين من ذهب "
-
+= "Let none of you refuse the one who asks, but give to him when he asks, even if he sees in his hand two gold bracelets."
 > وقال إبراهيم بن أدهم: نعم القوم السُّؤَّال: يحملون زادنا إلى الآخرة.
+= Ibrāhīm ibn Adham said: What fine people beggars are — they carry our provision to the Hereafter.
 > وقال إبراهيم النخعي: السائل يريد الآخرة، يجيء إلى باب أحدكم فيقول: هل تبعثون إلى أهليكم بشيء. وروي أن النبي صلى الله عليه وسلم قال:
-
+= Ibrāhīm an-Nakhaʿī said: The beggar is wanting the Hereafter; he comes to the door of one of you and says: "Will you send something to your families?" It is narrated that the Prophet ﷺ said:
 > " رُدُّوا السائل ببذل يسير، أو ردّ جميل، فإنه يأتيكم من ليس من الإنس ولا من الجن، ينظر كيف صنيعكم فيما خوّلكم الله "
+= "Send away the one who asks with a small gift or a kind refusal, for there comes to you one who is neither human nor jinn, looking at how you deal with what Allah has entrusted to you."
+~ Send him off with a little or with a kind word, and remember you were poor (Qatāda). A report says not to turn away anyone who asks even if he wears gold bracelets. Ibrāhīm ibn Adham called beggars good people who carry our provisions to the Hereafter; an-Nakhaʿī said the beggar at your door is really asking whether you want to send something ahead to your family there. Another report: give a little or refuse kindly, for one who is neither human nor jinn comes to see how you handle what Allah has given you.
 
 > وقيل: المراد بالسائل هنا، الذي يسأل عن الدِّين أي فلا تنهره بالغِلظة والجَفْوة، وأجبه برفق ولين قاله سفيان.
+= It is also said: what is meant by the one who asks here is the one who asks about religion — that is, do not repel him with roughness and harshness, but answer him with gentleness and softness; Sufyān said this.
 > قال ابن العربيّ: وأما السائل عن الدين فجوابه فرض على العالِم، على الكفاية كإعطاء سائل البِرّ سواء.
+= Ibn al-ʿArabī said: As for the one who asks about religion, answering him is a communal obligation on the scholar, just like giving to the one who asks for charity.
 > وقد كان أبو الدرداء ينظر إلى أصحاب الحديث، ويبسط رداءه لهم، ويقول: مرحباً بأحبة رسول الله صلى الله عليه وسلم.
+= Abū ad-Dardāʾ used to look at the students of hadith, spread his cloak for them and say: "Welcome to the beloved ones of the Messenger of Allah ﷺ."
 > وفي حديث أبي هارون العَبْديّ، عن أبي سعيد الخُدْرِي، قال: كنا إذا أتينا أبا سعيد يقول: مَرْحباً بوصية رسول الله صلى الله عليه وسلم، إن رسول الله صلى الله عليه وسلم قال:
-
+= In the hadith of Abū Hārūn al-ʿAbdī from Abū Saʿīd al-Khudrī: he said: When we came to Abū Saʿīd he would say: "Welcome to the bequest of the Messenger of Allah ﷺ; the Messenger of Allah ﷺ said:
 > " إن الناس لكم تَبَع وإن رجالاً يأتونكم من أقطار الأرض يتفقهون، فإذا أتوكم فاستوصوا بهم خيراً "
+= 'People will follow you, and men will come to you from the regions of the earth seeking understanding of religion; when they come to you, treat them well.'"
+~ Sufyān said "the one who asks" also means someone asking about religion: answer him gently. Ibn al-ʿArabī: answering such questions is a communal duty on scholars, like giving to the needy. Abū ad-Dardāʾ spread his cloak for hadith students, welcoming them as the Prophet's beloved; Abū Saʿīd greeted his students as "the bequest of the Messenger", citing his instruction to treat well those who come from afar to learn.
 
 > وفي رواية
-
+= And in a version:
 > " يأتيكم رجال مِن قِبل المشرق "
-
+= "Men will come to you from the direction of the East" —
 > .. فذكره. و«اليتيم» و«السائل» منصوبان بالفعل الذي بعده وحق المنصوب أن يكون بعد الفاء، والتقدير: مهما يكن من شيء فلا تقهر اليتيم، ولا تنهر السائل. وروي أن النبيّ صلى الله عليه وسلم قال:
-
+= … and he mentioned it. "The orphan" and "the one who asks" are accusative by the verb after them; and the right of the accusative is to be after the fāʾ; the implied wording is: whatever may be, do not oppress the orphan and do not repel the one who asks. It is narrated that the Prophet ﷺ said:
 > " سألت ربي مسألة ودِدت أني لم أسألها: قلت: يا رب اتخذت إبراهيم خليلاً، وكلمت موسى تكليما، وسخرت مع داود الجبال يسبحن، وأعطيت فلاناً كذا فقال عز وجل: ألم أجدك يتيماً فآويتك؟ ألم أجدك ضالاً فهديتك؟ ألم أجدك عائلاً فأغنيتك؟ ألم أشرح لك صدرك؟
+= "I asked my Lord something I wish I had not asked. I said: 'O Lord, You took Ibrāhīm as an intimate friend, spoke to Mūsā directly, subjected the mountains to glorify with Dāwūd, and gave so-and-so such-and-such.' He, Mighty and Majestic, said: 'Did I not find you an orphan and shelter you? Did I not find you lost and guide you? Did I not find you poor and enrich you? Did I not expand your breast for you?
 > ألم أوتِك ما لم أُوتِ أحداً قبلك: خواتيمَ سورة البقرة، ألم أتخذك خليلاً، كما اتخذت إبراهيم خليلاً؟ قلت: بلى يا رب ".
+= Did I not give you what I gave no one before you — the closing verses of Sūrat al-Baqara? Did I not take you as an intimate friend as I took Ibrāhīm as an intimate friend?' I said: 'Yes, O Lord.'"
+~ Another version: "men will come to you from the East". Grammatically, "the orphan" and "the asker" are objects of the verbs after them, meaning "whatever happens, do not oppress the orphan or rebuff the asker". The Prophet ﷺ is reported to have said he once asked something he wished he had not: he listed the gifts of Ibrāhīm, Mūsā and Dāwūd, and Allah replied: did I not shelter you as an orphan, guide you, enrich you, open your breast, give you the closing verses of al-Baqara as no one before, and take you as My intimate friend as I took Ibrāhīm? He said: yes, my Lord.
 
 > الرابعة: قوله تعالى: { وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ } أي انشر ما أنعم الله عليك بالشكر والثناء. والتحدث بنعم الله، والاعتراف بها شكر. وروى ابن أبي نجيح عن مجاهد «وأما بنعمة ربك» قال بالقرآن. وعنه قال: بالنبوّة أي بلغ ما أرسلت به. والخطاب للنبيّ صلى الله عليه وسلم، والحكم عام له ولغيره.
+= The fourth: His words, Exalted: "And as for the blessing of your Lord, proclaim it" — that is, spread what Allah has blessed you with, by thanks and praise. Speaking of Allah's blessings and acknowledging them is gratitude. Ibn Abī Najīḥ narrated from Mujāhid: "and as for the blessing of your Lord" — he said: the Qurʾān. And from him he said: prophethood — that is, convey what you were sent with. The address is to the Prophet ﷺ, and the ruling is general for him and others.
 > وعن الحسن بن عليّ رضي الله عنهما قال: إذا أصبت خيراً، أو عملت خيراً، فحدّث به الثقة من إخوانك.
+= From al-Ḥasan ibn ʿAlī, may Allah be pleased with them both: "When you obtain something good or do something good, tell it to a trustworthy one of your brothers."
 > وعن عمرو بن ميمون قال: إذا لقي الرجل من إخوانه من يثق به، يقول له: رزقني الله من الصلاة البارحة كذا وكذا.
+= From ʿAmr ibn Maymūn: when a man meets one of his brothers whom he trusts, he says to him: "Allah granted me such-and-such of prayer last night."
 > وكان أبو فراس عبد الله بن غالب إذا أصبح يقول: لقد رزقني الله البارحة كذا، قرأت كذا، وصليت كذا، وذكرت الله كذا، وفعلت كذا. فقلنا له: يا أبا فراس، إن مثلك لا يقول هذا!
+= Abū Firās ʿAbd Allāh ibn Ghālib, when he reached morning, would say: "Allah granted me last night such-and-such: I recited so much, prayed so much, remembered Allah so much, and did such-and-such." We said to him: "O Abū Firās, one like you does not say this!"
 > قال يقول الله تعالى: { وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ } وتقولون أنتم: لا تَحَدَّث بنعمة الله!
+= He said: "Allah the Exalted says, 'And as for the blessing of your Lord, proclaim it,' and you say: Do not speak of Allah's blessing!"
+~ Fourth: "proclaim your Lord's blessing" — spread word of His favours with thanks and praise; speaking of them is gratitude. Mujāhid: the blessing is the Qurʾān, or prophethood, i.e. convey the message. Though addressed to the Prophet ﷺ, it applies to all. Al-Ḥasan ibn ʿAlī: tell a trusted friend when you receive or do something good. ʿAmr ibn Maymūn would tell a trusted friend how much prayer Allah granted him the night before. Abū Firās reported each morning what he had recited, prayed and done; when told someone of his standing should not say such things, he replied that Allah commands it.
 
 > ونحوه عن أيوب السختِيانيّ وأبي رجاء العُطارِدِيّ رضي الله عنهم.
-
+= Something similar is narrated from Ayyūb as-Sakhtiyānī and Abū Rajāʾ al-ʿUṭāridī, may Allah be pleased with them.
 > وقال بكر بن عبد الله المَزُنِيّ قال النبيّ صلى الله عليه وسلم:
-
+= Bakr ibn ʿAbd Allāh al-Muzanī said: the Prophet ﷺ said:
 > " من أُعطِي خيراً فلم يُرَ عليه، سمي بغيض الله، معادياً لنعم الله "
-
+= "Whoever is given good and it is not seen on him is called the one hated by Allah, the enemy of Allah's blessings."
 > وروى الشعبيّ عن النعمان بن بشير قال: قال النبيّ صلى الله عليه وسلم:
-
+= Ash-Shaʿbī narrated from an-Nuʿmān ibn Bashīr: the Prophet ﷺ said:
 > " من لم يشكر القليل، لم يشكر الكثير، ومن لم يشكر الناس، لم يشكر الله، والتحدّث بالنعم شكر، وتركه كفر، والجماعة رحمة، والفرقة عذاب "
+= "Whoever does not thank for the little does not thank for the much; whoever does not thank people does not thank Allah. Speaking of blessings is gratitude and leaving it is ingratitude. The community is mercy and division is punishment."
+~ Ayyūb as-Sakhtiyānī and Abū Rajāʾ said similar things. Bakr al-Muzanī reports: whoever is given good and shows no sign of it is called hateful to Allah, an enemy of His blessings. An-Nuʿmān ibn Bashīr reports: whoever does not thank for little will not thank for much; whoever does not thank people does not thank Allah; speaking of blessings is gratitude and hiding them ingratitude; unity is mercy, division punishment.
 
 > وروى النسائي
-
+= And an-Nasāʾī narrated
 > " عن مالك بن نضلة الجُشَمِيّ قال: كنت عند رسول الله صلى الله عليه وسلم جالساً، فرآني رَثَّ الثياب فقال: «ألك مال؟» قلت: نعم، يا رسول الله، من كل المال. قال: «إذا آتاك الله مالاً فلْيُرَ أثره عليك» "
-
+= from Mālik ibn Naḍla al-Jushamī, who said: "I was sitting with the Messenger of Allah ﷺ, and he saw me in shabby clothes and said: 'Do you have wealth?' I said: 'Yes, O Messenger of Allah, of every kind of wealth.' He said: 'When Allah gives you wealth, let its trace be seen on you.'"
 > وروى أبو سعيد الخدريّ: عن رسول الله صلى الله عليه وسلم أنه قال:
-
+= Abū Saʿīd al-Khudrī narrated from the Messenger of Allah ﷺ that he said:
 > " إن الله جميل يحب الجمال، ويحب أن يرى أثر نعمته على عبده ".
-
+= "Allah is beautiful and loves beauty, and loves to see the trace of His blessing on His servant."
 > فصل: يكبّر القارىء في رواية البزيّ عن ابن كثير ـ وقد رواه مجاهد عن ابن عباس، عن أبيّ بن كعب:
+= Section: The reciter says the takbīr in the narration of al-Bazzī from Ibn Kathīr — and Mujāhid narrated it from Ibn ʿAbbās, from Ubayy ibn Kaʿb,
+~ An-Nasāʾī: seeing Mālik ibn Naḍla in shabby clothes though he was rich, the Prophet ﷺ told him to let the trace of Allah's gift be seen on him. Abū Saʿīd: Allah is beautiful, loves beauty, and loves to see the trace of His blessing on His servant. A note on recitation: in al-Bazzī's transmission from Ibn Kathīr — traced through Mujāhid, Ibn ʿAbbās and Ubayy —
 
 > " عن النبيّ صلى الله عليه وسلم ـ إذا بلغ آخر «والضحى» كَبَّر بين كل سورة تكبيرة، إلى أن يختم القرآن، ولا يصل آخر السورة بتكبيره بل يفصل بينهما بسكتة، وكأنّ المعنى في ذلك أن الوحي تأخر عن النبيّ صلى الله عليه وسلم أياماً، فقال ناس من المشركين: قد ودعه صاحبه وقلاه فنزلت هذه السورة فقال: «الله أكبر» "
-
+= from the Prophet ﷺ — when he reaches the end of "By the forenoon", he says one takbīr between every sūrah until he completes the Qurʾān. He does not join the end of the sūrah to his takbīr, but separates them with a pause. It is as if the meaning in that is that revelation was delayed from the Prophet ﷺ for days, and some of the associators said: "His companion has taken leave of him and detested him." So this sūrah came down, and he said: "Allāhu akbar."
 > قال مجاهد: قرأت على ابن عباس، فأمرني به، وأخبرني به عن أبيّ عن النبيّ صلى الله عليه وسلم.
+= Mujāhid said: I recited to Ibn ʿAbbās and he commanded me to do it, and informed me of it from Ubayy from the Prophet ﷺ.
 > ولا يكبّر في قراءة الباقين لأنها ذرِيعة إلى الزيادة في القرآن.
+= In the reading of the rest, one does not say takbīr, because it is a means to adding to the Qurʾān.
 > قلت: القرآن ثبت نقلاً متواتراً سوره وآياته وحروفه لا زيادة فيه ولا نقصان فالتكبير على هذا ليس بقرآن.
+= I say: the Qurʾān is established by mass-transmitted narration — its sūrahs, verses and letters — with no addition or deficiency in it; so the takbīr, on this, is not Qurʾān.
 > فإذا كان بسم الله الرحمن الرحيم المكتوب في المصحف بخط المصحف ليس بقرآن، فكيف بالتكبير الذي هو ليس بمكتوب.
-> أما أَنه ثبت سنة بنقل الآحاد، فاستحبه ابن كثير، لا أنه أوجبه فخطأ من تركه.
+= If "In the name of Allah, the Most Merciful, the Especially Merciful," written in the codex in the codex's script, is not Qurʾān, how then the takbīr, which is not written?
+~ reciters say "Allāhu akbar" between each sūrah from the end of aḍ-Ḍuḥā to the end of the Qurʾān, separated by a pause, said to recall the Prophet's ﷺ "Allāhu akbar" when this sūrah ended the pause in revelation. Mujāhid says Ibn ʿAbbās told him to do this. Other readers omit it lest it seem an addition to the Qurʾān. Qurṭubī: the Qurʾān is established by mass transmission, letter by letter, so the takbīr is not part of it — if even the written basmala is not Qurʾān (in his view), the unwritten takbīr certainly is not.
 
+> أما أَنه ثبت سنة بنقل الآحاد، فاستحبه ابن كثير، لا أنه أوجبه فخطأ من تركه.
+= As for its being established as a Sunna by single-chain transmission, Ibn Kathīr considered it recommended — not that he made it obligatory so as to deem one who leaves it mistaken.
 > ذكر الحاكم أبو عبد الله محمد بن عبد الله الحافظ في كتاب «المستدرك» له على البخارِيّ ومسلم: حدثنا أبو يحيـى محمد بن عبد الله بن محمد بن عبد الله بن يزيد، المقرىء الإمام بمكة، في المسجد الحرام، قال حدثنا أبو عبد الله محمد بن علي بن زيد الصائغ، قال: حدثنا أحمد بن محمد بن القاسم بن أبي بزة: سمعت عكرمة بن سليمان يقول: قرأت على إسماعيل بن عبد الله بن قسطنطين، فلما بلغت «والضحى» قال لي كبر عند خاتمة كل سورة حتى تختم،
+= Al-Ḥākim Abū ʿAbd Allāh Muḥammad ibn ʿAbd Allāh al-Ḥāfiẓ mentioned in his book "al-Mustadrak ʿalā al-Bukhārī wa Muslim": Abū Yaḥyā Muḥammad ibn ʿAbd Allāh ibn Muḥammad ibn ʿAbd Allāh ibn Yazīd, the reciter and imām in Mecca, in the Sacred Mosque, told us: Abū ʿAbd Allāh Muḥammad ibn ʿAlī ibn Zayd aṣ-Ṣāʾigh told us: Aḥmad ibn Muḥammad ibn al-Qāsim ibn Abī Bazza told us: I heard ʿIkrima ibn Sulaymān say: I recited to Ismāʿīl ibn ʿAbd Allāh ibn Qusṭanṭīn, and when I reached "By the forenoon", he said to me: "Say takbīr at the end of every sūrah until you finish,
 > فإني قرأت على عبد الله بن كثير فلما بلغت «والضحى» قال: كبر حتى تختم.
+= for I recited to ʿAbd Allāh ibn Kathīr, and when I reached 'By the forenoon' he said: Say takbīr until you finish."
 > وأخبره عبد الله بن كثير أنه قرأ على مجاهد، وأخبره مجاهد أن ابن عباس أمره بذلك، وأخبره ابن عباس أن أُبَيَّ بن كعب أمره بذلك، وأخبره أُبَيّ بن كعب أن رسول الله صلى الله عليه وسلم أمره بذلك. هذا حديث صحيح ولم يخرجاه.
+= And ʿAbd Allāh ibn Kathīr told him that he recited to Mujāhid, and Mujāhid told him that Ibn ʿAbbās commanded him to do that; Ibn ʿAbbās told him that Ubayy ibn Kaʿb commanded him to do that; and Ubayy ibn Kaʿb told him that the Messenger of Allah ﷺ commanded him to do that. This is a sound hadith, and they (al-Bukhārī and Muslim) did not include it.
+~ Its basis is a single-chain Sunna, which Ibn Kathīr recommended without requiring it or faulting those who skip it. Al-Ḥākim's al-Mustadrak gives the full chain: each teacher told his student to say takbīr at the end of every sūrah from aḍ-Ḍuḥā to the end — back through Ibn Kathīr, Mujāhid, Ibn ʿAbbās and Ubayy to the Prophet ﷺ — and al-Ḥākim calls it sound, though al-Bukhārī and Muslim did not include it.
 

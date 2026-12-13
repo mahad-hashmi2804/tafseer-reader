@@ -1,17 +1,72 @@
 {
   "_help": "Site-wide settings. Edit and rebuild.",
-  "title": "Tafsir Reader",
-  "tagline": "Classical tafaseer in Arabic beside English",
-  "description": "A bilingual Qur'an commentary reader. Classical tafaseer shown in Arabic beside an English translation, sentence by sentence or as flowing prose, with glossaries, a compare view and a topics view that maps where the commentators agree.",
+  "title": "Comparative Tafseer",
+  "tagline": "Classical and modern tafaseer, read side by side, ayah by ayah",
+  "description": "An academic aid for the comparative study of Qurʾanic exegesis. Selected tafaseer in their original Arabic with AI-assisted English reading aids, set side by side ayah by ayah.",
   "baseUrl": "",
   "corrections": {
     "_help": "How readers report a mistake. type: \"github\" (opens a prefilled issue), \"email\" (opens a prefilled email) or \"none\".",
     "type": "none",
-    "githubRepo": "your-name/tafsir-reader",
+    "githubRepo": "your-name/comparative-tafseer",
     "email": ""
   },
   "footer": [
-    "Arabic text from altafsir.com (Royal Aal al-Bayt Institute) and, for Fi Zilal, quran-tafsir.net. English renderings, ayah translations and glossaries were written for this reader by Claude, an AI, and may contain mistakes. Check them against the Arabic, which is why it sits beside every line.",
-    "Tafheem ul Qur'an and Bayan ul Qur'an are still in copyright, so they appear as links to where they can be read. Tadabbur-i-Qur'an appears as short study notes in our own words with page references; you can load your own copy of the book, which is read and kept only in your browser."
-  ]
+    "Sources: Arabic texts as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought) and, for Fī Ẓilāl al-Qurʾān, quran-tafsir.net; each tafsir's panel names its source and links to the passage there. Ayah translations, word-by-word glosses and tafsir translations were produced with Claude, an AI model, and have not been independently reviewed.",
+    "Tafheem ul Qurʾan and Bayan ul Qurʾan appear only as links to where they can be read. Tadabbur-i-Qurʾan appears as short study notes in our own words with page references; you can load your own copy of the book, which is read and kept only in your browser."
+  ],
+  "intro": {
+    "_help": "Homepage introduction. heading, paragraphs (list), closing line.",
+    "heading": "A Study of the Qurʾan Through Its Tafaseer",
+    "paragraphs": [
+      "The Qurʾan has been studied, interpreted and explained by generations of scholars, each contributing to a rich intellectual tradition spanning centuries.",
+      "This platform brings selected works of classical and modern Qurʾanic scholarship together in one place, so that readers can study several tafaseer alongside one another, ayah by ayah.",
+      "Its purpose is comparative study: to see how different scholars approach the same verses, where their interpretations converge, where they differ, and how language, context and method shape their explanations.",
+      "Each tafsir appears in its original Arabic, with an English translation to help readers through difficult vocabulary and linguistic constructions. Every work has an information panel on its author, his school and method, and where the text comes from.",
+      "It is a research and study aid for readers with a foundation in Arabic and Islamic scholarship, not a standalone source of religious instruction or guidance."
+    ],
+    "closing": "Read the original. Explore the interpretations. Think critically.",
+    "howTo": [
+      "Choose a surah below, then an ayah from the menu or with the arrows.",
+      "Read one shows a single tafsir in full; Compare sets several side by side; Topics groups the positions the commentators take on a question.",
+      "Close English follows the Arabic sentence by sentence; Natural gives a smoother paragraph. Underlined Arabic words have glossary entries.",
+      "Open “About this tafsir” beside any work to see its author, school, method and source before you read."
+    ]
+  },
+  "firstVisit": {
+    "_help": "Shown once per browser before first use. Bump version to show it again after changes.",
+    "version": 1,
+    "title": "Before You Begin",
+    "lead": "This platform is designed for the academic and comparative study of Qurʾanic exegesis (tafsir). A few things to keep in mind:",
+    "items": [
+      [
+        "Foundational knowledge is assumed.",
+        "It is intended for readers with a basic understanding of Arabic and familiarity with Islamic scholarship. It is not an introductory guide to the Qurʾan or Islam."
+      ],
+      [
+        "Arabic remains the primary source.",
+        "The English translations are AI-assisted and provided as reading aids. They may contain inaccuracies, omissions or misrepresentations of the original text."
+      ],
+      [
+        "Translations are not authoritative.",
+        "Where a passage is unclear or significant, consult the original Arabic and the published source."
+      ],
+      [
+        "Scholars have different methodologies.",
+        "The works included do not represent a single theological position or school of thought, and some authors hold positions that call for additional context and critical reading. Each tafsir's information panel sets out its background."
+      ],
+      [
+        "This is not a source of religious rulings.",
+        "The platform does not give fatwas or replace qualified scholarship. Questions of belief, jurisprudence and practice should be taken to appropriately qualified scholars."
+      ]
+    ],
+    "ack": "By continuing, you acknowledge these limitations and understand that the platform is a supplementary research tool, not an independent authority on the interpretation of the Qurʾan.",
+    "button": "Continue to the platform"
+  },
+  "notice": "This platform is an academic and comparative research aid. English translations are AI-assisted, may contain inaccuracies, and should never replace the original Arabic texts. The tafaseer included reflect different scholarly methodologies and theological positions. It is not a substitute for qualified Islamic scholarship or a source of religious rulings.",
+  "translationLabels": {
+    "_help": "Labels shown on English text, by status. Set translationStatus on a tafsir in tafsirs.json to 'reviewed' (with reviewedBy) once a qualified person has checked it.",
+    "unverified": "English · AI-assisted translation · Unverified",
+    "reviewed": "English · AI-assisted translation · Reviewed",
+    "notes": "English study notes · AI-written summary · Unverified"
+  }
 }

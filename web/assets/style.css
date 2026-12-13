@@ -195,3 +195,35 @@ footer p{margin:0 0 6px;max-width:80ch}
 .tlist h4:first-child{margin-top:0}
 .prog{font-size:12px;color:var(--a)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:30}
+
+/* notices and scholar panels */
+.intro{max-width:76ch;margin:8px 0 8px}
+.intro h2{font:800 clamp(22px,3vw,30px)/1.2 var(--ui);margin:18px 0 12px}
+.intro p{font-family:var(--en);font-size:17px;margin:0 0 12px}
+.intro .motto{font-weight:600;font-style:italic;color:var(--lapis2)}
+.intro ol{font-family:var(--en);font-size:16px;padding-left:22px;margin:0 0 10px}.intro li{margin-bottom:4px}
+.sub{color:var(--mute);font-size:14px;max-width:80ch}
+.works{display:grid;gap:8px}
+details.about{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:8px 14px;margin:6px 0 14px;font-size:14px}
+details.about summary{cursor:pointer;font-weight:600;color:var(--lapis2)}
+details.about summary small{color:var(--mute);font-weight:500;margin-left:6px}
+details.about summary .arname{font-family:var(--ar);font-weight:400;margin-left:6px;color:var(--ink)}
+details.about dl{margin:10px 0 0;display:grid;gap:6px}
+details.about dl div{display:grid;grid-template-columns:80px 1fr;gap:10px}
+details.about dt{color:var(--mute);font-weight:600}details.about dd{margin:0}
+.cflag{display:inline-block;font-size:12px;font-weight:700;color:var(--acc);background:var(--hi);border-radius:999px;padding:1px 8px;margin-left:6px}
+.caution{background:var(--hi);border-radius:8px;padding:8px 12px;margin:10px 0 0}
+.srcnote{color:var(--mute);margin:8px 0 0}
+.trl{font-size:12.5px;font-weight:600;color:var(--mute);border:1px dashed var(--line);border-radius:999px;padding:1px 10px}
+.trrow{margin-top:-10px}
+.ayah-tl{font-size:12px;opacity:.75;margin:2px 0 0}
+.cmpnote{font-size:13.5px;color:var(--mute);margin:-4px 0 14px;max-width:90ch}
+.fnotice{color:var(--ink);font-weight:500}
+.strip{position:sticky;bottom:0;z-index:5;background:var(--paper);border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;padding:5px max(16px,4vw);display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+.lnk{background:none;border:0;padding:0;color:var(--lapis2);text-decoration:underline;font-size:inherit}
+dialog.firstv{max-width:620px;width:calc(100% - 32px);border:0;border-radius:16px;padding:26px 28px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog.firstv::backdrop{background:rgba(10,15,30,.55)}
+dialog.firstv h2{font:800 24px var(--ui);margin:0 0 10px}
+dialog.firstv ul{padding-left:20px;margin:10px 0}dialog.firstv li{margin-bottom:8px;font-size:15px}
+dialog.firstv .ack{font-size:14px;color:var(--mute)}
+dialog.firstv .btn{border:0;background:var(--lapis2);color:#fff;font-weight:700;border-radius:10px;padding:10px 18px}

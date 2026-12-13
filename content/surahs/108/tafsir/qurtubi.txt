@@ -1,110 +1,195 @@
 ### 1
 > فيه مسألتان: الأولى: قوله تعالى: { إِنَّآ أَعْطَيْنَاكَ ٱلْكَوْثَرَ } قراءة العامة. «إِنا أَعْطيناك» بالعين.
+= There are two issues in it. The first: His words, Exalted: "Indeed, We have given you al-Kawthar" — the reading of the majority is "innā aʿṭaynāka" with ʿayn.
 > وقرأ الحسن وطلحة بن مصرف: «أَنْطَيْنَاكَ» بالنون وروته أمّ سلمة عن النبيّ صلى الله عليه وسلم وهي لغة في العطاء أنطيته: أعطيته.
+= Al-Ḥasan and Ṭalḥa ibn Muṣarrif read "anṭaynāka" with nūn, and Umm Salama narrated it from the Prophet ﷺ; it is a dialect for giving: anṭaytuhu means aʿṭaytuhu (I gave him).
 > و«الكوثر»: فوعل من الكثرة مثل النوفل من النفل، والجوهر من الجهر. والعرب تسمي كل شيء كثيرٍ في العدد والقدر والخطر كوثراً. قال سفيان: قيل لعجوز رجع ابنها من السفر: بم آب ابنك؟ قالت: بكوثر أي بمال كثير. والكوثر من الرجال: السيد الكثير الخير. قال الكميت:
-
+= Al-Kawthar is a fawʿal form from abundance (al-kathra), like nawfal from nafl and jawhar from jahr. The Arabs call everything abundant in number, measure and importance a kawthar. Sufyān said: an old woman whose son had returned from a journey was asked, "With what has your son come back?" She said: "With a kawthar" — that is, with much wealth. Al-kawthar among men is the master abundant in good. Al-Kumayt said: [verse not shown at the source]
 > والكوثر: العدد الكثير من الأصحاب والأشياع. والكوثر من الغبار: الكثير. وقد تكوثر إذا كثر قال الشاعر:
-
+= Al-kawthar is also a great number of companions and followers; and al-kawthar of dust is a great deal of it. It has "takawthara" when it has become much; the poet said: [verse not shown at the source]
 > الثانية: واختلف أهل التأويل في الكوثر الذي أعطِيه النبي صلى الله عليه وسلم على ستة عشر قولاً: الأوّل: أنه نهر في الجنة رواه البخاريّ عن أنس والترمذيّ أيضاً وقد ذكرناه في كتاب التذكرة.
+= The second: the people of interpretation differed about the Kawthar given to the Prophet ﷺ in sixteen sayings. The first: that it is a river in Paradise; al-Bukhārī narrated it from Anas, and at-Tirmidhī also; we have mentioned it in the book at-Tadhkira.
+~ Two issues. First, wording: most read "aʿṭaynāka" (We gave you); al-Ḥasan and Ṭalḥa read the dialect form "anṭaynāka", also reported from the Prophet ﷺ via Umm Salama. "Kawthar" is an intensive form from kathra, abundance: Arabs call anything great in number, amount or importance "kawthar" — a woman said her son came home "with a kawthar", meaning great wealth; a generous chief, a large following and thick dust are all "kawthar". Second, its meaning: sixteen views. (1) A river in Paradise, reported by al-Bukhārī and at-Tirmidhī from Anas.
+
+@ الكوثر | al-Kawthar | overwhelming abundance; the river/pool given to the Prophet ﷺ
 > وروى الترمذي أيضاً عن ابن عمر قال: قال رسول الله صلى الله عليه وسلم:
-
+= At-Tirmidhī also narrated from Ibn ʿUmar: the Messenger of Allah ﷺ said:
 > " الكَوْثر: نهر في الجنة، حافتاه من ذهب، ومجراه على الدرّ والياقوت، تربته أطيب من المسك، وماؤه أحلى من العسل وأبيض من الثلج "
-
+= "Al-Kawthar is a river in Paradise; its two banks are of gold, its course runs over pearls and rubies, its soil is more fragrant than musk, and its water is sweeter than honey and whiter than snow."
 > هذا حديث حسن صحيح. الثاني: أنه حوض النبيّ صلى الله عليه وسلم في الموقف قاله عطاء. وفي صحيح مسلم
-
+= This is a ḥasan ṣaḥīḥ hadith. The second: that it is the Pool (ḥawḍ) of the Prophet ﷺ at the Standing (on the Day of Judgement); ʿAṭāʾ said this. In Ṣaḥīḥ Muslim:
 > " عن أنس قال: بينما نحن عند رسول الله صلى الله عليه وسلم إذ أغفى إغفاءة، ثم رفع رأسه متبسماً فقلنا: ما أضحكك يا رسول الله؟
+= from Anas, who said: "While we were with the Messenger of Allah ﷺ, he dozed off briefly, then raised his head smiling. We said: 'What made you laugh, O Messenger of Allah?'
 > قال: «نزلت عليَّ آنفاً سورة ـ فقرأ ـ بسم الله الرحمن الرحيم: { إِنَّآ أَعْطَيْنَاكَ ٱلْكَوْثَرَ * فَصَلِّ لِرَبِّكَ وَٱنْحَرْ * إِنَّ شَانِئَكَ هُوَ ٱلأَبْتَرُ } ـ ثم قال ـ أتدرون ما الكوثر»؟ قلنا الله ورسوله أعلم.
+= He said: 'A sūrah has just been revealed to me' — and he recited — 'In the name of Allah, the Most Merciful, the Especially Merciful: Indeed, We have given you al-Kawthar. So pray to your Lord and sacrifice. Indeed, your hater is the one cut off.' Then he said: 'Do you know what al-Kawthar is?' We said: 'Allah and His Messenger know best.'
+~ Ibn ʿUmar's hadith describes it: banks of gold, flowing over pearls and rubies, soil sweeter-smelling than musk, water sweeter than honey and whiter than snow (ḥasan ṣaḥīḥ). (2) The Prophet's Pool at the Gathering (ʿAṭāʾ). In Muslim, Anas tells how the Prophet ﷺ dozed, woke smiling, recited this newly revealed sūrah, and asked if they knew what al-Kawthar was.
+
 > قال: «فإنّه نَهرٌ وَعَدنِيهِ رَبِّي عَزَّ وَجَلَ، عليه خَيرٌ كَثِير هُو حَوْضٌ تَرِد عَلَيْهِ أمّتي يَوْمَ القيامة آنِيَتُهُ عَددُ النُّجُوم، فيُخْتلَجُ العبدُ منهمْ فأقولُ إنَّهُ من أمّتي، فيقال إنك لا تَدْرِي ما أَحْدَثَ بَعْدَكَ» ".
-
+= He said: 'It is a river my Lord, Mighty and Majestic, has promised me, on which there is much good. It is a pool to which my community will come on the Day of Resurrection; its vessels are as many as the stars. A servant among them will be pulled away, and I will say: He is of my community. And it will be said: You do not know what he innovated after you.'"
 > والأخبار في حوضه في الموقف كثيرة، ذكرناها في كتاب «التذكرة». وأن على أركانه الأربعة خُلفَاءَه الأربعة رضوان الله عليهم.
+= The reports about his Pool at the Standing are many; we mentioned them in the book at-Tadhkira — and that on its four corners are his four Caliphs, may Allah's good pleasure be upon them,
 > وأنَّ من أبغض واحداً منهم لم يسقِه الآخر، وذكرنا هُناكَ من يُطْرَد عنه. فمن أراد الوقوف على ذلك تأمله هناك.
+= and that whoever hated one of them, the other will not give him drink. We mentioned there who will be driven away from it. Whoever wishes to learn of that, let him consider it there.
 > ثم يجوز أن يسمى ذلك النهر أو الحوض كوثراً، لكثرة الواردة والشاربة من أمّة محمد عليه السلام هناك. ويسمى به لما فيه من الخير الكثير والماء الكثير. الثالث: أن الكوثَر النبوّةُ والكتابُ قاله عكرمة. الرابع: القرآن قاله الحسن. الخامس: الإسلام حكاه المغيرة. السادس: تيسير القرآن وتخفيف الشرائع قاله الحسين بن الفضل.
-
+= Then it is permissible that that river or pool is called Kawthar because of the great number of those of Muḥammad's community, peace be upon him, who come to it and drink there; and it is called so because of the abundant good and abundant water in it. The third: that al-Kawthar is prophethood and the Book; ʿIkrima said this. The fourth: the Qurʾān; al-Ḥasan said this. The fifth: Islam; al-Mughīra related it. The sixth: making the Qurʾān easy and lightening the laws; al-Ḥusayn ibn al-Faḍl said this.
 > السابع: هو كثرة الأصحاب والأمة والأشياع قاله أبو بكر بن عياش ويمان بن رِئاب. الثامن: أنه الإيثار قاله ابن كَيْسان. التاسع: أنه رِفعة الذكر. حكاه الماورديّ. العاشر: أنه نور في قلبك دلك عليّ، وقطعك عما سوايَ. وعنه: هو الشفاعة وهو الحادي عشر.
+= The seventh: it is the great number of Companions, community and followers; Abū Bakr ibn ʿAyyāsh and Yamān ibn Riʾāb said this. The eighth: that it is preferring others (al-īthār); Ibn Kaysān said this. The ninth: that it is the raising of his mention; al-Māwardī related it. The tenth: that it is a light in your heart that guided you to Me and cut you off from all besides Me. And from him: it is intercession — and that is the eleventh.
+~ He said it is a river his Lord promised him, full of good — a pool his community will drink from on Judgement Day, with cups as many as the stars, though some will be pulled away for what they changed after him. Qurṭubī adds (from his at-Tadhkira) that his four Caliphs stand at its corners and none who hated one of them will be given drink by another. It may be called Kawthar for the multitudes who drink from it, or for its abundant good and water. (3) Prophethood and the Book (ʿIkrima). (4) The Qurʾān (al-Ḥasan). (5) Islam. (6) An easy Qurʾān and light laws. (7) Many Companions and followers. (8) Selflessness. (9) His exalted renown. (10) A light in his heart leading him to Allah alone. (11) Intercession.
+
 > وقيل: معجزات الربّ هُدِيَ بها أهلُ الإجابة لدعوتك حكاه الثعلبيّ، وهو الثاني عشر.
+= It is also said: the miracles of the Lord, by which the people who answer your call were guided; ath-Thaʿlabī related it, and it is the twelfth.
 > الثالث عشر: قال هلال بن يساف: هو لا إلٰه إلا الله محمد رسول الله. وقيل: الفقه في الدين. وقيل: الصلوات الخمس وهما الرابع عشر والخامس عشر. وقال ابن إسحاق: هو العظيم من الأمر وذكر بيت لبِيد:
-
+= The thirteenth: Hilāl ibn Yasāf said: it is "There is no god but Allah, Muḥammad is the Messenger of Allah." It is also said: understanding in religion. It is also said: the five prayers — and they are the fourteenth and fifteenth. Ibn Isḥāq said: it is the great matter; and he mentioned Labīd's line: [verse not shown at the source]
 > أي عظيم. قلت: أصح هذه الأقوال الأوّل والثاني لأنه ثابت عن النبيّ صلى الله عليه وسلم نص في الكوثر.
+= — that is, great. I say: the most sound of these sayings are the first and second, because it is established from the Prophet ﷺ as an explicit text about al-Kawthar.
 > وسمِع أنس قوماً يتذاكرون الحوض فقال: ما كنت أرى أن أعيش حتى أرى أمثالكم يَتَمارَوْن في الحوض، لقد تركت عجائز خلفي، ما تصلِّي امرأة منهنّ إلا سألت الله أن يسقِيها من حوض النبيّ صلى الله عليه وسلم. وفي حوضه يقول الشاعر:
-
+= Anas heard some people discussing the Pool, and said: "I did not think I would live to see the likes of you disputing about the Pool! I left behind me old women, not one of whom prays without asking Allah to give her drink from the Pool of the Prophet ﷺ." And about his Pool the poet says: [verse not shown at the source]
 > وجميع ما قيل بعد ذلك في تفسيره قد أُعْطيه رسول الله صلى الله عليه وسلم زيادة على حوضه صلى الله عليه وسلم تسليماً كثيراً.
+= And everything said after that in its explanation, the Messenger of Allah ﷺ was given in addition to his Pool — may Allah send abundant blessings and peace upon him.
+~ (12) The miracles that guided those who answered him. (13) The testimony of faith (Hilāl ibn Yasāf). (14) Understanding of religion. (15) The five prayers. (16) "Something great" (Ibn Isḥāq, citing Labīd). Qurṭubī judges the first two — river and Pool — most correct, since the Prophet ﷺ said so explicitly. Anas, hearing people argue about the Pool, said the old women he knew never prayed without asking to drink from it. All the other things mentioned were also given to the Prophet ﷺ, in addition to his Pool.
 
 ### 2
 > فيه خمس مسائل: الأولى: قوله تعالى: { فَصَلِّ } أي أقم الصلاة المفروضة عليك كذا رواه الضحاك عن ابن عباس. وقال قتادة وعطاء وعِكرمة: «فصل لِربك» صلاة العيد يوم النحر. «وانْحَرْ» نُسُكك.
+= There are five issues in it. The first: His words, Exalted: "So pray" — that is, establish the prayer made obligatory on you; so aḍ-Ḍaḥḥāk narrated from Ibn ʿAbbās. Qatāda, ʿAṭāʾ and ʿIkrima said: "So pray to your Lord" is the ʿĪd prayer on the Day of Sacrifice, "and sacrifice" your sacrificial animal.
 > وقال أنس: كان النبيّ صلى الله عليه وسلم ينحر ثم يصلي، فأُمِر أن يُصَلِّي ثم يَنْحَر.
+= Anas said: the Prophet ﷺ used to sacrifice then pray, and he was commanded to pray then sacrifice.
 > وقال سعيد بن جبير أيضاً: صَلِّ لربك صلاة الصبح المفروضة بَجْمعٍ، وانْحرِ البُدْن بِمنًى.
+= Saʿīd ibn Jubayr also said: pray to your Lord the obligatory dawn prayer at Jamʿ (Muzdalifa), and sacrifice the camels at Minā.
 > وقال سعيد بن جبير أيضاً: نزلت في الحُدَيْبِيَةِ حين حُصِر النبيّ صلى الله عليه وسلم عن البيت، فأمره الله تعالى أن يُصلِّيَ ويَنْحَر البُدْنَ وينصرف ففعل ذلك.
+= Saʿīd ibn Jubayr also said: it was revealed at al-Ḥudaybiya when the Prophet ﷺ was prevented from the House; Allah the Exalted commanded him to pray, sacrifice the camels and leave, and he did that.
 > قال ابن العربيّ: «أما من قال: إن المراد بقوله تعالى: { فَصَلِّ } الصلوات الخمس فلأنها ركن العبادات، وقاعدة الإسلام، وأعظم دعائم الدين.
+= Ibn al-ʿArabī said: "As for whoever said that what is meant by His words 'So pray' is the five prayers, it is because they are the pillar of acts of worship, the foundation of Islam and the greatest support of the religion.
+~ Five issues. First: "pray" means the obligatory prayers (Ibn ʿAbbās), or the ʿĪd prayer on the Day of Sacrifice followed by the sacrifice (Qatāda, ʿAṭāʾ, ʿIkrima) — Anas says he used to sacrifice before praying and was told to reverse the order. Saʿīd ibn Jubayr said it means Fajr at Muzdalifa and slaughter at Minā, or that it came at al-Ḥudaybiya, when he was turned away from the Kaʿba and told to pray, sacrifice and go home. Ibn al-ʿArabī: those who say the five prayers do so because they are the pillar and foundation of the religion;
 
+@ وانحر | wa-nḥar | and sacrifice (from naḥr, the upper chest/throat where a camel is slaughtered)
 > وأما من قال: إنها صلاة الصبح بالمزدَلِفة فلأنها مقرونة بالنحْر، وهو في ذلك اليوم، ولا صلاة فيه قبل النحر غيرَها فخصها بالذكر من جملة الصلوات لاقترانها بالنحْر».
+= As for whoever said it is the dawn prayer at al-Muzdalifa, it is because it is joined with the sacrifice, which is on that day, and there is no prayer on it before the sacrifice other than it; so He singled it out for mention among the prayers because of its being joined with the sacrifice."
 > قلت: وأما من قال إنها صلاة العِيد فذلك بغير مكة إذ ليس بمكة صلاة عيدٍ بإجماع، فيما حكاه ابن عمر.
+= I say: as for whoever said it is the ʿĪd prayer, that is outside Mecca, since there is no ʿĪd prayer in Mecca by consensus, according to what Ibn ʿUmar related.
 > قال ابن العربيّ: «فأما مالك فقال: ما سمعت فيه شيئاً، والذي يقع في نفسي أن المراد بذلك صلاة يوم النحْر، والنحْر بعدها».
+= Ibn al-ʿArabī said: "As for Mālik, he said: I have heard nothing about it, and what occurs to me is that what is meant is the prayer of the Day of Sacrifice, and the sacrifice after it."
 > وقال عليّ رضي الله عنه ومحمد بن كعب: المعنى ضع اليُمْنَى على اليسرى حِذاء النحْر في الصلاة. ورُوِي عن ابن عباس أيضاً. وروي عن عليّ أيضاً: أن يرفع يديه في التكبير إلى نحره.
+= ʿAlī, may Allah be pleased with him, and Muḥammad ibn Kaʿb said: the meaning is: place the right hand on the left at the level of the naḥr (upper chest) in prayer. It is also narrated from Ibn ʿAbbās. It is also narrated from ʿAlī: that he raises his hands in the takbīr to his naḥr.
 > وكذا قال جعفر بن عليّ: { فَصَلِّ لِرَبِّكَ وَٱنْحَرْ } قال: يرفع يديه أوّلَ ما يُكَبِّر للإحرام إلى النحر.
+= Likewise Jaʿfar ibn ʿAlī said: "So pray to your Lord and sacrifice (wa-nḥar)": he said: he raises his hands, when he first says the takbīr for entering prayer, up to the naḥr.
+~ those who say the Muzdalifa dawn prayer note it is the only prayer before the sacrifice that day. Qurṭubī notes there is no ʿĪd prayer in Mecca, so the ʿĪd reading applies elsewhere. Mālik said he had heard nothing on it but thought it meant the Day-of-Sacrifice prayer followed by the sacrifice. ʿAlī and Muḥammad ibn Kaʿb took "naḥr" as the upper chest: place the right hand on the left at chest level in prayer (also from Ibn ʿAbbās); or raise the hands to the chest at the opening takbīr (ʿAlī, Jaʿfar).
 
 > وعن عليّ رضي الله عنه قال: لما نزلت { فَصَلِّ لِرَبِّكَ وَٱنْحَرْ }
-
+= From ʿAlī, may Allah be pleased with him, who said: when "So pray to your Lord and sacrifice" was revealed,
 > " قال النبيّ صلى الله عليه وسلم لجبريل: «ما هذه النحِيرة التي أمرني الله بها»؟
+= the Prophet ﷺ said to Jibrīl: "What is this sacrifice (naḥīra) that Allah has commanded me?"
 > قال: «ليست بنحيرة، ولكنه يأمرك إذا تحرّمت للصلاة، أن ترفع يديكَ إذا كَبَّرت، وإذا رفعت رأسك من الركوع، وإذا سجدت، فإنها صلاتنا وصلاة الملائكة الذين هم في السموات السبع، وإن لكل شيء زينة، وإن زينة الصلاة رفع اليدين عند كل تكبيرة» "
-
+= He said: "It is not a sacrifice; rather He commands you, when you enter the sanctity of prayer, to raise your hands when you say the takbīr, when you raise your head from bowing, and when you prostrate; for it is our prayer and the prayer of the angels in the seven heavens. Everything has an adornment, and the adornment of prayer is raising the hands at every takbīr."
 > وعن أبي صالح عن ابن عباس قال: استَقْبِل القبلة بنحرك وقاله الفرّاء والكلبيّ وأبو الأحوص. ومنه قول الشاعر:
-
+= From Abū Ṣāliḥ from Ibn ʿAbbās, who said: face the qibla with your naḥr (chest); al-Farrāʾ, al-Kalbī and Abū al-Aḥwaṣ said this. And from it is the poet's saying: [verse not shown at the source]
 > أي المتقابل. قال الفرّاء: سمعت بعض العرب يقول: منازلنا تتناحر أي نتقابل، نحر هذا بنحر هذا أي قُبالتِه.
+= — meaning the facing one. Al-Farrāʾ said: I heard one of the Arabs say: "Our dwellings tatanāḥar" — that is, face one another: the naḥr of this one opposite the naḥr of that one, i.e. facing it.
+~ ʿAlī reports the Prophet ﷺ asking Jibrīl what "sacrifice" he was told to make; Jibrīl said it was raising the hands at the opening takbīr, at rising from rukūʿ and at sujūd — the prayer of the angels, and the adornment of prayer. Ibn ʿAbbās (also al-Farrāʾ, al-Kalbī): face the qibla squarely with your chest; Arabs say houses "tatanāḥar" when they face each other.
+
 > وقال ابن الأعرابيّ: هو انتصاب الرجل في الصلاة بإزاء المِحراب من قولهم: منازلهم تتناحر أي تتقابل.
+= Ibn al-Aʿrābī said: it is a man's standing upright in prayer facing the miḥrāb, from their saying: "Their dwellings tatanāḥar," i.e. face each other.
 > ورُوي عن عطاء قال: أمره أن يستوي بين السجدتين جالساً حتى يبدو نحره. وقال سليمان التَّيمِيّ: يعني وارفع يدك بالدعاء إلى نحرك. وقيل: «فَصلِّ» معناه: واعبد.
-
+= It is narrated from ʿAṭāʾ: He commanded him to sit upright between the two prostrations until his naḥr shows. Sulaymān at-Taymī said: it means: raise your hand in supplication to your naḥr. It is also said: "So pray" means: and worship.
 > وقال محمد بن كعب القُرَظيّ: { إِنَّآ أَعْطَيْنَاكَ ٱلْكَوْثَرَ * فَصَلِّ لِرَبِّكَ وَٱنْحَرْ } يقول: إن ناساً يصلون لغير الله، وينحرون لغير الله وقد أعطيناك الكوثر، فلا تكن صلاتك ولا نحرك إلا لله.
+= Muḥammad ibn Kaʿb al-Quraẓī said: "Indeed We have given you al-Kawthar, so pray to your Lord and sacrifice" — He says: people pray to other than Allah and sacrifice to other than Allah, and We have given you al-Kawthar, so let neither your prayer nor your sacrifice be except for Allah.
 > قال ابن العربي: «والذي عندي أنه أراد: اعبد ربك، وانحر له، فلا يكن عملك إلا لمن خصك بالكوثر، وبالْحَرَى أن يكون جميع العمل يوازي هذه الخُصوصية من الكوثر، وهو الخير الكثير، الذي أعطاكه الله، أو النهر الذي طِينه مسك، وعدد آنيته نجوم السماء أما أن يوازِيَ هذا صلاة يوم النحر، وذبح كبش أو بقرة أو بدَنَة، فذلك يبعد في التقدير والتدبير، وموازنة الثواب للعبادة». والله أعلم.
+= Ibn al-ʿArabī said: "What I hold is that He meant: worship your Lord and sacrifice for Him; so let your work be only for the One who singled you out with al-Kawthar. It is more fitting that all work should match this special gift of al-Kawthar, which is the abundant good Allah gave you, or the river whose clay is musk and whose vessels number the stars of heaven. As for matching this with the prayer of the Day of Sacrifice and slaughtering a ram, a cow or a camel — that is far-fetched in estimation and design, and in balancing reward against worship." And Allah knows best.
 > الثانية: قد مضى القول فى سورة «الصَّافّات» في الأُضحِية وفضلها، ووقت ذبحها فلا معنى لإعادة ذلك. وذكرنا أيضاً في سورة «الحج» جملة من أحكامها.
+= The second: The discussion of the sacrificial animal (uḍḥiya), its merit and the time of its slaughter has passed in Sūrat aṣ-Ṣāffāt, so there is no point repeating it. We also mentioned a number of its rulings in Sūrat al-Ḥajj.
+~ Ibn al-Aʿrābī: standing straight facing the miḥrāb. ʿAṭāʾ: sitting upright between the prostrations; Sulaymān at-Taymī: raising the hands to the chest in duʿāʾ; or "pray" simply means worship. Muḥammad ibn Kaʿb: others pray and sacrifice to false gods, so yours must be for Allah alone. Ibn al-ʿArabī agrees: devote all your worship to the One who gave you al-Kawthar — the whole of one's life should answer such a gift, not merely one ʿĪd prayer and one animal. Second issue: the rules of the uḍḥiya are covered under aṣ-Ṣāffāt and al-Ḥajj.
+
 > قال ابن العربيّ: «ومن عجيب الأمر: أن الشافعي قال: إن من ضحَّى قبل الصلاة أجزأه، والله تعالى يقول في كتابه: { فَصَلِّ لِرَبِّكَ وَٱنْحَرْ } ، فبدأ بالصلاة قبل النحر، وقد قال النبيّ صلى الله عليه وسلم في البخاريّ وغيره، عن البراء بن عازب، قال:
-
+= Ibn al-ʿArabī said: "Among the wondrous things is that ash-Shāfiʿī said: whoever sacrifices before the prayer, it suffices him — while Allah the Exalted says in His Book, 'So pray to your Lord and sacrifice,' beginning with prayer before sacrifice; and the Prophet ﷺ said, in al-Bukhārī and elsewhere, from al-Barāʾ ibn ʿĀzib, who said:
 > " أوّل ما نبْدَأ به في يومنا هذا: أن نُصلِّيَ، ثم نرجعَ فننحر، من فعل فقد أصاب نُسُكاً، ومن ذَبَح قبل، فإنما هو لحم قدّمه لأهله، ليس من النُّسك في شيء "
-
+= 'The first thing we begin with on this day of ours is to pray, then return and sacrifice. Whoever does that has hit upon the rite; and whoever slaughtered before, it is only meat he presented to his family, not of the rite in anything.'
 > وأصحابه ينكرونه، وحبذا الموافقة». الثالثة: وأما ما روي عن عليّ عليه السلام «فصل لِربك وانحر» قال: وضع اليمين على الشمال في الصلاة خرّجه الدارَقُطْنيّ، فقد اختلف علماؤنا في ذلك على ثلاثة أقوال: الأوّل: لا توضع فريضة ولا نافلة لأن ذلك من باب الاعتماد. ولا يجوز في الفرض، ولا يستحب في النفل.
+= And his own companions reject it; and how good agreement is!" The third: As for what is narrated from ʿAlī, peace be upon him, on "So pray to your Lord and sacrifice" — he said: placing the right on the left in prayer — ad-Dāraquṭnī included it. Our scholars differed about that in three sayings. The first: it is not placed in an obligatory or a voluntary prayer, because that is of the category of leaning; it is not permitted in the obligatory, nor recommended in the voluntary.
 > الثاني: لا يفعلها في الفريضة، ويفعلها في النافلة استعانة لأنه موضع ترخص. الثالث: يفعلها في الفريضة والنافلة.
+= The second: he does not do it in the obligatory and does it in the voluntary, for support, because it is a place of concession. The third: he does it in the obligatory and the voluntary.
 > وهو الصحيح لأنه ثبت أن رسول الله صلى الله عليه وسلم وضع يده اليمنى على اليسرى من حديث وائل بن حجر وغيره.
-> قال ابن المنذر: وبه قال مالك وأحمد وإسحاق، وحكي ذلك عن الشافعيّ. واستحب ذلك أصحاب الرأي. ورأت جماعة إرسال اليد.
-> وممن روينا ذلك عنه ابن المنذر والحسن البصريّ وإبراهيم النخعِيّ. قلت: وهو مَرْوِيّ أيضاً عن مالك.
+= And this is correct, because it is established that the Messenger of Allah ﷺ placed his right hand on the left, from the hadith of Wāʾil ibn Ḥujr and others.
+~ Ibn al-ʿArabī finds it strange that ash-Shāfiʿī allowed sacrificing before the ʿĪd prayer, when the verse puts prayer first and the Prophet ﷺ said that what is slaughtered before the prayer is just meat for one's family, not the rite — and ash-Shāfiʿī's own followers reject it. Third issue: on ʿAlī's explanation (placing the right hand on the left), the Mālikīs held three views: never, since it is a kind of leaning; only in voluntary prayer, where concessions are allowed; or in all prayers — which is correct, as Wāʾil ibn Ḥujr and others report the Prophet ﷺ doing it.
 
+> قال ابن المنذر: وبه قال مالك وأحمد وإسحاق، وحكي ذلك عن الشافعيّ. واستحب ذلك أصحاب الرأي. ورأت جماعة إرسال اليد.
+= Ibn al-Mundhir said: Mālik, Aḥmad and Isḥāq held this, and it is related from ash-Shāfiʿī. The people of opinion (Ḥanafīs) considered it recommended. A group held letting the hands hang down.
+> وممن روينا ذلك عنه ابن المنذر والحسن البصريّ وإبراهيم النخعِيّ. قلت: وهو مَرْوِيّ أيضاً عن مالك.
+= Among those from whom we have narrated that are Ibn al-Mundhir, al-Ḥasan al-Baṣrī and Ibrāhīm an-Nakhaʿī. I say: it is also narrated from Mālik.
 > قال ابن عبد البر: إرسال اليدين، ووضع اليمنى على الشمال، كل ذلك من سنة الصلاة.
+= Ibn ʿAbd al-Barr said: letting the hands hang and placing the right on the left — all of that is of the Sunna of prayer.
 > الرابعة: واختلفوا في الموضع الذي توضع عليه اليد فروِي عن عليّ بن أبي طالب: أنه وضعهما على صدره. وقال سعيد بن جُبير وأحمد بن حنبل: فوق السرّة. وقال: لا بأس إن كانت تحت السرّة. وقالت طائفة: توضع تحت السرّة. وروي ذلك عن عليّ وأبي هُريرة والنخعيّ وأبي مِجلَز. وبه قال سفيان الثوريّ وإسحاق.
+= The fourth: They differed about the place where the hand is placed. It is narrated from ʿAlī ibn Abī Ṭālib that he placed them on his chest. Saʿīd ibn Jubayr and Aḥmad ibn Ḥanbal said: above the navel; and he said: there is no harm if it is below the navel. A group said: they are placed below the navel; that is narrated from ʿAlī, Abū Hurayra, an-Nakhaʿī and Abū Mijlaz, and Sufyān ath-Thawrī and Isḥāq held it.
 > الخامسة: وأما رفع اليدين في التكبير عند الافتتاح والركوع والرفع من الركوع والسجود، فاختلف في ذلك فروى الدّارقطنِيُّ من حديث حميد عن أنس قال: كان رسول الله صلى الله عليه وسلم يرفع يديه إذا دخل في الصلاة، وإذا ركع، وإذا رفع رأسه من الركوع، وإذا سجد.
+= The fifth: As for raising the hands in the takbīr at the opening, at bowing, at rising from bowing and at prostrating, there is disagreement about it. Ad-Dāraquṭnī narrated, from the hadith of Ḥumayd from Anas, who said: the Messenger of Allah ﷺ used to raise his hands when he entered the prayer, when he bowed, when he raised his head from bowing, and when he prostrated.
+~ Ibn al-Mundhir says Mālik, Aḥmad and Isḥāq held this, and it is reported from ash-Shāfiʿī; the Ḥanafīs recommend it. Others let the hands hang — al-Ḥasan, an-Nakhaʿī, and a report from Mālik; Ibn ʿAbd al-Barr counts both as Sunna. Fourth: where to place them — on the chest (ʿAlī), above the navel (Saʿīd ibn Jubayr, Aḥmad, who allowed below too), or below it (ʿAlī, Abū Hurayra, an-Nakhaʿī, ath-Thawrī, Isḥāq). Fifth: raising the hands at the opening, rukūʿ, rising and sujūd. Ad-Dāraquṭnī reports from Anas that the Prophet ﷺ did all four;
 
 > لم يروِه عن حميد مرفوعاً إلا عبد الوهاب الثقفيّ. والصواب: من فعل أنس.
+= No one narrated it from Ḥumayd as reaching the Prophet except ʿAbd al-Wahhāb ath-Thaqafī. The correct position is that it is Anas's own practice.
 > وفي الصحيحين من حديث ابن عمر، قال: رأيت رسول الله صلى الله عليه وسلم إذا قام إلى الصلاة رفع يديه، حتى تكونا حذو منكِبيه، ثم يكبر، وكان يفعل ذلك حين يكَبِّر للركوع، ويفعل ذلك حين يرفع رأسه من الركوع، ويقول سمِع الله لمن حمِده. ولا يفعل ذلك حين يرفع رأسه من السجود.
+= In the two Ṣaḥīḥs, from the hadith of Ibn ʿUmar, who said: I saw the Messenger of Allah ﷺ, when he stood for prayer, raise his hands until they were level with his shoulders, then say the takbīr; he did that when he said the takbīr for bowing, and he did that when he raised his head from bowing and said "Samiʿa Allāhu li-man ḥamidah." He did not do that when he raised his head from prostration.
 > قال ابن المنذر: وهذا قول الليث بن سعد، والشافعيّ وأحمد وإسحاق وأبي ثور. وحكى ابن وهب عن مالك هذا القول. وبه أقول لأن الثابت عن رسول الله صلى الله عليه وسلم.
+= Ibn al-Mundhir said: this is the view of al-Layth ibn Saʿd, ash-Shāfiʿī, Aḥmad, Isḥāq and Abū Thawr; Ibn Wahb related this view from Mālik. And I hold it, because it is what is established from the Messenger of Allah ﷺ.
 > وقالت طائفة: يرفع المصلي يديه حين يفتتح الصلاة، ولا يرفع فيما سوى ذلك. هذا قول سفيان الثوريّ وأصحاب الرأي.
+= A group said: the one praying raises his hands when he opens the prayer and does not raise them at anything else. This is the view of Sufyān ath-Thawrī and the people of opinion.
 > قلت: وهو المشهور من مذهب مالك لحديث ابن مسعود، خرّجه الدّارقطنِيّ من حديث إسحاق بن أبي إسرائيل، قال: حدّثنا محمد بن جابر عن حماد عن إبراهيم عن علقمة عن عبد الله قال: صليت مع النبيّ صلى الله عليه وسلم ومع أبي بكر وعمر رضي الله عنهما فلم يرفعوا أيديهم إلا أوّلاً عند التكبيرة الأولى في افتتاح الصلاة. قال إسحاق: به نأخذ في الصلاة كلها.
+= I say: and it is the well-known position of Mālik's school, because of the hadith of Ibn Masʿūd, which ad-Dāraquṭnī included from the hadith of Isḥāq ibn Abī Isrāʾīl, who said: Muḥammad ibn Jābir told us, from Ḥammād, from Ibrāhīm, from ʿAlqama, from ʿAbd Allāh, who said: I prayed with the Prophet ﷺ and with Abū Bakr and ʿUmar, may Allah be pleased with them both, and they did not raise their hands except at first, at the first takbīr, at the opening of the prayer. Isḥāq said: we follow it in the whole prayer.
+~ but only one narrator traces it to the Prophet ﷺ; correctly it is Anas's own practice. Both Ṣaḥīḥs report from Ibn ʿUmar that the Prophet ﷺ raised his hands to his shoulders at the opening takbīr, at rukūʿ and on rising from it, but not on rising from sujūd. That is the view of al-Layth, ash-Shāfiʿī, Aḥmad, Isḥāq and Abū Thawr, reported from Mālik too, and Ibn al-Mundhir adopts it. Others raise the hands only at the opening — ath-Thawrī and the Ḥanafīs — and this is the well-known Mālikī position, based on Ibn Masʿūd's report that the Prophet ﷺ, Abū Bakr and ʿUmar raised them only at the first takbīr.
 
 > قال الدّارقطنِيّ: تفرّد به محمد بن جابر وكان ضعيفاً عن حماد عن إبراهيم.
+= Ad-Dāraquṭnī said: Muḥammad ibn Jābir — who was weak — alone narrated it from Ḥammād from Ibrāhīm.
 > وغير حماد يروِيه عن إبراهيم مرسلاً عن عبد الله، من فعله، غير مرفوع إلى النبيّ صلى الله عليه وسلم وهو الصواب.
+= Others than Ḥammād narrate it from Ibrāhīm as mursal from ʿAbd Allāh, as his own practice, not traced back to the Prophet ﷺ — and that is correct.
 > وقد روى يزيد بن أبي زياد عن عبد الرحمن بن أبي ليلى عن البَرَاء: أنه رأى النبيّ صلى الله عليه وسلم حين افتتح الصلاة رفع يديه حتى يحاذِيَ بهما أُذنيه، ثم لم يعد إلى شيء من ذلك حتى فرغ من الصلاة.
+= Yazīd ibn Abī Ziyād narrated from ʿAbd ar-Raḥmān ibn Abī Laylā from al-Barāʾ that he saw the Prophet ﷺ, when he opened the prayer, raise his hands until they were level with his ears, then not return to any of that until he finished the prayer.
 > قال الدّارقطنيّ: وإنما لقن يزيد في آخر عمره: «ثُمَّ لَمْ يَعُدْ» فتلقنه وكان قد اختلط.
+= Ad-Dāraquṭnī said: Yazīd was only prompted at the end of his life with "then he did not return," and he took the prompt, having become confused.
 > وفي مختصر ما ليس في المختصر عن مالك: لا يرفع اليدين في شيء من الصلاة. قال ابن القاسم: ولم أر مالكاً يرفع يديه عند الإحرام. قال: وأَحبُّ إليّ ترك رفع اليدين عند الإحرام.
+= And in "Mukhtaṣar mā laysa fī al-Mukhtaṣar", from Mālik: he does not raise the hands at any point in the prayer. Ibn al-Qāsim said: I did not see Mālik raise his hands at the iḥrām; and he said: leaving off raising the hands at the iḥrām is dearer to me.
+~ Ad-Dāraquṭnī says only the weak Muḥammad ibn Jābir traces that report to the Prophet ﷺ; correctly it is Ibn Masʿūd's own practice. Al-Barāʾ's report that he raised them only at the opening has "then he did not repeat it" added by Yazīd ibn Abī Ziyād, who was prompted with it after his memory failed. One Mālikī compilation even reports Mālik saying not to raise the hands at all, and Ibn al-Qāsim never saw him raise them at the opening takbīr.
 
 ### 3
 > أي مبغِضك وهو العاص بن وائل. وكانت العرب تسمي من كان له بنون وبنات، ثم مات البنون وبقي البنات: أبتر.
+= That is, the one who hates you, and he is al-ʿĀṣ ibn Wāʾil. The Arabs used to call one who had sons and daughters, then the sons died and the daughters remained, abtar.
 > فيقال: إن العاص وقف مع النبيّ صلى الله عليه وسلم يكلمه، فقال له جمع من صناديد قريش: مع من كنت واقفاً؟ فقال: مع ذلك الأبتر.
+= It is said that al-ʿĀṣ stood with the Prophet ﷺ speaking to him, and a group of the chiefs of Quraysh said to him: "With whom were you standing?" He said: "With that abtar."
 > وكان قد تُوُفِّي قبل ذلك عبد الله بن رسول الله صلى الله عليه وسلم، وكان من خديجة فأنزل الله جل شأنه: { إِنَّ شَانِئَكَ هُوَ ٱلأَبْتَرُ } أي المقطوع ذِكره من خير الدنيا والآخرة.
+= ʿAbd Allāh, the son of the Messenger of Allah ﷺ, had died before that; he was from Khadīja. So Allah, Majestic in His affair, revealed: "Indeed, your hater is the one cut off" — that is, the one whose mention is cut off from the good of this world and the Hereafter.
 > وذكر عكرمة عن ابن عباس قال: كان أهل الجاهلية إذا مات ابن الرجل قالوا: بُتِر فلان.
+= ʿIkrima mentioned from Ibn ʿAbbās: the people of the Jāhiliyya, when a man's son died, used to say: "So-and-so has been cut off (butira)."
 > فلما مات إبراهيم ابن النبيّ صلى الله عليه وسلم خرج أبو جهل إلى أصحابه فقال: بتِر محمد فأنزل الله جل ثناؤه: { إِنَّ شَانِئَكَ هُوَ ٱلأَبْتَرُ } يعني بذلك أبا جهل. وقال شمِر بن عطية: هو عقبة بن أبي مُعَيط.
+= When Ibrāhīm, the son of the Prophet ﷺ, died, Abū Jahl went out to his companions and said: "Muḥammad has been cut off." So Allah, Majestic in His praise, revealed "Indeed, your hater is the one cut off," meaning by that Abū Jahl. Shamir ibn ʿAṭiyya said: he is ʿUqba ibn Abī Muʿayṭ.
+~ "Your hater" is al-ʿĀṣ ibn Wāʾil. Arabs called a man whose sons had died, leaving only daughters, "abtar". Al-ʿĀṣ, asked by Quraysh chiefs whom he had been talking to, said "that abtar", after the death of ʿAbd Allāh, the Prophet's son by Khadīja; so the verse came: it is the hater whose name is cut off from all good in both worlds. Ibn ʿAbbās says Abū Jahl said "Muḥammad is cut off" when Ibrāhīm died, so it refers to him; Shamir ibn ʿAṭiyya says ʿUqba ibn Abī Muʿayṭ.
 
+@ شانئك | shāniʾaka | the one who hates you
+@ الأبتر | al-abtar | cut off: without male heir, without lasting good or remembrance
 > وقيل: إن قريشاً كانوا يقولون لمن مات ذكور ولده: قد بُتِر فلان.
+= It is also said: Quraysh used to say of one whose male children died: "So-and-so has been cut off."
 > فلما مات لرسول الله صلى الله عليه وسلم ابنه القاسم بمكة، وإبراهيم بالمدينة، قالوا: بتِر محمد، فليس له من يقوم بأمره من بعده فنزلت هذه الآية قاله السدّي وابن زيد.
+= When the Messenger of Allah ﷺ lost his son al-Qāsim in Mecca and Ibrāhīm in Medina, they said: "Muḥammad has been cut off; he has no one to take up his affair after him." So this verse came down; as-Suddī and Ibn Zayd said this.
 > وقيل: إنه جواب لقريش حين قالوا لكعب بن الأشرف لما قدم مكة: نحن أصحاب السقاية والسَّدانة والحِجابة واللّواء، وأنت سيد أهل المدينة، فنحن خير أم هذا الصُّنَيْبِرُ الأُبَيْتِرُ من قومه؟ قال كعب: بل أنتم خير فنزلت في كعب:
-
+= It is also said: it is an answer to Quraysh when they said to Kaʿb ibn al-Ashraf when he came to Mecca: "We are the people of the watering of pilgrims, the custodianship, the gatekeeping and the banner, and you are the master of the people of Medina. Are we better, or this little, cut-off one (aṣ-ṣunaybir al-ubaytir) from his people?" Kaʿb said: "Rather, you are better." So there came down about Kaʿb:
 > [النساء: 51]... الآية. ونزلت في قريش: { إِنَّ شَانِئَكَ هُوَ ٱلأَبْتَرُ } قاله ابن عباس أيضاً وعكرمة.
+= [Sura 4:51: "Have you not seen those who were given a portion of the Scripture, who believe in idols and false deities and say about the disbelievers, 'These are better guided than the believers as to the way'?"] — the verse. And there came down about Quraysh: "Indeed, your hater is the one cut off." Ibn ʿAbbās also said this, and ʿIkrima.
 > وقيل: إن الله عز وجل لما أوحى إلى رسوله، ودعا قريشاً إلى الإيمان، قالوا: انبتر منا محمد أي خالفنا وانقطع عنا.
+= It is also said: when Allah, Mighty and Majestic, gave revelation to His Messenger and he called Quraysh to faith, they said: "Muḥammad has cut himself off (inbatara) from us" — that is, he has opposed us and broken away from us.
+~ As-Suddī and Ibn Zayd: Quraysh said "Muḥammad is cut off, with no one to carry on after him" when his sons al-Qāsim (Mecca) and Ibrāhīm (Medina) died. Another report: Quraysh asked Kaʿb ibn al-Ashraf whether they — keepers of the Kaʿba, its water, its door and its banner — were better than "this cut-off little man", and he said they were; an-Nisāʾ 4:51 was revealed about him and this verse about them (Ibn ʿAbbās, ʿIkrima). Or Quraysh said Muḥammad had "cut himself off" from them by his new religion,
+
 > فأخبر الله تعالى رسوله صلى الله عليه وسلم أنهم هم المبتورون قاله أيضاً عِكرمة وشَهْر بن حَوْشَب.
+= So Allah the Exalted informed His Messenger ﷺ that they are the ones cut off; ʿIkrima and Shahr ibn Ḥawshab also said this.
 > قال أهل اللغة: الأبتر من الرجال: الذي لا ولد له، ومن الدوابّ الذي لا ذنب له. وكل أمرٍ انقطع من الخير أثره، فهو أبتر. والبَتْر: القطع. بَتَرْت الشيء بَتْراً: قطعته قبل الإتمام. والانبتار: الانقطاع. والباتر: السيف القاطع. والأَبْتر: المقطوع الذَّنَب. تقول منه: بُتِر بالكسر يُبْتَرُ بَتْراً. وفي الحديث:
-
+= The linguists said: al-abtar among men is the one who has no child, and among animals the one with no tail. Every matter whose trace is cut off from good is abtar. Al-batr is cutting. Batartu ash-shayʾa batran: I cut it before completion. Al-inbitār is being cut off. Al-bātir is the cutting sword. Al-abtar is the one with the tail cut off; you say from it: butira (with kasra), yubtaru batran. And in the hadith:
 > " ما هذه البُتَيراء "
-
+= "What is this butayrāʾ (curtailed one)?"
 > وخطب زياد خُطبته البتراء لأنه لم يحمد الله فيها، ولم يصل على النبيّ صلى الله عليه وسلم.
+= And Ziyād gave his "curtailed sermon" (al-khuṭba al-batrāʾ), because he did not praise Allah in it nor send blessings on the Prophet ﷺ.
 > ابن السكيت: الأبتران: العَيْر والعَبْد قال سميا أبترين لقلة خيرهما. وقد أبتره الله: أي صيره أبتر. ويقال: رجل أُباتِرُ بضم الهمزة: الذي يقطع رحِمه. قال الشاعر:
+= Ibn as-Sikkīt: the two abtars are the wild ass and the slave; he said they were called abtar because of the paucity of their good. Abtarahu Allāh: He made him abtar. One says: a man is ubātir (with ḍamma on the hamza) who cuts his ties of kinship. The poet said: [verse not shown at the source]
+~ and Allah told him they were the ones cut off (ʿIkrima, Shahr ibn Ḥawshab). Linguists: "abtar" is a man without children or an animal without a tail, and anything whose good is cut off; "batr" is cutting something off before it is complete, and a "bātir" is a sharp sword. A prayer cut short was called "butayrāʾ", and Ziyād's sermon "the curtailed one" because it lacked praise of Allah and blessings on the Prophet ﷺ. Ibn as-Sikkīt says the wild ass and the slave were called "the two abtars" for their little good; "ubātir" is one who cuts off his relatives.
 
 > والبُتْرية: فِرقة من الزيدية نسبوا إلى المغيرة بن سعد، ولقبه الأبتر. وأمّا الصُّنبور فلفظ مشترك.
+= Al-Butriyya is a sect of the Zaydiyya, attributed to al-Mughīra ibn Saʿd, whose nickname was al-Abtar. As for aṣ-ṣunbūr, it is a word with several meanings.
 > قيل: هو النخلة تبقى منفردة، ويدِق أسفلها ويتقشر يقال: صَنْبَرَ أسفلُ النخلة. وقيل: هو الرجل الفرد الذي لا ولد له ولا أخ. وقيل: هو مَثْعَب الحوضِ خاصّة حكاه أبو عبيد. وأنشد:
-
+= It is said: it is the palm tree that remains alone, whose lower part becomes thin and peels; one says: "the lower part of the palm has become ṣunbūr." It is also said: it is the lone man who has no child and no brother. It is also said: it is specifically the spout of the trough; Abū ʿUbayd related it, and recited: [verse not shown at the source]
 > والصُّنبور: قَصَبة تكون في الإداوة من حديد أو رصاص يشرب منها. حكى جميعه الجوهريّ رحمه الله. والله سبحانه وتعالى أعلم.
+= And aṣ-ṣunbūr is a tube of iron or lead in a water-skin, from which one drinks. Al-Jawharī, may Allah have mercy on him, related all of it. And Allah, glory be to Him, the Exalted, knows best.
+~ The Butriyya, a Zaydī sect, are named after al-Mughīra ibn Saʿd, nicknamed "al-Abtar". "Ṣunbūr" (used in the Quraysh insult) has several meanings: a lone palm whose base has thinned and peeled; a man with no son or brother; a trough's spout (Abū ʿUbayd); or a drinking tube in a water-skin (al-Jawharī).
 

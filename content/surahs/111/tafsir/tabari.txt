@@ -1,142 +1,235 @@
 ### 1,2,3,4,5
 > يقول تعالى ذكره: خَسِرت يدا أبي لهب، وخَسِر هو. وإنما عُنِي بقوله: { تَبَّتْ يَدَا أبِي لَهَبٍ } تبّ عمله.
+= He, exalted be His mention, says: the two hands of Abū Lahab have lost, and he himself has lost. What is meant by His words "Perish the hands of Abū Lahab" is: his work has perished.
 > وكان بعض أهل العربية يقول: قوله: { تَبَّتْ يَدَا أَبِي لَهَبٍ }: دعاء عليه من الله. وأما قوله: { وَتَبَّ } فإنه خبر.
+= Some of the scholars of Arabic used to say: His words "Perish the hands of Abū Lahab" are an imprecation against him from Allah; and as for His words "and perish he," it is a report.
 > ويُذكر أن ذلك في قراءة عبد الله: «تَبَّتْ يَدَا أبِي لَهَبٍ وَقَدْ تَبَّ».
+= It is mentioned that in the reading of ʿAbd Allāh it is: "Perish the hands of Abū Lahab, and he has perished (wa qad tabba)."
 > وفي دخول «قد» فيه دلالة على أنه خبر، ويمثَّل ذلك بقول القائل لآخر: أهلَكك الله، وقد أهلكك، وجعلك صالحاً وقد جعلك.
+= In the entry of "qad" into it is an indication that it is a report; and that is likened to someone saying to another: "May Allah destroy you — and He has destroyed you," and "May He make you righteous — and He has made you so."
 > وبنحو الذي قلنا في معنى قوله: { تَبَّتْ يَدَا أَبِي لَهَبٍ } قال أهل التأويل.
+= The people of interpretation said something like what we have said about the meaning of His words "Perish the hands of Abū Lahab."
+~ "Tabbat": Abū Lahab's hands — that is, his deeds — have come to ruin, and so has he. Some grammarians say the first "tabbat" is a curse from Allah and the second "wa tabba" a statement of fact; Ibn Masʿūd's reading "and he has perished" (with "qad") supports this — like "May Allah destroy you, and He has."
 
+@ تبت | tabbat | perished, came to loss and ruin
 > ذكر من قال ذلك: حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { تَبَّتْ يَدَا أبِي لَهَبٍ }: أي خسرت وتب.
+= Mention of who said that: Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "Perish the hands of Abū Lahab" — that is, they have lost, and he has perished.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قول الله: { تَبَّتْ يَدَا أبِي لَهَبٍ وَتَبَّ } قال: التبّ: الخسران، قال: قال أبو لهب للنبيّ صلى الله عليه وسلم: ماذا أُعطَى يا محمد إن آمنت بك؟ قال:
-
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding Allah's words "Perish the hands of Abū Lahab, and perish he": he said: at-tabb is loss. He said: Abū Lahab said to the Prophet ﷺ: "What will I be given, O Muḥammad, if I believe in you?" He said:
 > " كمَّا يُعْطَى المُسْلِمُونَ "
-
+= "As the Muslims are given."
 > ، فقال: مالي عليهم فضل؟ قال:
-
+= He said: "I have no superiority over them?" He said:
 > " وأيَّ شَيْءٍ تَبْتَغِي؟ "
+= "And what is it you seek?"
+~ Qatāda: they have lost, and he has perished. Ibn Zayd: "tabb" is loss. Abū Lahab asked what he would get if he believed; the Prophet ﷺ said, "What the Muslims get." "No advantage over them?" "What more do you want?"
 
 > قال: تباً لهذا من دين تباً، أن أكون أنا وهؤلاء سواء، فأنزل الله: { تَبَّتْ يَدَا أبِي لَهَبٍ } يقول: بما عملت أيديهم.
+= He said: "Ruin to this religion — ruin! — that I and these should be equal!" So Allah revealed "Perish the hands of Abū Lahab" — He says: by what their hands have done.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة { تَبَّتْ يَدَا أبِي لَهَبٍ } قال: خَسِرت يدا أبي لهب وخَسِر.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda: "Perish the hands of Abū Lahab" — he said: the hands of Abū Lahab have lost, and he has lost.
 > وقيل: إن هذه السورة نزلت في أبي لهب، لأن النبيّ صلى الله عليه وسلم لما خَصَّ بالدعوة عشيرتَه، إذ نزل عليه:
-
+= It is said that this sūrah was revealed about Abū Lahab because, when the Prophet ﷺ singled out his kinsfolk for the call, when there was revealed to him: [Sura 26:214: "And warn your nearest kindred"]
 > وجمعهم للدعاء، قال له أبو لهب: تبا لك سائرَ اليوم، ألهذا دعوتنا؟
+= and he gathered them for the call, Abū Lahab said to him: "Ruin to you for the rest of the day! Is it for this you called us?"
 > ذكر الأخبار الواردة بذلك: حدثنا أبو كُرَيب، قال: ثنا أبو معاوية، عن الأعمش، عن عمرو، عن سعيد بن جُبير، عن ابن عباس قال: صعد رسول الله صلى الله عليه وسلم ذات يوم الصفا، فقال:
+= Mention of the reports that have come with that: Abū Kurayb told us: Abū Muʿāwiya told us, from al-Aʿmash, from ʿAmr, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, who said: The Messenger of Allah ﷺ one day climbed aṣ-Ṣafā and said:
+~ He said, "Damn a religion that makes me equal to these!" — and the sūrah came: his hands are ruined by what they did. It is also said it came after "Warn your nearest kin" was revealed and the Prophet ﷺ gathered his clan, when Abū Lahab said, "Damn you for the rest of the day — is this why you called us?" Ibn ʿAbbās: one day he climbed aṣ-Ṣafā and called out:
 
 > " يا صَباحاهْ "
-
+= "Yā ṣabāḥāh!"
 > فاجتمعت إليه قريش، فقالوا: مالك؟ قال:
-
+= Quraysh gathered to him and said: "What is the matter with you?" He said:
 > " أرأَيْتَكُمْ إنْ أخْبَرْتُكُمْ أنَّ العَدُوَّ مُصَبِّحُكُمْ أوْ مُمَسِّيكُمْ، أما كُنْتُمْ تُصَدَقُونِنَي؟ "
-
+= "Do you see — if I told you that the enemy would attack you in the morning or the evening, would you not believe me?"
 > قالوا: بلى، قال:
-
+= They said: "Yes indeed." He said:
 > " فإني نَذِيرٌ لَكُمْ بَينَ يَدَيْ عَذَابٍ شَدِيدٍ "
+= "Then I am a warner to you before a severe punishment."
+~ "Alarm at dawn!" Quraysh gathered and asked what was wrong. He asked whether they would believe him if he warned of an enemy attacking morning or evening; they said yes; he said he was warning them of a severe punishment ahead.
 
 > ، فقال أبو لهب: تَبًّا لك، ألهذا دعوتنا وجمعتنا؟ فأنزل الله: { تَبَّتْ يَدَا أبي لَهَبٍ } إلى آخرها.
+= Abū Lahab said: "Ruin to you! Is it for this you called us and gathered us?" So Allah revealed "Perish the hands of Abū Lahab" to its end.
 > حدثني أبو السائب، قال: ثنا أبو معاوية، عن الأعمش، عن عمرو، عن سعيد بن جُبير، عن ابن عباس، مثله.
+= Abū as-Sāʾib told me: Abū Muʿāwiya told us, from al-Aʿmash, from ʿAmr, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, the same.
 > حدثنا أبو كُرَيب، قال: ثنا ابن نُمير، عن الأعمش، عن عمرو بن مُرّة، عن سعيد بن جُبير، عن ابن عباس، قال: لما نزلت
-
+= Abū Kurayb told us: Ibn Numayr told us, from al-Aʿmash, from ʿAmr ibn Murra, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, who said: When there was revealed [Sura 26:214: "And warn your nearest kindred"],
 > قام رسول الله صلى الله عليه وسلم على الصَّفا ثم نادَى:
-
+= the Messenger of Allah ﷺ stood on aṣ-Ṣafā, then called out:
 > " يا صَباحاهْ "
+= "Yā ṣabāḥāh!"
+~ Abū Lahab said, "Damn you — is this why you gathered us?", and the whole sūrah came down. (Same from another chain.) In another version, after "Warn your nearest kin" came down, he stood on aṣ-Ṣafā and cried the alarm.
 
 > ، فاجتمع الناس إليه، فبَيْنَ رجلٌ يجيء، وبين آخر يبعثُ رسولَه، فقال:
-
+= The people gathered to him — one man coming and another sending his messenger. He said:
 > " يا بَنِي هاشِمٍ، يا بَنِي عَبْدَ المُطَّلِبِ، يا بَنِي فِهْرٍ، يا بَنِي...
+= "O sons of Hāshim, O sons of ʿAbd al-Muṭṭalib, O sons of Fihr, O sons of …
 > يا بَنِي أرأَيْتَكُمْ لَوْ أخْبَرْتُكُمْ أنَّ خَيْلاً بِسَفْحٍ هَذَا الجَبَل "
-
+= O sons of … — do you see, if I told you that horsemen at the foot of this mountain" —
 > يريد تغير عليكم
-
+= meaning: were going to raid you —
 > " صَدَّقْتُمُونِي؟ "
+= "would you believe me?"
+~ People came, or sent someone in their place. He called the clans — Hāshim, ʿAbd al-Muṭṭalib, Fihr and others — and asked if they would believe him if he said horsemen at the foot of the hill were about to raid them.
 
 > قالوا: نعم، قال:
-
+= They said: "Yes." He said:
 > " فإنِّي نَذِيرٌ لَكُمْ بَينَ يَدَيْ عَذَابٍ شَدِيدٍ "
-
+= "Then I am a warner to you before a severe punishment."
 > ، فقال أبو لهب: تَبًّا لك سائر اليوم، ألهذا دعوتنا؟ فنزلت: { تَبَّتْ يَدَا أَبي لَهَبٍ وَتَبَّ».
+= Abū Lahab said: "Ruin to you for the rest of the day! Is it for this you called us?" So there came down: "Perish the hands of Abū Lahab, and perish he."
 > حدثنا أبو كُرَيب، قال: ثنا أبو أُسامة، عن الأعمش، عن عمرو بن مرّة، عن سعيد بن جُبير، عن ابن عباس قال: لما نزلت هذه الآية:
-
+= Abū Kurayb told us: Abū Usāma told us, from al-Aʿmash, from ʿAmr ibn Murra, from Saʿīd ibn Jubayr, from Ibn ʿAbbās, who said: When this verse was revealed: [Sura 26:214: "And warn your nearest kindred"]
 > ورهطك منهم المخلصين، خرج رسول الله صلى الله عليه وسلم، حتى صعد الصفا، فهتف:
+= — "and your clan among them, the sincere ones" — the Messenger of Allah ﷺ went out until he climbed aṣ-Ṣafā and called out:
+~ They said yes; he warned them of the punishment; Abū Lahab cursed him, and the sūrah came down. Another chain: when "Warn your nearest kin" (with "and your sincere clan among them") was revealed, he climbed aṣ-Ṣafā and cried:
 
 > " يا صَباحاهْ "
-
+= "Yā ṣabāḥāh!"
 > ، فقالوا: مَنْ هذا الذي يهتف؟ فقالوا: محمد، فاجتمعوا إليه، فقال:
-
+= They said: "Who is this calling out?" They said: "Muḥammad." So they gathered to him, and he said:
 > " يا بَنِي فُلانٍ، يا بَنِي فُلانٍ، يا بَنِي عَبْدَ المُطَّلِبِ، يا بَنِي عَبْدَ مَنافٍ "
-
+= "O sons of so-and-so, O sons of so-and-so, O sons of ʿAbd al-Muṭṭalib, O sons of ʿAbd Manāf!"
 > ، فاجتمعوا إليه، فقال:
-
+= So they gathered to him, and he said:
 > " أرأَيْتَكُمْ لَوْ أخْبَرْتُكُمْ أنَّ خَيْلاً تَخْرُجُ بِسَفْحِ هَذَا الجَبَلِ أكُنْتُمْ مُصَدِّقْي؟ "
+= "Do you see — if I told you that horsemen were coming out at the foot of this mountain, would you believe me?"
+~ "Alarm!" They asked who was calling; told it was Muḥammad, they gathered. He called the clans by name and asked whether they would believe him about horsemen coming from behind the hill.
 
 > قالوا: ما جرّبنا عليك كذباً، قال:
-
+= They said: "We have never experienced a lie from you." He said:
 > " فإنِّي نَذِيرٌ لَكُمْ بَينَ يَدَيْ عَذَابٍ شَدِيدٍ "
-
+= "Then I am a warner to you before a severe punishment."
 > ، فقال أبو لهب: تَبًّا لك ما جمعتنا إلا لهذا؟ ثم قام فنزلت هذه السورة: «تَبَّتْ يَدَا أبِي لَهَبٍ وَقَدْ تَبَّ» كذا قرأ الأعمش إلى آخر السورة.
+= Abū Lahab said: "Ruin to you! Did you gather us only for this?" Then he stood up, and this sūrah came down: "Perish the hands of Abū Lahab, and he has perished (wa qad tabba)" — so al-Aʿmash read it — to the end of the sūrah.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، في قوله: { تَبَّتْ يَدَا أَبِي لَهَبٍ } قال: حين أرسل النبيّ صلى الله عليه وسلم إليه وإلى غيره، وكان أبو لهب عمّ النبيّ صلى الله عليه وسلم، وكان اسمه عبد العُزّى، فذكرهم، فقال أبو لهب: تَبا لك، في هذا أرسلت إلينا؟ فأنزل الله: { تَبَّتْ يَدَا أبِي لَهَبٍ }.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, regarding His words "Perish the hands of Abū Lahab": he said: when the Prophet ﷺ sent for him and others — Abū Lahab was the Prophet's ﷺ uncle, and his name was ʿAbd al-ʿUzzā — and reminded them, Abū Lahab said: "Ruin to you! Is it for this you sent for us?" So Allah revealed "Perish the hands of Abū Lahab."
 > وقوله: { ما أغْنَى عَنْهُ مالُهُ وَما كَسَبَ } يقول تعالى ذكره: أيَّ شيء أغنى عنه ماله، ودفع من سخط الله عليه { وَما كَسَبَ } وهم ولده.
+= His words "His wealth did not avail him, nor what he earned" — He, exalted be His mention, says: what did his wealth avail him, and what of Allah's wrath upon him did it ward off? "Nor what he earned" — and they are his children.
+~ They said they had never known him to lie; he warned them; Abū Lahab said "Damn you — is this all you gathered us for?" and left, and the sūrah came down (al-Aʿmash reading "and he has perished"). Sufyān: Abū Lahab, born ʿAbd al-ʿUzzā, the Prophet's uncle, said this when summoned with others. "His wealth did not avail him": it could not shield him from Allah's anger; "what he earned" means his children.
+
 > وبالذي قلنا في ذلك قال أهل التأوي لذكر من قال ذلك: حدثنا الحسن بن داود بن محمد المنكدِر، قال: ثنا عبد الرزاق، عن معمر، عن ابن خيثم، عن أبي الطفيل، قال: جاء بنو أبي لهب إلى ابن عباس، فقاموا يختصمون في البيت، فقام ابن عباس، فحجز بينهم، وقد كفّ بصره، فدفعه بعضهم حتى وقع على الفراش، فغضب وقال: أخرجوا عني الكسب الخبيث.
+= The people of interpretation said what we have said about that. Mention of who said that: al-Ḥasan ibn Dāwūd ibn Muḥammad al-Munkadir told us: ʿAbd ar-Razzāq told us, from Maʿmar, from Ibn Khuthaym, from Abū aṭ-Ṭufayl, who said: The sons of Abū Lahab came to Ibn ʿAbbās and stood quarrelling in the house. Ibn ʿAbbās stood up to separate them — and he had lost his sight — and one of them pushed him so that he fell on the bed. He became angry and said: "Take the foul earnings away from me."
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن أبي بكر الهُذَليّ، عن محمد بن سفيان، عن رجل من بني مخزوم، عن ابن عباس أنه رأى يوماً ولد أبي لهب يقتتلون، فجعل يحجُز بينهم ويقول: هؤلاء مما كسب.
-
+= Abū Kurayb told us: Wakīʿ told us, from Abū Bakr al-Hudhalī, from Muḥammad ibn Sufyān, from a man of Banū Makhzūm, from Ibn ʿAbbās, that one day he saw the children of Abū Lahab fighting, and he began to separate them, saying: "These are of what he earned."
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن ليث، عن مجاهد { ما أغْنَى عَنْهُ مالُهُ وَما كَسَبَ } قال: ما كسب ولده.
-
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from Layth, from Mujāhid: "His wealth did not avail him, nor what he earned" — he said: what he earned: his children.
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، في قول الله: { وَما كَسَبَ } قال: ولده هم من كسبه.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid, regarding Allah's words "nor what he earned": he said: his children are of his earning.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن ابن أبي نجيح، عن مجاهد، في قول الله { وَما كَسَبَ } قال: ولده.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid, regarding Allah's words "nor what he earned": he said: his children.
+~ Abū aṭ-Ṭufayl: when Abū Lahab's sons quarrelled in his house, the blind Ibn ʿAbbās tried to part them, was pushed onto the bed, and said, "Get these foul earnings away from me." Another report: seeing them fight, he said, "These are what he earned." Mujāhid (several chains): "what he earned" is his children.
+
 > وقوله: { سَيَصْلَى ناراً ذَاتَ لَهَبٍ } يقول: سيصلى أبو لهب ناراً ذات لهب.
+= His words "He will burn in a fire of flame" — He says: Abū Lahab will burn in a fire of flame.
 > وقوله: { وَامْرأتُهُ حَمَّالَةَ الْحَطَبِ } يقول: سيصلى أبو لهب وامرأته حمالة الحطب، ناراً ذات لهب.
+= His words "And his wife, the carrier of firewood" — He says: Abū Lahab, and his wife the carrier of firewood, will burn in a fire of flame.
 > واختلفت القرّاء في قراءة { حَمَّالَةَ الْحَطَبِ } فقرأ ذلك عامة قرّاء المدينة والكوفة والبصرة: «حَمَّالَةُ الْحَطَبِ» بالرفع، غير عبد الله بن أبي إسحاق، فإنه قرأ ذلك نصباً فيما ذُكر لنا عنه.
-
+= The reciters differed in reading "ḥammālata l-ḥaṭab." The generality of the reciters of Medina, Kūfa and Baṣra read "ḥammālatu l-ḥaṭab" in the nominative — except ʿAbd Allāh ibn Abī Isḥāq, who read it in the accusative, according to what has been mentioned to us from him.
 > واختُلف فيه عن عاصم، فحكي عنه الرفع فيها والنصب، وكأنّ من رفع ذلك جعله من نعت المرأة، وجعل الرفع للمرأة ما تقدّم من الخبر، وهو «سيصلى»، وقد يجوز أن يكون رافعها الصفة، وذلك قوله: { فِي جِيدِها } وتكون «حَمَّالَة» نعتاً للمرأة.
+= There is disagreement about it from ʿĀṣim: the nominative and the accusative are both related from him. It is as if whoever read it nominative made it an attribute of the wife, and made what is nominative for the wife the preceding report, "will burn"; it may also be that what makes it nominative is the description, i.e. His words "around her neck," with "ḥammāla" an attribute of the wife.
 > وأما النصب فيه فعلى الذمّ، وقد يُحتمل أن يكون نصبها على القطع من المرأة، لأن المرأة معرفة، وحمالة الحطب نكرة.
+= The accusative in it is as censure; and it may be that it is accusative as a break from "the wife," because "the wife" is definite and "carrier of firewood" is indefinite.
+~ Abū Lahab will burn in a blazing fire, and so will his wife, the firewood-carrier. Most read "ḥammālatu" (nominative); Ibn Abī Isḥāq read "ḥammālata" (accusative), and ʿĀṣim is reported both ways. The nominative describes the wife (who "will burn"), or goes with "around her neck"; the accusative is a term of censure or a circumstantial.
+
+@ حمالة الحطب | ḥammālat al-ḥaṭab | carrier of firewood
 > والصواب من القراءة في ذلك عندنا: الرفع، لأنه أفصح الكلامين فيه، ولإجماع الحجة من القرّاء عليه.
+= The correct reading in that, in our view, is the nominative, because it is the more eloquent of the two ways of speaking in it, and because of the consensus of the authoritative reciters on it.
 > واختلف أهل التأويل، في معنى قوله: { حَمَّالَةَ الْحَطَبِ } فقال بعضهم: كانت تجيء بالشوك فتطرحه في طريق رسول الله صلى الله عليه وسلم، ليدخل في قَدمه إذا خرج إلى الصلاة.
+= The people of interpretation differed about the meaning of His words "the carrier of firewood." Some of them said: she used to bring thorns and throw them on the path of the Messenger of Allah ﷺ, so that they would enter his foot when he went out to prayer.
 > ذكر من قال ذلك: حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس، في قوله: { وَامْرأتُهُ حَمَّالَةَ الْحَطَبِ } قال: كانت تحمل الشوك، فتطرحه على طريق النبيّ صلى الله عليه وسلم، ليعقره وأصحابه، ويقال: { حَمَّالَةَ الْحَطَب }: نقالة للحديث.
-
+= Mention of who said that: Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās, regarding His words "And his wife, the carrier of firewood": he said: she used to carry thorns and throw them on the path of the Prophet ﷺ to wound him and his Companions; and it is said: "the carrier of firewood" — a carrier of talk.
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن إسرائيل، عن أبي إسحاق، عن رجل من هَمْدان يقال له يزيد بن زيد، أن امرأة أبي لهب كانت تلقي في طريق النبيّ صلى الله عليه وسلم الشَّوْك، فنزلت: { تَبَّتْ يَدَا أبِي لَهَب } { وامْرأتُهُ حَمَّالَةَ الْحَطَب }.
+= Abū Kurayb told us: Wakīʿ told us, from Isrāʾīl, from Abū Isḥāq, from a man of Hamdān called Yazīd ibn Zayd, that Abū Lahab's wife used to throw thorns on the path of the Prophet ﷺ; so there came down: "Perish the hands of Abū Lahab… and his wife, the carrier of firewood."
 > حدثني أبو هريرة الضُّبَعي، محمد بن فِراس، قال: ثنا أبو عامر، عن قُرّة بن خالد، عن عطية الجدليّ.
+= Abū Hurayra aḍ-Ḍubaʿī, Muḥammad ibn Firās, told me: Abū ʿĀmir told us, from Qurra ibn Khālid, from ʿAṭiyya al-Jadalī,
+~ Ṭabarī prefers the nominative as better Arabic and the agreed reading. Meaning: some say she strewed thorns on the Prophet's ﷺ path to pierce his feet as he went to prayer — Ibn ʿAbbās (who also mentions "carrier of gossip") and Yazīd ibn Zayd. ʿAṭiyya al-Jadalī:
+
 > في قوله: { حمَّالَةَ الْحَطَبِ } قال: كانت تضع العِضاه على طريق رسول الله صلى الله عليه وسلم، فكأنما يطأ به كثيباً.
+= regarding His words "the carrier of firewood": he said: she used to put thorny shrubs on the path of the Messenger of Allah ﷺ, and it was as if he trod on a sand-dune.
 > حُدثت عن الحسين، قال: سمعت أبا معاذ يقول: ثنا عبيد، قال: سمعت الضحاك يقول، في قوله: { وَامْرأتُهُ حَمَّالَةَ الْحَطَبِ } كانت تحمل الشوك، فتلقيه على طريق نبيّ الله صلى الله عليه وسلم ليعقِره.
+= I was told from al-Ḥusayn: I heard Abū Muʿādh say: ʿUbayd told us: I heard aḍ-Ḍaḥḥāk say regarding His words "And his wife, the carrier of firewood": she used to carry thorns and throw them on the path of the Prophet of Allah ﷺ to wound him.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قوله: { وَامْرأتُهُ حَمَّالَةَ الْحَطَبِ } قال: كانت تأتي بأغصان الشوك، فتطرحُها بالليل في طريق رسول الله صلى الله عليه وسلم.
-
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding His words "And his wife, the carrier of firewood": he said: she used to bring branches of thorns and throw them at night on the path of the Messenger of Allah ﷺ.
 > وقال آخرون: قيل لها ذلك: حمالة الحطب، لأنها كانت تحطب الكلام، وتمشي بالنميمة، وتعيِّر رسول الله صلى الله عليه وسلم بالفقر.
+= Others said: she was called that — the carrier of firewood — because she used to gather talk like firewood, go about with slander, and taunt the Messenger of Allah ﷺ with poverty.
 > ذكر من قال ذلك: حدثنا ابن عبد الأعلى، قال: ثنا المعتمر بن سليمان، قال: قال أبو المعتمر: زعم محمد أن عكرِمة قال: { حَمَّالَةَ الْحَطَبِ }: كانت تمشي بالنميمة.
+= Mention of who said that: Ibn ʿAbd al-Aʿlā told us: al-Muʿtamir ibn Sulaymān told us: Abū al-Muʿtamir said: Muḥammad claimed that ʿIkrima said: "the carrier of firewood" — she used to go about with slander.
+~ she laid thorny branches in his path, yet he walked over them as if on soft sand. Aḍ-Ḍaḥḥāk and Ibn Zayd: she brought thorns at night to his path to wound him. Others say "firewood" stands for gathering and spreading malicious talk, and for taunting the Prophet ﷺ with poverty — ʿIkrima: she spread slander.
+
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن ابن أبي نجيح، عن مجاهد: { وَامْرأتُهُ حَمَّالَةَ الْحَطَبِ } قال: كانت تمشي بالنميمة.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from Ibn Abī Najīḥ, from Mujāhid: "And his wife, the carrier of firewood" — he said: she used to go about with slander.
 > حدثنا أبو كُرَيب، قال: ثنا الأشجعيّ، عن سفيان، عن ابن أبي نجيح، عن مجاهد، مثله.
+= Abū Kurayb told us: al-Ashjaʿī told us, from Sufyān, from Ibn Abī Najīḥ, from Mujāhid, the same.
 > حدثنا ابن حميد، قال: ثنا مِهْران، عن سفيان، عن منصور، عن مجاهد، مثله.
-
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Manṣūr, from Mujāhid, the same.
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد { حَمَّالَةَ الْحَطَبِ } قال: النميمة.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid: "the carrier of firewood" — he said: slander.
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { وامْرأتُهُ حَمَّالَةَ الْحَطَبِ }: أي كانت تنقل الأحاديث من بعض الناس إلى بعض.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "And his wife, the carrier of firewood" — that is, she used to carry tales from some people to others.
+~ Mujāhid (several chains): she went about with slander. Qatāda: she carried tales from one person to another.
+
+@ نميمة | namīma | malicious talebearing
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة { وامْرأتُهُ حَمَّالَةَ الْحَطَبِ } قال: كانت تحطِب الكلام، وتمشي بالنميمة.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda: "And his wife, the carrier of firewood" — he said: she used to gather talk like firewood and go about with slander.
 > وقال بعضهم: كانت تُعَيِّر رسول الله صلى الله عليه وسلم بالفقر، وكانت تَحْطِبُ فَعُيِّرت بأنها كانت تحطب.
+= Some of them said: she used to taunt the Messenger of Allah ﷺ with poverty, and she used to gather firewood, so she was taunted with gathering firewood.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان { وامْرأتُهُ حَمَّالَةَ الْحَطَبِ } قال: كانت تمشي بالنميمة.
-
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān: "And his wife, the carrier of firewood" — he said: she used to go about with slander.
 > وأولى القولين في ذلك بالصواب عندي، قول من قال: كانت تحمل الشوك، فتطرحه في طريق رسول الله صلى الله عليه وسلم، لأن ذلك هو أظهر معنى ذلك.
+= The more correct of the two sayings in that, in my view, is the saying of whoever said: she used to carry thorns and throw them on the path of the Messenger of Allah ﷺ — because that is the more apparent meaning of it.
 > حدثنا ابن حميد، قال: ثنا مهران، عن عيسى بن يزيد، عن ابن إسحاق، عن يزيد بن زيد، وكان ألزم شيء لمسروق، قال: لما نزلت: { تَبَّتْ يَدَا أبَي لَهَبٍ } بلغ امرأة أبي لهب أن النبيّ صلى الله عليه وسلم يهجوكِ، قالت: علام يهجوني؟
+= Ibn Ḥumayd told us: Mihrān told us, from ʿĪsā ibn Yazīd, from Ibn Isḥāq, from Yazīd ibn Zayd — who was the most constant companion of Masrūq — who said: When "Perish the hands of Abū Lahab" was revealed, it reached Abū Lahab's wife that the Prophet ﷺ was satirising her. She said: "What does he satirise me for?
+~ Qatāda also: she gathered gossip like firewood. Some say she mocked the Prophet's ﷺ poverty while herself gathering firewood, so she was mocked for that. Ṭabarī prefers the literal meaning — thorns strewn on his path — as the more obvious. Yazīd ibn Zayd: when the sūrah came, Abū Lahab's wife heard that the Prophet ﷺ was satirising her and said, "What for?
+
 > هل رأيتموني كما قال محمد أحمل حطباً «في جِيدِها حَبْلٌ مِنْ مَسَدٍ»؟ فمكثت، ثم أتته، فقالت: إن ربك قلاك وودّعك، فأنزل الله:
-
+= Have you seen me, as Muḥammad said, carrying firewood, 'around her neck a rope of palm fibre'?" She waited, then came to him and said: "Your Lord has detested you and taken leave of you." So Allah revealed: [Sura 93:3: "Your Lord has not taken leave of you, nor has He detested you"]
 > وقوله: { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } يقول: في عنقها والعرب تسمى العنق جيداً ومنه قول ذي الرُّمَّة:
-
+= His words "around her neck (jīdihā) a rope of palm fibre" — He says: in her neck; and the Arabs call the neck jīd; and from it is the saying of Dhū ar-Rumma: [verse not shown at the source]
 > وبالذي قلنا في ذلك قال أهل التأويل. ذكر من قال ذلك: حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قول الله: { فِي جِيدِها حَبْلٌ } قال: في رقبتها.
+= The people of interpretation said what we have said about that. Mention of who said that: Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding Allah's words "around her neck a rope": he said: in her neck.
 > وقوله: { حَبْلٌ مِنْ مَسَدٍ } اختلف أهل التأويل في ذلك، فقال بعضهم: هي حبال تكون بمكة.
+= His words "a rope of masad" — the people of interpretation differed about that. Some of them said: they are ropes found in Mecca.
 > ذكر من قال ذلك: حُدثت عن الحسين، قال: سمعت أبا معاذ يقول: ثنا عبيد، قال: سمعت الضحاك يقول في قوله: { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } قال: حبل من شجر، وهو الحبل الذي كانت تحتطب به.
+= Mention of who said that: I was told from al-Ḥusayn: I heard Abū Muʿādh say: ʿUbayd told us: I heard aḍ-Ḍaḥḥāk say regarding His words "around her neck a rope of masad": he said: a rope of tree-fibre; it is the rope with which she used to gather firewood.
+~ Have you seen me carrying firewood with a rope round my neck?" Later she told him, "Your Lord has dropped and abandoned you", and Allah revealed "Your Lord has not left you, nor is He displeased" (aḍ-Ḍuḥā). "Jīd" is the neck (as Dhū ar-Rumma uses it; Ibn Zayd agrees). "A rope of masad": some say ropes found in Mecca; aḍ-Ḍaḥḥāk: a rope of tree fibre — the one she gathered firewood with.
 
+@ مسد | masad | twisted rope (palm fibre, tree bark, or iron)
 > حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس { حَبْلٌ مِنْ مَسَدٍ } قال: هي حبال تكون بمكة ويقال: المَسَد: العصا التي تكون في البكرة، ويقال المَسَد: قلادة من وَدَع.
+= Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās: "a rope of masad" — he said: they are ropes found in Mecca. And it is said: al-masad is the rod in the pulley; and it is said: al-masad is a necklace of cowrie shells.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد: في قوله: { حَبْلٌ مِنْ مَسَدٍ } قال: حبال من شجر تنبت في اليمن لها مسد، وكانت تفتل وقال { حَبْلٌ مِنْ مَسَدٍ }: حبل من نار في رقبتها. وقال آخرون: المَسَد: الليف.
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding His words "a rope of masad": he said: ropes of a tree that grows in Yemen which has fibre (masad), and they used to be twisted. And he said: "a rope of masad" — a rope of fire on her neck. Others said: al-masad is palm fibre.
 > ذكر من قال ذلك: حدثنا أبو كُرَيب، قال: ثنا وكيع، عن سفيان، عن السديّ، عن يزيد، عن عروة { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } قال: سلسلة من حديد، ذرعها سبعون ذراعاً.
+= Mention of who said that: Abū Kurayb told us: Wakīʿ told us, from Sufyān, from as-Suddī, from Yazīd, from ʿUrwa: "around her neck a rope of masad" — he said: a chain of iron, seventy cubits long.
 > حدثنا ابن حميد، قال: ثنا مِهْران، عن سفيان، عن السديّ، عن رجل يقال له يزيد، عن عروة بن الزُّبير { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } قال: سلسلة ذرعها سبعون ذراعاً.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from as-Suddī, from a man called Yazīd, from ʿUrwa ibn az-Zubayr: "around her neck a rope of masad" — he said: a chain seventy cubits long.
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن يزيد، عن عُرْوة بن الزبير { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } قال: سلسلة ذرعها سبعون ذراعاً.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us, from Yazīd, from ʿUrwa ibn az-Zubayr: "around her neck a rope of masad" — he said: a chain seventy cubits long.
+~ Ibn ʿAbbās: Meccan ropes; or the rod of a pulley; or a cowrie necklace. Ibn Zayd: ropes from a Yemeni tree, twisted — in the Fire, a rope of fire round her neck. Others say palm fibre. ʿUrwa ibn az-Zubayr (several chains): an iron chain seventy cubits long.
 
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن أبيه، عن الأعمش، عن مجاهد { مِنْ مَسَدٍ } قال: من حديد.
+= Abū Kurayb told us: Wakīʿ told us, from his father, from al-Aʿmash, from Mujāhid: "of masad" — he said: of iron.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } قال: حبل في عنقها في النار مثل طوق، طوله سبعون ذراعاً. وقال آخرون: المَسَد: الحديد الذي يكون في البَكْرة.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān: "around her neck a rope of masad" — he said: a rope on her neck in the Fire, like a collar, seventy cubits long. Others said: al-masad is the iron that is in a pulley.
 > ذكر من قال ذلك: حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن منصور، عن مجاهد { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } قال: الحديدة تكون في البَكْرة.
+= Mention of who said that: Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Manṣūr, from Mujāhid: "around her neck a rope of masad" — he said: the iron piece in a pulley.
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد { حَبْلٌ مِنْ مَسَدٍ } قال: عود البكرة من حديد.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid: "a rope of masad" — he said: the axle of a pulley, of iron.
 > حدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، عن ابن أبي نجيح، عن مجاهد { حَبْلٌ مِنْ مَسَدٍ } قال: الحديدة للبكرة.
+= Al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us, from Ibn Abī Najīḥ, from Mujāhid: "a rope of masad" — he said: the iron of the pulley.
+~ Mujāhid: of iron; Sufyān: a seventy-cubit collar in the Fire. Others say the iron axle of a well-pulley (Mujāhid, several chains).
 
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة، قال: ثنا المعمر بن سليمان، قال: قال أبو المعتمر: زعم محمد أن عكرِمة قال: { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } إنه الحديدة التي في وسط البكرة. وقال آخرون: هو قِلادة من وَدَع في عنقها.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda; he said: al-Muʿtamir ibn Sulaymān told us: Abū al-Muʿtamir said: Muḥammad claimed that ʿIkrima said: "around her neck a rope of masad" — it is the iron piece in the middle of the pulley. Others said: it is a necklace of cowrie shells on her neck.
 > ذكر من قال ذلك: حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { فِي جِيدِها حَبْلٌ مِنْ مَسَدٍ } قال: قلادة من وَدَع.
+= Mention of who said that: Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "around her neck a rope of masad" — he said: a necklace of cowrie shells.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة { حَبْلٌ مِنْ مَسَدٍ } قال: قلادة من وَدَع.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda: "a rope of masad" — he said: a necklace of cowrie shells.
 > وأولى الأقوال في ذلك عندي بالصواب، قول من قال: هو حبلٌ جُمع من أنواع مختلفة، ولذلك اختلف أهل التأويل في تأويله على النحو الذي ذكرنا، ومما يدلّ على صحة ما قلنا في ذلك قول الراجز:
-
+= The most correct of the sayings in that, in my view, is the saying of whoever said: it is a rope gathered from different kinds; and for that reason the people of interpretation differed in its interpretation in the way we mentioned. Among what indicates the correctness of what we said in that is the saying of the rajaz poet: [verse not shown at the source]
 > فجعل إمراره من شتى، وكذلك المسد الذي في جيد امرأة أبي لهب، أُمِرَّ من أشياء شتى، من ليف وحديد ولحاء، وجعل في عنقها طوقاً كالقلادة من ودع ومنه قول الأعشى:
-
+= — so he made its twisting from various things. Likewise the masad on the neck of Abū Lahab's wife was twisted from various things — of palm fibre, iron and bark — and a collar like a necklace of cowries was put on her neck; and from it is the saying of al-Aʿshā: [verse not shown at the source]
 > يعني بالأمساد: جمع مَسَد، وهي الجبال.
+= — by "al-amsād" he means the plural of masad, which are ropes.
+~ ʿIkrima: the iron at the centre of a pulley. Qatāda: a cowrie-shell necklace. Ṭabarī: it is a rope twisted from different materials, which is why interpreters differ — a rajaz poet speaks of rope twisted from mixed strands; so her rope was twisted from fibre, iron and bark, and a collar like a cowrie necklace put on her neck (al-Aʿshā uses "amsād" for ropes).
 

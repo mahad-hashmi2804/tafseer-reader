@@ -1,76 +1,133 @@
 ### 1,2,3
 > الاستفهام مستعمل في التعجيب من حال المكذبين بالجزاء، وما أورثهم التكذيب من سوء الصنيع.
+= The question is used to express wonder at the state of those who deny the Recompense, and at the bad conduct their denial bred in them.
 > فالتعجيب من تكذيبهم بالدين وما تفرع عليه من دَعّ اليتيم وعدم الحضّ على طعام المسكين، وقد صيغ هذا التعجيب في نظم مشوِّق لأن الاستفهام عن رؤية من ثبتت له صلة الموصول يذهب بذهن السامع مذاهب شتى من تعرف المقصد بهذا الاستفهام، فإن التكذيب بالدين شائع فيهم فلا يكون مثاراً للتعجب فيترقب السامع ماذا يَرِد بعده وهو قوله { فذلك الذي يدع اليتيم }.
+= So the wonder is at their denying the Judgement and what branched off from it — repulsing the orphan and not urging the feeding of the poor. This wonder has been cast in a suspense-building arrangement, because asking about seeing someone to whom the relative clause applies sends the hearer's mind in various directions to discover the aim of the question; for denial of the Judgement is common among them and so would not be a cause for wonder; so the hearer waits for what will come after it, which is His words {that is the one who repulses the orphan}.
 > وفي إقحام اسم الإِشارة واسم الموصول بعد الفاء زيادة تشويق حتى تقرع الصلة سمع السامع فتتمكن منه كَمَالَ تَمكُّن.
+= Inserting the demonstrative and the relative after the fā adds further suspense, so that when the relative clause strikes the hearer's ear it takes hold of him with full force.
 > وأصل ظاهر الكلام أن يقال أرأيت الذي يكذب بالدين فَيدُع اليتيم ولا يحض على طعام المسكين.
+= The basic apparent form of the speech would be to say: "Have you seen the one who denies the Judgement, and so repulses the orphan and does not urge the feeding of the poor?"
 > والإِشارة إلى الذي يكذب بالدين باسم الإِشارة لتمييزه أكملَ تمييز حتى يتبصر السامع فيه وفي صفته، أو لتنزيله منزلة الظاهر الواضح بحيث يشار إليه.
-
+= Pointing to the one who denies the Judgement with a demonstrative is to distinguish him most fully, so that the hearer looks closely at him and his description; or to treat him as something evident and clear, such that he can be pointed at.
 > والفاء لعطف الصفة الثانية على الأولى لإفادة تسبب مجموع الصفتين في الحكم المقصود من الكلام، وذلك شأنها في عطف الصفات إذا كان موصوفها واحداً مثل قوله تعالى
+= The fā joins the second description to the first, to convey that the two descriptions together cause the judgement intended by the speech; that is its role in joining descriptions when what they describe is one, like His words, exalted:
+~ "Have you seen the one who denies the Judgement?" expresses amazement at those who deny the Recompense and the bad conduct it breeds. It builds suspense: denial alone was common and not surprising, so the listener waits — "that is the one who repulses the orphan". The inserted "that is" and "the one who" heighten the effect. Plainly put: "Have you seen the one who denies the Judgement, and so pushes away the orphan and does not urge feeding the poor?" "That" singles him out as if visible. The "fa" ties the traits together as jointly causing the verdict, as with linked descriptions of one subject in
 
+@ أرأيت | a-raʾayta | have you seen?
+@ الدين | ad-dīn | the Judgement, Recompense
+@ يدع اليتيم | yaduʿʿu l-yatīm | repulses the orphan roughly
 > الصافات 1 ـــ 3. فمعنى الآية عطفُ صفتي دَع اليتيم، وعدم إطعام المسكين على جزم التكذيب بالدين.
+= [Sura 37:1–3: "By those lined up in rows, and those who drive, and those who recite…"] aṣ-Ṣāffāt 1–3. So the meaning of the verse is joining the two descriptions — repulsing the orphan, and not feeding the poor — to firm denial of the Judgement.
 > وهذا يفيد تشويه إنكار البعث بما ينشأ عن إنكاره من المذام ومن مخالفة للحق ومنَافياً لما تقتضيه الحكمة من التكليف، وفي ذلك كناية عن تحذير المسلمين من الاقتراب من إحدى هاتين الصفتين بأنهما من صفات الذين لا يؤمنون بالجزاء.
+= This conveys disfiguring the denial of the Resurrection by the blameworthy things that arise from denying it, which oppose the truth and conflict with what wisdom requires of moral obligation; and in that is an implied warning to the Muslims against coming near either of these two traits, as being among the traits of those who do not believe in the Recompense.
 > وجيء في { يكذب } ، و { يدُعّ } ، و { يَحُضّ } بصيغة المضارع لإفادة تكرر ذلك منه ودوامه.
+= The imperfect form was used in {denies}, {repulses} and {urges} to convey that it recurs from him and continues.
 > وهذا إيذان بأن الإِيمان بالبعث والجزاء هو الوازع الحق الذي يغرس في النفس جذور الإقبال على الأعمال الصالحة حتى يصير ذلك لها خلقاً إذا شبت عليه، فزكت وانساقت إلى الخير بدون كلفة ولا احتياج إلى آمر ولا إلى مخافة ممن يقيم عليه العقوبات حتى إذا اختلى بنفسه وآمن الرقباء جاء بالفحشاء والأعمال النَّكراء.
+= This is a signal that belief in the Resurrection and Recompense is the true restraint that plants in the soul the roots of turning toward righteous deeds, until that becomes a character trait for it when it grows up on it; so it becomes pure and is drawn to good without strain, without need of someone commanding it or fear of someone who would punish it — unlike one who, when alone and safe from watchers, commits indecency and abominable deeds.
 > والرؤية بصرية يتعدى فعلها إلى مفعول واحد، فإن المكذبين بالدين معروفون وأعمالهم مشهورة، فنزّلت شهرتهم بذلك منزلة الأمر المبصَر المشاهد. وقرأ نافع بتسهيل الهمزة التي بعد الراء من { أرأيت } ألفاً.
-
+= The seeing is visual, its verb taking one object; for the deniers of the Judgement are known and their deeds famous, so their notoriety in that was treated as something seen and witnessed. Nāfiʿ read with softening of the hamza after the rāʾ in {a-raʾayta} into alif.
 > وروى المصريون عن ورش عن نافع إبدالها ألفاً وهو الذي قرأنا به في تونس، وهكذا في فعل رأى كلما وقع بعد همزة استفهام، وذلك فرار من تحقيق الهمزتين، وقرأه الجمهور بتحقيقهما.
+= The Egyptians narrated from Warsh from Nāfiʿ replacing it with an alif, and that is what we recite in Tunisia; and likewise in the verb raʾā whenever it comes after an interrogative hamza — to avoid pronouncing two hamzas fully. The majority read it with both pronounced fully.
+~ (aṣ-Ṣāffāt 37:1–3). So repulsing the orphan and not feeding the poor flow from denying the Judgement. This shames denial of the Resurrection by its ugly fruits, and warns Muslims away from these traits. The imperfect verbs show habitual action. Belief in resurrection and recompense is the real inner restraint: it roots good deeds in the soul until they become second nature, without need of an overseer or fear of punishment — unlike one who sins once unobserved. "Seen" is visual: these deniers and their deeds were notorious. Readings of "a-raʾayta": Nāfiʿ softens the second hamza; Warsh (Egyptian transmission, as recited in Tunisia) makes it an alif; most pronounce both;
+
 > وقرأه الكسائي بإسقاط الهمزة التي بعد الراء في كل فعل من هذا القبيل. واسم الموصول وصلتُه مراد بهما جنس من اتصف بذلك. وأكثر المفسرين درجوا على ذلك.
+= Al-Kisāʾī read it dropping the hamza after the rāʾ in every verb of this kind. The relative noun and its clause are meant for the genus of whoever has that description; and most exegetes proceeded on that.
 > وقيل نزلت في العاص بن وائل السهمي، وقيل في الوليد بن المغيرة المخزومي، وقيل في عمرو بن عائذ المخزومي، وقيل في أبي سفيان بن حرب قبل إسلامه بسبب أنه كان يَنحر كل أسبوع جَزوراً فجاءه مرة يتيم فسأله من لحمها فقرعه بعصا.
-
+= It is said it was revealed about al-ʿĀṣ ibn Wāʾil as-Sahmī; it is said about al-Walīd ibn al-Mughīra al-Makhzūmī; it is said about ʿAmr ibn ʿĀʾidh al-Makhzūmī; and it is said about Abū Sufyān ibn Ḥarb before his Islam, because he used to slaughter a camel every week, and once an orphan came to him asking for some of its meat, and he struck him with a stick.
 > وقيل في أبي جهل كان وصياً على يتيم فأتاه عرياناً يسأله من مال نفسه فدفعه دفعاً شنيعاً.
+= And it is said about Abū Jahl: he was guardian of an orphan, who came to him naked asking for some of his own wealth, and he pushed him away horribly.
 > والذين جعلوا السورة مدنية قالوا نزلت في منافق لم يسموه، وهذه أقوال معزو بعضها إلى بعض التابعين ولو تعينت لشخص معين لم يكن سبب نزولها مخصِّـصاً حكمَها بمن نزلتْ بسببه. ومعنى { يدع } يدفع بعنف وقهر، قال تعالى
-
+= Those who made the sūra Medinan said it was revealed about a hypocrite they did not name. These are sayings attributed, some of them, to some of the Followers; and even if it were fixed on a specific person, the cause of its revelation would not restrict its ruling to the one it was revealed about. The meaning of {yaduʿʿu} is: pushes with violence and force. He, exalted, said:
 > الطور 13. والحض الحث، وهو أن تطلب غيرك فعلاً بتأكيد. والطعام اسم الإِطعام، وهو اسم مصدر مضاف إلى مفعوله إضافة لفظية. ويجوز أن يكون الطعام مراداً به ما يطعم كما في قوله تعالى
-
+= [Sura 52:13: "The Day they will be thrust (yudaʿʿūna) toward the fire of Hell with a [violent] thrust"] aṭ-Ṭūr 13. Ḥaḍḍ is urging: asking another to do something insistently. Ṭaʿām is the noun of iṭʿām (feeding); it is a quasi-verbal noun annexed to its object, a formal annexation. It is also possible that ṭaʿām means what is eaten, as in His words, exalted:
 > البقرة 259 فتكون إضافة طعام إلى المسكين معنوية على معنى اللام، أي الطعام الذي هو حقه على الأغنياء ويكون فيه تقدير مضاف مجرور بــــ على تقديره على إعطاء طعام المسكين.
+= [Sura 2:259: "…look at your food (ṭaʿāmika) and your drink…"] al-Baqara 259; then the annexation of food to the poor is a semantic one in the sense of lām, i.e. the food which is his right upon the rich; and in it there is an implied annexed noun governed by "ʿalā", meaning: "upon giving the food of the poor".
+~ al-Kisāʾī drops it. The description applies to the whole type, as most exegetes hold. Specific names are proposed: al-ʿĀṣ ibn Wāʾil, al-Walīd ibn al-Mughīra, ʿAmr ibn ʿĀʾidh, Abū Sufyān before Islam (who struck an orphan begging meat from his weekly slaughter), or Abū Jahl (who brutally drove off a naked orphan in his care asking for his own money); those who call it Medinan say an unnamed hypocrite. Even if one person were meant, the ruling is not limited to him. "Yaduʿʿu" is to shove violently (aṭ-Ṭūr 52:13); "ḥaḍḍ" is pressing urging. "Ṭaʿām" can mean "feeding" (the poor), or the food itself (al-Baqara 2:259) — the poor man's food, which is his due from the rich.
+
+@ يحض | yaḥuḍḍu | urges, encourages
+@ المسكين | al-miskīn | the poor/needy person
 > وكنى بنفي الحضّ عن نفي الإِطعام لأن الذي يشحّ بالحض على الإِطعام هو بالإِطعام أشح كما تقدم في قوله
-
+= He used negation of urging as a metonym for negation of feeding, because one who is stingy with urging others to feed is even stingier with feeding, as went before at His words:
 > في سورة الفجر 18 وقوله
-
+= [Sura 89:18: "And you do not urge one another to feed the poor"] in Sūrat al-Fajr 18, and His words:
 > في سورة الحاقة 34. والمسكين الفقير، ويطلق على الشديد الفقرِ، وقد تقدم عند قوله تعالى
-
+= [Sura 69:34: "And he did not urge the feeding of the poor"] in Sūrat al-Ḥāqqa 34. Al-miskīn is the poor person, and it is applied to the very poor; it went before at His words, exalted:
 > في سورة التوبة 60.
+= [Sura 9:60: "Alms are only for the poor and the needy (al-masākīn)…"] in Sūrat at-Tawba 60.
+~ Not urging others implies not feeding oneself: one too stingy even to encourage feeding is stingier still with his own food (al-Fajr 89:18; al-Ḥāqqa 69:34). The "miskīn" is the poor, or the very poor (at-Tawba 9:60).
 
 ### 4,5,6,7
 > موقع الفاء صريح في اتصال ما بعدها بما قبلها من الكلام على معنى التفريع والترتب والتسبب.
+= The position of the fā is explicit in the connection of what follows it with the speech before it, in the sense of branching, consequence and causation.
 > فيجيء على القول إن السورة مكية بأجمعها أن يكون المراد بالمصلين عينَ المراد بالذي يكذب بالدين، ويدُعّ اليتيم، ولا يحض على طعام المسكين، فقوله { للمصلين } إظهار في مقام الإِضمار كأنه قيل فويل له على سهوه عن الصلاة، وعلى الرياء، وعلى منع الماعون، دعا إليه زيادة تعداد صفاته الذميمة بأسلوب سليم عن تتابع ستِّ صفات لأن ذلك التتابع لا يخلو من كثرة تكرار النظائر فيشبه تتابع الإِضافات الذي قيل إنه مُناكد للفصاحة،
+= So on the view that the sūra is wholly Meccan, it follows that what is meant by "those who pray" is the very one meant by the one who denies the Judgement, repulses the orphan and does not urge the feeding of the poor; so His words {to those who pray} are using the explicit noun where a pronoun would do — as if it were said: "So woe to him for his heedlessness of prayer, for showing off, and for withholding the māʿūn." What called for that was to add to the enumeration of his blameworthy traits in a style free from a succession of six descriptions, because such a succession is not free from much repetition of similar forms, and so resembles a succession of annexations, which has been said to clash with eloquence;
 > مع الإِشارة بتوسط ويل له إلى أن الويل ناشىء عن جميع تلك الصفات التي هو أهلها وهذا المعنى أشار إليه كلام «الكشاف» بغموض.
+= along with pointing, by placing "woe to him" in the middle, to the woe arising from all those traits of which he is deserving. This meaning is what the Kashshāf's words alluded to obscurely.
 > فوصفهم بــــ «المصلين» إِذَنْ تهكم، والمراد عدمه، أي الذين لا يصلون، أي ليسوا بمسلمين كقوله تعالى
-
+= So describing them as "those who pray" is then sarcasm, and what is meant is its absence — i.e. those who do not pray, i.e. are not Muslims — like His words, exalted:
 > المدثر 43، 44 وقرينة التهكم وصفهم بــــ { الذين هم عن صلاتهم ساهون }.
+= [Sura 74:43–44: "They will say: We were not of those who prayed, nor did we feed the poor"] al-Muddaththir 43, 44. And the indicator of the sarcasm is describing them as {those who are heedless of their prayer}.
 > وعلى القول بأنها مدنية أو أن هذه الآية وما بعدها منها مدنية يكون المراد { بالمصلين الذين هم عن صلاتهم ساهون } المنافقين.
+= On the view that it is Medinan, or that this verse and what follows it are Medinan, what is meant by {those who pray, who are heedless of their prayer} is the hypocrites.
+~ "So woe to those who pray" is linked by "fa" to what precedes. If the whole sūra is Meccan, "those who pray" are the same deniers — the noun is used instead of "him", spreading out the list of his vices rather than stringing six descriptions together, and placing "woe" in the middle shows the woe stems from them all (as the Kashshāf hints). Calling them "those who pray" is then sarcasm: they do not pray at all, like "We were not of those who prayed, nor did we feed the poor" (al-Muddaththir 74:43–44); "heedless of their prayer" signals the irony. If these verses are Medinan, they mean the hypocrites.
+
+@ ويل | wayl | woe
+@ ساهون | sāhūn | heedless, neglectful
 > وروَى هذا ابنُ وهب وأشهبُ عن مالك، فتكون الفاء في قوله { فويل للمصلين } من هذه الجملة لربطها بما قبلها لأن الله أراد ارتباط هذا الكلام بعضه ببعض.
+= Ibn Wahb and Ashhab narrated this from Mālik. Then the fā in His words {So woe to those who pray} is from this clause, to tie it to what is before it, because Allah willed that this speech be linked together.
 > وجيء في هذه الصفة بصيغة الجمع لأن المراد بــــ { الذي يكذب بالدين } جنس المكذبين على أظهر الأقوال.
+= The plural form was brought in this description because what is meant by {the one who denies the Judgement} is the genus of deniers, on the most evident view.
 > فإن كان المراد به معيناً على بعض تلك الأقوال المتقدمة كانت صيغة الجمع تذييلاً يشمله وغيره فإنه واحد من المتصفين بصفة ترك الصلاة، وصفة الرياء، وصفة منع الماعون.
-
+= And if a specific person is meant by it, on some of those earlier views, the plural is a concluding tail that includes him and others; for he is one of those characterized by leaving prayer, by showing off and by withholding the māʿūn.
 > وقوله { الذين هم عن صلاتهم ساهون } صفة { للمصلين } مقيِّدة لحكم الموصوف فإن الويل للمصلي الساهي عن صلاته لا للمصلي على الإطلاق.
+= His words {who are heedless of their prayer} are a description of {those who pray} restricting the judgement on what is described; for the woe is for the one praying who is heedless of his prayer, not for the one praying absolutely.
 > فيكون قوله { الذين هم عن صلاتهم ساهون } ترشيحاً للتهكم الواقع في إطلاق وصف المصلين عليهم.
+= So His words {who are heedless of their prayer} are a reinforcement of the sarcasm present in applying the description "those who pray" to them.
 > وعدي { ساهون } بحرف { عن } لإفادة أنهم تجاوزوا إقامة صلاتهم وتركوها ولا علاقة لهذه الآية بأحكام السهو في الصلاة.
+= {Sāhūn} was made transitive with the particle {ʿan} (of/from) to convey that they went beyond establishing their prayer and abandoned it; and this verse has nothing to do with the rulings on forgetfulness (sahw) in prayer.
+~ (Ibn Wahb and Ashhab report this from Mālik); the "fa" then links it because Allah meant the passage to hang together. The plural is used because "the one who denies" stands for all such people, or, if one man is meant, it widens to include him and others with these traits. "Heedless of their prayer" limits the woe — it is not for everyone who prays — and reinforces the irony. "Heedless OF (ʿan) their prayer" means they abandon it; it has nothing to do with the rules for absent-minded mistakes IN prayer.
+
 > وقوله { الذين عن صلاتهم ساهون } يجوز أن يكون معناه الذين لا يؤدون الصلاة إلاّ رياء فإذا خلوا تركوا الصلاة.
+= His words {who are heedless of their prayer} may mean: those who do not perform prayer except for show, and when they are alone they abandon prayer.
 > ويجوز أن يكون معناه الذين يصلون دون نية وإخلاص فهم في حالة الصلاة بمنزلة الساهي عما يفعل فيكون إطلاق { ساهون } تهكماً كما قال تعالى
-
+= And it may mean: those who pray without intention and sincerity, so in the state of prayer they are like someone heedless of what he is doing; so applying {sāhūn} is sarcasm, as He, exalted, said:
 > في المنافقين في سورة النساء 142. ويراءون يقصدون أن يَرى الناسُ أنهم على حال حسن وهم بخلافه ليتحدث الناس لهم بمحاسنَ ما هم بموصوفين بها، ولذلك كَثر أن تعطف السُّمعة على الرياء فيقال رياء وسُمعة.
+= [Sura 4:142: "…and when they stand for prayer, they stand lazily, showing off to people, and do not remember Allah except a little"] about the hypocrites in Sūrat an-Nisāʾ 142. {Yurāʾūn}: they intend that people see them in a good state while they are the opposite, so that people speak of them with merits they do not have; that is why "reputation-seeking" (sumʿa) is often joined to riyāʾ, and one says "riyāʾ and sumʿa".
 > وهذا الفعل وارد في الكلام على صيغة المفاعلة ولم يسمع منه فعل مجرد لأنه يلازمه تكرير الإِراءة.
-
+= This verb occurs in speech in the form of mufāʿala, and no bare form of it has been heard, because repeated showing is inseparable from it.
 > و { الماعون } يطلق على الإِعانة بالمال، فالمعنى يمنعون فضلهم أو يمنعون الصدقة على الفقراء.
+= {Al-māʿūn} is applied to helping with wealth; so the meaning is: they withhold their surplus, or they withhold charity from the poor.
 > فقد كانت الصدقة واجبة في صدر الإِسلام بغير تعيين قبل مشروعية الزكاة. وقال سعيد بن المسيب وابن شهاب الماعون المال بلسان قريش. وروى أشهب عن مالك الماعون الزكاة، ويشهد له قول الراعي
+= For charity was obligatory at the beginning of Islam without specification, before the legislation of zakāt. Saʿīd ibn al-Musayyib and Ibn Shihāb said: māʿūn is wealth in the tongue of Quraysh. Ashhab narrated from Mālik: al-māʿūn is zakāt; and the saying of ar-Rāʿī bears witness to it: [verse not shown at the source]
+~ "Heedless of their prayer" may mean praying only when seen and skipping it when alone, or praying without intention or sincerity, as if absent-minded — sarcastic, like the hypocrites who pray lazily to be seen (an-Nisāʾ 4:142). "They show off" (yurāʾūn): they want people to think well of them for virtues they lack — hence "riyāʾ and sumʿa" go together; the verb only exists in this reciprocal form, implying repeated display. "Al-māʿūn" can be help with wealth: they withhold their surplus or charity, which was obligatory before zakāt was fixed. Saʿīd ibn al-Musayyib and Ibn Shihāb: in Quraysh's dialect it means wealth. Mālik (via Ashhab): zakāt — supported by a verse of ar-Rāʿī
 
+@ يراءون | yurāʾūn | they show off
+@ الماعون | al-māʿūn | small kindnesses; household utensils; (or) zakāt/charity
 > لأنه أراد بالتهليل الصلاة فجمع بينها وبين الزكاة. ويطلق على ما يستعان به على عمل البيت من آنية وآلات طبخ وشدّ وحفر ونحو ذلك مما لا خسارة على صاحبه في إعارته وإعطائه. وعن عائشة الماعون الماء والنار والملح. وهذا ذم لهم بمنتهى البخل. وهو الشح بما لا يزرئهم.
+= because by tahlīl he meant prayer, so he combined it with zakāt. It is also applied to what is used to help with household work — vessels, cooking tools, things for tying and digging, and the like — which it costs the owner nothing to lend or give. From ʿĀʾisha: al-māʿūn is water, fire and salt. This is blaming them for the utmost miserliness, which is stinginess with what costs them nothing.
 > وتقديم المسند إليه على الخبر الفعلي في قوله { هم يراءون } لتقوية الحكم، أي تأكيده.
+= Putting the subject before the verbal predicate in His words {hum yurāʾūn} ("they — they show off") is to strengthen the judgement, i.e. emphasize it.
 > فأما على القول بأن السورة مدنية أو بأن هذه الآيات الثلاث مدنية يكون المراد بالمصلين الذين هم عن صلاتهم ساهون والصلاتِ بعدها المنافقين، فإطلاق المصلين عليهم بمعنى المتظاهرين بأنهم يصلون وهو من إطلاق الفعل على صورته كقوله تعالى
-
+= As for the view that the sūra is Medinan, or that these three verses are Medinan, what is meant by "those who pray, who are heedless of their prayer" and the relative clauses after it is the hypocrites; so applying "those who pray" to them is in the sense of those who make a show of praying — which is applying a verb to its outward form — like His words, exalted:
 > التوبة 64 أي يظهرون أنهم يحذرون تنزيل سورة. { ويمنعون الماعون } أي الصدقة أو الزكاة، قال تعالى في المنافقين
-
+= [Sura 9:64: "The hypocrites are wary lest a sūra be revealed about them…"] at-Tawba 64, i.e. they make a show of being wary of a sūra's revelation. {And withhold al-māʿūn}: i.e. charity or zakāt. He, exalted, said about the hypocrites:
 > التوبة 67 فلما عُرفوا بهذه الخلال كان مفاد فاء التفريع أن أولئك المتظاهرين بالصلاة وهم تاركوها في خاصتهم هم من جملة المكذبين بيوم الدين ويدُعُّون اليتيم ولا يحضّون على طعام المسكين.
+= [Sura 9:67: "…and they close their hands"] at-Tawba 67. So since they were known by these traits, what the fā of branching conveys is that those who make a show of praying while abandoning it in private are among the deniers of the Day of Judgement, and repulse the orphan and do not urge the feeding of the poor.
 > وحكى هبة الله بن سَلاَمَة في كتاب «الناسخ والمنسوخ» أن هذه الآيات الثلاث نزلت في عبد الله بن أبي ابن سلول، أي فإطلاق صيغة الجمع عليه مراد بها واحد على حد قوله تعالى
+= Hibat Allāh ibn Salāma related in the book an-Nāsikh wa-l-Mansūkh that these three verses were revealed about ʿAbd Allāh ibn Ubayy ibn Salūl — i.e. the plural form is applied to him, meaning one person, along the lines of His words, exalted:
+~ that pairs prayer with zakāt. It also means household items — pots, cooking and digging tools — that cost nothing to lend; ʿĀʾisha: water, fire and salt. Refusing these is the utmost stinginess. "They — they show off" stresses the point. If Medinan, the verses describe hypocrites who only appear to pray, like "the hypocrites are wary" (at-Tawba 9:64, i.e. they pretend to be), and who "close their hands" (at-Tawba 9:67) on charity; the "fa" then shows these sham worshippers belong with the deniers who repulse the orphan. Hibat Allāh ibn Salāma (an-Nāsikh wa-l-Mansūkh) says the three verses concern ʿAbd Allāh ibn Ubayy — a plural for one person, as in
 
 > الشعراء 105 أي الرسول إليهم. والسهو حقيقته الذهول عن أمر سبق عِلمُه، وهو هنا مستعار للإِعراض والترك عن عمد استعارة تهكمية مثل قوله تعالى
-
+= [Sura 26:105: "The people of Nūḥ denied the messengers"] ash-Shuʿarāʾ 105, i.e. the messenger to them. Sahw literally is distraction from a matter whose knowledge preceded; here it is borrowed for deliberate turning away and leaving, a sarcastic metaphor, like His words, exalted:
 > الأنعام 41 أي تعرضون عنهم، ومثله استعارة الغفلة للإعراض في قوله تعالى
-
+= [Sura 6:41: "…and you will forget what you associate [with Him]"] al-Anʿām 41, i.e. you turn away from them. And like it is borrowing "heedlessness" for turning away in His words, exalted:
 > في سورة الأعراف 136 وقوله تعالى
-
+= [Sura 7:136: "…because they denied Our signs and were heedless of them"] in Sūrat al-Aʿrāf 136, and His words, exalted:
 > في سورة يونس 7، وليس المقصود الوعيد على السهو الحقيقي عن الصلاة لأن حكم النسيان مرفوع على هذه الأمة، وذلك ينادي على أن وصفهم بالمصلين تهكم بهم بأنهم لا يصلون.
+= [Sura 10:7: "…and those who are heedless of Our signs"] in Sūrat Yūnus 7. The threat is not meant for real forgetfulness of prayer, because the ruling on forgetting has been lifted from this community; and that proclaims that describing them as "those who pray" is sarcasm at them, that they do not pray.
 > واعلم أنه إذا أراد الله إنزال شيء من القرآن ملحقاً بشيء قبله جعَل نظم الملحق مناسباً لما هو متصل به، فتكون الفاء للتفريع.
+= Know that when Allah wills to reveal something of the Qurʾān appended to something before it, He makes the arrangement of the appended part fitting to what it is connected to; so the fā is for branching.
 > وهذه نكتة لم يسبق لنا إظهارها فعليك بملاحظتها في كل ما ثبت أنه نزل من القرآن ملحقاً بشيء نزل قبله منه.
+= This is a subtle point we have not had occasion to bring out before; so pay attention to it in everything that is established to have been revealed of the Qurʾān appended to something of it revealed before.
+~ "Nūḥ's people denied the messengers" (ash-Shuʿarāʾ 26:105), meaning one. "Sahw" properly means forgetting something known; here it is a sarcastic metaphor for deliberately turning away, like "you will forget what you associate" (al-Anʿām 6:41) and "heedless of Our signs" (al-Aʿrāf 7:136; Yūnus 10:7). Genuine forgetfulness carries no blame for this Umma, which again shows "those who pray" is ironic. A new observation: when Allah adds a later revelation to an earlier passage, He fits its wording to what it joins, so the "fa" works as a connective — a point to watch for wherever a passage was revealed later and attached.
 

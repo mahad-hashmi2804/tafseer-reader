@@ -1,66 +1,102 @@
 ### 1,2,3,4,5
 > ذكر ابن إسحاق وغيره عن ابن عباس: أن سبب نزولها أن الوليد بن المغيرة، والعاص بن وائل، والأسود بن عبد المطلب، وأمية بن خَلَف لقوا رسول الله صلى الله عليه وسلم فقالوا: يا محمد، هَلُمَّ فلنعبدْ ما تعبد، وتَعْبَدْ ما نَعْبد، ونشترك نحن وأنت في أمرنا كله فإن كان الذي جئت به خيراً مما بأيدينا، كنا قد شاركناك فيه، وأخذنا بحظنا منه.
+= Ibn Isḥāq and others mentioned from Ibn ʿAbbās that the occasion of its revelation was that al-Walīd ibn al-Mughīra, al-ʿĀṣ ibn Wāʾil, al-Aswad ibn ʿAbd al-Muṭṭalib and Umayya ibn Khalaf met the Messenger of Allah ﷺ and said: "O Muḥammad, come, let us worship what you worship and you worship what we worship, and we and you will share in our whole affair. If what you have brought is better than what is in our hands, we will have shared in it with you and taken our portion of it.
 > وإن كان الذي بأيدينا خيراً مما بيدك، كنت قد شرِكتنا في أمرنا، وأخذت بحظك منه فأنزل الله عز وجل { قُلْ يٰأَيُّهَا ٱلْكَافِرُونَ }.
+= And if what is in our hands is better than what is in your hand, you will have shared in our affair with us and taken your portion of it." So Allah, Mighty and Majestic, revealed "Say: O disbelievers."
 > وقال أبو صالح عن ابن عباس: إنهم قالوا لرسول الله صلى الله عليه وسلم: لَوِ اسْتَلَمْت بعض هذه الآلهة لصدقناك فنزل جبريل على النبيّ صلى الله عليه وسلم بهذه السورة، فيئسوا منه، وآذَوه وآذَوا أصحابه.
+= Abū Ṣāliḥ said from Ibn ʿAbbās: they said to the Messenger of Allah ﷺ, "If you would touch some of these gods, we would believe you." So Jibrīl came down to the Prophet ﷺ with this sūrah, and they despaired of him, and harmed him and harmed his Companions.
 > والألف واللام ترجع إلى معنى المعهود وإن كانت للجنس من حيث إنها كانت صفة لأيّ لأنها مخاطبة لمن سبق في علم الله تعالى أنه سيموت على كفره، فهي من الخصوص الذي جاء بلفظ العموم.
+= The alif-lām ("the" in "the disbelievers") refers back to the sense of the known (specific people), even though it is for the genus in that it is a description of "ayyu", because it addresses those whom Allah the Exalted already knew would die in their disbelief; so it is of the specific that came in general wording.
 > ونحوه عن الماوردّي: نزلت جواباً، وعَنَى بالكافرينَ قوماً مُعَيَّنِين، لا جميع الكافرين لأن منهم من آمن، فعبد الله، ومنهم من مات أو قُتِل على كفره، وهم المخاطبون بهذا القول، وهم المذكورون.
+= Similar is from al-Māwardī: it came down as an answer, and by "the disbelievers" He meant specific people, not all disbelievers — because some of them believed and worshipped Allah, and some died or were killed in their disbelief; and these are the ones addressed by this saying, and they are the ones mentioned.
+~ Ibn ʿAbbās reports that Quraysh leaders — al-Walīd ibn al-Mughīra, al-ʿĀṣ ibn Wāʾil, al-Aswad and Umayya ibn Khalaf — proposed that each side worship the other's god and so share whichever religion proved better; or, in another report, asked him just to touch their idols. The sūrah came down, they gave up hope and turned to persecution. "The disbelievers", though general in form, means particular people whom Allah knew would die as disbelievers — as al-Māwardī says, since some Meccan disbelievers later believed.
 
 > قال أبو بكر بن الأنباريّ: وقرأ من طعن في القرآن: قُلْ لِلَّذِين كَفَرُوا { لاَ أَعْبُدُ مَا تَعْبُدُونَ } وزعم أن ذلك هو الصواب، وذلك افتراء على رب العالمين، وتضعيف لمعنى هذه السورة، وإبطال ما قصده الله من أن يُذِلّ نبيه للمشركين بخطابه إياهم بهذا الخطاب الزرِيّ، وإلزامهم ما يأنف منه كل ذي لبِ وحِجاً.
+= Abū Bakr ibn al-Anbārī said: one who attacked the Qurʾān read: "Say to those who disbelieve: I do not worship what you worship," and claimed that was correct. That is a fabrication against the Lord of the worlds, a weakening of the meaning of this sūrah, and a nullifying of what Allah intended — that He humbled the associators before His Prophet by his addressing them with this disparaging address, and imposing on them what every person of intellect and sense disdains.
 > وذلك أن الذي يدّعيه من اللفظ الباطل، قراءتنا تشتمل عليه في المعنى، وتزيد تأويلاً ليس عندهم في باطلهم وتحريفهم.
+= That is because what he claims of the false wording, our reading contains in meaning, and adds an interpretation not found in their falsehood and distortion.
 > فمعنى قراءتنا: قل للذين كفروا: يا أيها الكافرون دليل صحة هذا: أن العربيّ إذا قال لمخاطبه قل لزيد أقبل إلينا، فمعناه قلْ لزيد يا زيد أقبل إلينا.
+= For the meaning of our reading is: Say to those who disbelieve, "O disbelievers." Proof of this is that when an Arab says to the one he addresses, "Say to Zayd, come to us," it means, "Say to Zayd: O Zayd, come to us."
 > فقد وقعت قراءتنا على كل ما عندهم، وسقط من باطلهم أحسن لفظ وأبلغ معنى إذ كان الرسول عليه السلام يعتمدهم في ناديهم، فيقول لهم: «يٰأيها الكافرون».
+= So our reading covers all they have, and their falsehood has dropped the finest wording and most eloquent meaning — since the Messenger, peace be upon him, would go to them in their assembly and say to them, "O disbelievers,"
 > وهو يعلم أنهم يغضبون من أن يُنْسبوا إلى الكفر، ويدخلو في جملة أهله إلاَّ وهو محروس ممنوع من أن تنبسط عليه منهم يد، أو تقع به من جهتهم أذِية.
+= knowing that they were angered at being attributed to disbelief and included among its people, yet he was guarded and protected from any hand of theirs being stretched against him or any harm reaching him from their side.
+~ Ibn al-Anbārī rejects a reading put about by someone attacking the Qurʾān — "Say to those who disbelieve: I do not worship…" — as a lie against Allah that weakens the sūrah. The real reading already includes that meaning ("say to them: O disbelievers"), just as "tell Zayd to come" means "tell him: Zayd, come". It also keeps a sign of prophethood: the Prophet ﷺ went into their gathering and called them "disbelievers" to their faces, knowing how that enraged them, yet Allah protected him from their hands.
 
 > فمن لم يقرأ { قُلْ يٰأَيُّهَا ٱلْكَافِرُونَ } كما أنزلها الله، أسقط آية لرسول الله صلى الله عليه وسلم.
+= So whoever does not read "Say: O disbelievers" as Allah revealed it has dropped a sign of the Messenger of Allah ﷺ.
 > وسبيل أهل الإسلام ألا يسارعوا إلى مثلها، ولا يعتمدوا نبيهم باختزال الفضائل عنه، التي منحه الله إياها، وشرّفه بها.
+= And the way of the people of Islam is not to hasten to the like of it, nor to set out to cut away from their Prophet the virtues Allah granted him and honoured him with.
 > وأما وجه التكرار فقد قيل إنه للتأكيد في قطع أطماعهم كما تقول: والله لا أفعل كذا، ثم والله لا أفعله.
-
+= As for the reason for the repetition, it is said it is for emphasis in cutting off their hopes, as you say: "By Allah, I will not do such-and-such," then "By Allah, I will not do it."
 > قال أكثر أهل المعاني: نزل القرآن بلسان العرب، ومن مذاهبهم التكرار إرادة التأكيد والإفهام، كما أن من مذاهبهم الاختصار إرادة التخفيف والإيجاز لأن خروج الخطيب والمتكلم من شيء إلى شيء، أولى من اقتصاره في المقام على شيء واحد قال الله تعالى:
-
+= Most of the scholars of meanings said: the Qurʾān came down in the tongue of the Arabs, and among their ways is repetition intending emphasis and making understood, just as among their ways is brevity intending lightness and concision; because the speaker's and orator's moving from one thing to another is better than his confining himself in the situation to one thing. Allah the Exalted said:
 > [الرحمن: 45].
+= [Sura 55:45: "So which of the favours of your Lord would you deny?"],
+~ Dropping "Say: O disbelievers" removes one of the Prophet's signs, and Muslims should not strip him of honours Allah gave him. The repetition in the sūrah is for emphasis, to cut off their hopes, like repeating an oath. Most scholars of meaning say the Qurʾān follows Arabic style, which repeats for emphasis and clarity just as it abbreviates for lightness — as in ar-Raḥmān's refrain,
 
 > [المطففين: 10].
-
+= [Sura 83:10: "Woe, that Day, to the deniers"],
 > [النبأ: 4 ـ 5]. و
-
+= [Sura 78:4–5: "No! They are going to know. Then, no! They are going to know"], and
 > [الشرح: 5-6]. كل هذا على التأكيد. وقد يقول القائل: إِرْمِ إِرْمِ، اعجَلْ اعجَلْ ومنه قوله عليه السلام في الحديث الصحيح:
-
+= [Sura 94:5–6: "For indeed, with hardship is ease. Indeed, with hardship is ease"]. All this is for emphasis. A speaker may say: "Throw, throw!", "Hurry, hurry!" And from it is his saying, peace be upon him, in the sound hadith:
 > " فلان آذن، ثم لا آذن، إنما فاطمة بضعة مني "
-
+= "So-and-so — I do not permit; then I do not permit; Fāṭima is only a part of me."
 > خرّجه مسلم. وقال الشاعر:
+= Muslim included it. And the poet said: [verse not shown at the source]
+~ al-Muṭaffifīn's "Woe that day to the deniers", an-Nabaʾ's "No, they will know; then no, they will know", and ash-Sharḥ's "with hardship is ease" twice. People say "throw, throw" or "hurry, hurry", and the Prophet ﷺ said "I do not permit, then I do not permit" about Fāṭima. Several lines of poetry are cited as well (not shown at the source).
 
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > ومثله كثير. وقيل: هذا على مطابقة قولهم: تَعبُد آلهتنا ونعبُد إلهَكَ، ثم تعبد آلهتنا ونعبد إلهك، ثم تعبد آلهتنا ونعبد إلهك، فنجرِي على هذا أبداً سَنَة وسنة. فأجيبوا عن كل ما قالوه بضدّه أي إن هذا لا يكون أبداً.
-> قال ابن عباس: قالت قريش للنبيّ صلى الله عليه وسلم: نحن نعطيك من المال ما تكون به أغنى رجلٍ بمكة، ونزوّجك مَنْ شئت، ونطأ عقِبَك أي نمشِي خلفَك، وتَكُفُّ عن شتم آلهتنا، فإن لم تفعل فنحن نَعْرِض عليك خَصْلة واحدة هي لنا ولك صلاح تعبدُ آلهتنا اللات والعُزّى سنة، ونحن نعبد إلهك سنة فنزلت السورة.
-> فكان التكرار في «لا أعبد ما تعبدون» لأن القوم كرّروا عليه مقالهم مرة بعد مرة. والله أعلم. وقيل: إنما كرّر بمعنى التغليظ. وقيل: أي «لا أعبد» الساعة «ما تعبدون. ولا أنتم عابِدون» الساعة «ما أعبد». ثم قال: «ولا أنا عابِد» في المستقبل «ما عبدتم. ولا أنتم» في المستقبل «عابِدون ما أعبد». قاله الأخفش والمبرّد.
-> وقيل: إنهم كانوا يعبدون الأوثان، فإذا ملوا وثَنا، وسئِموا العبادة له، رفضوه، ثم أخذوا وثَنا غيره بشهوة نفوسهم، فإذا مروا بحجارة تعجبهم ألقوا هذه، ورفعوا تلك، فعظموها ونصبوها آلهة يعبدونها فأُمِر عليه السلام أن يقول لهم: «لا أعبد ما تعبدون» اليوم من هذه الآلهة التي بين أيديكم.
-> ثم قال: «ولا أنتم عابِدون ما أعبد» وإنما تعبدون الوثن الذي اتخذتموه، وهو عندكم الآن.
+= And the like of it is much. It is also said: this matches their saying: "You worship our gods and we worship your God; then you worship our gods and we worship your God; then you worship our gods and we worship your God — and we go on like this forever, year by year." So they were answered on everything they said with its opposite — that is, this will never be.
+~ More poetic examples follow (not shown at the source). Another view: the repetition mirrors their own repeated offer — "you worship our gods and we yours, year after year" — and each part is answered with a refusal: this will never happen.
 
+> قال ابن عباس: قالت قريش للنبيّ صلى الله عليه وسلم: نحن نعطيك من المال ما تكون به أغنى رجلٍ بمكة، ونزوّجك مَنْ شئت، ونطأ عقِبَك أي نمشِي خلفَك، وتَكُفُّ عن شتم آلهتنا، فإن لم تفعل فنحن نَعْرِض عليك خَصْلة واحدة هي لنا ولك صلاح تعبدُ آلهتنا اللات والعُزّى سنة، ونحن نعبد إلهك سنة فنزلت السورة.
+= Ibn ʿAbbās said: Quraysh said to the Prophet ﷺ: "We will give you wealth that will make you the richest man in Mecca, marry you to whomever you wish, and tread on your heel" — that is, walk behind you — "and you refrain from reviling our gods. If you do not, then we offer you one thing which is good for us and you: you worship our gods al-Lāt and al-ʿUzzā for a year, and we worship your God for a year." So the sūrah came down.
+> فكان التكرار في «لا أعبد ما تعبدون» لأن القوم كرّروا عليه مقالهم مرة بعد مرة. والله أعلم. وقيل: إنما كرّر بمعنى التغليظ. وقيل: أي «لا أعبد» الساعة «ما تعبدون. ولا أنتم عابِدون» الساعة «ما أعبد». ثم قال: «ولا أنا عابِد» في المستقبل «ما عبدتم. ولا أنتم» في المستقبل «عابِدون ما أعبد». قاله الأخفش والمبرّد.
+= So the repetition in "I do not worship what you worship" is because the people repeated their saying to him time after time; and Allah knows best. It is also said: He repeated it for the sense of making it severe. It is also said: that is, "I do not worship" now "what you worship, nor are you worshippers" now "of what I worship." Then He said: "Nor will I be a worshipper" in the future "of what you have worshipped, nor will you" in the future "be worshippers of what I worship." Al-Akhfash and al-Mubarrad said this.
+> وقيل: إنهم كانوا يعبدون الأوثان، فإذا ملوا وثَنا، وسئِموا العبادة له، رفضوه، ثم أخذوا وثَنا غيره بشهوة نفوسهم، فإذا مروا بحجارة تعجبهم ألقوا هذه، ورفعوا تلك، فعظموها ونصبوها آلهة يعبدونها فأُمِر عليه السلام أن يقول لهم: «لا أعبد ما تعبدون» اليوم من هذه الآلهة التي بين أيديكم.
+= It is also said: they used to worship idols; when they grew tired of an idol and wearied of worshipping it, they rejected it, then took another idol by their souls' desire; when they passed stones that pleased them, they threw these away and raised those, honoured them and set them up as gods to worship. So he, peace be upon him, was commanded to say to them: "I do not worship what you worship" today of these gods before you.
+> ثم قال: «ولا أنتم عابِدون ما أعبد» وإنما تعبدون الوثن الذي اتخذتموه، وهو عندكم الآن.
+= Then He said: "Nor are you worshippers of what I worship" — rather you worship the idol you have taken, which you have now.
 > «ولا أنا عابِد ما عبدتم» أي بالأمس من الآلهة التي رفضتموها، وأقبلتم على هذه. { وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ } فإني أعبد إلهِي.
+= "Nor am I a worshipper of what you worshipped" — that is, yesterday, of the gods you rejected and turned from to these. "Nor are you worshippers of what I worship" — for I worship my God.
+~ Ibn ʿAbbās: Quraysh offered him wealth, any wife he wanted and their leadership if he stopped insulting their gods, or else that he worship al-Lāt and al-ʿUzzā for a year and they his God for a year; so the repetition answers their repeated offer. Other explanations: the repetition is for severity; or the first pair concerns the present and the second the future (al-Akhfash, al-Mubarrad); or, since they kept discarding idols for new stones they liked, the verses mean "I will not worship today's idols, nor did I worship yesterday's discarded ones, and you do not worship my God."
 
 > وقيل: إن قوله تعالى: { لاَ أَعْبُدُ مَا تَعْبُدُونَ * وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ } في الاستقبال.
+= It is also said: His words, Exalted, "I do not worship what you worship, nor are you worshippers of what I worship," are about the future,
 > وقوله: { وَلاَ أَنَآ عَابِدٌ مَّا عَبَدتُّمْ } على نفي العبادة منه لِما عبدوا في الماضي.
+= and His words "Nor am I a worshipper of what you have worshipped" are a negation of his worshipping what they worshipped in the past.
 > ثم قال: { وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ } على التكرير في اللفظ دون المعنى، من قِبل أن التقابل يوجب أن يكون: ولا أنتم عابدون ما عبدت، فعدل عن لفظ عبدت إلى أعبد، إشعاراً بأن ما عبد في الماضي هو الذي يعبد في المستقبل، مع أن الماضي والمستقبل قد يقع أحدهما موقع الآخر. وأكثر ما يأتي ذلك في أخبار الله عز وجل.
+= Then He said "Nor are you worshippers of what I worship" as a repetition in wording, not in meaning — since correspondence required it to be "nor are you worshippers of what I have worshipped", but He turned from the wording "I have worshipped" to "I worship", to indicate that what was worshipped in the past is what is worshipped in the future; besides which, past and future may each occur in place of the other. This comes most often in the reports of Allah, Mighty and Majestic.
 > وقال: «ما أعبدُ»، ولم يقل: مَنْ أعبد ليقابل به «ولا أنا عابِد ما عبدتم» وهي أصنام وأوثان، ولا يصلح فيها إلا «ما» دون «مَنْ» فحُمل الأوّل على الثاني، ليتقابل الكلام ولا يتنافى. وقد جاءت «ما» لمن يعقل. ومنه قولهم: سبحان ما سخركنّ لنا.
+= He said "mā (what) I worship" and did not say "man (whom) I worship", to correspond with "nor am I a worshipper of mā (what) you have worshipped", which are idols and statues, for which only "mā" is fit, not "man". So the first was made to follow the second so that the speech would correspond and not be inconsistent. "Mā" has also come for rational beings; from it is their saying: "Glory be to Him who (mā) subjected you to us."
 > وقيل: إن معنى الآيات وتقديرها: قل يا أيها الكافرون لا أَعبد الأصنام التي تعبدونها، ولا أنتم عابدون الله عز وجل الذي أعبده لإشراككم به، واتخاذكم الأصنام، فإن زعمتم أنكم تعبدونه، فأنتم كاذبون لأنكم تعبدونه مشركين. فأنا لا أعبد ما عبدتم، أي مثل عبادتكم فـ«ـما» مصدرية.
-
+= It is also said that the meaning and implied wording of the verses is: Say, O disbelievers, I do not worship the idols you worship; nor are you worshippers of Allah, Mighty and Majestic, whom I worship, because of your associating with Him and taking idols. If you claim you worship Him, you are lying, because you worship Him while associating. So I do not worship what you have worshipped — that is, like your worship; so "mā" is infinitival.
 > وكذلك «ولا أنتم عابِدون ما أعبد» مصدرية أيضاً معناه ولا أنتم عابدون مثل عبادتي، التي هي توحيد.
+= Likewise "nor are you worshippers of what I worship" is also infinitival, meaning: nor are you worshippers with the like of my worship, which is tawḥīd.
+~ Another view: the first two clauses concern the future, "nor am I a worshipper of what you worshipped" denies any past worship of their gods, and the last clause repeats the wording, saying "what I worship" instead of "what I worshipped" to show that his God is the same past and future. "Mā" (what) is used for Allah rather than "man" (whom) to match "what you worshipped", which refers to idols; and "mā" can still be used of rational beings. Or "mā" means "the way": I do not worship as you worship, and you do not worship as I do — with tawḥīd — since worship mixed with shirk is not really worship of Allah.
 
 ### 6
 > فيه معنى التهديد وهو كقوله تعالى:
-
+= It contains a sense of threat, and it is like His saying, Exalted:
 > [القصص: 55] أي إن رضيتم بدينكم، فقد رضينا بديننا. وكان هذا قبل الأمر بالقتال، فنسخ بآية السيف. وقيل: السورة كلها منسوخة. وقيل: ما نسخ منها شيء لأنها خبر. ومعنى «لكم دينكم» أي جزاء دينكم، ولي جزاء ديني. وسمى دينهم ديناً، لأنهم اعتقدوه وَتَولَّوه. وقيل: المعنى لكم جزاؤكم ولي جزائي لأن الدِّين الجزاء.
+= [Sura 28:55: "For us are our deeds, and for you are your deeds"] — that is, if you are pleased with your religion, we are pleased with our religion. This was before the command to fight, and it was abrogated by the Verse of the Sword. It is also said: the whole sūrah is abrogated. It is also said: nothing of it is abrogated, because it is a statement of fact. The meaning of "for you is your religion" is: the recompense of your religion, and for me the recompense of my religion. He called their religion a religion because they believed in it and adhered to it. It is also said: the meaning is "for you is your recompense and for me is my recompense", because dīn means recompense.
 > وفتح الياء من «ولِيَ دِينِ» نافع، والبزي عن ابن كثير باختلاف عنه، وهشام عن ابن عامر، وحفص عن عاصم.
+= Nāfiʿ, al-Bazzī from Ibn Kathīr (with disagreement from him), Hishām from Ibn ʿĀmir, and Ḥafṣ from ʿĀṣim read the yāʾ of "wa-liya dīn" with fatḥa.
 > وأثبت الياء في «ديني» في الحالين نصر بن عاصم وسلام ويعقوب قالوا: لأنها اسم مثل الكاف في دينكم والتاء في قمت. الباقون بغير ياء، مثل قوله تعالى:
-
+= Naṣr ibn ʿĀṣim, Sallām and Yaʿqūb kept the yāʾ in "dīnī" in both pausing and continuing; they said: because it is a pronoun like the kāf in "dīnukum" and the tāʾ in "qumtu". The rest read without yāʾ, like His saying, Exalted:
 > [الشعراء: 78].
-
+= [Sura 26:78: "… and it is He who guides me (yahdīn)"],
 > [آل عمران: 50] ونحوه، اكتفاء بالكسرة، واتباعاً لخط المصحف فإنه وقع فيه بغير ياء.
+= [Sura 3:50: "… and obey me (aṭīʿūn)"], and the like — making do with the kasra, and following the script of the codex, for it occurs in it without yāʾ.
+~ "You have your religion and I have mine" carries a threat, like "we have our deeds and you have yours" (al-Qaṣaṣ). Some say it was abrogated by the Verse of the Sword, or the whole sūrah was; others that a statement of fact cannot be abrogated. It may mean "you have the reward of your religion", or simply "your recompense", since dīn can mean recompense; their belief is called a "religion" because they held to it. On recitation: some readers voice the yāʾ of "liya" ("wa-liya dīn"); some pronounce "dīnī" with a final yāʾ; the rest drop it, as in "yahdīn" and "aṭīʿūn", following the written codex.
 

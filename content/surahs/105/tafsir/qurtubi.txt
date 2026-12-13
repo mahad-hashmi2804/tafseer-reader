@@ -1,166 +1,294 @@
 ### 1
 > فيه خمس مسائل: الأولى: قوله تعالى: { أَلَمْ تَرَ } أي ألم تُخْبَر. وقيل: أَلَمْ تَعْلَم. وقال ابن عباس: أَلَمْ تسمع؟ واللفظ استفهام، والمعنى تقرير.
+= There are five issues in it. The first: His words, Exalted: "Have you not seen" — that is, have you not been informed? It is also said: have you not known? Ibn ʿAbbās said: have you not heard? The wording is interrogative, and the meaning is affirmation.
 > والخطاب للنبيّ صلى الله عليه وسلم، ولكنه عام أي ألم تَرَوْا ما فعلتُ بأَصْحَابِ الفيل أي قد رأيتم ذلك، وعرفتم موضع مِنَّتِي عليكم، فما لكم لا تؤمنون؟
+= The address is to the Prophet ﷺ, but it is general — that is: have you not seen what I did to the people of the Elephant? I.e., you have seen that and known the place of My favour upon you, so what is the matter with you that you do not believe?
 > و { كَيْفَ } في موضع نصب بـ«ـفَعَلَ رَبُّك» لا بـ«ـألم تر كيف» من معنى الاستفهام.
+= "How (kayfa)" is in the accusative position by "your Lord dealt," not by "have you not seen," because of its sense of interrogation.
 > الثانية: قوله تعالى: { بِأَصْحَابِ ٱلْفِيلِ } الفيل معروف، والجمع أفيال: وفُيول، وفِيَلَة. قال ابن السكيت: ولا تقل أفيلة. والأنثى فِيلة وصاحبه فَيَّال.
+= The second: His words, Exalted: "with the people of the Elephant (al-fīl)." The elephant is known; the plural is afyāl, fuyūl and fiyala. Ibn as-Sikkīt said: do not say afyila. The female is fīla, and its keeper fayyāl.
 > قال سيبويه: يجوز أن يكون أصل فِيل فُعْلاً، فكُسِر من أجل الياء كما قالوا: أبيض وبِيض. وقال الأخفش: هذا لا يكون في الواحد، إنما يكون في الجمع. ورجل فِيل الرأي، أي ضعيف الرأي. والجمع أفيال. ورجل فال أي ضعيف الرأي، مخطىء الفِراسة.
-
+= Sībawayh said: the root of fīl may be fuʿl, broken to kasra because of the yāʾ, as they said abyaḍ and bīḍ. Al-Akhfash said: this does not happen in the singular, only in the plural. A man is fīl ar-raʾy, i.e. weak in opinion; plural afyāl. And a man is fāl, i.e. weak in opinion, mistaken in judgement.
 > وقد فال الرأي يَفِيل فُيولة، وفَيَّل رأيه تفِييلاً: أي ضعفه، فهو فَيِّل الرأي.
+= One says fāla ar-raʾyu yafīlu fuyūlatan, and fayyala raʾyahu tafyīlan, i.e. weakened it; so he is fayyil ar-raʾy.
+~ Five issues. First: "Have you not seen" means have you not been told, or known, or heard (Ibn ʿAbbās) — a question that affirms. It addresses the Prophet ﷺ but means everyone: you saw what I did, so why do you not believe? Grammatically "how" belongs to "your Lord dealt". Second: "fīl" is the elephant (plurals afyāl, fuyūl, fiyala; Sībawayh and al-Akhfash discuss its pattern). The root also describes weak judgement: a man "fīl ar-raʾy" or "fāl" is poor in opinion.
+
 > الثالثة: في قصة أصحاب الفيل وذلك أن أَبرهة بنى القُلَّيس بصنعاء، وهي كنيسة لم يُرَ مِثلها في زمانها بشيء من الأرض، وكان نصرانياً، ثم كتب إلى النجاشيّ: إني قد بنيت لك أيها الملِك كنيسة لم يُبْن مثلها لملِك كان قبلك، ولست بمنتهٍ حتى أصرِف إليها حج العرب فلما تحدّثت العرب بكتاب أبرهة ذلك إلى النجاشيّ، غضب رجل من النَّسَأة، فخرج حتى أتى الكنيسة، فقعد فيها ـ أي أحدث ـ ثم خرج فلحِق بأرضه فأُخْبِر بذلك أبرهة، فقال: من صنع هذا؟
+= The third: concerning the story of the people of the Elephant. That is because Abraha built al-Qullays in Ṣanʿāʾ — a church whose like had not been seen in its time anywhere on earth; he was a Christian. Then he wrote to the Negus: "I have built for you, O king, a church the like of which has not been built for any king before you, and I will not stop until I turn the pilgrimage of the Arabs to it." When the Arabs talked of Abraha's letter to the Negus, a man of the intercalators (an-nasaʾa) became angry, went out until he came to the church, and sat in it — that is, defecated — then went out and returned to his land. Abraha was told of that and said: "Who did this?"
 > فقيل: صنعه رجل من أهل هذا البيت، الذي تحج إليه العرب بمكة، لما سمِع قولك: «أَصْرِف إليها حَجَّ العرب» غضب، فجاء فقعد فيها. أي أنها ليست لذلك بأهل.
+= It was said: "A man of the people of this House to which the Arabs make pilgrimage in Mecca did it. When he heard your saying, 'I will turn the Arabs' pilgrimage to it,' he grew angry, came and sat in it" — that is, it is not worthy of that.
 > فغضب عند ذلك أبرهة، وحلف ليسِيَرنّ إلى البيت حتى يهدِمه، وبعث رجلاً كان عنده إلى بني كِنانة يدعوهم إلى حج تلك الكنيسة فقتلت بنو كنانة ذلك الرجل فزاد أبرهةَ ذلك غضباً وحَنَقاً ثم أمر الحبشة فتهيأت وتجهزت، ثم سار وخرج معه بالفيل وسمعت بذلك العرب، فأعظموه وفَظِعوا به، ورأوا جهاده حقاً عليهم، حين سمعوا أنه يريد هدم الكعبة بيت الله الحرام.
+= At that Abraha grew angry and swore he would march to the House until he demolished it. He sent a man he had with him to Banū Kināna, inviting them to make pilgrimage to that church; Banū Kināna killed that man, which increased Abraha in anger and rage. Then he ordered the Abyssinians to prepare and equip themselves; then he marched, and the elephant went out with him. The Arabs heard of that, considered it grave and were horrified by it, and saw fighting him as a duty upon them when they heard that he wanted to demolish the Kaʿba, the Sacred House of Allah.
+~ Third, the story. Abraha, a Christian, built al-Qullays in Ṣanʿāʾ, an unmatched church, and wrote to the Negus that he would divert the Arabs' pilgrimage to it. An Arab of the calendar-keepers, outraged, went and defiled it, saying it was not worthy of pilgrimage. Abraha swore to march on the Kaʿba and demolish it; when Banū Kināna killed the envoy he sent to invite them to his church, his fury grew. He led out the Abyssinian army with the elephant, and the horrified Arabs felt bound to resist an attack on Allah's Sacred House.
+
 > فخرج إليه رجل من أشراف أهل اليمن وملوكهم، يقال له ذو نفر، فدعا قومه ومن أجابه من سائر العرب إلى حرب أبرهة، وجهاده عن بيت الله الحرام، وما يريد من هدمه وإخرابه فأجابه من أجابه إلى ذلك، ثم عرض له فقاتله، فهزِم ذو نفر وأصحابه، وأخِذ له ذو نفر فأُتِي به أسيراً فلما أراد قتله قال له ذو نَفْر: أيها الملك لا تقتلني، فإنه عسى أن يكون بقائي معك خيراً لك من قتلي فتركه من القتل، وحبسه عنده في وَثاق، وكان أبرهة رجلاً حليماً.
-
+= A man of the nobles and kings of Yemen called Dhū Nafar went out against him and called his people and whoever answered him among the rest of the Arabs to war against Abraha and to strive for the Sacred House of Allah against his intent to demolish and ruin it. Some answered him in that; then he confronted him and fought him, and Dhū Nafar and his companions were defeated. Dhū Nafar was captured and brought as a prisoner. When he wanted to kill him, Dhū Nafar said to him: "O king, do not kill me; perhaps my remaining with you will be better for you than killing me." So he spared him from killing and kept him with him in bonds; Abraha was a forbearing man.
 > ثم مضى أبرهة على وجهه ذلك، يريد ما خرج له، حتى إذا كان بأرض خَثْعَمَ عرض له نُفَيل بن حبيب الخَثْعَمِيّ في قبيلتي خثعم: شَهران وناهِس، ومن تبعه من قبائل العرب فقاتله فهزمه أبرهة، وأُخِذ له نُفيل أسيراً فأُتِي به، فلما همّ بقتله قال له نُفَيل: أيها الملك لا تقتلني، فإني دليلك بأرض العرب، وهاتان يداي لك على قبيلتي خثعم: شهران وناهِس، بالسمع والطاعة فخلى سبيله.
+= Then Abraha went on his way, intending what he had come out for, until when he was in the land of Khathʿam, Nufayl ibn Ḥabīb al-Khathʿamī confronted him with the two tribes of Khathʿam, Shahrān and Nāhis, and those of the Arab tribes who followed him. He fought him, Abraha defeated him, and Nufayl was captured and brought to him. When he intended to kill him, Nufayl said: "O king, do not kill me, for I will be your guide in the land of the Arabs; and here are my two hands for you over the two tribes of Khathʿam, Shahrān and Nāhis, in hearing and obedience." So he let him go.
 > وخرج به معه يدله، حتى إذا مر بالطائف خرج إليه مسعود بن مُعَتِّب في رجال من ثقيف، فقالوا له: أيها الملك، إنما نحن عبيدك سامعون لك مطيعون، ليس عندنا لك خلاف، وليس بيتنا هذا البيت الذي تريد ـ يعنون اللات ـ إنما تريد البيت الذي بمكة، نحن نبعث معك من يَدُلُّك عليه فتجاوز عنهم.
+= He took him out with him as a guide, until when he passed by aṭ-Ṭāʾif, Masʿūd ibn Muʿattib came out to him with men of Thaqīf and said: "O king, we are only your servants, hearing and obeying you; we have no opposition to you. And this house of ours is not the House you want" — meaning al-Lāt — "you only want the House in Mecca; we will send with you someone to guide you to it." So he passed them by.
+~ Dhū Nafar, a Yemeni noble, rallied Arabs to defend the House, was defeated and captured, and begged for his life, which the forbearing Abraha spared, keeping him in chains. In Khathʿam territory Nufayl ibn Ḥabīb fought with the tribes Shahrān and Nāhis, was defeated and captured, and saved himself by offering to guide Abraha and pledge his tribes' obedience. At aṭ-Ṭāʾif, Masʿūd ibn Muʿattib of Thaqīf professed obedience and said their shrine (al-Lāt) was not the House he wanted, offering a guide to Mecca.
+
 > وبعثوا معه أبا رِغال، حتى أنزله المغمِّس فلما أنزله به مات أبو رِغال هناك، فَرجَمت قبره العرب فهو القبر الذي يرجُم الناسُ بالمغمس، وفيه يقول الشاعر:
-
+= They sent with him Abū Righāl, until he brought him down at al-Mughammis. When he had brought him there, Abū Righāl died there, and the Arabs stoned his grave; it is the grave people stone at al-Mughammis. Of it the poet says: [verse not shown at the source]
 > فلما نزل أبرهة بالمغمس، بعث رجلاً من الحبشة يقال له الأسود بن مقصود على خيل له، حتى انتهى إلى مكة فساق إليه أموال أهل تهامة من قريش وغيرهم، وأصاب فيها مائتي بعير لعبد المطلب بن هاشم، وهو يومئذٍ كبير قريش وسيدها فهمَّت قريش وكنانة وهذيل ومن كان بذلك الحرم بقتاله ثم عرفوا أنهم لا طاقة لهم به، فتركوا ذلك.
+= When Abraha camped at al-Mughammis, he sent an Abyssinian called al-Aswad ibn Maqṣūd with some horsemen, until he reached Mecca and drove off to him the property of the people of Tihāma from Quraysh and others. Among it he seized two hundred camels of ʿAbd al-Muṭṭalib ibn Hāshim, who was then the elder and chief of Quraysh. Quraysh, Kināna, Hudhayl and those in that sanctuary resolved to fight him; then they realised they had no power against him and abandoned it.
 > وبعث أبرهة حُناطة الحِميرِيّ إلى مكة، وقال له: سل عن سيد هذا البلد وشرِيفهم، ثم قل له: إن الملك يقول: إني لم آت لحربكم، إنما جئت لهدم هذا البيت، فإن لم تَعْرضوا لي بحرب، فلا حاجة لي بدمائكم فإن هو لم يُرِد حربي فأتني به.
+= Abraha sent Ḥunāṭa al-Ḥimyarī to Mecca and said to him: "Ask for the chief of this town and its noble, then say to him: The king says: I have not come to fight you; I have only come to demolish this House. If you do not oppose me with war, I have no need of your blood. If he does not want war with me, bring him to me."
 > فلما دخل حُناطة مكة، سأل عن سيد قريش وشريفها فقيل له: عبد المطلب بن هاشم فجاءه فقال له ما أمره به أبرهة فقال له عبد المطلب: والله ما نريد حربه، وما لنا بذلك منه طاقة، هذا بيت الله الحرام، وبيت خليله إبراهيم عليه السلام، أو كما قال، فإن يمنعه منه فهو حرمه وبيته، وإن يحل بينه وبينه، فوالله ما عندنا دفع عنه.
+= When Ḥunāṭa entered Mecca, he asked for the chief and noble of Quraysh, and was told: ʿAbd al-Muṭṭalib ibn Hāshim. He came to him and told him what Abraha had commanded. ʿAbd al-Muṭṭalib said to him: "By Allah, we do not want to fight him, and we have no power for that against him. This is the Sacred House of Allah and the House of His intimate friend Ibrāhīm, peace be upon him" — or as he said — "If He protects it from him, it is His sanctuary and His House; and if He leaves it to him, then by Allah we have no means of defending it."
+~ Thaqīf sent Abū Righāl, who died at al-Mughammis; the Arabs stoned his grave ever after. From there al-Aswad ibn Maqṣūd raided Tihāma's herds, taking two hundred camels of ʿAbd al-Muṭṭalib, chief of Quraysh; the local tribes thought of fighting but saw it was hopeless. Abraha sent Ḥunāṭa al-Ḥimyarī to tell Mecca's chief that he wanted only the House, not their blood, and to bring him if he did not want war. ʿAbd al-Muṭṭalib said they had neither wish nor strength to fight: it was Allah's House, built by Ibrāhīm; if Allah defended it, so be it; if not, they could not.
+
 > فقال له حُناطة: فانطلِق إليه، فإنه قد أمرني أن آتيه بك فانطلق معه عبد المطلب، ومعه بعض بنيه، حتى أتى العسكر فسأل عن ذي نَفْر، وكان صديقاً له، حتى دخل عليه وهو في مَحْبِسه، فقال له: يا ذا نفْر، هل عندك من غَناء فيما نزل بنا؟
+= Ḥunāṭa said to him: "Then come with me to him, for he has ordered me to bring you." So ʿAbd al-Muṭṭalib went with him, with some of his sons, until he came to the camp and asked for Dhū Nafar, who was a friend of his, until he went in to him in his confinement and said: "O Dhū Nafar, do you have any help in what has befallen us?"
 > فقال له ذو نفْر وما غَناء رجل أسير بيدي ملِك، ينتظر أن يقتله غُدُوًّا وعَشِيا!
-
+= Dhū Nafar said to him: "And what help can a man have who is a captive in the hands of a king, expecting him to kill him morning or evening?
 > ما عندي غَناء في شيء مما نزل بك، إلا أنّ أُنيْساً سائس الفيل صديق لي، فسأرسل إليه، وأوصِيه بك، وأُعْظِم عليه حقك، وأسأله أن يستأذن لك على الملك، فتكلِّمَه بما بدا لك، ويشفع لك عنده بخير إن قَدَر على ذلك فقال حسبِي.
-
+= I have no help in anything that has befallen you, except that Unays, the elephant's keeper, is a friend of mine. I will send to him, commend you to him, impress on him your right, and ask him to seek permission for you with the king, so that you may speak to him as you see fit, and he will intercede for you with him for good if he is able." He said: "That is enough for me."
 > فبعث ذو نَفْر إلى أنَيس، فقال له: إن عبد المطلب سيد قريش، وصاحب عَيْن مكة، ويطعم الناس بالسهل، والوحوش في رؤوس الجبال، وقد أصاب له الملك مائتي بعير، فاسْتَأْذنْ له عليه، وانفعه عنده بما استطعت فقال: أَفْعَلُ.
+= Dhū Nafar sent to Unays and said to him: "ʿAbd al-Muṭṭalib is the chief of Quraysh and master of the spring of Mecca; he feeds people in the plain and wild animals on the mountain tops. The king has seized two hundred camels of his; so seek permission for him with him and benefit him with him as much as you can." He said: "I will do it."
 > فكلم أُنيس أبرهة، فقال له: أيها الملك، هذا سيد قريش ببابك، يستأذن عليك، وهو صاحب عَيْن مكة، يطعم الناس بالسهل، والوحوش في رؤوس الجبال فأْذَنْ له عليك، فيكلمَك في حاجته. قال: فأذن له أبرهة.
+= Unays spoke to Abraha and said: "O king, this is the chief of Quraysh at your door, seeking permission to see you; he is master of the spring of Mecca, who feeds people in the plain and wild animals on the mountain tops. So give him permission to come to you, that he may speak to you of his need." He said: so Abraha gave him permission.
+~ He went with some of his sons to the camp and visited his friend Dhū Nafar in captivity, who could do nothing himself but asked the elephant-keeper Unays to introduce him. Unays told Abraha that the chief of Quraysh, keeper of Mecca's spring, who feeds people on the plains and beasts on the mountaintops, was at the door, and Abraha admitted him.
+
 > وكان عبد المطلب أَوسم الناس، وأعظمهم وأجملهم، فلما رآه أبرهة أَجَلَّه، وأعظمه عن أن يجلسه تحته فنزل أبرهة عن سريره، فجلس على بساطه وأجلسه معه عليه إلى جنبه. ثم قال لتَرجمانه: قل له: حاجَتك؟
+= ʿAbd al-Muṭṭalib was the most handsome of people, the most imposing and the most beautiful. When Abraha saw him, he honoured him and held him too great to seat him below himself; so Abraha came down from his throne, sat on his carpet and seated him with him on it beside him. Then he said to his interpreter: "Say to him: Your need?"
 > فقال له ذلك الترجمان، فقال: حاجتي أن يردّ عليّ الملك مائتي بعير أصابها لي.
+= The interpreter said that to him, and he said: "My need is that the king return to me two hundred camels he has seized from me."
 > فلما قال له ذلك، قال أبرهة لترجمانه: قل له لقد كنتَ أعجبتَني حين رأيتك، ثم قد زهِدْتُ فيك حين كلمتني، أتكلمني في مائتي بعير أصبتُها لك، وتترك بيتاً هو دينك ودين آبائك، قد جئتُ لهدمه؟ لا تكلمني فيه!.
-
+= When he said that, Abraha said to his interpreter: "Say to him: You impressed me when I saw you, then I lost interest in you when you spoke to me. Do you speak to me about two hundred camels I have seized from you, and leave a House which is your religion and the religion of your fathers, which I have come to demolish? You do not speak to me about it!"
 > قال له عبد المطلب: إني أنا رب الإبل، وإنّ للبيت رباً سيمنعه. قال: ما كان ليمتنع مني! قال أنت وذاك. فردّ عليه إبله.
+= ʿAbd al-Muṭṭalib said to him: "I am the lord of the camels, and the House has a Lord who will protect it." He said: "It would not be protected from me!" He said: "That is between you and Him." So he returned his camels to him.
 > وانصرف عبد المطلب إلى قريش، فأخبرهم الخبر، وأمرهم بالخروج من مكة والتحرّز في شَعَف الجبال والشِّعاب، تخوفاً عليهم مَعرّة الجيش.
+= ʿAbd al-Muṭṭalib went back to Quraysh and told them the news, and ordered them to leave Mecca and take refuge on the mountain peaks and in the ravines, fearing for them the army's ravages.
+~ ʿAbd al-Muṭṭalib's dignity so impressed Abraha that he came down from his throne and sat beside him. Asked his need, he asked only for his camels; Abraha said his respect had vanished — he spoke of camels and not of the House of his religion. "I am the owner of the camels; the House has a Lord who will protect it." "He cannot protect it from me." "That is between you and Him." The camels were returned, and ʿAbd al-Muṭṭalib told Quraysh to take refuge in the mountains and ravines from the army.
+
 > ثم قام عبد المطلب فأخذ بحلْقة باب الكعبة، وقام معه نفر من قريش، يدعون الله ويستنصرونه على أبرهة وجنده، فقال عبد المطلب وهو آخذ بحلقة باب الكعبة:
-
+= Then ʿAbd al-Muṭṭalib stood and took hold of the ring of the Kaʿba's door, and a group of Quraysh stood with him, calling on Allah and seeking His help against Abraha and his troops. ʿAbd al-Muṭṭalib said, holding the ring of the Kaʿba's door: [verse not shown at the source]
 > يقول: أي: شيء ما بدالك، لم تكن تفعله بنا. والحِلال: جمع حِلّ. والمِحال: القوّة. وقيل: إن عبد المطلب لما أخذ بحلقة باب الكعبة قال:
-
+= He means: whatever seems right to You — You would not do it to us. Al-ḥilāl is the plural of ḥill, and al-miḥāl is strength. It is also said that when ʿAbd al-Muṭṭalib took hold of the ring of the Kaʿba's door, he said: [verse not shown at the source]
 > وقال عكرمة بن عامر بن هاشم بن عبد مناف بن عبد الدار بن قصي:
-
+= And ʿIkrima ibn ʿĀmir ibn Hāshim ibn ʿAbd Manāf ibn ʿAbd ad-Dār ibn Quṣayy said: [verse not shown at the source]
 > قال ابن إسحاق: ثم أرسل عبد المطلب حلقة باب الكعبة، ثم انطلق هو ومن معه من قريش إلى شَعَف الجبال، فتحرّزوا فيها، ينتظرون ما أبرهة فاعل بمكة إذا دخلها.
-
+= Ibn Isḥāq said: Then ʿAbd al-Muṭṭalib let go of the ring of the Kaʿba's door, then he and those of Quraysh with him went to the mountain peaks and took refuge there, waiting to see what Abraha would do in Mecca when he entered it.
 > فلما أصبح أبرهة تهيأ لدخول مكة، وهيأ فيله، وعبأ جيشه، وكان اسم الفيل محموداً، وأبرهة مجمع لهدم البيت، ثم الانصراف إلى اليمن.
-> فلما وجهوا الفيل إلى مكة، أقبل نُفَيْل بن حبيب، حتى قام إلى جنب الفيل، ثم أخذ بأُذنه فقال له: ابرك محمود، وارجع راشداً من حيث جئت، فإنك في بلد الله الحرام. ثم أرسل أذنه، فبرك الفيل. وخرج نُفَيل ابن حبيب يشتدّ، حتى أصعد في الجبل.
-> وضربوا الفيل ليقوم فأبى، فضربوا في رأسه بالطبرزِين ليقوم فأبى فأدخلوا محاجِن لهم في مراقه، فبزغوه بها ليقوم، فأبى، فوجهوه راجعاً إلى اليمن، فقام يُهَروِل، ووجهوه إلى الشام، ففعل مثل ذلك، ووجهوه إلى المشرق، ففعل مثل ذلك، ووجهوه إلى مكة فبرك.
-> وأرسل الله عليهم طيراً من البحر، أمثال الخطاطيف والبَلَسان، مع كل طائر منها ثلاثة أحجار: حجر في مِنقاره، وحجران في رجليه، أمثال الحِمَّص والعَدَس، لا تصيب منهم أحداً إلا هلك وليس كلّهم أصابتْ.
-> وخرجوا هاربين يبتدرون الطريق التي جاؤوا منها، ويسألون عن نفيل بن حبيب، ليدلهم على الطريق إلى اليمن. فقال نفيل بن حبيب حين رأى ما أنزل الله بهم من نقمته:
+= In the morning Abraha prepared to enter Mecca, readied his elephant and arrayed his army. The elephant's name was Maḥmūd. Abraha was resolved to demolish the House and then return to Yemen.
+~ Holding the ring of the Kaʿba's door, ʿAbd al-Muṭṭalib and other Qurashīs prayed for help against Abraha, in verses the page does not show ("ḥilāl" in them means dwellings, "miḥāl" strength); ʿIkrima ibn ʿĀmir also composed lines. Then they withdrew to the peaks to watch. In the morning Abraha prepared his army and his elephant, named Maḥmūd, to destroy the House and go home.
 
+> فلما وجهوا الفيل إلى مكة، أقبل نُفَيْل بن حبيب، حتى قام إلى جنب الفيل، ثم أخذ بأُذنه فقال له: ابرك محمود، وارجع راشداً من حيث جئت، فإنك في بلد الله الحرام. ثم أرسل أذنه، فبرك الفيل. وخرج نُفَيل ابن حبيب يشتدّ، حتى أصعد في الجبل.
+= When they turned the elephant towards Mecca, Nufayl ibn Ḥabīb came forward until he stood beside the elephant, then took hold of its ear and said: "Kneel, Maḥmūd, and go back rightly guided whence you came, for you are in the Sacred Land of Allah." Then he let go of its ear, and the elephant knelt. Nufayl ibn Ḥabīb went off running until he climbed the mountain.
+> وضربوا الفيل ليقوم فأبى، فضربوا في رأسه بالطبرزِين ليقوم فأبى فأدخلوا محاجِن لهم في مراقه، فبزغوه بها ليقوم، فأبى، فوجهوه راجعاً إلى اليمن، فقام يُهَروِل، ووجهوه إلى الشام، ففعل مثل ذلك، ووجهوه إلى المشرق، ففعل مثل ذلك، ووجهوه إلى مكة فبرك.
+= They beat the elephant to make it get up, but it refused. They struck its head with axes to make it get up, but it refused. They put their hooked staffs into its underbelly and gashed it to make it get up, but it refused. They turned it back towards Yemen and it got up trotting; they turned it towards Syria and it did the same; they turned it towards the East and it did the same; they turned it towards Mecca and it knelt.
+> وأرسل الله عليهم طيراً من البحر، أمثال الخطاطيف والبَلَسان، مع كل طائر منها ثلاثة أحجار: حجر في مِنقاره، وحجران في رجليه، أمثال الحِمَّص والعَدَس، لا تصيب منهم أحداً إلا هلك وليس كلّهم أصابتْ.
+= Allah sent upon them birds from the sea like swallows and balasān, each bird with three stones — one in its beak and two in its feet — like chickpeas and lentils. They struck none of them but he perished; and they did not strike all of them.
+> وخرجوا هاربين يبتدرون الطريق التي جاؤوا منها، ويسألون عن نفيل بن حبيب، ليدلهم على الطريق إلى اليمن. فقال نفيل بن حبيب حين رأى ما أنزل الله بهم من نقمته:
+= They went out fleeing, racing for the road by which they had come, and asking for Nufayl ibn Ḥabīb to guide them on the road to Yemen. Nufayl ibn Ḥabīb said, when he saw the vengeance Allah had sent down on them: [verse not shown at the source]
 > وقال أيضاً:
+= And he also said: [verse not shown at the source]
+~ As they faced the elephant toward Mecca, Nufayl whispered in its ear, "Kneel, Maḥmūd, and go back safely — you are in Allah's Sacred Land", and ran up the mountain. The elephant knelt; beatings, axe blows to its head and hooks in its belly could not make it rise toward Mecca, though it trotted willingly toward Yemen, Syria or the east. Allah sent sea-birds like swallows, each carrying three stones the size of chickpeas or lentils — one in its beak, two in its claws — and everyone struck died, though not all were struck. The survivors fled, looking for Nufayl to guide them home, while he mocked them in verse.
 
 > فخرجوا يتساقطون بكل طريق، ويهلِكون بكل مَهْلِك على كل سَهْل، وأصيب أَبرهة في جسده، وخرجوا به معهم يسقط أَنْمُلَةً أنملة، كلما سقطت منه أنملة أتبعتها منه مِدّةً تمث قيحاً ودماً حتى قدِموا به صنعاء وهو مثل فرخ الطائر، فما مات حتى انصدع صدره عن قلبه فيما يزعمون.
+= They went out falling on every road and perishing at every place of perishing on every plain. Abraha was struck in his body, and they carried him out with them, shedding finger-joint by finger-joint; whenever a finger-joint fell from him, a discharge followed it oozing pus and blood, until they brought him to Ṣanʿāʾ like a fledgling bird; and he did not die until his chest split open over his heart, as they claim.
 > وقال الكلبي ومقاتل بن سليمان ـ يزيد أحدهما وينقص ـ: سبب الفيل ما رُوي أن فِتْية من قريش خرجوا تجاراً إلى أرض النجاشيّ، فنزلوا على ساحل البحر إلى بِيعة للنصارى، تسميها النصارى الهَيْكل، فأوقدوا ناراً لطعامهم وتركوها وارتحلوا فهبت ريح عاصف على النار فأضرمت البِيعة ناراً، فاحترقت فأتى الصرِيخ إلى النجاشي فأخبره، فاستشاط غضباً.
+= Al-Kalbī and Muqātil ibn Sulaymān said — one adding and the other omitting: the cause of the Elephant is what is narrated that some young men of Quraysh went out as merchants to the land of the Negus. They stopped on the seashore by a Christian church which the Christians called al-Haykal, lit a fire for their food, left it and departed. A violent wind blew on the fire and set the church ablaze, and it burned. The cry came to the Negus and told him, and he flared up in anger.
 > فأتاه أبرهة بن الصَّبَّاح وحُجْر بن شُرَحْبيلَ وأبو يَكْسومَ الكِنْديون وضمنوا له إحراق الكعبة وسَبْي مكة.
+= Abraha ibn aṣ-Ṣabbāḥ, Ḥujr ibn Shuraḥbīl and Abū Yaksūm, the Kindīs, came to him and guaranteed him the burning of the Kaʿba and the taking captive of Mecca.
 > وكان النجاشيّ هو الملك، وأبرهةُ صاحب الجيش، وأبو يكسوم نديم الملك، وقيل وزيره، وحُجْر بن شُرَحبيل من قوّاده. وقال مجاهد: أبو يكسوم هو أبرهة ابن الصباح. فساروا ومعهم الفيل. قال الأكثرون: هو فيل واحد. وقال الضحاك: هي ثمانية فِيَلَة.
+= The Negus was the king, Abraha the commander of the army, Abū Yaksūm the king's companion — it is also said his vizier — and Ḥujr ibn Shuraḥbīl one of his commanders. Mujāhid said: Abū Yaksūm is Abraha ibn aṣ-Ṣabbāḥ. They marched with the elephant. Most said: it was one elephant. Aḍ-Ḍaḥḥāk said: there were eight elephants.
 > ونزلوا بذي المَجاز، واستاقوا سَرْح مكة، وفيها إبل عبد المطلب. وأتى الراعي نذيراً، فصعد الصفا، فصاح: واصباحاه! ثم أخبر الناس بمجيء الجيش والفيل. فخرج عبد المطلب، وتوجه إلى أبرهة، وسأله في إبله. واختُلِف في النجاشيّ، هل كان معهم فقال قوم كان معهم. وقال الأكثرون: لم يكن معهم.
+= They camped at Dhū al-Majāz and drove off the grazing herds of Mecca, among them ʿAbd al-Muṭṭalib's camels. The herdsman came as a warner, climbed aṣ-Ṣafā and cried, "Wā ṣabāḥāh!" then told the people of the coming of the army and the elephant. ʿAbd al-Muṭṭalib went out, set off to Abraha and asked him about his camels. There is disagreement about the Negus — whether he was with them; some said he was with them, but most said he was not.
+~ They dropped dead along every road; Abraha's body fell apart joint by joint, oozing pus, and he reached Ṣanʿāʾ like a featherless chick before his chest burst open, it is said. Al-Kalbī and Muqātil give another cause: young Qurashī traders lit a cooking fire by a church on the Abyssinian coast, and the wind spread it and burned the church; the enraged Negus was promised the burning of the Kaʿba and enslavement of Mecca by Abraha ibn aṣ-Ṣabbāḥ, Ḥujr ibn Shuraḥbīl and Abū Yaksūm (whom Mujāhid identifies with Abraha). They came with one elephant, or eight (aḍ-Ḍaḥḥāk), camped at Dhū al-Majāz and took Mecca's herds, including ʿAbd al-Muṭṭalib's camels; a herdsman raised the alarm from aṣ-Ṣafā, and ʿAbd al-Muṭṭalib went to Abraha. Most say the Negus himself was not there.
 
 > ونظر أهل مكة بالطير قد أقبلت من ناحية البحر فقال عبد المطلب: إن هذه الطير غريبة بأرضنا، وما هي بنَجدية ولا تِهامية ولا حجازية» وإنها أشباه اليعاسيب.
+= The people of Mecca looked at the birds that had come from the direction of the sea, and ʿAbd al-Muṭṭalib said: "These birds are strange in our land; they are not of Najd, nor of Tihāma, nor of the Ḥijāz." They resembled drone-bees (yaʿāsīb).
 > وكان في مناقيرها وأرجلها حجارة فلما أطلت على القوم ألقتها عليهم، حتى هلكوا.
+= In their beaks and feet were stones; when they overlooked the people, they threw them on them until they perished.
 > قال عطاء بن أبي رباح: جاءت الطير عشية فباتت، ثم صبحتهم بالغداة فرمتهم.
+= ʿAṭāʾ ibn Abī Rabāḥ said: the birds came in the evening and spent the night, then came at them in the morning and pelted them.
 > وقال الكلبيّ: في مناقيرها حصًى كحصى الخَذْف، أمام كل فرقة طائر يقودها، أحمر المِنقار، أسود الرأس، طويل العنق.
+= Al-Kalbī said: in their beaks were pebbles like slinging-pebbles; in front of each flock was a bird leading it, red-beaked, black-headed, long-necked.
 > فلما جاءت عسكر القوم وتوافت، أهالت ما في مناقيرها على من تحتها، مكتوب على كل حجر اسم صاحبه المقتول به.
+= When they came to the people's camp and gathered over it, they poured what was in their beaks on those beneath them; on each stone was written the name of the one who would be killed by it.
+~ Meccans saw birds coming from the sea, which ʿAbd al-Muṭṭalib said were foreign to Najd, Tihāma and the Ḥijāz, like large bees; they dropped stones from beaks and claws until the army perished. ʿAṭāʾ says they arrived at evening and struck at dawn. Al-Kalbī: each flock was led by a red-beaked, black-headed, long-necked bird, and each pebble was inscribed with the name of the man it would kill.
 
 > وقيل: كان على كل حجر مكتوب: من أطاع الله نجا، ومن عصاه غَوَى. ثم انصاعت راجعة من حيث جاءت.
+= It is also said: on each stone was written: "Whoever obeys Allah is saved, and whoever disobeys Him goes astray." Then they wheeled back whence they had come.
 > وقال العَوفيّ: سألت عنها أبا سعيد الخدرِي، فقال: حمام مكة منها.
+= Al-ʿAwfī said: I asked Abū Saʿīd al-Khudrī about them, and he said: the pigeons of Mecca are of them.
 > وقيل: كان يقع الحجر على بيضة أحدهم فيخرقها، ويقع في دِماغه، ويخرق الفيلَ والدابة. ويغيب الحجر في الأرض من شدّة وقعه.
+= It is also said: a stone would fall on one of their helmets and pierce it, fall into his brain, and pierce the elephant and the mount; and the stone would disappear into the ground from the force of its fall.
 > وكان أصحاب الفيل ستين ألفاً، لم يرجع منهم أحد إلا أميرهم، رجع ومعه شِرذمة لطيفة. فلما أخبروا بما رأوا هلكوا.
+= The people of the Elephant were sixty thousand; none of them returned except their commander, who returned with a small band. When they told what they had seen, they perished.
 > وقال الواقديّ: أبرهة جد النجاشي الذي كان في زمان رسول الله صلى الله عليه وسلم، وأبرهة هو الأشرم، سمي بذلك لأنه تفاتن مع أرياط، حتى تزاحفا، ثم اتفقا على أن يلتقيا بشخصيهما، فمن غَلَب فله الأمر.
+= Al-Wāqidī said: Abraha was the grandfather of the Negus who was in the time of the Messenger of Allah ﷺ. Abraha is al-Ashram (the split-faced). He was so named because he contended with Aryāṭ until they advanced on each other; then they agreed to meet in person, so that whoever won would have the rule.
+~ Or each stone read "Whoever obeys Allah is saved; whoever disobeys Him is lost"; then the birds flew off. Abū Saʿīd said Mecca's pigeons descend from them. A stone would pierce a helmet, the brain, the elephant and the mount, then bury itself in the ground. The army numbered sixty thousand; only the commander and a few returned, and they died after telling their story. Al-Wāqidī: Abraha, grandfather of the Negus of the Prophet's time, was called al-Ashram ("split-face") after his duel with Aryāṭ for the leadership.
 
 > فتبارزا ـ وكان أَرْياطُ جسيماً عظيماً، في يده حربة، وأبرهة قصيراً حادِراً، حليماً ذا دين في النصرانية، ومع أبرهة وزير له يقال له عِتْوَدَة ـ فلما دنوا ضرب أرياط بحربته رأس أبرهة، فوقعت على جبينه، فشرمت عينه وأنفه وجبِينه وشفته فلذلك سُمِّي الأشرم. وحمل عِتْودة على أرياط فقتله.
+= They dueled — Aryāṭ was huge and massive, with a spear in his hand; Abraha was short and stout, forbearing, devout in Christianity, and with Abraha was a vizier of his called ʿItwada. When they drew near, Aryāṭ struck Abraha's head with his spear; it fell on his forehead and split his eye, nose, forehead and lip; that is why he was called al-Ashram. ʿItwada charged Aryāṭ and killed him.
 > فاجتمعت الحبشة لأبرهة فغضب النجاشيّ، وحلف ليَجُزَّنَّ ناصية أبرهة، ويطأن بلاده.
+= The Abyssinians rallied to Abraha. The Negus grew angry and swore he would shear Abraha's forelock and trample his land.
 > فجز أبرهة ناصيته وملأ مِزوداً من تراب أرضه، وبعث بهما إلى النجاشيّ، وقال: إنما كان عبدَك، وأنا عبدُك، وأنا أقْوَمُ بأمر الحبشة، وقد جززت ناصيتي، وبعثت إليك بتراب أرضي، لتطأه وتبرّ في يمينك فرضي عنه النجاشيّ.
+= So Abraha sheared his forelock, filled a provision-bag with the soil of his land, and sent them both to the Negus, saying: "He was only your slave, and I am your slave, and I am better at managing the affairs of Abyssinia. I have sheared my forelock and sent you the soil of my land, so that you may trample it and fulfil your oath." So the Negus was pleased with him.
 > ثم بنى أبرهة كنيسة بصنعاء، ليصرف إليها حج العرب على ما تقدّم.
+= Then Abraha built a church in Ṣanʿāʾ to turn the Arabs' pilgrimage to it, as has preceded.
 > الرابعة: قال مقاتل: كان عام الفيل قبل مولد النبيّ صلى الله عليه وسلم بأربعين سنة.
+= The fourth: Muqātil said: the Year of the Elephant was forty years before the birth of the Prophet ﷺ.
+~ The giant Aryāṭ's spear split Abraha's eye, nose, forehead and lip — hence the name — before Abraha's aide ʿItwada killed Aryāṭ. The Abyssinians backed Abraha; the angry Negus swore to shave his forelock and trample his land, so Abraha sent his own shaved forelock and a bag of his soil, calling himself the Negus's servant and the abler ruler, and was forgiven. Then he built his church in Ṣanʿāʾ. Fourth issue, dating: Muqātil put the Year of the Elephant forty years before the Prophet's birth,
 
+@ الأشرم | al-Ashram | split-faced (Abraha's nickname)
 > وقال الكلبي وعُبيد بن عمير: كان قبل مولد النبيّ صلى الله عليه وسلم بثلاث وعشرين سنة. والصحيح ما روي عن النبيّ صلى الله عليه وسلم أنه قال:
-
+= Al-Kalbī and ʿUbayd ibn ʿUmayr said: it was twenty-three years before the birth of the Prophet ﷺ. What is correct is what is narrated from the Prophet ﷺ that he said:
 > " ولدت عام الفِيل "
-
+= "I was born in the Year of the Elephant."
 > وروي عنه أنه قال:
-
+= And it is narrated from him that he said:
 > " يومَ الفيل "
-
+= "on the Day of the Elephant."
 > حكاه الماوردِيّ في التفسير له. وقال في كتاب أعلام النبوّة: ولِد رسول الله صلى الله عليه وسلم يوم الاثنين الثاني عشر من ربيع الأوّل، وكان بعد الفيل بخمسين يوماً.
+= Al-Māwardī related it in his tafsīr. And he said in the book Aʿlām an-Nubuwwa: The Messenger of Allah ﷺ was born on Monday the twelfth of Rabīʿ al-Awwal, and it was fifty days after the Elephant.
+~ al-Kalbī and ʿUbayd ibn ʿUmayr twenty-three; but the correct view is the Prophet's ﷺ own saying that he was born in the Year — or on the Day — of the Elephant. Al-Māwardī dates his birth to Monday 12 Rabīʿ al-Awwal, fifty days after the Elephant,
+
 > ووافق من شهور الروم العشرين من أسباط، في السنة الثانية عشرة من ملك هُرْمُز بن أنوشِروان.
-
+= It coincided, of the Roman months, with the twentieth of Asbāṭ (Shubāṭ), in the twelfth year of the reign of Hurmuz son of Anūshirwān.
 > قال: وحكى أبو جعفر الطبريّ أن مولد النبيّ صلى الله عليه وسلم كان لاثنتين وأربعين سنة من ملك أنوشروان.
+= He said: Abū Jaʿfar aṭ-Ṭabarī related that the birth of the Prophet ﷺ was in the forty-second year of the reign of Anūshirwān.
 > وقد قيل: إنه عليه السلام حملت به أمه آمنة في يوم عاشوراء من المحرّم، وولد يوم الاثنين لاثنتي عشرة ليلة خلت من شهر رمضان فكانت مدّة حمله ثمانية أشهر كَمَلاً ويومين من التاسع.
+= It has also been said that his mother Āmina conceived him, peace be upon him, on the day of ʿĀshūrāʾ of Muḥarram, and he was born on Monday when twelve nights of the month of Ramaḍān had passed; so the period of his gestation was eight full months and two days of the ninth.
 > وقيل: إنه ولد يوم عاشوراء من شهر المحرم حكاه ابن شاهين أبو حفص، في فضائل يوم عاشوراء له.
+= It is also said that he was born on the day of ʿĀshūrāʾ of the month of Muḥarram; Ibn Shāhīn Abū Ḥafṣ related it in his "Merits of the Day of ʿĀshūrāʾ".
 > ابن العربيّ: «قال ابن وهب عن مالك: ولد رسول الله صلى الله عليه وسلم عام الفيل، وقال قيس بن مَخْرمة: ولدت أنا ورسول الله صلى الله عليه وسلم عام الفيل.
+= Ibn al-ʿArabī: "Ibn Wahb said from Mālik: The Messenger of Allah ﷺ was born in the Year of the Elephant. Qays ibn Makhrama said: I and the Messenger of Allah ﷺ were born in the Year of the Elephant.
+~ 20 February in the twelfth year of Hormizd son of Anūshirwān (aṭ-Ṭabarī: the forty-second year of Anūshirwān). Other reports: conceived on ʿĀshūrāʾ and born 12 Ramaḍān after eight months and two days; or born on ʿĀshūrāʾ itself (Ibn Shāhīn). Mālik said he was born in the Year of the Elephant, and Qays ibn Makhrama said he was born the same year.
+
 > وقد روى الناس عن مالك أنه قال: من مروءة الرجل ألاَّ يُخْبِر بسنه لأنه إن كان صغيراً استحقروه وإن كان كبيراً استهرموه.
-
+= People have narrated from Mālik that he said: It is part of a man's manly virtue that he does not tell his age, because if he is young they think little of him, and if he is old they consider him senile.
 > وهذا قول ضعيف لأن مالكاً لا يخبر بسنّ رسول الله صلى الله عليه وسلم ويكتم سِنه وهو من أعظم العلماء قدوةً به. فلا بأس بأن يخبر الرجل بسنه كان كبيراً أو صغيراً».
+= This is a weak saying, because Mālik would not tell the age of the Messenger of Allah ﷺ and conceal his own age, when he is among the greatest of scholars in following him. So there is no harm in a man telling his age, whether he is old or young."
 > وقال عبد الملك بن مروان لعتاب بن أَسِيد: أنت أكبر أم النبيّ صلى الله عليه وسلم؟
+= ʿAbd al-Malik ibn Marwān said to ʿAttāb ibn Asīd: "Are you older or the Prophet ﷺ?"
 > فقال: النبيّ صلى الله عليه وسلم أكبر مني، وأنا أسنّ منه ولد النبيّ صلى الله عليه وسلم عام الفيل، وأنا أدركت سائسه وقائده أعميين مُقْعدين يستطعمان الناس، وقيل لبعض القضاة: كم سنك؟
+= He said: "The Prophet ﷺ is greater than me, and I am older than him. The Prophet ﷺ was born in the Year of the Elephant, and I saw its keeper and its driver blind and crippled, begging food from people." Some judge was asked: "How old are you?"
 > قال: سنّ عَتَّاب بن أَسِيد حين ولاه النبيّ صلى الله عليه وسلم مكة وكان سنه يومئذٍ دون العشرين.
-> الخامسة: قال علماؤنا: كانت قصة الفِيل فيما بعدُ من معجزات النبيّ صلى الله عليه وسلم، وإن كانت قبله وقبل التحدّي لأنها كانت توكيداً لأمره، وتمهيداً لشأنه.
+= He said: "The age of ʿAttāb ibn Asīd when the Prophet ﷺ appointed him over Mecca" — and his age then was under twenty.
+~ Ibn al-ʿArabī rejects a report that Mālik thought it unmanly to state one's age, since Mālik freely gave the Prophet's age and followed him closely; there is no harm in saying one's age. Asked by ʿAbd al-Malik whether he or the Prophet ﷺ was "older" (akbar), ʿAttāb ibn Asīd said: the Prophet is greater, I am older — he was born in the Year of the Elephant, and I saw its keeper and driver blind and crippled, begging. A judge, asked his age, cleverly replied: "ʿAttāb's age when the Prophet ﷺ made him governor of Mecca" — under twenty.
 
+> الخامسة: قال علماؤنا: كانت قصة الفِيل فيما بعدُ من معجزات النبيّ صلى الله عليه وسلم، وإن كانت قبله وقبل التحدّي لأنها كانت توكيداً لأمره، وتمهيداً لشأنه.
+= The fifth: Our scholars said: the story of the Elephant was afterwards among the miracles of the Prophet ﷺ, even though it was before him and before the challenge, because it was a confirmation of his affair and a preparation for his standing.
 > ولما تلا عليهم رسول الله صلى الله عليه وسلم هذه السورة، كان بمكة عدد كثير ممن شهد تلك الوقعة ولهذا قال: «ألم تر».
+= When the Messenger of Allah ﷺ recited this sūrah to them, there were many people in Mecca who had witnessed that event; that is why He said "Have you not seen."
 > ولم يكن بمكة أحد إلا وقد رأى قائد الفيل وسائقه أعميين يتكففان الناس.
+= There was no one in Mecca who had not seen the elephant's driver and its keeper blind, begging from people.
 > وقالت عائشة رضي الله عنها مع حداثة سنها: لقد رأيت قائد الفيل وسائقه أعميين يستطعمان الناس.
+= ʿĀʾisha, may Allah be pleased with her, despite her young age, said: "I saw the elephant's driver and its keeper blind, begging food from people."
 > وقال أبو صالح: رأيت في بيت أمّ هانىء بنت أبي طالب نحواً من قفيزين من تلك الحجارة، سوداً مخططة بحمرة.
+= Abū Ṣāliḥ said: I saw in the house of Umm Hāniʾ bint Abī Ṭālib about two qafīz of those stones, black, streaked with red.
+~ Fifth: scholars count the Elephant among the Prophet's ﷺ miracles, though it came before his mission, because it confirmed and prepared for his cause. When he recited the sūrah, many Meccans had witnessed it — hence "Have you not seen" — and everyone had seen the elephant's driver and keeper blind and begging; even young ʿĀʾisha saw them. Abū Ṣāliḥ saw about two measures of the stones, black streaked with red, in Umm Hāniʾ's house.
 
 ### 2
 > قوله تعالى: { أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ } أي في إبطال وتضييع لأنهم أرادوا أن يكيدوا قُريشاً بالقتل والسبي، والبيت بالتخريب والهدم.
+= His words, Exalted: "Did He not make their plan go astray (fī taḍlīl)?" — that is, into nullification and waste, because they wanted to plot against Quraysh with killing and captivity, and against the House with ruin and demolition.
 > فحُكِي عن عبد المطلب أنه بعث ابنه عبد الله على فرس له، ينظر ما لَقُوا من تلك الطير، فإذا القوم مُشَدَّخين جميعاً، فرجع يركض فرسه، كاشفاً عن فخذه، فلما رأى ذلك أبوه قال: إن ابني هذا أفرس العرب. وما كشف عن فخذه إلا بشيراً أو نذيراً. فلما دنا من ناديهم بحيث يُسْمِعهم الصوت، قالوا: ما وراءك؟ قال: هلكوا جميعاً. فخرج عبد المطلب وأصحابه، فأخذوا أموالهم.
+= It is related of ʿAbd al-Muṭṭalib that he sent his son ʿAbd Allāh on a horse of his to see what they had met from those birds; and lo, the people were all crushed. He came back galloping his horse, his thigh uncovered. When his father saw that, he said: "This son of mine is the best horseman of the Arabs; he has not uncovered his thigh except as a bearer of good news or a warner." When he came near their gathering, where they could hear his voice, they said: "What is behind you?" He said: "They have all perished." So ʿAbd al-Muṭṭalib and his companions went out and took their property.
 > وكانت أموال بني عبد المطلب منها، وبها تكاملت رياسة عبد المطلب لأنه احتمل ما شاء من صفراء وبيضاء، ثم خرج أهل مكة بعده ونهبوا.
+= The wealth of Banū ʿAbd al-Muṭṭalib was from it, and by it ʿAbd al-Muṭṭalib's leadership was completed, because he carried off what he wished of gold and silver; then the people of Mecca went out after him and plundered.
 > وقيل: إن عبد المطلب حفر حفرتين فملأهما من الذهب والجوهر، ثم قال لأبي مسعود الثقفيّ ـ وكان خليلاً لعبد المطلب ـ: اختر أيهما شئت.
+= It is also said that ʿAbd al-Muṭṭalib dug two pits and filled them with gold and jewels, then said to Abū Masʿūd ath-Thaqafī — who was a close friend of ʿAbd al-Muṭṭalib —: "Choose whichever of them you wish."
 > ثم أصاب الناس من أموالهم حتى ضاقوا ذرعاً، فقال عبد المطلب عند ذلك:
+= Then people took of their property until they could hold no more. At that ʿAbd al-Muṭṭalib said: [verse not shown at the source]
+~ "Did He not make their plot go astray" — bring to nothing their plan to kill and enslave Quraysh and destroy the House. ʿAbd al-Muṭṭalib sent his son ʿAbd Allāh to look; he found them all crushed and galloped back bare-thighed — a sign of urgent news — crying that all had perished. ʿAbd al-Muṭṭalib took what gold and silver he wished from their camp, which founded his clan's wealth and sealed his leadership; others then plundered. He is said to have filled two pits with gold and jewels and let his friend Abū Masʿūd of Thaqīf choose one, and people took more than they could carry.
 
+@ تضليل | taḍlīl | leading astray; bringing to nothing
 > قال ابن إسحاق: ولما ردّ الله الحَبَشة عن مكة عَظَّمت العرب قريشاً، وقالوا: هم أهل الله، قاتل الله عنهم، وكفاهم مؤونة عدوّهم. وقال عبد الله بن عمرو بن مخزوم، في قصة أصحاب الفيل:
-
+= Ibn Isḥāq said: When Allah drove the Abyssinians back from Mecca, the Arabs honoured Quraysh and said: "They are the people of Allah; Allah fought for them and spared them the burden of their enemy." ʿAbd Allāh ibn ʿAmr ibn Makhzūm said, about the story of the people of the Elephant: [verse not shown at the source]
 > والمكركس: المنكوس المطروح.
+= Al-mukarkas is the overturned, the thrown down.
+~ Ibn Isḥāq: after this the Arabs revered Quraysh as "Allah's people", for whom Allah had fought; poets celebrated the enemy's overthrow.
 
 ### 3
 > قال سعيد بن جبير: كانت طيراً من السماء لم يُرَ قبلها ولا بعدها مثلها.
+= Saʿīd ibn Jubayr said: they were birds from the sky, the like of which had not been seen before or after.
 > وروى جويبِر عن الضحاك عن ابن عباس، قال: سمعت رسول الله صلى الله عليه وسلم يقول:
-
+= Juwaybir narrated from aḍ-Ḍaḥḥāk from Ibn ʿAbbās, who said: I heard the Messenger of Allah ﷺ say:
 > " إنها طير بين السماء والأرض تُعَشِّشُ وتُفَرِّخ "
-
+= "They are birds between the sky and the earth that nest and hatch."
 > وعن ابن عباس: كانت لها خراطيم كخراطيم الطير، وأكف كأكف الكلاب.
+= And from Ibn ʿAbbās: they had snouts like birds' bills, and paws like dogs' paws.
 > وقال عِكرمة: كانت طيراً خُضْراً، خرجت من البحر، لها رؤوس كرؤوس السباع. ولم تُر قبل ذلك ولا بعده. وقالت عائشة رضي الله عنها: هي أشبه شيء بالخطاطيف. وقيل: بل كانت أشباه الوطاويط، حمراء وسوداء. وعن سعيد بن جبير أيضاً: هي طير خُضْر لها مناقير صُفْر. وقيل: كانت بِيضاً.
+= ʿIkrima said: they were green birds that came out of the sea, with heads like the heads of beasts of prey, not seen before or after. ʿĀʾisha, may Allah be pleased with her, said: they are most like swallows. It is also said: rather they were like bats, red and black. Also from Saʿīd ibn Jubayr: they were green birds with yellow beaks. It is also said: they were white.
 > وقال محمد بن كعب: هي طير سود بحرية، في مناقيرها وأظفارها الحجارة.
+= Muḥammad ibn Kaʿb said: they were black sea birds, with stones in their beaks and claws.
+~ Descriptions of the birds vary: heavenly birds never seen before or since (Saʿīd ibn Jubayr); birds that nest between sky and earth (a weak report from Ibn ʿAbbās); with bird-bills and dog-like paws; green sea-birds with predators' heads (ʿIkrima); like swallows (ʿĀʾisha); like red and black bats; green with yellow beaks; white; or black sea-birds carrying stones in beak and claw (Muḥammad ibn Kaʿb).
+
 > وقيل: إنها العنقاء المُغْرِب التي تضرب بها الأمثال قال عِكرمة: «أبابِيل» أي مجتمعة. وقيل: متتابعة، بعضها في إثر بعض قاله ابن عباس ومجاهد.
+= It is also said: they were the ʿanqāʾ mughrib, which is proverbial. ʿIkrima said: "abābīl" means gathered together. It is also said: in succession, one after another; Ibn ʿAbbās and Mujāhid said this.
 > وقيل مختلفة متفرّقة، تجيء من كل ناحية، من هاهنا وهاهنا قاله ابن مسعود وابن زيد والأخفش.
-
+= It is also said: varied and scattered, coming from every direction, from here and there; Ibn Masʿūd, Ibn Zayd and al-Akhfash said this.
 > قال النحاس: وهذه الأقوال متفقة، وحقيقة المعنى: أنها جماعات عظام.
+= An-Naḥḥās said: these sayings agree; the reality of the meaning is that they were great groups.
 > يقال: فلان يؤبِّل على فلان أي يعظم عليه ويكثر وهو مشتق من الإبل.
+= One says: "So-and-so yuʾabbil against so-and-so," i.e. becomes great and many against him; it is derived from ibil (camels).
 > واختلف في واحد أبابيل فقال الجوهريّ: قال الأخفش يقال: جاءت إبلك أبابيل أي فِرقاً، وطير أبابيل.
+= There is disagreement about the singular of abābīl. Al-Jawharī said: al-Akhfash said one says: "Your camels came abābīl," i.e. in groups; and "birds abābīl".
+~ Some even said the legendary ʿanqāʾ. "Abābīl" means gathered (ʿIkrima), one flock after another (Ibn ʿAbbās, Mujāhid), or scattered groups from every side (Ibn Masʿūd, Ibn Zayd, al-Akhfash); an-Naḥḥās says all agree it means great swarms. It may come from "ibil", camels in herds. Linguists dispute its singular;
+
+@ أبابيل | abābīl | in flocks, group after group (no clear singular)
 > قال: وهذا يجيء في معنى التكثير، وهو من الجمع الذي لا واحد له. وقال بعضهم: واحده إبَّوْل، مثل عِجَّوْل. وقال بعضهم: ـ وهو المبرّد ـ: إِبِّيل مثل سِكِّين. قال: ولم أجد العرب تعرِف له واحداً في غير الصحاح. وقيل في واحده إبَّال. وقال رؤبة بن العجاج في الجمع:
-
+= He said: this comes in the sense of multiplication, and it is of the plurals that have no singular. Some said: its singular is ibbawl, like ʿijjawl. Some — al-Mubarrad — said: ibbīl, like sikkīn. He said: I have not found that the Arabs know a singular for it, other than in the Ṣiḥāḥ. It is also said its singular is ibbāl. Ruʾba ibn al-ʿAjjāj said about the plural: [verse not shown at the source]
 > وقال الأعشى:
-
+= And al-Aʿshā said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > وقال آخر:
-
+= And another said: [verse not shown at the source]
 > قال الفرّاء: لا واحد له من لفظه. وزعم الرؤاسِيّ ـ وكان ثقة ـ أنه سمع في واحدها «إبّالة» مشدّدة. وحكى الفرّاء «إبالة» مخففاً. قال: سمعت بعض العرب يقول: ضِغْث على إبَّالَة. يريد: خِصبا على خِصب. قال: ولو قال قائل إيبال كان صواباً مثل دينار ودنانير.
+= Al-Farrāʾ said: it has no singular from its own wording. Ar-Ruʾāsī — who was trustworthy — claimed he heard as its singular "ibbāla" with doubling. Al-Farrāʾ related "ibāla" without doubling. He said: I heard one of the Arabs say: "a handful (ḍighth) on an ibbāla," meaning fertility upon fertility. He said: and if someone said "ībāl", it would be correct, like dīnār and danānīr.
 > وقال إسحاق بن عبد الله بن الحارث ابن نوفل: الأبابيل: مأخوذ من الإبل المؤبلة وهي الأقاطيع.
+= Isḥāq ibn ʿAbd Allāh ibn al-Ḥārith ibn Nawfal said: al-abābīl is taken from al-ibil al-muʾabbala, which are herds.
+~ al-Akhfash and al-Farrāʾ say it has none; others suggest ibbawl, ibbīl, ibbāl, ibbāla or ibāla, with poetic examples from Ruʾba, al-Aʿshā and others. Isḥāq ibn ʿAbd Allāh derives it from "ibil muʾabbala", herds of camels.
 
 ### 4
 > في الصحاح: «حِجارة مِن سِجيلٍ» قالوا: حجارة من طين، طبخت بنار جهنم، مكتوب فيها أسماء القوم لقوله تعالى:
-
+= In the Ṣiḥāḥ: "stones of sijjīl" — they said: stones of clay baked in the fire of Hell, on which were written the names of the people, because of His saying, Exalted:
 > [الذاريات: 33 ـ 34]. وقال عبد الرحمن بن أبزى: «مِن سِجيلٍ»: من السماء، وهي الحجارة التي نزلت على قوم لوط. وقيل من الجحيم.
+= [Sura 51:33–34: "to send down upon them stones of clay, marked by your Lord for the transgressors"]. ʿAbd ar-Raḥmān ibn Abzā said: "of sijjīl" — from the sky; and they are the stones that came down on the people of Lūṭ. It is also said: from Hellfire.
 > وهي «سِجِّين» ثم أبدلت اللام نوناً كما قالوا في أُصَيْلان أُصيلال. قال ابن مقبِل:
-
+= And it is "sijjīn"; then the lām was changed to nūn, as they said in uṣaylān uṣaylāl. Ibn Muqbil said: [verse not shown at the source]
 > وإنما هو: سِجيلاً. وقال الزجاج: { مِّن سِجِّيلٍ } أي مما كُتب عليهم أن يُعَذّبوا به مشتق من السجل. وقد مضى القول في سِجّيل في «هود» مستوفى.
+= — and it is only "sijjīlan". Az-Zajjāj said: "of sijjīl" — that is, of what was written against them that they would be punished with; derived from as-sijill. The discussion of sijjīl has passed fully in "Hūd".
 > قال عِكرمة: كانت ترميهم بحجارة معها، فإذا أصاب أحدَهم حجر منها خرج به الجُدَرِيّ لم يُر قبلَ ذلك اليوم. وكان الحجر كالحِمصَّة وفوق العدسة.
-> وقال ابن عباس: كان الحجر إذا وقع على أحدهم نَفِط جلده، فكان ذلك أوّل الجُدرِيّ. وقراءة العامة { تَرْمِيهِم } بالتاء، لتأنيث جماعة الطير.
-> وقرأ الأعرج وطلحة «يَرْمِيهم» بالياء أي يرميهم الله دليله قوله تعالى:
+= ʿIkrima said: they pelted them with stones they carried; when a stone of them struck one of them, smallpox broke out on him, which had not been seen before that day. The stone was like a chickpea and bigger than a lentil.
+~ "Sijjīl", per the Ṣiḥāḥ: clay stones baked in Hellfire, each marked with a name, as in adh-Dhāriyāt 51:33–34. Or "from the sky" — the same stones that fell on Lūṭ's people (Ibn Abzā); or from Hell, linked to "sijjīn"; or, says az-Zajjāj, from "sijill", what was recorded as their punishment (see Hūd). ʿIkrima: whoever a stone hit broke out in smallpox, never seen before that day; the stones were between a lentil and a chickpea in size.
 
+@ سجيل | sijjīl | baked clay; stones of hard clay
+> وقال ابن عباس: كان الحجر إذا وقع على أحدهم نَفِط جلده، فكان ذلك أوّل الجُدرِيّ. وقراءة العامة { تَرْمِيهِم } بالتاء، لتأنيث جماعة الطير.
+= Ibn ʿAbbās said: when a stone fell on one of them his skin blistered; that was the first smallpox. The reading of the majority is "tarmīhim" with tāʾ, because of the feminine of the group of birds.
+> وقرأ الأعرج وطلحة «يَرْمِيهم» بالياء أي يرميهم الله دليله قوله تعالى:
+= Al-Aʿraj and Ṭalḥa read "yarmīhim" with yāʾ — that is, Allah pelts them; its proof is His saying, Exalted:
 > [الأنفال: 17] ويجوز أن يكون راجعاً إلى الطير، لخلوّها من علامات التأنيث، ولأن تأنيثها غير حقيقيّ.
+= [Sura 8:17: "And you did not throw when you threw, but it was Allah who threw"]. It may also refer back to the birds, since it is free of signs of the feminine and its femininity is not real.
+~ Ibn ʿAbbās: skin blistered where the stones struck — the first smallpox. Most read "tarmīhim" (they — the birds — pelt them); al-Aʿraj and Ṭalḥa read "yarmīhim" — Allah pelts them, as in "it was Allah who threw" (al-Anfāl 8:17), or still the birds, since the word's feminine is not grammatically binding.
 
 ### 5
 > أي جعل الله أصحاب الفيل كورق الزرع إذا أكلته الدواب، فرمت به من أسفل. شبه تقطع أوصالهم بتفرق أجزائه. روُي معناه عن ابن زيد وغيره. وقد مضى القول في العَصْف في سورة «الرحمن». ومما يدل على أنه ورق الزرع قول علقمة:
-
+= That is, Allah made the people of the Elephant like the leaves of crops when animals have eaten them and thrown them out from below. He likened the cutting apart of their limbs to the scattering of its parts. Its meaning is narrated from Ibn Zayd and others. The discussion of al-ʿaṣf has passed in Sūrat ar-Raḥmān. Among what shows that it is crop-leaves is the saying of ʿAlqama: [verse not shown at the source]
 > وقال رؤبة بن العجاج:
-
+= And Ruʾba ibn al-ʿAjjāj said: [verse not shown at the source]
 > العَصْف: جمع، واحدته عَصْفة، وعُصافة، وعَصِيفة. وأدخل الكاف في «كَعَصْف» للتشبيه مع مثل، نحو قوله تعالى:
-
+= Al-ʿaṣf is a collective plural; its singular is ʿaṣfa, ʿuṣāfa and ʿaṣīfa. He put the kāf in "ka-ʿaṣf" for likening, together with "mithl" (likeness), as in His saying, Exalted:
 > [الشورى: 11]. ومعنى «مأكولٍ» مأكول حبه. كما يقال: فلان حسن أي حسن وجهه.
+= [Sura 42:11: "There is nothing like unto Him (laysa ka-mithlihi shayʾ)"]. The meaning of "maʾkūl" is: its grain eaten — as one says "so-and-so is handsome," i.e. his face is handsome.
 > وقال ابن عباس «فجعلهم كعصفٍ مأكولٍ» أن المراد به قشر البر يعني الغِلاف الذي تكون فيه حبة القمح.
-> ويروى أن الحجر كان يقع على أحدهم فيخرج كل ما في جوفه، فيبقى كقشر الحنطة إذا خرجت منه الحبة.
-> وقال ابن مسعود: لما رمت الطير بالحجارة، بعث الله ريحاً فضربت الحجارة فزادتها شدّة، فكانت لا تقع على أحد إلا هلك، ولم يسلم منهم إلا رجل من كِندة فقال:
+= Ibn ʿAbbās said: "And He made them like eaten ʿaṣf" — what is meant is the husk of wheat, i.e. the sheath in which the grain of wheat is.
+~ Allah made them like crop-leaves that animals have eaten and passed out — their bodies torn apart like scattered chaff (Ibn Zayd and others; see ar-Raḥmān; ʿAlqama and Ruʾba use "ʿaṣf" for crop leaves). "Ka" adds likening, as in "laysa ka-mithlihi shayʾ" (ash-Shūrā 42:11). "Eaten" means its grain has been eaten, leaving the husk — Ibn ʿAbbās: the empty husk of a wheat grain.
 
+@ عصف مأكول | ʿaṣf maʾkūl | eaten chaff: crop leaves/husks after the grain is eaten
+> ويروى أن الحجر كان يقع على أحدهم فيخرج كل ما في جوفه، فيبقى كقشر الحنطة إذا خرجت منه الحبة.
+= It is narrated that a stone would fall on one of them and everything in his belly would come out, so he would remain like the husk of wheat when the grain has come out of it.
+> وقال ابن مسعود: لما رمت الطير بالحجارة، بعث الله ريحاً فضربت الحجارة فزادتها شدّة، فكانت لا تقع على أحد إلا هلك، ولم يسلم منهم إلا رجل من كِندة فقال:
+= Ibn Masʿūd said: when the birds threw the stones, Allah sent a wind that struck the stones and increased them in force, so they fell on no one but he perished; and none of them was saved except a man of Kinda, who said: [verse not shown at the source]
 > ويروى أنها لم تصبهم كلهم، لكنها أصابت من شاء الله منهم. وقد تقدّم أن أميرهم رجع وشِرْذمة لطيفة معه، فلما أخبروا بما رأوا هلكوا. فالله أعلم.
+= It is narrated that they did not strike all of them, but struck whom Allah willed of them. It has preceded that their commander returned with a small band, and when they told what they had seen, they perished. And Allah knows best.
 > وقال ابن إسحاق: لما ردّ الله الحبشة عن مكة، عَظَّمت العرب قريشاً وقالوا: أَهلُ اللَّهِ، قاتل عنهم، وكفاهم مؤونة عدوّهم فكان ذلك نعمة من الله عليهم.
+= Ibn Isḥāq said: When Allah drove the Abyssinians back from Mecca, the Arabs honoured Quraysh and said: "The people of Allah; He fought for them and spared them the burden of their enemy." That was a blessing from Allah upon them.
+~ It is said a stone would strike a man and empty his insides, leaving him like a hollow wheat husk. Ibn Masʿūd: Allah sent a wind that drove the stones harder, so all they hit died; only a man of Kinda survived, and composed verses. Other reports say only those Allah chose were struck, and the commander's small band died after telling the tale. Ibn Isḥāq: afterwards the Arabs honoured Quraysh as "the people of Allah", for whom He had fought — a blessing on them.
 

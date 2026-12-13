@@ -1,84 +1,135 @@
 ### 1,2
 > الأمر بالقول يقتضي المحافظة على هذه الألفاظ لأنها التي عينها الله للنبي صلى الله عليه وسلم ليتعوذ بها فإجابتُها مرجوة، إذ ليس هذا المقول مشتملاً على شيء يُكلف به أو يُعمل حتى يكون المراد قل لهم كذا كما في قوله
-
+= The command to say requires preserving these words, because they are what Allah specified for the Prophet ﷺ to seek refuge with, so their being answered is to be hoped for; since what is said here does not contain anything to be charged with or acted on, so that what is meant would be "say to them such-and-such", as in His words:
 > الإخلاص 1، وإنما هو إنشاء معنى في النفس تدل عليه هذه الأقوال الخاصة. وقد روي
-
+= [Sura 112:1: "Say: He is Allah, One"] al-Ikhlāṣ 1. Rather it is the creating of a meaning in the soul which these particular words indicate. And it has been narrated
 > " عن ابن مسعود في أنه سأل النبي صلى الله عليه وسلم عن المعوذتين فقال «قِيل لي قُل فقلتُ لكم فقولوا» "
-
+= from Ibn Masʿūd that he asked the Prophet ﷺ about the two Muʿawwidhatayn, and he said: "It was said to me 'Say', so I said it; so you say it."
 > يريد بذلك المحافظة على هذه الألفاظ للتعوذ وإذ قد كانت من القرآن فالمحافظة على ألفاظها متعينة والتعوذ يحصل بمعناها وبألفاظها حتى كَلِمة { قُل }.
+= — meaning by that preserving these words for seeking refuge. And since they are of the Qurʾān, preserving their words is required, and refuge is obtained by their meaning and by their words, even the word {Say}.
 > والخطاب بـ { قُل } للنبي صلى الله عليه وسلم وإذ قد كان قرآناً كان خطاب النبي صلى الله عليه وسلم به يشمل الأمة حيث لا دليل على تخصيصه به، فلذلك أمر النبي صلى الله عليه وسلم بعضَ أصحابه بالتعوذ بهذه السورة ولذلك أيضاً كان يعوِّذ بهما الحَسَن والحُسَيْن كما ثبت في «الصحيح»، فتكون صيغة الأمر الموجهة إلى المخاطب مستعملة في معنَيي الخطاب من توجُّهه إلى معيّن وهو الأصل، ومن إرادة كلّ من يصح خطابُه وهو طريق من طرق الخطاب تدل على قصده القرائن، فيكون من استعمال المشترك في معنييه.
+= The address with {Say} is to the Prophet ﷺ; and since it is Qurʾān, the Prophet's being addressed by it includes the community, where there is no proof of its being specific to him. That is why the Prophet ﷺ commanded some of his Companions to seek refuge with this sūra, and also why he used to seek protection with them for al-Ḥasan and al-Ḥusayn, as is established in the Ṣaḥīḥ. So the imperative form directed at the addressee is used in both senses of address: its being directed at a specific person, which is the basic sense, and its intending everyone who can properly be addressed, which is one of the ways of address whose intent is indicated by contextual clues. So it is using a word with two meanings in both its meanings.
 > واستعمال صيغة التكلم في فعل { أعوذ } يتبع ما يراد بصيغة الخطاب في فعل { قل } فهو مأمور به لكل من يريد التعوذ بها.
+= And the use of the first-person form in the verb {aʿūdhu} follows what is intended by the address form in the verb {qul}; so it is commanded for everyone who wants to seek refuge with it.
+~ "Say" here means: keep these exact words, which Allah gave the Prophet ﷺ to seek refuge with, so they are hoped to be answered. Unlike "Say: He is Allah, One", this is not a message to pass on but a prayer to say oneself. Ibn Masʿūd asked about the two Muʿawwidhatān, and the Prophet ﷺ said: "I was told 'Say', so I said it; so you say it." Being Qurʾān, the words must be kept, even "Say". The address is to the Prophet ﷺ but includes his community — he taught Companions to use the sūra and recited it over al-Ḥasan and al-Ḥusayn — so "Say" and "I seek refuge" apply to anyone seeking protection.
+
+@ أعوذ | aʿūdhu | I seek refuge
+@ المعوذتان | al-muʿawwidhatān | the two sūras of refuge (113–114)
 > وأما تعويذُ قارئها غيرَه بها كما ورد أن النبي صلى الله عليه وسلم كان يعوذ بالمعوذتين الحسن والحسين، وما رُوي عن عائشة قالت
-
+= As for the reciter's protecting someone else with them — as is reported that the Prophet ﷺ used to protect al-Ḥasan and al-Ḥusayn with the two Muʿawwidhatayn, and what is narrated from ʿĀʾisha, who said:
 > " إن النبي صلى الله عليه وسلم كان ينفث على نفسه في المرض الذي مات فيه بالمعوِّذات، فلما ثَقُل كنت أنفث عليه بهن وأمْسح بيدِ نفسه لبركتها "
-
+= "The Prophet ﷺ used to blow over himself with the Muʿawwidhāt in the illness in which he died; then when he became heavy (too ill), I used to blow over him with them and wipe with his own hand, for its blessing."
 > ، فذلك على نية النيابة عمن لا يحسن أن يعوذ نفسه بنفسه بتلك الكلمات لعجز أو صغر أو عدم حفظ.
+= — that is with the intention of acting on behalf of one who cannot well protect himself by himself with those words, due to inability, young age, or not having memorized them.
 > والعَوْذ اللجأ إلى شيء يقِي من يلجأُ إليه ما يخافه، يُقال عاذ بفلان، وعاذ بحصن، ويقال استعاذ، إذا سأل غيره أن يُعيذه قال تعالى
-
+= ʿAwdh is resorting to something that protects the one who resorts to it from what he fears. One says ʿādha bi-fulān (he took refuge with so-and-so) and ʿādha bi-ḥiṣn (with a fortress); and one says istaʿādha when he asks another to grant him refuge. He, exalted, said:
 > الأعراف 200. وعاذ من كذا، إذا صار إلى ما يعيذه منه قال تعالى
-
+= [Sura 7:200: "…seek refuge in Allah"] al-Aʿrāf 200. And ʿādha min kadhā (from such-and-such), when he goes to what protects him from it. He, exalted, said:
 > النحل 98. و { الفلق } الصبح، وهو فَعَل بمعنى مفعول مثل الصَّمَد لأن الليل شبه بشَيء مغلق ينفلق عن الصبح، وحقيقة الفَلْق الانشقاق عن باطن شيء، واستعير لظهور الصبح بعد ظلمة الليل، وهذا مثل استعارة الإخراج لظهور النور بعد الظلام في قوله تعالى
-
+= [Sura 16:98: "…seek refuge in Allah from Satan the accursed"] an-Naḥl 98. {Al-falaq} is the daybreak; it is faʿal in the sense of mafʿūl (the thing split), like aṣ-ṣamad; because the night is likened to something closed that splits open to reveal the morning. The literal meaning of falq is splitting to reveal the inside of something; it was borrowed for the appearance of morning after the darkness of night. This is like borrowing "bringing out" for the appearance of light after darkness in His words, exalted:
 > النازعات 29، واستعارة السلخ له في قوله تعالى
-
+= [Sura 79:29: "…and He brought out its forenoon"] an-Nāziʿāt 29, and borrowing "stripping" for it in His words, exalted:
 > يس 37. وربُّ الفلق هو الله، لأنه الذي خلق أسبابَ ظهور الصبح، وتخصيص وصف الله بأنه رب الفلق دون وصف آخر لأن شراً كثيراً يحدث في الليل من لصوص، وسباع، وذوات سموم، وتعذر السير، وعُسر النجدة، وبُعد الاستغاثة واشتداد آلام المرضى، حتى ظن بعض أهل الضلالة الليل إلٰه الشر.
+= [Sura 36:37: "And a sign for them is the night: We strip from it the day…"] Yā Sīn 37. And the Lord of the daybreak is Allah, because He is the One who created the causes of the appearance of morning. Allah's description as Lord of the daybreak was singled out, rather than another description, because much evil happens at night: thieves, beasts of prey, venomous creatures, the difficulty of travel, the hardness of rescue, the distance of calling for help, and the intensifying of the pains of the sick — so that some of the people of misguidance thought the night was a god of evil.
 > والمعنى أعوذ بفالق الصبح مَنجاةً من شرور الليل، فإنه قادر على أن ينجيني في الليل من الشر كما أنجى أهل الأرض كلهم بأن خلق لهم الصبح، فوُصفَ الله بالصفة التي فيها تمهيدٌ للإِجابة.
+= The meaning is: I seek refuge with the Splitter of the morning as a salvation from the evils of the night; for He is able to save me at night from evil, just as He saved all the people of the earth by creating the morning for them. So Allah was described by the attribute in which there is a preparing for the answer.
+~ Reciting them over another person — as the Prophet ﷺ did for his grandsons, and as ʿĀʾisha did for him in his last illness, blowing over him and wiping with his own hand for its blessing — is on behalf of someone unable to do it himself (too ill, too young, or not knowing the words). "ʿAwdh" is taking shelter in something that protects from what one fears (al-Aʿrāf 7:200; an-Naḥl 16:98). "Al-falaq" is daybreak: night is pictured as something closed that splits open to release morning — like "brought out its forenoon" (an-Nāziʿāt 79:29) and "We strip the day from it" (Yā Sīn 36:37). Allah, Creator of dawn, is invoked as "Lord of daybreak" because so much evil comes by night — thieves, predators, venom, hard travel, no help nearby, worsening pain — so much that some misguided people thought the night a god of evil. So: I seek refuge with the One who splits the dawn, who can save me at night as He saves the world by bringing morning — an attribute that paves the way for the prayer to be answered.
+
+@ الفلق | al-falaq | the daybreak (that splits open)
+@ النفث | an-nafth | blowing lightly (with recitation)
 
 ### 3
 > عطف أشياء خاصة هي ممَّا شمِله عموم
-
+= It joins particular things which are among what is included in the generality of
 > الفلق 2، وهي ثلاثة أنواع من أنواع الشرور أحدها وقت يغلب وقوع الشر فيه وهو الليل. والثاني صنف من الناس أقيمت صناعتهم على إرادة الشر بالغير.
+= [Sura 113:2: "from the evil of what He created"] al-Falaq 2; they are three kinds of evils. One is a time in which the occurrence of evil prevails, namely night. The second is a class of people whose craft is built on intending evil to others.
 > والثالث صنف من الناس ذُو خُلُق من شأنه أن يبعث على إلحاق الأذى بمن تعلق به. وأعيدت كلمة { من شر } بعد حرف العطف في هذه الجملة.
+= The third is a class of people with a trait whose nature is to prompt inflicting harm on whomever it is attached to. And the words {from the evil of} were repeated after the conjunction in this clause
 > وفي الجملتين المعطوفتين عليها مع أن حرف العطف مغنٍ عن إعادة العامل قصداً لتأكيد الدعاء، تعرضاً للإِجابة، وهذا من الابتهال فيناسبه الإِطناب.
+= and in the two clauses joined to it, although the conjunction makes repeating the governing word unnecessary — with the aim of emphasizing the supplication, as an approach toward being answered; and this is earnest entreaty, which fullness of speech suits.
 > والغاسق وصف الليل إذا اشتدت ظلمته يقال غَسَق الليل يغسق، إذا أظلم قال تعالى
-
+= Al-ghāsiq is a description of the night when its darkness intensifies; one says ghasaqa l-layl yaghsiqu when it grows dark. He, exalted, said:
 > الإسراء 78، فالغاسق صفة لموصوف محذوف لظهوره من معنى وصفه مثل الجواري في قوله تعالى
-
+= [Sura 17:78: "Establish prayer from the decline of the sun until the darkness (ghasaq) of the night"] al-Isrāʾ 78. So al-ghāsiq is an attribute of an elided noun, the noun being evident from the meaning of its attribute — like "al-jawārī" (the running ones) in His words, exalted:
 > الشورى 32 وتنكير { غاسق } للجنس لأن المراد جنس الليل. وتنكير { غاسق } في مقام الدعاء يراد به العموم لأن مقام الدعاء يناسب التعميم.
-> ومنه قول الحريري في المقامة الخامسة «يا أهل ذا المعنى وقيتُم ضُراً» أي وقيتم كل ضر.
-> وإضافة الشر إلى غاسق من إضافة الاسم إلى زمانه على معنى في كقوله تعالى
+= [Sura 42:32: "And of His signs are the ships (al-jawārī) in the sea like mountains"] ash-Shūrā 32. And {ghāsiq} is indefinite for the genus, because what is meant is the genus of night. And the indefiniteness of {ghāsiq} in the setting of supplication is meant for generality, because the setting of supplication suits generalizing.
+~ Verses 3–5 single out three kinds of evil within "the evil of what He created": a time when evil prevails (night), people whose craft is harming others (sorcerers), and people with a trait that drives them to harm (enviers). "From the evil of" is repeated each time, though not grammatically needed, as earnest pleading, which suits prayer. "Ghāsiq" is the night when its darkness deepens ("until the darkness of the night", al-Isrāʾ 17:78), an adjective whose noun is understood (like "the running ones" for ships, ash-Shūrā 42:32); left indefinite, it covers every night, as befits supplication.
 
+@ غاسق | ghāsiq | the darkening (night)
+@ إذا وقب | idhā waqab | when it settles in / spreads
+> ومنه قول الحريري في المقامة الخامسة «يا أهل ذا المعنى وقيتُم ضُراً» أي وقيتم كل ضر.
+= Of it is the saying of al-Ḥarīrī in the fifth Maqāma: "O people of this meaning, may you be protected from harm (ḍurran)", i.e. protected from every harm.
+> وإضافة الشر إلى غاسق من إضافة الاسم إلى زمانه على معنى في كقوله تعالى
+= The annexation of evil to "ghāsiq" is the annexation of a noun to its time, in the sense of "in", like His words, exalted:
 > سبأ 33. والليل تكثر فيه حوادث السوء من اللصوص والسباع والهوام كما تقدم آنفاً.
+= [Sura 34:33: "…Rather, [it was your] plotting of night and day…"] Sabaʾ 33. And at night misfortunes abound from thieves, beasts of prey and vermin, as went before just now.
 > وتقييد ذلك بظرفِ { إذا وقب } أي إذا اشتدت ظلمته لأن ذلك وقت يتحيّنه الشطَّار وأصحاب الدعارة والعَيث، لتحقّق غلبَة الغفلة والنوم على الناس فيه، يقال أغْدَر الليلُ، لأنه إذا اشتد ظلامه كثر الغدْر فيه، فعبر عن ذلك بأنه أغدَر، أي صار ذا غَدر على طريق المجاز العقلي.
+= And restricting that by the time-clause {when it settles}, i.e. when its darkness intensifies, is because that is a time that rogues and people of vice and mischief await, because of the certainty that heedlessness and sleep prevail over people in it. One says "the night became treacherous (aghdara)", because when its darkness intensifies treachery abounds in it; so that was expressed as "it became treacherous", i.e. possessed of treachery, by way of rational figure of speech.
 > ومعنى { وقب } دخل وتغلغل في الشيء، ومنه الوَقْبة اسم النقرة في الصخرة يجتمع فيها الماء، ووقبت الشمس غابت، وخُص بالتعوذ أشد أوقات الليل توقعاً لحصول المكروه.
+= The meaning of {waqab} is: it entered and penetrated into something. From it is al-waqba, the name for the hollow in a rock in which water collects; and waqabat ash-shams, the sun set. The most dreaded hours of night, for the occurrence of harm, were singled out for seeking refuge.
+~ Similar to al-Ḥarīrī's "may you be protected from harm" meaning all harm. "The evil of the night" means evil that happens in it, as in "plotting of night and day" (Sabaʾ 34:33). "When it settles in" — when darkness is thickest — is when criminals strike, knowing people are asleep or off guard; Arabs say the night "turns treacherous". "Waqab" means to enter and sink into something (a "waqba" is a rock hollow where water gathers; the sun "waqabat" when it sets). So refuge is sought from the night's most dangerous hours.
 
 ### 4
 > هذا النوع الثاني من الأنواع الخاصة المعطوفة على العام من قوله
-
+= This is the second of the particular kinds joined to the general, from His words:
 > الفلق 2. وعُطف { شر النفاثات في العقد } على شر الليل لأن الليل وقت يتحين فيه السحَرة إجراء شعوذتهم لئلا يطلع عليهم أحد.
+= [Sura 113:2: "from the evil of what He created"] al-Falaq 2. And {the evil of the blowers on knots} was joined to the evil of night because night is a time at which sorcerers await to carry out their trickery, so that no one sees them.
 > والنفث نفخ مع تحريك اللسان بدون إخراج ريق فهو أقل من التفل، يفعله السحرة إذا وضعوا علاج سحرهم في شيء وعَقدوا عليه عُقَداً ثم نفثوا عليها.
+= Nafth is blowing with movement of the tongue without bringing out saliva; so it is less than tafl (spitting). Sorcerers do it when they put the materials of their sorcery into something and tie knots over it, then blow on them.
 > فالمراد بــــ { النفاثات في العقد } النساء الساحرات، وإنما جيء بصفة المؤنث لأن الغالب عند العرب أن يتعاطى السحرَ النساء لأن نساءهم لا شغل لهن بعد تهيئة لوازم الطعام والماء والنظافة، فلذلك يكثر انكبابهن على مثل هاته السفاسف من السحر والتَّكهن ونحو ذلك، فالأوهام الباطلة تتفشى بينهن، وكان العرب يزعمون أن الغُول ساحرةٌ من الجِن.
+= So what is meant by {the blowers on knots} is female sorcerers. The feminine form was brought only because the prevailing case among the Arabs is that women practise sorcery; because their women had no occupation after preparing the requisites of food, water and cleaning, so their absorption in such trivialities as sorcery, soothsaying and the like abounded, and false fancies spread among them. And the Arabs claimed that the ghoul is a sorceress of the jinn.
 > وورد في خبر هجرة الحبشة أن عمارة بن الوليد بن المغيرة اتُّهِم بزوجة النجاشي وأن النجاشي دعَا له السوَاحر فنفخن في إحليله فصار مسلوب العقل هائماً على وجهه ولحق بالوحوش.
+= It is reported in the account of the emigration to Abyssinia that ʿUmāra ibn al-Walīd ibn al-Mughīra was accused regarding the wife of the Negus, and that the Negus called the sorceresses for him, and they blew into his urethra, so he became robbed of his mind, wandering aimlessly, and joined the wild beasts.
 > و { العُقد } جمع عقدة وهي ربط في خيط أو وَتَر يزعم السحرة أنه سحر المسحور يستمر ما دامت تلك العقد معقودة، ولذلك يخافون من حَلها فيدفنونها أو يخبئونها في محل لا يُهتدى إليه.
+= {Al-ʿuqad} is the plural of ʿuqda: a tie in a thread or string which sorcerers claim keeps the bewitched person's sorcery going as long as those knots stay tied; so they fear their being untied, and bury them or hide them in a place that cannot be found.
+~ The second kind: "the evil of the blowers on knots", joined to the night because sorcerers work at night unseen. "Nafth" is blowing with a movement of the tongue but no spittle. Sorcerers put their materials in something, tie knots and blow on them. The feminine "blowers" reflects that among the Arabs mostly women practised sorcery, having little else to occupy them, so superstition spread among them (they even called the ghoul a jinn sorceress). In the Abyssinian emigration story, the Negus had sorceresses bewitch ʿUmāra ibn al-Walīd, who lost his mind and ran wild with the beasts. The knots are believed to keep the spell working while tied, so sorcerers bury or hide them.
 
+@ النفاثات في العقد | an-naffāthāti fī l-ʿuqad | the (women) who blow on knots
+@ العقد | al-ʿuqad | knots
 > أمر الله رسوله صلى الله عليه وسلم بالاستعاذة من شر السحرة لأنه ضمن له أن لا يلحقه شر السحرة، وذلك إبطال لقول المشركين في أكاذيبهم إنه مسحور، قال تعالى
-
+= Allah commanded His Messenger ﷺ to seek refuge from the evil of sorcerers because He guaranteed him that the evil of sorcerers would not reach him; and that is a refutation of the polytheists' saying, in their lies, that he was bewitched. He, exalted, said:
 > الفرقان 8. وجملة القول هنا أنه لما كان الأصح أن السورة مكية فإن النبي صلى الله عليه وسلم مأمون من أن يصيبه شر النفاثات لأن الله أعاذه منها. وأمّا السحر فقد بسطنا القول فيه عند قوله تعالى
-
+= [Sura 25:8: "…and the wrongdoers say: You follow not but a man bewitched"] al-Furqān 8. The sum of the matter here is that, since the more correct view is that the sūra is Meccan, the Prophet ﷺ is safe from the evil of the blowers reaching him, because Allah gave him refuge from it. As for sorcery, we have discussed it at length at His words, exalted:
 > في سورة البقرة 102. وإنما جعلت الاستعاذة من النفاثات لا من النفْث، فلم يقل إذا نفثن في العقد، للإِشارة إلى أن نفثهن في العُقد ليس بشيء يجلب ضراً بذاته وإنما يجلب الضر النافثاتُ وهن متعاطيات السحر، لأن الساحر يحرص على أن لا يترك شيئاً مما يحقق له ما يعمله لأجله إلاّ احتال على إيصاله إليه، فربما وضع له في طعامه أو شرابه عناصر مفسدة للعقل أو مهلكة بقصد أو بغير قصد، أو قاذورات يُفسد اختلاطُها بالجسد بعضَ عناصر انتظام الجسم يختلّ بها نشاط أعصابه أو إرادته،
+= [Sura 2:102: "…and they follow what the devils recited…"] in Sūrat al-Baqara 102. Refuge was made from the blowers, not from the blowing — He did not say "when they blow on knots" — to point out that their blowing on knots is not something that brings harm by itself; rather it is the blowers who bring harm, they being the practitioners of sorcery; because the sorcerer is keen not to leave anything that realizes for him what he is working for without contriving to deliver it to him. So he may put in his food or drink elements that corrupt the mind or destroy, intentionally or unintentionally, or filth whose mixing with the body corrupts some of the elements of the body's order, disturbing the activity of his nerves or his will;
 > وربما أغرى به من يغتاله أو من يتجسس على أحواله ليُرِي لمن يسألونه السحر أن سحره لا يتخلف ولا يخطىء.
+= and he may incite against him someone to assassinate him, or someone to spy on his circumstances, so as to show those who ask him for sorcery that his sorcery does not fail and does not miss.
 > وتعريف { النفاثات } تعريف الجنس وهو في معنى النكرة، فلا تفاوت في المعنى بينه وبين قوله
-
+= The definiteness of {an-naffāthāt} is the definiteness of genus, and it is in the sense of an indefinite; so there is no difference in meaning between it and His words:
 > الفلق 3 وقوله
-
+= [Sura 113:3: "from the evil of a darkness (ghāsiq) when it settles"] al-Falaq 3, and His words:
 > الفلق 5. وإنما أوثر لفظ { النفاثات } بالتعريف لأن التعريف في مثله للإِشارة إلى أن حقيقة معلومة للسامع مثل التعريف في قولهم «أرسلها العراك» كما تقدم في قوله تعالى
-
+= [Sura 113:5: "and from the evil of an envier (ḥāsid) when he envies"] al-Falaq 5. The word {an-naffāthāt} was preferred with the definite article only because definiteness in such a case points to a reality known to the hearer, like the definiteness in their saying "arsalahā l-ʿirāka" (he sent them in a crowd), as went before at His words, exalted:
 > في سورة الفاتحة 2. وتعريف { النفاثات } باللام إشارة إلى أنهن معهودات بين العرب.
+= [Sura 1:2: "Praise (al-ḥamd) be to Allah"] in Sūrat al-Fātiḥa 2. And the definiteness of {an-naffāthāt} with the lām points to their being well known among the Arabs.
+~ Allah told the Prophet ﷺ to seek refuge from sorcerers because He guaranteed they could not harm him — refuting the idolaters who called him "a man bewitched" (al-Furqān 25:8); since the sūra is most likely Meccan, he was protected from them (sorcery is discussed at al-Baqara 2:102). Refuge is sought from the blowers, not the blowing, because the knots themselves do nothing; the danger is the sorcerers, who will use any means to make their "spells" work — slipping mind-altering or deadly substances or filth into food and drink, or sending assassins and spies — so that clients believe their magic never fails. "The blowers" is definite but generic, meaning the same as the indefinite "a darkness" and "an envier"; the article points to a familiar type, well known among the Arabs.
 
 ### 5
 > عطف شر الحاسد على شر الساحر المعطوف على شر الليل، لمناسبة بينه وبين المعطوف عليه مباشرةً وبينه وبين المعطوف عليه بواسطته، فإن مما يدعو الحاسد إلى أذى المحسود أن يتطلب حصول أذاهُ لتوهم أن السحر يزيل النعمة التي حسده عليها ولأن ثوران وجدان الجسد يكثر في وقت الليل، لأن الليل وقت الخلوة وخطورِ الخواطر النفسية والتفكر في الأحوال الحافة بالحاسد وبالمحسود.
+= He joined the evil of the envier to the evil of the sorcerer, which is joined to the evil of night, because of a fitting connection between it and what it is joined to directly, and between it and what it is joined to through it. For among what prompts the envier to harm the one envied is that he seeks to bring about harm to him through sorcery, imagining that sorcery removes the blessing for which he envies him; and because the stirring of the feeling of envy increases at night, because night is the time of solitude, of the occurring of inner thoughts, and of reflecting on the circumstances surrounding the envier and the envied.
 > والحسد إحساس نفساني مركب من استحسان نعمة في الغير مع تمني زوالها عنه لأجل غيرة على اختصاص الغير بتلك الحالة أو على مشاركته الحاسد فيها. وقد يطلق اسم الحسد على الغبطة مجازاً.
+= Ḥasad (envy) is a psychological feeling composed of finding a blessing in another good, together with wishing its removal from him, out of jealousy at the other's being singled out with that state or at his sharing it with the envier. The name ḥasad may be applied figuratively to ghibṭa (benign emulation).
 > والغبطة تمنّي المرء أن يكون له من الخير مثلُ ما لمن يروق حاله في نظره، وهو محمل الحديث الصحيح
-
+= Ghibṭa is a person's wishing to have good like that of one whose condition pleases him; and that is how the authentic hadith is to be taken:
 > " لا حَسَدَ إلا في اثنتين "
-
+= "There is no envy except in two."
 > ، أي لا غبطة، أي لا تحق الغبطة إلا في تينك الخصلتين، وقد بين شهاب الدين القرافي الفرق بين الحسد والغبطة في الفرق الثامن والخمسين والمائتين.
+= — i.e. no ghibṭa; i.e. ghibṭa is not warranted except in those two traits. Shihāb ad-Dīn al-Qarāfī explained the difference between ḥasad and ghibṭa in the two hundred and fifty-eighth Distinction (al-Furūq).
 > فقد يغلب الحسدُ صبرَ الحاسد وأناتَه فيحمله على إيصال الأذى للمحسود بإتلاف أسباب نعمته أو إهلاكه رأساً.
+= Envy may overpower the envier's patience and deliberation, and drive him to inflict harm on the envied by destroying the means of his blessing or destroying him outright.
 > وقد كان الحسد أولَ أسباب الجنايات في الدنيا إذ حسد أحد ابني آدم أخاه على أن قُبِل قربانه ولم يقبل قُربان الآخر، كما قصّه الله تعالى في سورة العقود.
+= Envy was the first cause of crimes in the world, when one of the two sons of Adam envied his brother because his offering was accepted and the other's offering was not accepted, as Allah, exalted, related in Sūrat al-ʿUqūd (al-Māʾida).
+~ The envier comes after the sorcerer and the night because the envier often turns to sorcery, imagining it will strip his rival's blessing, and envy flares at night, in solitude and brooding. Envy (ḥasad) is admiring another's blessing while wishing it gone from him, from resentment at his having it or sharing it; "envy" is also used loosely for benign emulation (ghibṭa), wishing for the same good oneself — as in the hadith "no envy except in two" (al-Qarāfī distinguishes them in al-Furūq). Envy can overcome restraint and lead to ruining or even killing the envied; it caused the first crime, when Adam's son killed his brother whose offering was accepted (al-Māʾida).
+
+@ الحسد | al-ḥasad | envy (wishing another's blessing gone)
+@ الغبطة | al-ghibṭa | benign emulation (wishing the same good for oneself)
 > وتقييد الاستعاذة من شره بوقت { إذا حسد } لأنه حينئذ يندفع إلى عمل الشر بالمحسُود حين يجيش الحسد في نفسه فتتحرك له الحيل والنوايا لإِلحاق الضرّ به.
+= Restricting seeking refuge from his evil by the time {when he envies} is because then he is driven to do evil to the envied, when envy surges in his soul, and schemes and intentions are set in motion to inflict harm on him.
 > والمراد من الحسد في قوله { إذا حسد } حسد خاص وهو البالغ أشد حقيقته، فلا إشكال في تقييد الحسد بـــ { حسد } وذلك كقول عمرو ابن معد يكرب
-
+= What is meant by envy in His words {when he envies} is a particular envy, the one that reaches its most intense reality; so there is no difficulty in qualifying envy with {he envies}. That is like the saying of ʿAmr ibn Maʿdīkarib: [verse not shown at the source]
 > أي تجلى واضحاً منيراً. ولما كان الحسد يستلزم كون المحسود في حالة حسنة كثر في كلام العرب الكناية عن السيد بالمحسود، وبعكسه الكناية عن سيّىء الحال بالحاسد، وعليه قول أبي الأسود
-
+= i.e. it appeared clear and shining. And since envy entails the envied person being in a good state, it is frequent in the speech of the Arabs to use "the envied" as a metonym for the chief, and conversely "the envier" as a metonym for one in a bad state. On that is the saying of Abū al-Aswad: [verse not shown at the source]
 > وقول بشار بن بُرد
+= And the saying of Bashshār ibn Burd: [verse not shown at the source]
+~ "When he envies" — when envy surges in him and he starts plotting harm. It means envy at its most intense, so "an envier when he envies" is not redundant (compare a line of ʿAmr ibn Maʿdīkarib). Since being envied implies being well off, Arabs use "the envied" for a man of standing and "the envier" for one in a poor state, as in verses of Abū al-Aswad and Bashshār ibn Burd.
 

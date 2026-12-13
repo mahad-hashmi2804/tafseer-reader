@@ -1,72 +1,111 @@
 ### 1
 > سورة الماعون مكية وآياتها سبع
-
+= Sūrat al-Māʿūn is Meccan, and its verses are seven.
 > هذه السورة مكية في بعض الروايات ، ومكية مدنية في بعض الروايات [ الثلاث الآيات الأولى مكية والباقيات مدنية ] وهذه الأخيرة هي الأرجح .
+= This sūrah is Meccan in some reports, and Meccan-Medinan in other reports [the first three verses Meccan and the rest Medinan], and this last is the more likely.
 > وإن كانت السورة كلها وحدة متماسكة ، ذات اتجاه واحد ، لتقرير حقيقة كلية من حقائق هذه العقيدة ، مما يكاد يميل بنا إلى اعتبارها مدنية كلها ، إذ أن الموضوع التي تعالجه هو من موضوعات القرآن المدني - وهو في جملته يمت إلى النفاق والرياء مما لم يكن معروفا في الجماعة المسلمة في مكة .
+= Although the whole sūrah is a single cohesive unity with one direction, establishing one universal truth among the truths of this creed — which almost inclines us to consider it entirely Medinan, since the subject it treats is one of the subjects of the Medinan Qurʾān, being related as a whole to hypocrisy and showing-off, which were not known in the Muslim community in Mecca.
 > ولكن قبول الروايات القائلة بأنها مكية مدنية لا يمتنع لاحتمال تنزيل الآيات الأربع الأخيرة في المدينة وإلحاقها بالآيات الثلاث الأولى لمناسبة التشابه والاتصال في الموضوع . .
+= But accepting the reports that say it is Meccan-Medinan is not impossible, given the possibility that the last four verses were revealed in Medina and joined to the first three because of the resemblance and connection in subject.
 > وحسبنا هذا لنخلص إلى موضوع السورة وإلى الحقيقة الكبيرة التي تعالجها . .
+= That is enough for us, so that we may get to the sūrah's subject and the great truth it treats.
+~ Reports differ on whether al-Māʿūn is Meccan or partly Medinan (first three verses in Mecca, the rest in Medina); Qutb prefers the mixed view. Its theme — hypocrisy and showing off — sounds Medinan, since those did not exist among the Meccan Muslims, but the later verses may simply have been attached because the subject matches. He then turns to the sūrah's message.
 
 > إن هذه السورة الصغيرة ذات الآيات السبع القصيرة تعالج حقيقة ضخمة تكاد تبدل المفهوم السائد للإيمان والكفر تبديلا كاملا .
+= This small sūrah, with its seven short verses, treats an enormous truth that almost completely changes the prevailing concept of faith and disbelief,
 > فوق ما تطلع به على النفس من حقيقة باهرة لطبيعة هذه العقيدة ، وللخير الهائل العظيم المكنون فيها لهذه البشرية ، وللرحمة السابغة التي أرادها الله للبشر وهو يبعث إليهم بهذه الرسالة الأخيرة . .
-
+= besides what it reveals to the soul of a dazzling truth about the nature of this creed, about the vast, immense good stored in it for humanity, and about the abundant mercy Allah intended for human beings in sending them this final message.
 > إن هذا الدين ليس دين مظاهر وطقوس ؛ ولا تغني فيه مظاهر العبادات والشعائر ، ما لم تكن صادرة عن إخلاص لله وتجرد ، مؤدية بسبب هذا الإخلاص إلى آثار في القلب تدفع إلى العمل الصالح ، وتتمثل في سلوك تصلح به حياة الناس في هذه الأرض وترقى .
-
+= This religion is not a religion of appearances and rites; the outward forms of worship and rituals are of no avail in it unless they issue from sincerity to Allah and devotedness, leading through that sincerity to effects in the heart that drive to righteous action and take shape in conduct by which people's life on this earth is set right and raised up.
 > كذلك ليس هذا الدين أجزاء وتفاريق موزعة منفصلة ، يؤدي منها الإنسان ما يشاء ، ويدع منها ما يشاء . .
+= Likewise this religion is not parts and pieces, scattered and separate, of which a person performs what he wishes and leaves what he wishes.
 > إنما هو منهج متكامل ، تتعاون عباداته وشعائره ، وتكاليفه الفردية والاجتماعية ، حيث تنتهي كلها إلى غاية تعودكلها على البشر . .
+= It is a complete, integrated way, whose acts of worship and rites and whose individual and social duties cooperate, all ending in an aim that returns entirely to the benefit of human beings —
+~ This short sūrah overturns the common idea of what faith is. Islam is not a religion of outward rituals: worship counts only when it comes from sincerity and produces a changed heart and good conduct that improves people's lives. Nor is it a menu to pick from; it is one connected system in which worship and personal and social duties all serve human good.
+
 > غاية تتطهر معها القلوب ، وتصلح للحياة ، ويتعاون الناس ويتكافلون في الخير والصلاح والنماء . . وتتمثل فيها رحمة الله السابغة بالعباد .
-
+= an aim with which hearts are purified and life is set right, and people cooperate and support one another in good, righteousness and growth — and in which Allah's abundant mercy to His servants takes shape.
 > ولقد يقول الإنسان بلسانه : إنه مسلم وإنه مصدق بهذا الدين وقضاياه .
+= A person may say with his tongue that he is a Muslim and that he believes in this religion and its tenets.
 > وقد يصلي ، وقد يؤدي شعائر أخرى غير الصلاة ولكن حقيقة الإيمان وحقيقة التصديق بالدين تظل بعيدة عنه ويظل بعيدا عنها ، لأن لهذه الحقيقة علامات تدل على وجودها وتحققها .
+= He may pray, and he may perform rites other than prayer; yet the reality of faith and the reality of believing in the religion remain far from him and he remains far from them, because this reality has signs that indicate its presence and realisation.
 > وما لم توجد هذه العلامات فلا إيمان ولا تصديق مهما قال اللسان ، ومهما تعبد الإنسان !
-
+= Unless these signs exist, there is no faith and no belief, whatever the tongue says and however much the person worships!
 > إن حقيقة الإيمان حين تستقر في القلب تتحرك من فورها [ كما قلنا في سورة العصر ] لكي تحقق ذاتها في عمل صالح . فإذا لم تتخذ هذه الحركة فهذا دليل على عدم وجودها أصلا . وهذا ما تقرره هذه السورة نصا . .
+= The reality of faith, when it settles in the heart, moves at once [as we said in Sūrat al-ʿAṣr] to realise itself in righteous action. If it does not take this movement, that is proof that it does not exist at all. And this is what this sūrah establishes explicitly:
+~ Someone may call himself a Muslim, pray and keep other rites, and still lack real faith, because real faith shows itself in signs. Where they are missing, words and rituals prove nothing. True faith, once settled in the heart, immediately turns into good deeds; if it does not, it was never there. That is the sūrah's plain message.
 
 > ( أرأيت الذي يكذب بالدين ? فذلك الذي يدع اليتيم ، ولا يحض على طعام المسكين ) . .
-
+= "Have you seen the one who denies the Recompense (ad-dīn)? That is the one who repels the orphan, and does not urge the feeding of the poor."
 > إنها تبدأ بهذا الاستفهام الذي يوجه كل من تتأتى منه الرؤية ليرى : ( أرأيت الذي يكذب بالدين ? )وينتظر من يسمع هذا الاستفهام ليرى إلى أين تتجه الإشارة وإلى من تتجه
+= It begins with this question, which directs everyone capable of seeing to look: "Have you seen the one who denies the Recompense?" — and whoever hears this question waits to see where the pointing is directed and at whom.
+~ The opening question — "Have you seen the one who denies the Dīn?" — makes every listener look, waiting to learn who is meant.
+
+@ الدين | ad-dīn | the religion; also the Recompense/Judgement
 
 ### 2
 > ومن هو هذا الذي يكذب بالدين ، والذي يقرر القرآن أنه يكذب بالدين . . وإذا الجواب : ( فذلك الذي يدع اليتيم . ولا يحض على طعام المسكين ) !
-
+= And who is this who denies the Recompense, whom the Qurʾān declares to be a denier of the Recompense? And behold, the answer: "That is the one who repels the orphan, and does not urge the feeding of the poor"!
 > وقد تكون هذه مفاجأة بالقياس إلى تعريف الإيمان التقليدي . . ولكن هذا هو لباب الأمر وحقيقته . .
+= This may be a surprise compared with the traditional definition of faith. But this is the kernel of the matter and its reality.
 > إن الذي يكذب بالدين هو الذي يدفع اليتيم دفعا بعنف - أي الذي يهين اليتيم ويؤذيه .
+= The one who denies the Recompense is the one who pushes the orphan away violently — that is, who humiliates the orphan and harms him.
+~ The answer is startling next to the usual definition of faith: the denier is the one who shoves the orphan away — insults and hurts him. Yet this is the heart of the matter.
 
 ### 3
 > والذي لا يحض على طعام المسكين ولا يوصي برعايته . فلو صدق بالدين حقا ، ولو استقرت حقيقة التصديق في قلبه ما كان ليدع اليتيم ، وما كان ليقعد عن الحض على طعام المسكين .
-
+= And who does not urge the feeding of the poor, nor recommend caring for him. If he truly believed in the Recompense, and if the reality of belief had settled in his heart, he would not repel the orphan, and he would not hold back from urging the feeding of the poor.
 > إن حقيقة التصديق بالدين ليست كلمة تقال باللسان ؛ إنما هي تحول في القلب يدفعه إلى الخير والبر بإخوانه في البشرية ، المحتاجين إلى الرعاية والحماية . والله لا يريد من الناس كلمات .
+= The reality of believing in the religion is not a word said with the tongue; it is a transformation in the heart that drives it to goodness and kindness to its brothers in humanity who need care and protection. Allah does not want words from people.
 > إنما يريد منهم معها أعمالا تصدقها ، وإلا فهي هباء ، لا وزن لها عنده ولا اعتبار .
-
+= He wants from them, along with words, deeds that confirm them; otherwise they are dust, with no weight or account before Him.
 > وليس أصرح من هذه الآيات الثلاث في تقرير هذه الحقيقة التي تمثل روح هذه العقيدة وطبيعة هذا الدين أصدق تمثيل .
-
+= Nothing is more explicit than these three verses in establishing this truth, which represents the spirit of this creed and the nature of this religion in the truest way.
 > ولا نحب أن ندخل هنا في جدل فقهي حول حدود الإيمان وحدود الإسلام . فتلك الحدود الفقهية إنما تقوم عليها المعاملات الشرعية . فأما هنا فالسورة تقرر حقيقة الأمر في اعتبار الله وميزانه . وهذا أمر آخر غير الظواهر التي تقوم عليها المعاملات ! !
+= We do not wish to enter here into a juristic debate about the limits of faith and the limits of Islam. Those juristic limits are what legal dealings are built on. Here, however, the sūrah establishes the reality of the matter in Allah's reckoning and His balance — and that is something other than the outward appearances on which dealings are built!
+~ Real belief in the Judgement would never let a person mistreat orphans or stay silent about feeding the poor. Belief is a change of heart that moves a person to kindness toward those in need; Allah wants deeds that prove the words, or the words weigh nothing. Qutb adds that this is not about the legal boundary of who counts as a Muslim, which deals with outward matters; it is about how Allah weighs a person.
 
 ### 4
 > ثم يرتب على هذه الحقيقة الأولى صورة تطبيقية من صورها :
-
+= Then it builds on this first truth one of its practical forms:
 > فويل للمصلين ، الذين هم عن صلاتهم ساهون ، والذين هم يراؤون ويمنعون الماعون إنه دعاء أو وعيد بالهلاك للمصلين الذين هم عن صلاتهم ساهون . . فمن هم هؤلاء الذين هم عن صلاتهم ساهون !
-
+= "So woe to those who pray, who are heedless of their prayer, who show off, and withhold small kindnesses (al-māʿūn)." It is a prayer, or a threat, of destruction against those who pray who are heedless of their prayer. So who are these who are heedless of their prayer?
 > إنهم ( الذين يراءون ويمنعون الماعون ) . .
-
+= They are "those who show off and withhold al-māʿūn."
 > إنهم أولئك الذين يصلون ، ولكنهم لا يقيمون الصلاة .
+= They are those who pray but do not establish the prayer.
+~ Next comes an application of that truth: "woe" to people who pray yet neglect their prayer — those who show off and withhold small help. They pray without truly establishing the prayer.
+
+@ الماعون | al-māʿūn | small items of everyday help (lent utensils etc.); here, help and kindness generally
 
 ### 5
 > الذين يؤدون حركات الصلاة ، وينطقون بأدعيتها ، ولكن قلوبهم لا تعيش معها ، ولا تعيش بها ، وأرواحهم لا تستحضر حقيقة الصلاة وحقيقة ما فيها من قراءات ودعوات وتسبيحات .
+= Those who perform the movements of prayer and pronounce its supplications, but their hearts do not live with it or live by it, and their spirits do not call to mind the reality of prayer and the reality of the recitations, supplications and glorifications in it.
+~ They go through the motions and say the words, but their hearts are absent and do not take in what they are reciting.
 
 ### 6
 > إنهم يصلون رياء للناس لا إخلاصا لله . ومن ثم هم ساهون عن صلاتهم وهم يؤدونها . ساهون عنها لم يقيموها . والمطلوب هو إقامة الصلاة لا مجرد أدائها .
+= They pray to be seen by people, not in sincerity to Allah. Hence they are heedless of their prayer while performing it — heedless of it, not having established it. What is required is establishing the prayer, not merely performing it.
 > وإقامتها لا تكون إلا باستحضار حقيقتها والقيام لله وحده بها .
+= And establishing it is only by calling its reality to mind and standing for Allah alone in it.
+~ They pray for an audience rather than for Allah, so they are absent even while praying. What Allah asks is to "establish" prayer, not just perform it — that means being aware of what it is and doing it for Him alone.
 
 ### 7
 > ومن هنا لا تنشئ الصلاة آثارها في نفوس هؤلاء المصلين الذين هم عن صلاتهم ساهون . فهم يمنعون الماعون . يمنعون المعونة والبر والخير عن إخوانهم في البشرية . يمنعون الماعون عن عباد الله .
+= Hence prayer does not produce its effects in the souls of these who pray while heedless of their prayer. So they withhold al-māʿūn: they withhold help, kindness and good from their brothers in humanity; they withhold al-māʿūn from Allah's servants.
 > ولو كانوا يقيمون الصلاة حقا لله ما منعوا العون عن عباده ، فهذا هو محك العبادة الصادقة المقبولة عند الله . .
-
+= If they truly established prayer for Allah, they would not withhold help from His servants — for this is the touchstone of true worship that is accepted by Allah.
 > وهكذا نجد أنفسنا مرة أخرى أمام حقيقة هذه العقيدة ، وأمام طبيعة هذا الدين . ونجد نصا قرآنيا ينذر مصلين بالويل . لأنهم لم يقيموا الصلاة حقا . إنما أدوا حركات لا روح فيها . ولم يتجردوا لله فيها . إنما أدوها رياء . ولم تترك الصلاة أثرها في قلوبهم وأعمالهم فهي إذن هباء . بل هي إذن معصية تنتظر سوء الجزاء !
-
+= So once again we find ourselves before the reality of this creed and the nature of this religion. We find a Qurʾānic text threatening people who pray with woe, because they did not truly establish prayer; they only performed movements with no spirit in them; they did not devote themselves to Allah in it; they performed it for show; and prayer left no trace in their hearts and actions — so it is dust. Indeed, it is then a sin awaiting an evil recompense!
 > وننظر من وراء هذه وتلك إلى حقيقة ما يريده الله من العباد ، حين يبعث إليهم برسالاته ليؤمنوا به وليعبدوه . . .
-
+= And we look beyond this and that to the reality of what Allah wants from His servants when He sends them His messages so that they believe in Him and worship Him.
 > إنه لا يريد منهم شيئا لذاته سبحانه - فهو الغني - إنما يريد صلاحهم هم أنفسهم . يريد الخير لهم . يريد طهارة قلوبهم ويريد سعادة حياتهم .
-> يريد لهم حياة رفيعة قائمة على الشعور النظيف ، والتكافل الجميل ، والأريحية الكريمة والحب والإخاء ونظافة القلب والسلوك .
+= He does not want anything from them for Himself — glory be to Him — for He is the Self-Sufficient; He wants only their own wellbeing. He wants good for them. He wants the purity of their hearts and the happiness of their lives.
+~ Prayer done this way does not change them, so they refuse even small help to others — whereas real prayer would make them generous; that is the test of accepted worship. Here the Qurʾān threatens people who pray, because their prayer is empty motions done for show, leaves no mark, and so becomes a sin. Behind all this is what Allah wants: nothing for Himself, since He needs nothing, but purity and happiness for His servants.
 
+> يريد لهم حياة رفيعة قائمة على الشعور النظيف ، والتكافل الجميل ، والأريحية الكريمة والحب والإخاء ونظافة القلب والسلوك .
+= He wants for them a lofty life built on clean feeling, beautiful mutual support, noble generosity, love, brotherhood, and cleanness of heart and conduct.
 > فأين تذهب البشرية بعيدا عن هذا الخير ? وهذه الرحمة ? وهذا المرتقى الجميل الرفيع الكريم ? أين تذهب لتخبط في متاهات الجاهلية المظلمة النكدة وأمامها هذا النور في مفرق الطريق ?
+= So where is humanity going, far from this good, this mercy, this beautiful, lofty, noble ascent? Where is it going, to stumble in the dark, miserable mazes of the Jāhiliyya, while before it is this light at the parting of the ways?
+~ He wants for them a high life of clean feeling, mutual care, generosity, love and brotherhood. Qutb ends by asking why humanity wanders in the dark mazes of ignorance when this light stands right at the crossroads.
 

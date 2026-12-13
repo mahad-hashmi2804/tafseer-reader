@@ -1,4 +1,4 @@
-/* Tafsir Reader: loads data/catalog.json, then one surah (data/NNN/meta.json)
+/* Comparative Tafseer: loads data/catalog.json, then one surah (data/NNN/meta.json)
    and one tafsir at a time (data/NNN/KEY.json). Routes: #/ (all surahs),
    #/18 and #/18/45 (surah 18, ayah 45). */
 {
@@ -15,7 +15,7 @@ try {
   const old = localStorage.getItem('kahf-reader');
   Object.assign(S, JSON.parse(localStorage.getItem('tafsir-reader') || old || '{}'));
 } catch (e) {}
-const save = () => { try { localStorage.setItem('tafsir-reader', JSON.stringify(S)); } catch (e) {} };
+const save = () => { try { localStorage.setItem('tafsir-reader', JSON.stringify(S)); } catch (e) {} };  // storage key kept so readers keep their place
 
 /* ---------- data loading ---------- */
 async function getJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }
@@ -87,11 +87,20 @@ function body(t, s, compact) {
     return `<div class="para">${p.segs.map((x, i) => `<div class="row" data-k="${start + i}"><p class="en">${enHTML(x[1])}</p><p class="ar">${arHTML(x[0], res)}</p></div>`).join('')}</div>`;
   }).join('');
 }
+const trLabel = t => { const L = CAT.site.translationLabels || {}, st = t.translationStatus || 'unverified';
+  return `<span class="trl" title="${st === 'reviewed' && t.reviewedBy ? esc('Reviewed by ' + t.reviewedBy) : 'Machine-assisted English. Check it against the Arabic.'}">${esc(L[st] || L.unverified || '')}</span>`; };
+function about(t, open) {
+  const a = t.about; if (!a) return '';
+  const row = (k, v) => v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : '';
+  return `<details class="about"${open ? ' open' : ''}><summary>About this tafsir${a.caution ? ' <span class="cflag">Read the context note</span>' : ''}</summary><dl>
+    ${row('Work', a.title)}${row('Author', a.author)}${row('Period', a.period)}${row('School', a.affiliation)}${row('Method', a.method)}</dl>
+    ${a.caution ? `<p class="caution"><b>Context:</b> ${esc(a.caution)}</p>` : ''}<p class="srcnote"><b>Source:</b> ${esc(a.source || t.source || '')}</p></details>`;
+}
 function meta(t, s) {
   const note = s && s.ayat.length > 1 && s.ayat[0] !== S.ayah ? `<span>Continues the comment that starts at ayah ${s.ayat[0]}</span>` : '';
   const src = t.kind === 'notes' ? `<span>${esc(t.book || '')}${s && s.pages ? `, p. ${esc(s.pages)}` : ''}</span>` : `<a href="${esc(fill(t.url, S.ayah))}" target="_blank" rel="noopener">Arabic source ↗</a>`;
   const fx = s && fixURL(t, s) ? `<button class="fix" data-fix="${t.key}" title="Select a sentence first to include it">Suggest a correction</button>` : '';
-  return `<div class="meta">${s ? `<span class="chip">Covers ${range(s)}</span>` : ''}<span>${esc(t.author)} · d. ${esc(t.died)}</span>${note}${src}${fx}</div>`;
+  return `<div class="meta">${s ? `<span class="chip">Covers ${range(s)}</span>` : ''}<span>${esc(t.author)} · d. ${esc(t.died)}</span>${note}${src}${fx}</div>${S.show !== 'ar' ? `<div class="meta trrow">${trLabel(t)}</div>` : ''}`;
 }
 
 /* ---------- views ---------- */
@@ -126,17 +135,18 @@ function readView() {
     main = `${meta(cur, s)}${main}`;
   }
   return strip() + `<div class="read"><nav class="tlist" aria-label="Tafsir">${items}${extLinks(true)}</nav><article data-sec="${cur.key}">
-    <div class="shead"><h2>${esc(cur.name)}</h2><span class="arname">${esc(cur.ar)}</span></div>${main}</article></div>`;
+    <div class="shead"><h2>${esc(cur.name)}</h2><span class="arname">${esc(cur.ar)}</span></div>${about(cur)}${main}</article></div>`;
 }
 function cmpView() {
   const list = here();
   const pick = list.map(t => `<button data-c="${t.key}" aria-pressed="${S.cmp.includes(t.key)}">${esc(t.name)}</button>`).join('');
   const cols = S.cmp.map(REG).filter(t => t && M.index[t.key]).map(t => {
     const secs = taf(M.n, t.key), s = secFor(secs, S.ayah);
-    return `<section class="col" data-sec="${t.key}"><h3>${esc(t.name)}</h3><div class="arname">${esc(t.ar)}</div>${secs ? meta(t, s) : ''}
+    return `<section class="col" data-sec="${t.key}"><h3>${esc(t.name)}</h3><div class="arname">${esc(t.ar)}</div>${about(t)}${secs ? meta(t, s) : ''}
       <div class="${showCls()}">${!secs ? loading(t.name) : s ? body(t, s, true) : '<div class="empty">No separate comment on this ayah at the source.</div>'}</div></section>`;
   }).join('');
   return strip() + `<div class="cmp-pick">${pick}<span>Pick the tafaseer to set side by side.</span></div>
+    <p class="cmpnote">Side by side for comparison only. These works differ in period, method, school and scholarly standing, and placing them together does not imply they carry equal authority. Open “About this tafsir” on each column for its background.</p>
     <div class="cols">${cols || '<div class="empty">Pick at least one tafsir above.</div>'}</div>${extLinks(false)}`;
 }
 const held = p => [...new Set(p.refs.filter(r => r[0] === 'h').map(r => r[1]))];
@@ -167,15 +177,22 @@ function topicView() {
   }).join('');
   return `<div class="topics"><nav class="tl" aria-label="Topics">${list}</nav><article><div class="shead"><h2>${esc(t.title)}</h2></div><p class="tq">${esc(t.q)}</p>
     <div class="legend"><span><i style="background:var(--g)"></i>Broad agreement (4+ hold it)</span><span><i style="background:var(--a)"></i>Shared by 2–3</span><span><i style="background:var(--r)"></i>Single voice</span><span><i style="background:var(--n)"></i>Only reported, nobody adopts it</span></div>
-    ${pos}<p class="pend" style="background:var(--paper);color:var(--mute);font-weight:500">Counts are of the ${counted.length} Arabic tafaseer for this surah. "Holds" means the mufassir states or prefers the view; "reports" means he cites it from others without adopting it.</p></article></div>`;
+    ${pos}<p class="pend" style="background:var(--paper);color:var(--mute);font-weight:500">Counts are of the ${counted.length} Arabic tafaseer for this surah. "Holds" means the mufassir states or prefers the view; "reports" means he cites it from others without adopting it. The colours count voices, not correctness: a view held by many is not thereby proven, and a single voice is not thereby wrong. The works differ in method and authority; see each one's information panel.</p></article></div>`;
 }
 function homeView() {
   const av = CAT.surahs.filter(s => s.available);
   const cards = av.map(s => `<a class="card" href="#/${s.n}"><div class="h"><b>${s.n}. ${esc(s.name)}</b><span class="sar">${esc(s.ar)}</span></div>
     <p>${s.ayat} ayat · ${s.tafsirs.length} tafaseer${s.topics ? ` · ${s.topics} topics` : ''}</p><span class="done ${s.complete ? '' : 'part'}">${s.complete ? 'Complete' : 'In progress'}</span></a>`).join('');
-  return `<div class="home"><h3>Available now</h3><div class="cards">${cards || '<div class="empty">No surahs yet.</div>'}</div>
+  const I = CAT.site.intro || {};
+  const intro = I.heading ? `<section class="intro"><h2>${esc(I.heading)}</h2>${(I.paragraphs || []).map(p => `<p>${esc(p)}</p>`).join('')}${I.closing ? `<p class="motto">${esc(I.closing)}</p>` : ''}
+    ${(I.howTo || []).length ? `<h3>How to use it</h3><ol>${I.howTo.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}<p><button class="lnk" data-notice="1">Read the notes on scope and limitations</button></p></section>` : '';
+  const works = CAT.tafsirs.filter(t => t.about).map(t => `<details class="about"><summary><b>${esc(t.name)}</b> <span class="arname">${esc(t.ar)}</span> <small>${esc(t.about.period)}</small>${t.about.caution ? ' <span class="cflag">Context note</span>' : ''}</summary><dl>
+    <div><dt>Work</dt><dd>${esc(t.about.title)}</dd></div><div><dt>Author</dt><dd>${esc(t.about.author)}</dd></div><div><dt>School</dt><dd>${esc(t.about.affiliation)}</dd></div><div><dt>Method</dt><dd>${esc(t.about.method)}</dd></div></dl>
+    ${t.about.caution ? `<p class="caution"><b>Context:</b> ${esc(t.about.caution)}</p>` : ''}<p class="srcnote"><b>Source:</b> ${esc(t.about.source)}</p><p class="srcnote">${trLabel(t)}</p></details>`).join('');
+  return `<div class="home">${intro}<h3>Available now</h3><div class="cards">${cards || '<div class="empty">No surahs yet.</div>'}</div>
     <h3>All surahs</h3><p><input class="search" id="sfind" type="search" placeholder="Find a surah by name or number" aria-label="Find a surah"></p>
-    <div class="allgrid" id="allgrid">${allGrid('')}</div></div>`;
+    <div class="allgrid" id="allgrid">${allGrid('')}</div>
+    ${works ? `<h3>The tafaseer</h3><p class="sub">The works below differ in period, method, school and scholarly standing. They are listed for comparison, not ranked or presented as equivalent.</p><div class="works">${works}</div>` : ''}</div>`;
 }
 function allGrid(q) {
   const f = q.trim().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
@@ -303,9 +320,22 @@ $('#goto').addEventListener('submit', e => { e.preventDefault(); const n = +$('#
 addEventListener('hashchange', route);
 addEventListener('scroll', () => { $('#pop').hidden = true; }, {passive: true});
 
+function notice(force) {
+  const F = CAT.site.firstVisit; if (!F) return;
+  const k = 'ct-notice', v = String(F.version || 1);
+  try { if (!force && localStorage.getItem(k) === v) return; } catch (e) {}
+  const d = document.createElement('dialog'); d.className = 'firstv'; d.setAttribute('aria-labelledby', 'fvT');
+  d.innerHTML = `<h2 id="fvT">${esc(F.title)}</h2><p>${esc(F.lead)}</p><ul>${F.items.map(([b, t]) => `<li><b>${esc(b)}</b> ${esc(t)}</li>`).join('')}</ul><p class="ack">${esc(F.ack)}</p><form method="dialog"><button class="btn">${esc(F.button)}</button></form>`;
+  d.addEventListener('close', () => { try { localStorage.setItem(k, v); } catch (e) {} d.remove(); });
+  d.addEventListener('cancel', e => { if (!force) e.preventDefault(); });
+  document.body.appendChild(d); d.showModal();
+}
+document.addEventListener('click', e => { if (e.target.closest("[data-notice]")) notice(true); });
 getJSON('data/catalog.json').then(c => {
   CAT = c;
-  $('#foot').innerHTML = (c.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('');
+  $('#foot').innerHTML = (c.site.notice ? `<p class="fnotice">${esc(c.site.notice)}</p>` : '') + (c.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('') + `<p><button class="lnk" data-notice="1">Scope and limitations</button></p>`;
+  $('#strip').innerHTML = `<span>Academic research aid · English is AI-assisted and unverified · Not a source of religious rulings</span><button class="lnk" data-notice="1">Details</button>`;
+  notice();
   if (!location.hash) {                          // open straight into the only surah, or the last one read
     const av = c.surahs.filter(s => s.available);
     const n = S.surah && av.find(s => s.n === S.surah) ? S.surah : av.length === 1 ? av[0].n : null;

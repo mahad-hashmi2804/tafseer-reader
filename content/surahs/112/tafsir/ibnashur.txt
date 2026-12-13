@@ -1,130 +1,224 @@
 ### 1
 > افتتاح هذه السورة بالأمر بالقول لإِظهار العناية بما بعد فعل القول كما علمت ذلك عند قوله تعالى
-
+= Opening this sūra with the command to say is to show concern for what comes after the verb of saying, as you knew at His words, exalted:
 > الكافرون 1 ولذلك الأمر في هذه السورة فائدة أخرى، وهي أنها نزلت على سبب قول المشركين انْسُبْ لنا ربك، فكانت جواباً عن سؤالهم فلذلك قيل له { قل } كما قال تعالى
-
+= [Sura 109:1: "Say: O disbelievers"] al-Kāfirūn 1. And the command in this sūra has another benefit: it was revealed on the occasion of the polytheists' saying "Describe your Lord's lineage to us", so it was an answer to their question; that is why "Say" was said to him, as He, exalted, said:
 > الإسراء 85 فكان للأمر بفعل { قل } فائدتان. وضمير { هو } ضمير الشأن لإِفادة الاهتمام بالجملة التي بعده، وإذا سمعه الذين سألوا تطلعوا إلى ما بعده.
+= [Sura 17:85: "And they ask you about the spirit. Say: The spirit is of the affair of my Lord"] al-Isrāʾ 85. So the command with the verb "Say" had two benefits. The pronoun {huwa} is the pronoun of the matter (ḍamīr ash-shaʾn), to convey concern for the clause after it; and when those who asked heard it, they would look forward to what follows.
 > ويجوز أن يكون { هو } أيضاً عائداً إلى الرب في سؤال المشركين حين قالوا انسب لنا ربك.
+= {Huwa} may also refer back to the Lord in the polytheists' question when they said "Describe your Lord's lineage to us."
 > ومن العلماء من عَدّ ضمير { هو } في هذه السورة اسماً من أسماء الله تعالى وهي طريقة صوفية درج عليها فخر الدين الرازي في «شرح الأسماء الحسنى» نقله ابن عرفة عنه في «تفسيره» وذكر الفخر ذلك في «مفاتيح الغيب» ولا بد من المزج بين كلاميه.
+= Among scholars are those who counted the pronoun {huwa} in this sūra as one of the names of Allah, exalted; it is a Sufi approach which Fakhr ad-Dīn ar-Rāzī followed in Sharḥ al-Asmāʾ al-Ḥusnā — Ibn ʿArafa transmitted it from him in his Tafsīr — and al-Fakhr mentioned it in Mafātīḥ al-Ghayb; one must blend his two statements.
 > وحاصلهما قوله { قل هو الله أحد } فيه ثلاثة أسماء لله تعالى تنبيهاً على ثلاثة مقامات.
+= Their gist is his saying: {Say: He is Allah, One} contains three names of Allah, exalted, alerting to three stations.
+~ "Say" shows the importance of what follows (as in al-Kāfirūn) and also answers the idolaters' demand "Tell us your Lord's lineage", like "They ask you about the spirit. Say…" (al-Isrāʾ 17:85). "Huwa" ("He/it is") is the pronoun of the matter, building anticipation; or it refers to the Lord they asked about. Ar-Rāzī, following a Sufi approach, counted "Huwa" as a divine name; combining his two works, he says "Say: He is Allah, One" contains three names indicating three spiritual stations.
+
+@ قل هو الله أحد | qul huwa llāhu aḥad | Say: He is Allah, One
+@ ضمير الشأن | ḍamīr ash-shaʾn | "pronoun of the matter" introducing a weighty statement
 > الأول مقام السابقين المقربين الناظرين إلى حقائق الأشياء من حيث هِيَ هِيَ، فلا جرم ما رأوا موجوداً سوى الله لأنه هو الذي لأجله يجب وجوده فما سوى الله عندهم معدوم، فقوله { هو } إشارة مطلقة.
-
+= The first is the station of the foremost, those brought near, who look at the realities of things as they are in themselves; so inevitably they saw nothing existent except Allah, because He is the One for whose sake existence is necessary; so whatever is other than Allah is, for them, non-existent. So His word {huwa} is an absolute pointing.
 > ولما كان المشار إليه معيناً انصرف ذلك المطلق إلى ذلك المعين فكان قوله { هو } إشارة من هؤلاء المقربين إلى الله فلم يفتقروا في تلك الإِشارة إلى مميز فكانت لفظة { هو } كافية في حصول العرفان التام لهؤلاء.
+= And since the one pointed to was specified, that absolute was directed to that specified one; so His word {huwa} was a pointing by these brought-near ones to Allah, and they did not need a distinguishing term in that pointing; so the word {huwa} sufficed for complete gnosis for these.
 > المقام الثاني مقام أصحاب اليمين المقتصدين فهم شاهَدُوا الحق موجوداً وشاهدوا الممكنات موجودة فحصلت كثرة في الموجودات فلم تكن لفظة { هو } تامة الإِفادة في حقهم فافتقروا معها إلى مميز فقيل لأجلهم { هو اللَّه }.
+= The second station is the station of the People of the Right, the moderate: they witnessed the Real as existent and witnessed possible things as existent, so multiplicity occurred in existents; so the word {huwa} was not of complete benefit for them, and they needed a distinguishing term with it; so for their sake it was said {huwa llāh}.
 > والمقام الثالث مقام أصحاب الشمال وهم الذين يجوزون تعدد الإِلٰه فقُرن لفظ { أحد } بقوله { هو اللَّه } إبطالاً لمقالتهم ا هــــ.
+= And the third station is the station of the People of the Left, who allow the multiplicity of God; so the word {aḥad} was coupled with His words {huwa llāh} to nullify their saying. End quote.
 > فاسمه تعالى العلَم ابتدىء به قبل إجراء الأخبار عليه ليكون ذلك طريق استحضار صفاته كلّها عند التخاطب بين المسلمين وعند المحاجَّة بينهم وبين المشركين، فإن هذا الاسم معروف عند جميع العرب فمسماه لا نزاع في وجوده ولكنهم كانوا يصفونه بصفات تَنَزَّه عنها. أما { أحد } فاسم بمعنى وَاحِد.
+= So His proper name, exalted, was begun with before predicating statements of Him, so that it would be the way of bringing to mind all His attributes in address among the Muslims, and in debate between them and the polytheists; for this name is known among all the Arabs, and there is no dispute about the existence of what it names, but they used to describe Him with attributes He is above. As for {aḥad}, it is a noun in the sense of wāḥid (one).
 > وأصل همزته الواو، فيقال وحَد كما يقال أحد، قلبت الواو همزة على غير قياس لأنها مفتوحة بخلاف قلب واو وُجوه ومعناه منفرد، قال النابغة
+= The origin of its hamza is wāw, so one says waḥad as one says aḥad; the wāw was changed into hamza irregularly, because it has fatḥa — unlike the change of the wāw of wujūh. Its meaning is: alone. An-Nābigha said: [verse not shown at the source]
+~ (1) The foremost who are brought near see nothing truly existing but Allah, so "He" alone suffices them. (2) The People of the Right see both Allah and contingent things, so they need "He is Allah". (3) The People of the Left allow many gods, so "One" is added to refute them. Allah's proper name comes first so that all His attributes come to mind, whether among Muslims or in argument with idolaters, since all Arabs knew the name and acknowledged His existence, though they ascribed to Him what He is above. "Aḥad" means "one": from "waḥad", the w irregularly becoming a hamza; it means "alone", as in an-Nābigha's verse
 
+@ أحد | aḥad | One; uniquely one
+@ أصحاب اليمين | aṣḥāb al-yamīn | the People of the Right (the saved)
 > أي كأني وضعتُ الرجل على ثورِ وحْششٍ أحَسَّ بأنسيّ وهو منفردٌ عن قطيعه.
+= i.e. as if I had put the saddle on a wild bull which sensed a human while it was alone, apart from its herd.
 > وهو صفة مشبهة مثل حَسَن، يقال وَحُد مثل كرُم، ووَحِدَ مثل فرِح.
+= It is a quasi-participial adjective (ṣifa mushabbaha) like ḥasan; one says waḥuda like karuma, and waḥida like fariḥa.
 > وصيغة الصفة المشبهة تفيد تمكن الوصف في موصوفها بأنه ذاتيٌّ له، فلذلك أوثر { أحد } هنا على واحد لأن واحد اسم فاعل لا يفيد التمكن.
-
+= The quasi-participial form conveys that the description is firmly established in what it describes, as being essential to it; that is why {aḥad} was preferred here over wāḥid, because wāḥid is an active participle, which does not convey firmness.
 > فــــ واحد و { أحد } وصفان مصوغان بالتصريف لمادة متحدة وهي مادة الوحدة يعني التفرد.
+= So wāḥid and {aḥad} are two descriptions formed by morphology from one root, the root of waḥda, meaning being single.
 > هذا هو أصل إطلاقه وتفرعت عنه إطلاقات صارت حقائق للفظ أحد، أشهرها أنه يستعمل اسماً بمعنى إنسان في خصوص النفي نحو قوله تعالى
-
+= This is the origin of its use, and from it branched uses that became literal senses of the word aḥad. The best known of them is that it is used as a noun meaning "person", specifically in negation, as in His words, exalted:
 > في البقرة 285، وقوله
+= [Sura 2:285: "…We make no distinction between any (aḥad) of His messengers"] in al-Baqara 285, and His words:
+~ about a wild bull alone, apart from its herd. It is an adjective like "ḥasan", which denotes a permanent, essential quality — hence "aḥad" rather than "wāḥid" (a participle, without that sense of permanence). Both come from the root meaning singleness. "Aḥad" also came to mean "anyone" in negative sentences, as in "we make no distinction between any of His messengers" (al-Baqara 2:285)
 
+@ واحد | wāḥid | one (participle form)
+@ صفة مشبهة | ṣifa mushabbaha | adjective denoting an inherent, lasting quality
 > في الكهف 38 وكذلك إطلاقه على العدد في الحساب نحو أحد عشر، وأحد وعشرين، ومؤنثه إحدى، ومن العلماء من خلط بين واحد وبين { أحد } فوقع في ارتباك.
+= [Sura 18:38: "…and I do not associate with my Lord anyone (aḥadan)"] in al-Kahf 38. Likewise its use for the number in arithmetic, as in aḥada ʿashar (eleven) and aḥad wa-ʿishrūn (twenty-one), its feminine being iḥdā. Some scholars mixed up wāḥid and {aḥad} and fell into confusion.
 > فوصف الله بأنه { أحد } معناه أنه منفرد بالحقيقة التي لوحظت في اسمه العلَم وهي الإِلٰهية المعروفة، فإذا قيل { اللَّه أحد } فالمراد أنه منفرد بالإِلٰهية، وإذا قيل الله واحد، فالمراد أنه واحد لا متعدد فمَن دونه ليس بإلٰه. ومآل الوصفين إلى معنى نفي الشريك له تعالى في إلٰهيته.
+= So describing Allah as {aḥad} means that He is alone in the reality noted in His proper name, which is the known divinity. So when it is said {Allah is aḥad}, what is meant is that He is alone in divinity; and when it is said "Allah is wāḥid", what is meant is that He is one, not multiple, so anyone besides Him is not a god. The two descriptions come to the meaning of negating any partner to Him, exalted, in His divinity.
 > فلما أريد في صدر البعثة إثبات الوحدة الكاملة لله تعليماً للناس كلهم، وإبطالاً لعقيدة الشرك وُصف الله في هذه السورة بــــ { أحد } ولم يوصف بـــ واحد لأن الصفة المشبهة نهايةُ ما يُمكن به تقريب معنى وحدة الله تعالى إلى عقول أهل اللسان العربي المبين.
+= So since, at the beginning of the mission, establishing complete oneness for Allah was intended, to teach all people and nullify the creed of shirk, Allah was described in this sūra as {aḥad} and was not described as wāḥid; because the quasi-participial adjective is the utmost by which the meaning of Allah's oneness can be brought near to the minds of the people of the clear Arabic tongue.
 > وقال ابن سينا في تفسير له لهذه السورة إن { أحد } دالّ على أنه تعالى واحد من جميع الوجوه وأنه لا كثرة هناك أصلاً لا كثرةً معنوية وهي كثرة المقومات والأجناس والفصول، ولا كثرة حسيّة وهي كثرة الأجزاء الخارجية المتمايزة عقلاً كما في المادة والصورة.
+= Ibn Sīnā said in a tafsīr of his on this sūra: {Aḥad} indicates that He, exalted, is one in all respects, and that there is no multiplicity there at all: neither conceptual multiplicity — the multiplicity of constituents, genera and differentiae — nor sensory multiplicity — the multiplicity of external parts distinguishable by the intellect, as in matter and form,
 > والكثرة الحسية بالقوة أو بالفعل كما في الجسم، وذلك متضمن لكونه سبحانه منزهاً عن الجنس والفصل، والمادة والصورة، والأعراض والأبعَاض، والأعضاء، والأشكال، والألوان، وسائر ما يُثلم الوحدة الكاملة والبَساطة الحَقَّة اللائقة بكرم وجهه عز وجل عن أن يشبهه شيء أو يساويه سبحانه شيء.
-
+= and sensory multiplicity, potential or actual, as in a body. That entails His being, glorified, transcendent above genus and differentia, matter and form, accidents and parts, limbs, shapes, colours, and everything that breaches complete oneness and the true simplicity befitting the nobility of His Countenance, mighty and majestic, above anything resembling Him or anything equalling Him, glorified.
 > وتبيينُه أما الواحد فمقول على ما تحته بالتشكيك، والذي لا ينقسم بوجه أصلاً أولى بالوحدانيَّة مما ينقسم من بعض الوجوه، والذي لا ينقسم انقساماً عقليّاً أوْلَى بالوحدانية من الذي ينقسم انقساماً بالحسّ بالقوة ثم بالفعل، فـــ { أحد } جامع للدلالة على الوحدانية من جميع الوجوه وأنه لا كثرة في موصوفه اهــــ.
+= Its explanation is that "one" is predicated of what falls under it with gradation; what is not divisible in any way at all is more entitled to oneness than what is divisible in some respects; and what is not divisible intellectually is more entitled to oneness than what is divisible by sense, potentially then actually. So {aḥad} gathers the indication of oneness in all respects, and that there is no multiplicity in what it describes. End quote.
+~ and "I associate no one with my Lord" (al-Kahf 18:38), and in numbers (eleven, twenty-one; feminine iḥdā); confusing it with "wāḥid" has misled some scholars. "Allah is aḥad" means He alone possesses divinity; "Allah is wāḥid" means He is one, not many, so nothing else is God. Both deny Him any partner. At the start of the mission, to teach complete oneness and refute idolatry, "aḥad" was chosen, as the fullest Arabic expression of His oneness. Ibn Sīnā: "aḥad" means one in every respect, with no multiplicity at all — not conceptual (genus and differentia), nor of parts (matter and form), nor of a body, potentially or actually — so He is beyond all such things, parts, limbs, shapes and colours, and nothing resembles or equals Him. Oneness has degrees: the indivisible in every way is most truly one, so "aḥad" signifies oneness in every respect.
+
 > قلت قد فهم المسلمون هذا فقد روي أن بلالاً كان إذا عذب على الإِسلام يقول أحَد أحد، وكان شعار المسلمين يوم بدر أحَد أحَد.
+= I say: The Muslims understood this; for it is narrated that Bilāl, when he was tortured for Islam, used to say "Aḥad, Aḥad"; and the battle-cry of the Muslims on the day of Badr was "Aḥad, Aḥad".
 > والذي درج عليه أكثر الباحثين في أسماء الله تعالى أن { أحد } ليس ملحقاً بالأسماء الحسنى لأنه لم يرد ذكره في حديث أبي هريرة عند الترمذي قال
-
+= What most researchers on the names of Allah, exalted, proceeded on is that {aḥad} is not attached to the Most Beautiful Names, because its mention did not occur in the hadith of Abū Hurayra at at-Tirmidhī; he said:
 > " قال رسول الله صلى الله عليه وسلم إنَّ لله تسعة وتسعين اسماً من أحصاها دخل الجنة "
-
+= "The Messenger of Allah ﷺ said: Allah has ninety-nine names; whoever enumerates them enters Paradise"
 > وعدّها ولم يذكر فيها وصف أحد، وذكر وصف واحد وعلى ذلك درج إمام الحرمين في كتاب «الإِرشاد» وكتابِ «اللمع» والغزالي في «شرح الأسماء الحسنى».
-
+= and he listed them, and did not mention the description aḥad in them, but mentioned the description wāḥid. On that proceeded Imām al-Ḥaramayn in the book al-Irshād and the book al-Lumaʿ, and al-Ghazālī in Sharḥ al-Asmāʾ al-Ḥusnā.
 > وقال الفهري في «شرحه على لُمع الأدلة» لإِمام الحرمين عند ذكر اسمه تعالى «الواحد». وقد ورد في بعض الروايات الأحد فلم يجمع بين الاسمين في اسم.
+= Al-Fihrī said in his commentary on Lumaʿ al-Adilla of Imām al-Ḥaramayn, at the mention of His name, exalted, "al-Wāḥid": "In some narrations 'al-Aḥad' has occurred"; but he did not combine the two names into one name.
 > ودرح ابن بَرَّجَان الإِشبيلي في «شرح الأسماء» والشيخ مُحمد بن محمد الكومي بالميم التونسي، ولُطف الله الأرضرُومي في «معارج النور»، على عدّ أحد في عداد الأسماء الحسنى مع اسمه الوَاحد فقالا الواحد الأحد بحيث هو كالتأكيد له كما يقتضيه عدهم الأسماء تسعة وتسعين، وهذا بناء على أن حديث أبي هريرة لم يقتضِ حصر الأسماء الحسنى في التسعة والتسعين، وإنما هو لبيان فضيلة تلك الأسماء المعدودة فيه.
+= And Ibn Barrajān al-Ishbīlī in Sharḥ al-Asmāʾ, Shaykh Muḥammad ibn Muḥammad al-Kūmī (with mīm) at-Tūnisī, and Luṭf Allāh al-Arḍurūmī in Maʿārij an-Nūr proceeded on counting aḥad among the Most Beautiful Names along with His name al-Wāḥid; they said "al-Wāḥid al-Aḥad", such that it is like an emphasis of it, as their counting the names as ninety-nine requires. This is on the basis that the hadith of Abū Hurayra did not require restricting the Most Beautiful Names to ninety-nine, but was only to show the merit of those names enumerated in it.
+~ The Muslims grasped this: Bilāl under torture cried "Aḥad, Aḥad", and it was the Muslims' battle cry at Badr. Most scholars of the divine names do not count "al-Aḥad" among the ninety-nine, since Abū Hurayra's list in at-Tirmidhī has "al-Wāḥid" but not "al-Aḥad" (so Imām al-Ḥaramayn and al-Ghazālī); al-Fihrī notes some versions have "al-Aḥad". Others — Ibn Barrajān, al-Kūmī, al-Arḍurūmī — count "al-Wāḥid al-Aḥad" together, as the list of ninety-nine only highlights the merit of those names and does not limit them.
+
 > والمعنى أن الله منفرد بالإِلٰهية لا يشاركه فيها شيء من الموجودات.
+= The meaning is that Allah is alone in divinity; nothing among existents shares it with Him.
 > وهذا إبطال للشرك الذي يدين به أهل الشرك، وللتثليث الذي أحدثه النصارى المَلْكانية وللثانوية عند المجوس، وللعَدَد الذي لا يُحصى عند البراهمة. فقوله { اللَّه أحد } نظير قوله في الآية الأخرى
-
+= This is a nullification of the shirk which the people of shirk follow; of the Trinity which the Melkite Christians introduced; of the dualism of the Magians; and of the countless number among the Brahmins. So His words {Allah is One} are like His words in the other verse:
 > النساء 171. وهذا هو المعنى الذي يدركه المخاطبون بهذه الآية السائلون عن نسبة الله، أي حقيقته فابتدىء لهم بأنه واحد ليعلموا أن الأصنام ليست من الإِلٰهية في شيء.
+= [Sura 4:171: "…and do not say 'Three'; desist — it is better for you. Allah is but one God"] an-Nisāʾ 171. And this is the meaning grasped by those addressed by this verse, who asked about Allah's lineage, i.e. His reality; so they were told first that He is one, so that they would know that the idols have nothing to do with divinity.
 > ثم إن الأحدية تقتضي الوجود لا محالة فبطل قول المعطلة والدُّهريين.
+= Then, oneness necessarily requires existence; so the saying of the deniers (muʿaṭṭila) and the materialists (dahriyyūn) is nullified.
 > وقد اصطلح علماء الكلام من أهل السنة على استخراج الصفات السلبية الربانية من معنى الأحدية لأنه إذا كان منفرداً بالإِلٰهية كان مستغنياً عن المخصِّـص بالإِيجاد لأنه لو افتقر إلى من يُوجده لكان من يوجده إلٰهاً أوَّلَ منه فلذلك كان وجود الله قديماً غير مسبوق بعدم ولا محتاج إلى مخصـص بالوجُود بدَلاً عن العدم، وكان مستعيناً عن الإمداد بالوجود فكان باقياً، وكان غنياً عن غيره، وكان مخالفاً للحوادث وإلا لاحتاج مثلَها إلى المخصـص فكان وصفه تعالى بــــ { أحد } جامعاً للصفات السلبية.
+= The theologians among the Ahl as-Sunna agreed on deriving the negative divine attributes from the meaning of oneness; for if He is alone in divinity, He is independent of anything specifying Him with existence — because if He needed someone to bring Him into existence, whoever brought Him into existence would be a god prior to Him. Therefore Allah's existence is eternal, not preceded by non-existence, not needing a specifier for existence instead of non-existence; and He needs no supply of existence, so He is everlasting; and He is independent of others; and He is unlike things that come into being — otherwise He would need, like them, a specifier. So describing Him, exalted, as {aḥad} gathers the negative attributes.
 > ومثلُ ذلك يُقال في مرادفه وهو وصف وَاحد. واصطلحوا على أن أحدية الله أحدية واجبة كاملة، فالله تعالى واحد من جميع الوجوه، وعلى كل التقادير فليس لكُنْه الله كثرة أصلاً لا كثرة معنوية وهي تعدد المقوّمات من الأجناس والفصول التي تتقوم منها المواهي، ولا كثرةُ الأجزاء في الخارج التي تتقوم منها الأجسام.
+= The like of that is said of its synonym, the description wāḥid. And they agreed that Allah's oneness is a necessary, complete oneness: Allah, exalted, is one in all respects and on every supposition. There is no multiplicity at all in Allah's essence — neither conceptual multiplicity, which is the multiplicity of constituents of genera and differentiae from which quiddities are constituted, nor multiplicity of external parts from which bodies are constituted.
+~ Allah alone is God; nothing shares His divinity. This refutes idolatry, the Melkite Trinity, Magian dualism and the countless gods of the Brahmins — like "Do not say 'Three'… Allah is but one God" (an-Nisāʾ 4:171). Those who asked His "lineage" were told first that He is one, so idols have no share in divinity. Oneness also implies existence, refuting atheists and materialists. Sunni theologians derive the negative attributes from oneness: as sole God He needs nothing to bring Him into being (else that would be a prior god), so He is eternal without beginning, everlasting, self-sufficient, and unlike created things (which need a cause). The same goes for "wāḥid". His oneness is necessary and complete, in every respect, with no conceptual or physical multiplicity in His essence.
+
+@ الصفات السلبية | aṣ-ṣifāt as-salbiyya | negative attributes (eternity, permanence, self-sufficiency, unlikeness to creation…)
 > فأفاد وصف { أحد } أنه منزه عن الجنس والفصل والمادة والصورة، والأعراض والأبعاض، والأعضاء والأشكال والألوان وسائر ما ينافي الوحدة الكاملة كما إشار إليه ابن سينا.
-
+= So the description {aḥad} conveyed that He is transcendent above genus and differentia, matter and form, accidents and parts, limbs, shapes and colours, and everything that conflicts with complete oneness, as Ibn Sīnā pointed out.
 > قال في «الكشاف» «وفي قراءة النبي صلى الله عليه وسلم { اللَّه أحد } بغير { قل هو } اهــــ، ولعله أخذه مما روي أن النبي صلى الله عليه وسلم
-
+= It says in the Kashshāf: "And in the reading of the Prophet ﷺ: {Allāhu aḥad}, without {qul huwa}." End quote. Perhaps he took it from what is narrated, that the Prophet ﷺ
 > " قال من قرأ { اللَّه أحد } كان بِعَدْل ثلثِ القرآن "
-
+= said: "Whoever recites {Allāhu aḥad}, it is equal to a third of the Qurʾān"
 > ، كما ذكره بأثر قراءة أبيّ بدون { قل } كما تأوله الطيبي إذ قال وهذا استشهاد على هذه القراءة.
+= — as he mentioned it after the reading of Ubayy without {qul}, as aṭ-Ṭībī interpreted it, saying: This is citing a witness for this reading.
 > وعندي إن صح ما روي من القراءة أن النبي صلى الله عليه وسلم لم يقصد بها التلاوة وإنما قصد الامتثال لما أمر بأن يقوله، وهذا كما كان يُكثر أن يقول
-
+= In my view, if what is narrated of the reading is sound, the Prophet ﷺ did not intend recitation by it, but only intended compliance with what he was commanded to say — just as he used to say often:
 > " سبحان ربي العظيم وبحمده اللهم اغفر لي "
-
+= "Glory be to my Lord the Mighty, and with His praise; O Allah, forgive me"
 > يَتأول قوله تعالى
-
+= interpreting His words, exalted:
 > النصر 3.
+= [Sura 110:3: "Then glorify with praise of your Lord and ask His forgiveness"] an-Naṣr 3.
+~ So "aḥad" shows He is free of genus, matter, form, accidents, parts, limbs, shapes and colours — whatever conflicts with perfect oneness. Az-Zamakhsharī mentions a reading of the Prophet ﷺ, "Allāhu aḥad", without "Say: He is", probably from the report "Whoever recites 'Allāhu aḥad', it equals a third of the Qurʾān" (aṭ-Ṭībī links it to Ubayy's reading without "Say"). If authentic, Ibn ʿĀshūr thinks the Prophet ﷺ was not reciting but obeying the command to say it — as he often said "Glory and praise be to my Lord… forgive me" in fulfilment of an-Naṣr 110:3.
 
 ### 2
 > جملة ثانية محكية بالقول المحكية به جملة { اللَّه أحد } ، فهي خبر ثان عن الضمير.
+= A second clause related by the saying by which the clause {Allah is One} is related; so it is a second predicate of the pronoun.
 > والخبر المتعدد يجوز عطفه وفصله، وإنما فصلت عن التي قبلها لأن هذه الجملة مسوقة لتلقين السامعين فكانت جديرة بأن تكون كل جملة مستقلة بذاتها غيرَ ملحقة بالتي قبلها بالعطف، على طريقة إلقاء المسائل على المتعلم نحو أن يقول الحوزُ شرط صحة الحُبس، الحوز لا يتم إلا بالمعانية، ونحو قولك عنترة من فحول الشعراء، عنترة من أبطال الفرسان.
+= Multiple predicates may be joined or separated; it was separated from the one before it only because this clause is driven to instruct the hearers, so it deserved that each clause be independent by itself, not attached to the one before it by conjunction — in the manner of putting questions to a learner, as when one says: "Possession is a condition for the validity of an endowment; possession is only complete by inspection"; and as when you say: "ʿAntara is among the master poets; ʿAntara is among the heroic horsemen."
 > ولهذا الاعتبار وقع إظهار اسم الجلالة في قوله { اللَّه الصمد } وكان مقتضى الظاهر أن يقال هو الصمد.
+= For this consideration the name of majesty was made explicit in His words {Allah, aṣ-Ṣamad}, while the apparent requirement would be to say "He is aṣ-Ṣamad".
 > و { الصَمد } السيد الذي لا يستغنى عنه في المهمات، وهو سيد القوم المطاع فيهم.
+= {Aṣ-Ṣamad} is the master who is not dispensed with in important matters; he is the chief of the people, obeyed among them.
 > قال في «الكشاف» وهو فَعَل بمعنى مفعول من صَمَد إليه، إذا قصده، فالصمد المصمود في الحوائج. قلت ونظيره السَّند الذي تُسند إليه الأمور المهمة. والفَلَق اسم الصباح لأنه يتفلق عنه الليل.
-
+= The Kashshāf says: It is faʿal in the sense of mafʿūl, from ṣamada ilayhi, when he made for him; so aṣ-Ṣamad is the one made for in needs. I say: its parallel is as-sanad, to whom important matters are referred; and al-falaq, the name of the morning, because night splits away from it.
 > و { الصمد } من صفات الله، والله هو الصمد الحق الكامل الصمدية على وجه العموم.
+= {Aṣ-Ṣamad} is among the attributes of Allah; and Allah is the true Ṣamad, perfect in ṣamadiyya, in a general way.
+~ "Allah, the Ṣamad" is a second statement under "Say", left unjoined, each clause standing alone as when teaching a student one point at a time ("ʿAntara is a master poet; ʿAntara is a heroic horseman") — hence "Allah" is repeated instead of "He". "Aṣ-Ṣamad" is the chief whom people cannot do without in major matters, the obeyed leader; az-Zamakhsharī: "the one turned to" in needs (from "ṣamada ilayhi", to head for someone), like "sanad" (a support) and "falaq". Allah is the true, perfect Ṣamad in every way.
+
+@ الصمد | aṣ-ṣamad | the One to whom all turn in need; the self-sufficient Master
 > فالصمد من الأسماء التسعة والتسعين في حديث أبي هريرة عند الترمذي.
+= So aṣ-Ṣamad is among the ninety-nine names in the hadith of Abū Hurayra at at-Tirmidhī.
 > ومعناه المفتقر إليه كلُّ ما عداه، فالمعدوم مفتقر وجودُه إليه والموجود مفتقر في شؤونه إليه.
+= Its meaning is: the One on whom everything other than Him depends; the non-existent depends on Him for its existence, and the existent depends on Him in its affairs.
 > وقد كثرت عبارات المفسرين من السلف في معنى الصمد، وكلها مندرجة تحت هذا المعنى الجامع، وقد أنهاها فخر الدين إلى ثمانية عشر قولاً.
+= The expressions of the exegetes among the Salaf on the meaning of aṣ-Ṣamad are many, and all of them are included under this comprehensive meaning; Fakhr ad-Dīn brought them to eighteen sayings.
 > ويشمل هذا الاسمُ صفاتِ الله المعنويةَ الإِضافية وهي كونه تعالى حيّاً، عالماً، مريداً، قادراً، متكلماً، سميعاً، بصيراً، لأنه لو انتفى عنه أحد هذه الصفات لم يكن مصموداً إليه.
-
+= This name includes Allah's relational "meaning" attributes, which are His being, exalted, Living, Knowing, Willing, Powerful, Speaking, Hearing and Seeing; because if one of these attributes were absent from Him, He would not be One turned to.
 > وصيغة { اللَّه الصمد } صيغة قصر بسبب تعريف المسند فتفيد قصر صفة الصمدية على الله تعالى، وهو قصر قلب لإِبطال ما تعوّده أهل الشرك في الجاهلية من دعائهم أصنامهم في حوائجهم والفزع إليها في نوائبهم حتى نَسُوا الله.
+= The form {Allah is aṣ-Ṣamad} is a form of restriction because of the definiteness of the predicate, so it conveys the restriction of the attribute of ṣamadiyya to Allah, exalted; and it is a reversal restriction, to nullify what the people of shirk in the Jāhiliyya had grown accustomed to: calling on their idols in their needs and fleeing to them in their calamities, until they forgot Allah.
 > قال أبو سفيان ليلة فتح مكة وهو بين يدي النبي صلى الله عليه وسلم وقال له النبي صلى الله عليه وسلم
-
+= Abū Sufyān said, on the night of the conquest of Mecca, while he was before the Prophet ﷺ, and the Prophet ﷺ had said to him:
 > " أما آن لك أن تشهد أن لا إلٰه إلا الله «لقد علمتُ أن لو كان معه إلٰه آخر لقد أغنى عني شيئاً ".
+= "'Is it not time for you to bear witness that there is no god but Allah?' — 'I have come to know that if there were another god with Him, he would have availed me something.'"
+~ "Aṣ-Ṣamad" is among the ninety-nine names in Abū Hurayra's list. It means the One everything else depends on — the non-existent for its existence, the existent for all its affairs. The early exegetes' many definitions (ar-Rāzī lists eighteen) all fall under this. It implies His attributes of life, knowledge, will, power, speech, hearing and sight, without which He could not be turned to. "Allah is THE Ṣamad" restricts this to Him alone, refuting the idolaters who called on idols in need until they forgot Allah. As Abū Sufyān admitted on the night of Mecca's conquest, when the Prophet ﷺ asked if it was time to testify: had there been another god, it would have helped him by now.
 
 ### 3
 > جملة { لم يلد } خبر ثانٍ عن اسم الجلالة من قوله { اللَّه الصمد } ، أو حال من المبتدأ أو بدل اشتمال من جملة { اللَّه الصمد } ، لأن من يصمد إليه لا يكون من حاله أن يلد لأن طلب الولد لقصد الاستعانة به في إقامة شؤون الوالد وتدارك عجزه، ولذلك استدل على إبطال قولهم { اتخذ اللَّه ولداً } بإثبات أنه الغنيّ في قوله تعالى
-
+= The clause {He has not begotten} is a second predicate of the name of majesty from His words {Allah is aṣ-Ṣamad}; or a circumstantial of the subject; or an inclusive substitute (badal ishtimāl) for the clause {Allah is aṣ-Ṣamad} — because one who is turned to is not such as to beget, since seeking a child is with the aim of seeking help from him in carrying on the father's affairs and making up for his incapacity. That is why the nullification of their saying {Allah has taken a son} was argued by establishing that He is the Rich, in His words, exalted:
 > يونس 68 فبعدَ أن أبطلت الآية الأولى من هذه السورة تعدد الإِلٰه بالأصالة والاستقلال، أبطلت هذه الآية تعدد الإِلٰه بطريق تولد إلٰه عن إلٰه، لأن المتولِّد مساوٍ لما تولَّد عنه.
+= [Sura 10:68: "They say: Allah has taken a son. Glory be to Him! He is the Rich"] Yūnus 68. So after the first verse of this sūra nullified the multiplicity of gods by origin and independence, this verse nullified the multiplicity of gods by way of a god being born of a god, because the one born is equal to the one it was born from.
 > والتعدُّد بالتولد مساوٍ في الاستحالة لتعدد الإِلٰه بالأصالة لتساوي ما يلزم على التعدد في كليهما من فساد الأكوان المشار إليه بقوله تعالى
-
+= Multiplicity by birth is equal in impossibility to multiplicity of gods by origin, because what follows from multiplicity in both is equal — the corruption of the universe pointed to in His words, exalted:
 > الأنبياء 22 وهو برهان التمانع ولأنه لو تولد عن الله موجود آخر للزم انفصال جزء عن الله تعالى وذلك مناف للأحدية كما علمت آنفاً وبَطل اعتقاد المشركين من العرب أن الملائكة بنات الله تعالى فعبدوا الملائكة لذلك، لأن البنوّة للإِلٰه تقتضي إلٰهية الابن قال تعالى
-
+= [Sura 21:22: "Had there been in them gods besides Allah, they would both have been ruined"] al-Anbiyāʾ 22 — which is the proof of mutual hindrance (burhān at-tamānuʿ); and because if another existent were born of Allah, it would require a part separating from Allah, exalted, and that conflicts with oneness, as you knew just now. And the belief of the Arab polytheists that the angels are daughters of Allah, exalted — so they worshipped the angels for that — is nullified, because sonship to the God requires the divinity of the son. He, exalted, said:
 > الأنبياء 26. وجملة { لم يُولد } عطف على جملة { لم يلد } ، أي ولم يلده غيره، وهي بمنزلة الاحتراس سدّاً لتجويز أن يكون له والِد، فأردف نفي الولد بنفي الوالد.
+= [Sura 21:26: "And they say: The Most Merciful has taken a son. Glory be to Him! Rather, they are honoured servants"] al-Anbiyāʾ 26. And the clause {nor was He begotten} is joined to the clause {He has not begotten}, i.e. no other begot Him; it is like a precaution (iḥtirās), blocking the supposition that He might have a father; so the negation of a child was followed by the negation of a father.
 > وإنما قدم نفي الولد لأنه أهم إذ قد نَسب أهل الضلالة الولَد إلى الله تعالى ولم ينسبوا إلى الله والِداً.
-> وفيه الإِيماء إلى أن من يكون مولوداً مثل عيسى لا يكون إلٰهاً لأنه لو كان الإِلٰه مولوداً لكان وجوده مسبوقاً بعدم لا محالة، وذلك محال لأنه لو كان مسبوقاً بعدم لكان مفتقراً إلى من يُخصـصه بالوجود بعد العدم، فحصل من مجموع جملة { لم يلد ولم يولد } إبطالُ أن يكون الله والداً لِمولود، أو مولوداً من والد بالصراحة.
-> وبطلت إلٰهية كل مولود بطريق الكناية فبطلت العقائد المبنية على تولد الإِلٰه مثل عقيدة زرادشت الثانوية القائلة بوجود إلٰهَيْن إلٰه الخير وهو الأصل، وإلٰهِ الشر وهو متولد عن إلٰه الخير، لأن إلٰه الخير وهو المسمى عندهم يزدان فكَّر فكرةً سوء فتولد منه إلٰه الشر المسمى عندهم أهرُمنْ، وقد أشار إلى مذهبهم أبو العلاء بقوله
+= The negation of a child was put first only because it is more important, since the people of misguidance attributed a child to Allah, exalted, but did not attribute a father to Allah.
+~ "He has not begotten" further describes Him, or follows from "aṣ-Ṣamad": one whom all need does not beget, since a child is sought for help and to make up for weakness — hence "They say Allah has a son… He is the Rich" (Yūnus 10:68). Verse 1 refuted independent gods; this refutes gods born of God, since offspring equal their parent — equally impossible, as both would ruin the universe (al-Anbiyāʾ 21:22, the argument from mutual hindrance), and birth would mean a part separating from Allah, contrary to His oneness. It also refutes the Arab belief that angels are Allah's daughters, worshipped as such (al-Anbiyāʾ 21:26). "Nor was He begotten" closes off any thought of a father; the denial of a child comes first because the misguided claimed a child for Allah, not a father.
 
+@ لم يلد ولم يولد | lam yalid wa-lam yūlad | He has not begotten, nor was He begotten
+@ برهان التمانع | burhān at-tamānuʿ | proof of mutual hindrance (two gods would conflict)
+> وفيه الإِيماء إلى أن من يكون مولوداً مثل عيسى لا يكون إلٰهاً لأنه لو كان الإِلٰه مولوداً لكان وجوده مسبوقاً بعدم لا محالة، وذلك محال لأنه لو كان مسبوقاً بعدم لكان مفتقراً إلى من يُخصـصه بالوجود بعد العدم، فحصل من مجموع جملة { لم يلد ولم يولد } إبطالُ أن يكون الله والداً لِمولود، أو مولوداً من والد بالصراحة.
+= And in it is an allusion that one who is born, like ʿĪsā, is not a god; because if the God were born, His existence would inevitably be preceded by non-existence, and that is impossible, because if it were preceded by non-existence it would need someone to specify it with existence after non-existence. So from the totality of the clause {He has not begotten, nor was He begotten} there resulted, explicitly, nullifying that Allah is a father of a born one or born of a father,
+> وبطلت إلٰهية كل مولود بطريق الكناية فبطلت العقائد المبنية على تولد الإِلٰه مثل عقيدة زرادشت الثانوية القائلة بوجود إلٰهَيْن إلٰه الخير وهو الأصل، وإلٰهِ الشر وهو متولد عن إلٰه الخير، لأن إلٰه الخير وهو المسمى عندهم يزدان فكَّر فكرةً سوء فتولد منه إلٰه الشر المسمى عندهم أهرُمنْ، وقد أشار إلى مذهبهم أبو العلاء بقوله
+= and the divinity of everything born is nullified by way of metonymy. So the beliefs built on the birth of a god are nullified, like the dualist creed of Zoroaster, which says there are two gods: the god of good, who is the origin, and the god of evil, born of the god of good — because the god of good, called by them Yazdān, thought an evil thought, and from it was born the god of evil, called by them Ahriman. Abū al-ʿAlāʾ pointed to their doctrine in his saying: [verse not shown at the source]
 > وبطلت عقيدة النصارى بإلٰهية عيسى عليه السّلام بتوهمهم أنه ابن الله وأن ابن الإِلٰه لا يكون إلاّ إلٰهاً بأن الإِلٰه يستحيل أن يكون له ولد فليس عيسى بابن لله، وبأن الإِلٰه يستحيل أن يكون مولوداً بعد عدم.
+= And the creed of the Christians in the divinity of ʿĪsā, peace be upon him — by their imagining that he is the son of Allah, and that the son of the God can only be a god — is nullified: by the God's being incapable of having a child, so ʿĪsā is not a son of Allah; and by the God's being incapable of being born after non-existence.
 > فالمولود المتفق على أنه مولود يستحيل أن يكون إلٰهاً فبطل أن يكون عيسى إِلٰهاً.
+= So one agreed to be born cannot be a god; so ʿĪsā's being a god is nullified.
 > فلما أبْطَلَت الجملةُ الأولى إلٰهية إلٰه غير الله بالأصالة، وأبْطَلَتْ الجملة الثانية إلٰهية غير الله بالاستحقاق، أبْطَلَت هذه الجملة إلٰهية غير الله بالفرعية والتولد بطريق الكناية.
+= So since the first clause nullified the divinity of a god other than Allah by origin, and the second clause nullified the divinity of other than Allah by entitlement, this clause nullified the divinity of other than Allah by derivation and birth, by way of metonymy.
 > وإنما نفي أن يكون الله والداً وأن يكون مولوداً في الزمن الماضي، لأن عقيدة التولد ادعت وقوعَ ذلك في زمن مضى، ولم يدع أحد أن الله سيتخذ ولداً في المستقبل.
+= The negation of Allah's being a father and being born was put in past time only because the creed of birth claimed its occurrence in a past time; and no one claimed that Allah would take a child in the future.
+~ It also implies that anyone born — like ʿĪsā — cannot be God, since being born means once not existing and needing a cause to exist. So the verse explicitly denies that Allah fathered anyone or was fathered, and implicitly denies divinity to anything born: refuting Zoroastrian dualism, in which Yazdān (good) gave rise to Ahriman (evil) through an evil thought (alluded to by al-Maʿarrī), and the Christian claim that ʿĪsā is God as Son of God — God cannot have a son, nor be born after not existing, and ʿĪsā was undeniably born. Verse 1 denied other independent gods, verse 2 any other worthy of being turned to, and verse 3 any god derived by birth. The past tense is used because those creeds claimed such births in the past; no one claimed Allah would take a child in future.
 
 ### 4
 > في معنى التذييل للجمل التي قبلها لأنها أعم من مضمونها لأن تلك الصفات المتقدمة صريحَها وكنايتها وضمنيَّها لا يشبهه فيها غيره، مع إفادة هذه انتفاء شبيه له فيما عداها مثل صفات الأفعال كما قال تعالى
-
+= It is in the sense of a concluding tail (tadhyīl) to the clauses before it, because it is more general than their content: for those preceding attributes — explicit, metonymic and implied — none resembles Him in them; and this one also conveys the negation of anything resembling Him in what is besides them, such as the attributes of actions, as He, exalted, said:
 > الحج 73. والواو في قوله { ولم يكن له كفؤاً } اعتراضية، وهي واو الحال، كالواو في قوله تعالى
-
+= [Sura 22:73: "…Indeed, those you invoke besides Allah will never create a fly…"] al-Ḥajj 73. The wāw in His words {and there is none equal to Him} is parenthetical; it is the wāw of circumstance, like the wāw in His words, exalted:
 > سبأ 17 فإنها تذييل لجملة
-
+= [Sura 34:17: "…And do We requite except the ungrateful?"] Sabaʾ 17, for it is a concluding tail to the clause
 > سبأ 17، ويجوز كون الواو عاطفة إن جعلت الواو الأولى عاطفة فيكون المقصود من الجملة إثبات وصف مخالفته تعالى للحوادث وتكون استفادة معنى التذييل تبعاً للمعنى، والنكت لا تتزاحم. والكُفُؤ بضم الكاف وضم الفاء وهمزة في آخره.
+= [Sura 34:17: "That We requited them for their ingratitude"] Sabaʾ 17. And the wāw may be conjunctive, if the first wāw is made conjunctive; then the aim of the clause is affirming the description of His being different from created things, and gaining the sense of concluding tail follows from the meaning — and subtle points do not crowd each other out. Kufuʾ is with ḍamma on the kāf, ḍamma on the fāʾ and a hamza at its end.
 > وبه قرأ نافع وأبو عمرو وأبو بكر عن عاصم وأبو جعفر، إلا أن الثلاثة الأولين حَققوا الهمزة وأبو جعفر سهَّلها ويقال «كُفْء» بضم الكاف وسكون الفاء وبالهمز، وبه قرأ حمزة ويعقوب، ويقال { كفواً } بالواو عوض الهمز، وبه قرأ حفص عن عاصم وهي لغات ثلاث فصيحة. ومعناه المساوي والمماثل في الصفات.
+= Nāfiʿ, Abū ʿAmr, Abū Bakr from ʿĀṣim and Abū Jaʿfar read it so, except that the first three pronounced the hamza fully and Abū Jaʿfar softened it. One also says "kufʾ", with ḍamma on the kāf, vowelless fāʾ and hamza; and Ḥamza and Yaʿqūb read it so. And one says {kufuwan} with wāw in place of the hamza; and Ḥafṣ from ʿĀṣim read it so. They are three eloquent dialects. Its meaning is: equal and alike in attributes.
 > و { أحد } هنا بمعنى إنسان أو موجود، وهو من الأسماء النكرات الملازمة للوقوع في حيّز النفي. وحصل بهذا جناس تام مع قوله { قل هو الله أحد }.
+= And {aḥad} here is in the sense of "person" or "existent"; it is among the indefinite nouns that keep to occurring in the scope of negation. Complete paronomasia occurred by this with His words {Say: He is Allah, One (aḥad)}.
 > وتقديم خبر كان على اسمها للرعاية على الفاصلة وللاهتمام بذكر الكُفؤ عقب الفعل المنفي ليكون أسبق إلى السمع.
+= Putting the predicate of kāna before its subject is for keeping the rhyme and for concern with mentioning "equal" right after the negated verb, so that it reaches the ear first.
+~ "And there is none equal to Him" sums up and extends what precedes: none resembles Him in the attributes already named, nor in anything else, such as His acts (those invoked besides Allah cannot create even a fly, al-Ḥajj 22:73). The "and" is circumstantial, like the summing-up clause in Sabaʾ 34:17, or conjunctive, affirming His unlikeness to created things — both can hold. "Kufuʾ" (Nāfiʿ, Abū ʿAmr, Shuʿba; Abū Jaʿfar softening the hamza), "kufʾ" (Ḥamza, Yaʿqūb), "kufuwan" (Ḥafṣ): three good dialect forms meaning an equal in attributes. "Aḥad" here means "anyone", used in negations — a perfect pun with "Allah is aḥad". "Equal" comes before "anyone" for the rhyme and so it is heard first after the negation.
+
+@ كفوا | kufuwan | equal, match
+@ تذييل | tadhyīl | concluding, summarizing statement
 > وتقديم المجرور بقوله { له } على متعلَّقه وهو { كفؤاً } للاهتمام باستحقاق الله نفي كفاءة أحد له، فكان هذا الاهتمام مرجحاً تقديم المجرور على متعلَّقه وإن كان الأصل تأخير المتعلَّق إذا كان ظرفاً لغواً.
-
+= Putting the prepositional phrase {to Him} before what it attaches to, {kufuwan}, is out of concern for Allah's deserving the negation of anyone's being equal to Him; so this concern was a reason to prefer putting the phrase before what it attaches to, though the basic rule is placing the attached phrase later when it is a non-predicative adverbial.
 > وتأخيره عند سيبويه أحسن ما لم يقتض التقديمَ مقتضٍ كما أشار إليه في «الكشاف».
+= And placing it later is better according to Sībawayh, as long as nothing requires putting it first, as the Kashshāf pointed out.
 > وقد وردت في فضل هذه السورة أخبار صحيحة وحسنة استوفاها المفسرون.
+= Authentic and good reports have come on the merit of this sūra, which the exegetes have covered fully.
 > وثبت في الحديث الصحيح في «الموطأ» و«الصحيحين» من طرق عدة أن رسول الله صلى الله عليه وسلم قال
-
+= It is established in the authentic hadith in the Muwaṭṭaʾ and the two Ṣaḥīḥs, from several routes, that the Messenger of Allah ﷺ said:
 > " { قل هو اللَّه أحد } تعدل ثلث القرآن "
-
+= "{Say: He is Allah, One} equals a third of the Qurʾān."
 > واختلفت التأويلات التي تأول بها أصحاب معاني الآثار لهذا الحديث ويجمعها أربعة تأويلات الأول أنها تعدل ثلث القرآن في ثواب القراءة، أي تعدل ثلث القرآن إذا قُرىء بدونها حتى لو كررها القارىء ثلاث مرات كان له ثواب من قرأ القرآن كله.
-> الثاني أنها تعدل ثلث القرآن إذا قرأها من لا يحسن غيرها من سورة القرآن.
-> الثالث أنها تعدل ثلث معاني القرآن باعتبار أجناس المعاني لأنّ معاني القرآن أحكام وأخبار وتوحيد، وقد انفردت هذه السورة بجمعها أصول العقيدة الإِسلامية ما لم يجمعه غيرها.
-> وأقول إن ذلك كان قبل نزول آيات مثلها مثل آية الكرسي، أو لأنه لا توجد سورة واحدة جامعة لما في سورة الإخلاص.
+= The interpretations by which the scholars of the meanings of reports interpreted this hadith differed, and four interpretations gather them. The first: that it equals a third of the Qurʾān in the reward of recitation — i.e. it equals a third of the Qurʾān recited without it — so that if the reciter repeated it three times, he would have the reward of one who recited the whole Qurʾān.
+~ "To Him" is put first to stress that it is He who has no equal, though Sībawayh prefers it later unless there is a reason (as az-Zamakhsharī notes). Many sound reports praise this sūra; in the Muwaṭṭaʾ, al-Bukhārī and Muslim the Prophet ﷺ said it "equals a third of the Qurʾān". Four interpretations: (1) in reward — reciting it three times earns the reward of reciting the whole Qurʾān;
 
+> الثاني أنها تعدل ثلث القرآن إذا قرأها من لا يحسن غيرها من سورة القرآن.
+= The second: that it equals a third of the Qurʾān when recited by one who cannot recite well any other of the sūras of the Qurʾān.
+> الثالث أنها تعدل ثلث معاني القرآن باعتبار أجناس المعاني لأنّ معاني القرآن أحكام وأخبار وتوحيد، وقد انفردت هذه السورة بجمعها أصول العقيدة الإِسلامية ما لم يجمعه غيرها.
+= The third: that it equals a third of the meanings of the Qurʾān, considering the kinds of meanings; because the meanings of the Qurʾān are rulings, narratives and tawḥīd; and this sūra is unique in gathering the foundations of the Islamic creed as nothing else gathered.
+> وأقول إن ذلك كان قبل نزول آيات مثلها مثل آية الكرسي، أو لأنه لا توجد سورة واحدة جامعة لما في سورة الإخلاص.
+= And I say: that was before the revelation of verses like it, such as the Verse of the Throne; or because no single sūra is found that gathers what is in Sūrat al-Ikhlāṣ.
 > التأويل الرابع أنها تعدل ثلث القرآن في الثواب مثل التأويل الأول ولكن لا يكون تكريرها ثلاث مرات بمنزلة قراءة ختمة كاملة.
+= The fourth interpretation: that it equals a third of the Qurʾān in reward, like the first interpretation, but repeating it three times is not equivalent to reciting a complete khatm.
 > قال ابن رشد في «البيان والتحصيل» أجمع العلماء على أن من قرأ { قل هو اللَّه أحد } ثلاثَ مرات لا يساوي في الأجر من أحَيَا بالقرآن كله اهــــ.
+= Ibn Rushd said in al-Bayān wa-t-Taḥṣīl: The scholars agreed that whoever recites {Say: He is Allah, One} three times is not equal in reward to one who spends the night reciting the whole Qurʾān. End quote.
 > فيكون هذا التأويل قيداً للتأويل الأول، ولكن في حكايته الإِجماع على أن ذلك هو المراد نظر، فإن في بعض الأحاديث ما هو صريح في أن تكريرها ثلاث مرات يعدل قراءة ختمة كاملة.
+= So this interpretation would be a restriction of the first interpretation; but there is room for doubt in his relating consensus that this is what is meant, for in some hadiths there is what is explicit that repeating it three times equals reciting a complete khatm.
 > قال ابن رشد واختلافهم في تأويل الحديث لا يرتفع بشيء منه عن الحديث الإِشكال ولا يتخلص عن أن يكون فيه اعتراض.
+= Ibn Rushd said: Their difference over the interpretation of the hadith — none of it lifts the difficulty from the hadith or frees it from being open to objection.
 > وقال أبو عمر بن عبد البر السكوت على هذه المسألة أفضل من الكلام فيها.
+= And Abū ʿUmar ibn ʿAbd al-Barr said: Silence on this question is better than speaking about it.
+~ (2) for someone who knows no other sūra; (3) in meaning — the Qurʾān's content is rulings, stories and tawḥīd, and this sūra gathers the foundations of creed like no other (perhaps before verses like Āyat al-Kursī came, or because no other single sūra holds all it holds); (4) in reward, but three recitations do not equal a full khatm. Ibn Rushd claimed consensus that three recitations do not equal reciting the whole Qurʾān, which would qualify (1), but that is doubtful since some hadiths say explicitly that they do. Ibn Rushd admitted no interpretation fully resolves the difficulty, and Ibn ʿAbd al-Barr said silence on the question is better than speech.
 

@@ -1,8 +1,17 @@
-# Tafsir Reader
+# Comparative Tafseer
 
-A static website for reading classical tafaseer in Arabic beside English: sentence by sentence or as flowing prose, with glossaries, a side-by-side compare view and a topics view that maps where the commentators agree.
+An academic aid for the comparative study of Qurʾanic exegesis. Selected tafaseer are shown in their original Arabic beside AI-assisted English reading aids, ayah by ayah, with glossaries, a side-by-side compare view, a topics view that maps where the commentators agree, and an information panel on each work's author, school, method and source.
 
-Surat al-Kahf is complete (110 ayat, 9 tafaseer, Tadabbur study notes, 141 topics). The site is built so more surahs and tafaseer can be added one file at a time.
+Current contents:
+- Surat al-Kahf (18): 9 tafaseer plus Tadabbur study notes, 141 topics.
+- Al-Fātiḥa (1), al-Ḍuḥā (93), al-ʿAṣr (103) and al-Fīl to al-Nās (105–114): Arabic for all 9 tafaseer; English for 8 of them. Razi's English is still in progress, so those passages show the Arabic with an "English in progress" note. Razi has no comment on 1:1 at the source.
+
+## Before you make it public
+
+- **Notices.** The homepage introduction, the first-visit notice and the footer notice are all in `config/site.json` (`intro`, `firstVisit`, `notice`). If you change the first-visit text, raise `firstVisit.version` so returning readers see it once more.
+- **Scholar panels.** Each tafsir's "About this tafsir" panel is the `about` block in `config/tafsirs.json`. These were written from general knowledge; check them before publishing.
+- **Translation status.** Every English text is labelled "AI-assisted translation · Unverified". When a qualified reviewer has checked a work, set `"translationStatus": "reviewed"` and `"reviewedBy": "Name"` on it in `config/tafsirs.json`.
+- **Permissions.** The Arabic texts come from altafsir.com (Royal Aal al-Bayt Institute) and, for Fī Ẓilāl, quran-tafsir.net. Neither site states reuse terms. Fī Ẓilāl (Sayyid Quṭb, d. 1966) and al-Taḥrīr wa-l-Tanwīr (Ibn ʿĀshūr, d. 1973) are likely still in copyright in many countries. Check with the rights holders before a public launch. Setting `"enabled": false` on a tafsir in `config/tafsirs.json` hides it from the built site without deleting anything.
 
 ## How it is put together
 

@@ -1,93 +1,174 @@
 ### 1,2,3,4,5
 > يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: قل يا محمد: أستجير بربّ الفلق من شرّ ما خلق من الخلق.
+= He, exalted be His mention, says to His Prophet Muḥammad ﷺ: Say, O Muḥammad: I seek protection with the Lord of al-falaq from the evil of what He created of creation.
 > واختلف أهل التأويل في معنى الفلق، فقال بعضهم: هو سجن في جهنم يسمى هذا الاسم.
+= The people of interpretation differed about the meaning of al-falaq. Some of them said: it is a prison in Hell called by this name.
 > ذكر من قال ذلك: حدثني الحسين بن يزيد الطحان، قال: ثنا عبد السلام بن حرب، عن إسحاق بن عبد الله، عمن حدثه عن ابن عباس قال: الفلق: سجن في جهنم.
+= Mention of who said that: al-Ḥusayn ibn Yazīd aṭ-Ṭaḥḥān told me: ʿAbd as-Salām ibn Ḥarb told us, from Isḥāq ibn ʿAbd Allāh, from someone who told him, from Ibn ʿAbbās, who said: al-falaq is a prison in Hell.
 > حدثنا ابن بشار، قال: ثنا أبو أحمد الزبيريّ، قال: ثنا عبد السلام بن حرب، عن إسحاق بن عبد الله بن أبي فروة، عن رجل، عن ابن عباس، في قوله: { الفَلَقِ }: سجن في جهنم.
+= Ibn Bashshār told us: Abū Aḥmad az-Zubayrī told us: ʿAbd as-Salām ibn Ḥarb told us, from Isḥāq ibn ʿAbd Allāh ibn Abī Farwa, from a man, from Ibn ʿAbbās, regarding His word "al-falaq": a prison in Hell.
 > حدثني يعقوب، قال: ثنا هشيم، قال: أخبرنا العوّام بن عبد الجبار الجَوْلانيّ، قال: قَدِم رجل من أصحاب رسول الله صلى الله عليه وسلم الشأم، قال: فنظر إلى دُور أهل الذمة، وما هم فيه من العيش والنضارة، وما وُسَّعَ عليهم في دنياهم، قال: فقال: لا أبالك، أليس من ورائهم الفلق؟ قال: قيل: وما الفلق؟ قال: بيت في جهنم، إذ فُتح هَرّ أهل النار.
+= Yaʿqūb told me: Hushaym told us: al-ʿAwwām ibn ʿAbd al-Jabbār al-Jawlānī informed us: A man of the Companions of the Messenger of Allah ﷺ came to Syria. He looked at the houses of the protected non-Muslims, and the life and freshness they were in, and the ease they had been given in their worldly life. He said: "Your father be damned! Is not al-falaq behind them?" It was said: "And what is al-falaq?" He said: "A chamber in Hell; when it is opened, the people of the Fire howl."
+~ Say: I seek protection with the Lord of al-falaq from the evil of all He created. What is "al-falaq"? Some say a prison in Hell (Ibn ʿAbbās, by two weak chains). A Companion in Syria, seeing the comfortable life of the protected non-Muslims, said, "Is not al-falaq waiting behind them?" — a chamber in Hell whose opening makes the people of the Fire howl.
 
+@ الفلق | al-falaq | daybreak; (some reports) a pit/prison in Hell
 > حدثنا ابن بشار، قال: ثنا عبد الرحمن، قال: ثنا سفيان، قال: سمعت السُّدِّيّ يقول: الفَلَق: جُبّ في جهنم.
+= Ibn Bashshār told us: ʿAbd ar-Raḥmān told us: Sufyān told us: I heard as-Suddī say: al-falaq is a pit in Hell.
 > حدثني عليّ بن حسن الأزدي، قال: ثنا الأشجعيّ، عن سفيان، عن السديّ، مثله. حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن السديّ، مثله.
+= ʿAlī ibn Ḥasan al-Azdī told me: al-Ashjaʿī told us, from Sufyān, from as-Suddī, the same. Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from as-Suddī, the same.
 > حدثني إسحاق بن وهب الواسطيّ، قال: ثنا مسعود بن موسى بن مشكان الواسطيّ، قال: ثنا نصر بن خْزَيمة الخراسانيّ، عن شعيب بن صفوان، عن محمد بن كعب القُرَظِيّ، عن أبي هُريرة، عن النبيّ صلى الله عليه وسلم قال:
-
+= Isḥāq ibn Wahb al-Wāsiṭī told me: Masʿūd ibn Mūsā ibn Mishkān al-Wāsiṭī told us: Naṣr ibn Khuzayma al-Khurāsānī told us, from Shuʿayb ibn Ṣafwān, from Muḥammad ibn Kaʿb al-Quraẓī, from Abū Hurayra, from the Prophet ﷺ, who said:
 > " الفَلَق: جبّ في جهنم مغطًّى "
-
+= "Al-falaq is a covered pit in Hell."
 > حدثنا ابن البرقي، قال: ثنا ابن أبي مريم، قال: ثنا نافع بن يزيد، قال: ثنا يحيى بن أبي أسيد، عن ابن عجلان، عن أبي عبيد، عن كعب، أنه دخل كنيسة فأعجبه حُسنها، فقال: أحسن عمل وأضلّ قوم، رضيت لكم الفلق، قيل: وما الفلق؟ قال: بيت في جهنم إذا فُتح صاح جميع أهل النار من شدّة حرّه. وقال آخرون: هو اسم من أسماء جهنم.
+= Ibn al-Barqī told us: Ibn Abī Maryam told us: Nāfiʿ ibn Yazīd told us: Yaḥyā ibn Abī Asīd told us, from Ibn ʿAjlān, from Abū ʿUbayd, from Kaʿb, that he entered a church and its beauty pleased him. He said: "The finest work and the most misguided people! I am content with al-falaq for you." It was said: "And what is al-falaq?" He said: "A chamber in Hell; when it is opened, all the people of the Fire cry out from the intensity of its heat." Others said: it is one of the names of Hell.
+~ As-Suddī: a pit in Hell; a report traced through Abū Hurayra to the Prophet ﷺ: "a covered pit in Hell". Kaʿb, admiring a church's beauty, said of its people, "the best work and the most astray — al-falaq is what you get", meaning a chamber of Hell so hot that all its people scream when it opens. Others: a name of Hell itself.
+
 > ذكر من قال ذلك: حدثني يونس، قال: أخبرنا ابن وهب، قال: سمعت خيثم بن عبد الله يقول: سألت أبا عبد الرحمن الحبلي، عن الفلق، قال: هي جهنم. وقال آخرون: الفلق: الصبح.
+= Mention of who said that: Yūnus told me: Ibn Wahb informed us: I heard Khaytham ibn ʿAbd Allāh say: I asked Abū ʿAbd ar-Raḥmān al-Ḥubulī about al-falaq; he said: it is Hell. Others said: al-falaq is the dawn.
 > ذكر من قال ذلك: حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه.
+= Mention of who said that: Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father,
 > عن ابن عباس: { أعُوذُ برَبِّ الْفَلَقِ } قال: الفلق: الصُّبْح.
+= from Ibn ʿAbbās: "I seek refuge with the Lord of al-falaq" — he said: al-falaq is the dawn.
 > حدثنا ابن بشار، قال: ثنا ابن أبي عديّ، قال: أنبأنا عوف، عن الحسن، في هذه الآية: { قُلْ أعُوذُ بِرَبِّ الْفَلَقِ } قال: الفلق: الصبح.
-
+= Ibn Bashshār told us: Ibn Abī ʿAdī told us: ʿAwf informed us, from al-Ḥasan, about this verse, "Say: I seek refuge with the Lord of al-falaq": he said: al-falaq is the dawn.
 > قال: ثنا عبد الرحمن، قال: ثنا سفيان، عن سالم الأفطس، عن سعيد بن جُبير، قال: الفلق الصبح.
+= He said: ʿAbd ar-Raḥmān told us: Sufyān told us, from Sālim al-Afṭas, from Saʿīd ibn Jubayr, who said: al-falaq is the dawn.
+~ Al-Ḥubulī: al-falaq is Hell. Others say it is the dawn: Ibn ʿAbbās (another chain), al-Ḥasan, and Saʿīd ibn Jubayr.
+
 > حدثنا أبو كُرَيب، قال: ثنا وكيع وحدثنا ابن حميد، قال: ثنا مهران جميعاً، عن سفيان، عن سالم الأفطس، عن سعيد بن جُبير، مثله.
+= Abū Kurayb told us: Wakīʿ told us; and Ibn Ḥumayd told us: Mihrān told us — both from Sufyān, from Sālim al-Afṭas, from Saʿīd ibn Jubayr, the same.
 > حدثني عليّ بن الحسن الأزدي، قال: ثنا الأشجعيّ، عن سفيان، عن سالم، عن سعيد بن جُبير، مثله.
+= ʿAlī ibn al-Ḥasan al-Azdī told me: al-Ashjaʿī told us, from Sufyān, from Sālim, from Saʿīd ibn Jubayr, the same.
 > حدثنا أبو كُرَيب، قال: ثنا وكيع، عن الحسن بن صالح، عن عبد الله بن محمد بن عقيل، عن جابر، قال: الفَلَق: الصبح.
+= Abū Kurayb told us: Wakīʿ told us, from al-Ḥasan ibn Ṣāliḥ, from ʿAbd Allāh ibn Muḥammad ibn ʿAqīl, from Jābir, who said: al-falaq is the dawn.
 > حدثنا ابن بشار، قال: ثنا أبو أحمد، قال: ثنا الحسن بن صالح، عن عبد الله بن محمد بن عقيل، عن جابر بن عبد الله، مثله.
-
+= Ibn Bashshār told us: Abū Aḥmad told us: al-Ḥasan ibn Ṣāliḥ told us, from ʿAbd Allāh ibn Muḥammad ibn ʿAqīl, from Jābir ibn ʿAbd Allāh, the same.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: أخبرنا أبو صخر، عن القُرَظِيّ، أنه كان يقول في هذه الآية: { قُلْ أعُوذُ بِرَبِّ الْفَلَقِ } يقول: فالق الحبّ والنوى، قال: فالق الإصباح.
+= Yūnus told me: Ibn Wahb informed us: Abū Ṣakhr informed us, from al-Quraẓī, that he used to say about this verse, "Say: I seek refuge with the Lord of al-falaq": he says: the Cleaver of grain and date-stone; he said: the Cleaver of daybreak.
+~ The same from Saʿīd by more chains, and from Jābir. Al-Quraẓī: the Lord who splits the seed and the date-stone, and splits the dawn.
+
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، في قوله: { قُلْ أعُوذُ بِرَبِّ الْفَلَقِ } قال: الصبح.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid, regarding His words "Say: I seek refuge with the Lord of al-falaq": he said: the dawn.
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة { قُلْ أعُوذُ بِرَبِّ الْفَلَقِ } قال: الفَلَق: فَلقَ النهار.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda: "Say: I seek refuge with the Lord of al-falaq" — he said: al-falaq is the break (falaq) of day.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة، قال: الفلق: فلق الصبح.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda, who said: al-falaq is the break of dawn.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قول الله: { قُلْ أعُوذُ بِرَبِّ الْفَلَقِ } قيل له: فَلَق الصبح، قال: نعم، وقرأ:
-
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding Allah's words "Say: I seek refuge with the Lord of al-falaq": it was said to him: the break of dawn? He said: yes; and he recited: [Sura 6:96: "Cleaver of daybreak"]
 > وقال آخرون: الفَلَق: الخلق، ومعنى الكلام: قل أعوذ برب الخلق.
+= Others said: al-falaq is creation, and the meaning of the speech is: Say: I seek refuge with the Lord of creation.
+~ Mujāhid: the dawn; Qatāda: the break of day; Ibn Zayd agreed and recited "Cleaver of the dawn" (al-Anʿām 6:96). Others: al-falaq is all creation — "the Lord of creation".
+
 > ذكر من قال ذلك: حدثني عليّ، قال: ثنا أبو صالح، قال: ثني معاوية، عن عليّ، عن ابن عباس، في قوله: { الفلق }: يعني الخلق.
+= Mention of who said that: ʿAlī told me: Abū Ṣāliḥ told us: Muʿāwiya told me, from ʿAlī, from Ibn ʿAbbās, regarding His word "al-falaq": meaning creation.
 > والصواب من القول في ذلك، أن يقال: إن الله جلّ ثناؤه أمر نبيه محمداً صلى الله عليه وسلم أن يقول: { أعُوذُ بِرَبِّ الْفَلَقِ } والفلق في كلام العرب: فَلق الصبح، تقول العرب: هو أبينُ من فَلَق الصُّبح، ومن فَرَق الصُّبح. وجائز أن يكون في جهنم سجن اسمه فَلَق.
+= The correct saying in that is to say: Allah, majestic be His praise, commanded His Prophet Muḥammad ﷺ to say "I seek refuge with the Lord of al-falaq," and al-falaq in the speech of the Arabs is the break of dawn; the Arabs say: "It is clearer than the falaq of dawn" and "the farq of dawn." And it is possible that there is in Hell a prison whose name is falaq.
 > وإذا كان ذلك كذلك، ولم يكن جلّ ثناؤه وضعَ دلالة على أنه عُنِي بقوله { بِرَبِّ الْفَلَقِ } بعض ما يُدْعَى الفلق دون بعض، وكان الله تعالى ذكره ربّ كل ما خلق من شيء، وجب أن يكون معنياً به كل ما اسمه الفَلَق، إذ كان ربّ جميع ذلك.
+= That being so, and since He, majestic be His praise, set no indication that He meant by His words "the Lord of al-falaq" some of what is called falaq to the exclusion of others — and Allah, exalted be His mention, is Lord of everything He created — it must be that what is meant by it is everything whose name is falaq, since He is Lord of all of that.
 > وقال جلّ ثناؤه: { مِنْ شَرِّ ما خَلَقَ } لأنه أمر نبيه أن يستعيذ من شرّ كل شيء، إذ كان كلّ ما سواه، فهو ما خَلق.
-
+= And He, majestic be His praise, said "from the evil of what He created" because He commanded His Prophet to seek refuge from the evil of everything, since everything besides Him is what He created.
 > وقوله: { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } يقول: ومن شرّ مظلم إذا دخل، وهجم علينا بظلامه.
+= His words "And from the evil of a ghāsiq when it waqab" — He says: and from the evil of something dark when it enters and assails us with its darkness.
+~ Ibn ʿAbbās (another chain): creation. Ṭabarī: in Arabic al-falaq is the break of dawn ("clearer than the break of dawn"), and Hell may also have a prison by that name. Since Allah gave no sign of meaning one thing called falaq over another, and He is Lord of all of them, it covers everything called falaq. "From the evil of what He created" covers everything, since all besides Him is His creation. "A ghāsiq when it waqab": something dark when it enters and overwhelms us with its darkness.
 
+@ غاسق إذا وقب | ghāsiq idhā waqab | a darkening thing when it enters/settles
 > ثم اختلف أهل التأويل في المظلم الذي عُنِي في هذه الآية، وأمر رسول الله صلى الله عليه وسلم بالاستعاذة منه، فقال بعضهم: هو الليل إذا أظلم.
+= Then the people of interpretation differed about the dark thing meant in this verse, from which the Messenger of Allah ﷺ was commanded to seek refuge. Some of them said: it is the night when it grows dark.
 > ذكر من قال ذلك: حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس: { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: الليل.
+= Mention of who said that: Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās: "And from the evil of a ghāsiq when it waqab" — he said: the night.
 > حدثنا ابن بشار، قال: ثنا ابن أبي عديّ، قال: أنبأنا عوف، عن الحسن، في قوله: { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: أوّل الليل إذا أظلم.
+= Ibn Bashshār told us: Ibn Abī ʿAdī told us: ʿAwf informed us, from al-Ḥasan, regarding His words "And from the evil of a ghāsiq when it waqab": he said: the beginning of the night when it grows dark.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: ثنا أبو صخر، عن القرظي أنه كان يقول في: { غاسِقٍ أذَا وَقَبَ } يقول: النهار إذا دخل في الليل.
+= Yūnus told me: Ibn Wahb informed us: Abū Ṣakhr told us, from al-Quraẓī, that he used to say about "a ghāsiq when it waqab": he says: the day when it enters into the night.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن رجل من أهل المدينة، عن محمد بن كعب { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: هو غروب الشمس إذا جاء الليل، إذا وقب.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from a man of the people of Medina, from Muḥammad ibn Kaʿb: "And from the evil of a ghāsiq when it waqab" — he said: it is the setting of the sun when the night comes, when it waqab.
+~ What is this darkness? Some say the night as it darkens: Ibn ʿAbbās; al-Ḥasan, the start of night. Al-Quraẓī: day passing into night — sunset as night arrives.
 
 > حدثني محمد بن عمرو، قال: ثنا أبو عاصم، قال: ثنا عيسى وحدثني الحارث، قال: ثنا الحسن، قال: ثنا ورقاء، جميعاً عن ابن أبي نجيح، عن مجاهد، قوله: { غاسِقٍ } قال: الليل { إذَا وَقَبَ } قال: إذا دخل.
+= Muḥammad ibn ʿAmr told me: Abū ʿĀṣim told us: ʿĪsā told us; and al-Ḥārith told me: al-Ḥasan told us: Warqāʾ told us — all from Ibn Abī Najīḥ, from Mujāhid: His word "ghāsiq" — he said: the night; "when it waqab" — he said: when it enters.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن الحسن { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: الليل إذا أقبل.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from al-Ḥasan: "And from the evil of a ghāsiq when it waqab" — he said: the night when it advances.
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة، عن الحسن { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: إذا جاء.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda, from al-Ḥasan: "And from the evil of a ghāsiq when it waqab" — he said: when it comes.
 > حدثني عليّ، قال: ثنا أبو صالح، قال: ثني معاوية، عن عليّ، عن ابن عباس، قوله { إذَا وَقَبَ } يقول: إذا أقبل. وقال بعضهم: هو النهار إذا دخل في الليل، وقد ذكرناه قبلُ.
+= ʿAlī told me: Abū Ṣāliḥ told us: Muʿāwiya told me, from ʿAlī, from Ibn ʿAbbās: His words "when it waqab" — he says: when it advances. Some of them said: it is the day when it enters into the night — and we have mentioned it before.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن رجل من أهل المدينة، عن محمد بن كعب القُرَظِيّ { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: هو غروب الشمس إذا جاء الليل، إذا وجب. وقال آخرون: هو كوكب. وكان بعضهم يقول: ذلك الكوكب هو الثُّريا.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from a man of the people of Medina, from Muḥammad ibn Kaʿb al-Quraẓī: "And from the evil of a ghāsiq when it waqab" — he said: it is the setting of the sun when the night comes, when it sets (wajaba). Others said: it is a star. Some of them used to say: that star is the Pleiades.
+~ Mujāhid: the night when it enters; al-Ḥasan: when it comes on; Ibn ʿAbbās: "waqab" = advances. Others (al-Quraẓī, as mentioned): the day entering night, sunset. Others: a star — some say the Pleiades.
 
 > ذكر من قال ذلك: حدثنا مجاهد بن موسى، قال: ثنا يزيد، قال: أخبرنا سليمان بن حِبّان، عن أبي المُهَزِّم، عن أبي هريرة في قوله: { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: كوكب.
+= Mention of who said that: Mujāhid ibn Mūsā told us: Yazīd told us: Sulaymān ibn Ḥibbān informed us, from Abū al-Muhazzim, from Abū Hurayra, regarding His words "And from the evil of a ghāsiq when it waqab": he said: a star.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قوله: { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: كانت العرب تقول: الغاسق: سقوط الثريا، وكانت الأسقام والطواعين تكثر عند وقوعها، وترتفع عند طلوعها.
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding His words "And from the evil of a ghāsiq when it waqab": he said: the Arabs used to say al-ghāsiq is the setting of the Pleiades; illnesses and plagues used to increase when they set, and lift when they rose.
 > ولقائلي هذا القول عِلّة من أثر عن النبيّ صلى الله عليه وسلم، وهو ما: حدثنا به نصر بن عليّ، قال: ثنا بكار بن عبد الله بن أخي هَمّام، قال: ثنا محمد بن عبد العزيز بن عمر بن عبد الرحمن بن عوف، عن أبيه، عن أبي سلمة، عن أبي هريرة، عن النبيّ صلى الله عليه وسلم { وَمِنْ شَرِّ غاسِقٍ إذَا وَقَبَ } قال: النجم الغاسق.
-
+= Those who hold this saying have an argument from a report from the Prophet ﷺ, which is what Naṣr ibn ʿAlī told us: Bakkār ibn ʿAbd Allāh, nephew of Hammām, told us: Muḥammad ibn ʿAbd al-ʿAzīz ibn ʿUmar ibn ʿAbd ar-Raḥmān ibn ʿAwf told us, from his father, from Abū Salama, from Abū Hurayra, from the Prophet ﷺ: "And from the evil of a ghāsiq when it waqab" — he said: the star is the ghāsiq.
 > وقال آخرون: بل الغاسق إذا وقب: القمر، ورووا بذلك عن النبيّ صلى الله عليه وسلم خبراً.
+= Others said: rather, the ghāsiq when it waqab is the moon; and they narrated a report from the Prophet ﷺ about that.
 > حدثنا أبو كريب، قال: ثنا وكيع وحدثنا ابن سفيان، قال: ثنا أبي ويزيد بن هارون به.
+= Abū Kurayb told us: Wakīʿ told us; and Ibn Sufyān told us: my father and Yazīd ibn Hārūn told us, with it.
+~ Abū Hurayra: a star; Ibn Zayd: the Arabs said the ghāsiq is the setting of the Pleiades, when illnesses and plagues increased, lifting when they rose; and a report through Abū Hurayra has the Prophet ﷺ say "the ghāsiq is the star". Others say the moon, also citing the Prophet ﷺ (chains given).
+
 > وحدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن محمد بن عبد الرحمن بن أبي ذئب، عن خاله الحارث بن عبد الرحمن، عن أبي سلمة بن عبد الرحمن، عن عائشة قالت: أخذ النبيّ صلى الله عليه وسلم بيدي، ثم نظر إلى القمر، ثم قال:
-
+= And Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Muḥammad ibn ʿAbd ar-Raḥmān ibn Abī Dhiʾb, from his maternal uncle al-Ḥārith ibn ʿAbd ar-Raḥmān, from Abū Salama ibn ʿAbd ar-Raḥmān, from ʿĀʾisha, who said: The Prophet ﷺ took my hand, then looked at the moon, then said:
 > " يا عائِشَةُ تَعَوَّذِي باللّهِ مِنْ شَرِّ غاسِقٍ إذَا وَقَبَ، وَهَذَا غاسِقٌ إذَا وَقَبَ "
-
+= "O ʿĀʾisha, seek refuge with Allah from the evil of a ghāsiq when it waqab — and this is a ghāsiq when it waqab."
 > ، وهذا لفظ حديث أبي كُرَيب وابن وكيع. وأما ابن حُمَيد، فإنه قال في حديثه: قالت أخَذَ النبيّ صلى الله عليه وسلم بيدي، فقال:
-
+= This is the wording of the hadith of Abū Kurayb and Ibn Wakīʿ. As for Ibn Ḥumayd, he said in his hadith: She said: The Prophet ﷺ took my hand and said:
 > " أتَدْرِينَ أيُّ شَيْءٍ هَذَا؟ تَعَوَّذِي باللّهِ مِنْ شَرِّ هَذَا، فإنَّ هَذَا الْغاسِقُ إذَا وَقَبَ "
-
+= "Do you know what this is? Seek refuge with Allah from the evil of this, for this is the ghāsiq when it waqab."
 > حدثنا محمد بن سنان، قال: ثنا أبو عامر، قال: ثنا ابن أبي ذئب، عن الحارث بن عبد الرحمن، عن عائشة، عن النبيّ صلى الله عليه وسلم نظر إلى القمر. فقال:
+= Muḥammad ibn Sinān told us: Abū ʿĀmir told us: Ibn Abī Dhiʾb told us, from al-Ḥārith ibn ʿAbd ar-Raḥmān, from ʿĀʾisha, from the Prophet ﷺ — he looked at the moon and said:
+~ ʿĀʾisha reports that the Prophet ﷺ took her hand, looked at the moon and said, "ʿĀʾisha, seek refuge with Allah from the evil of this, for this is the ghāsiq when it waqab" (with slight variations between chains).
 
 > " يا عائِشَةُ اسْتَعِيذِي باللّهِ مِنْ شَرِّ هَذَا، فإنَّ هَذَا الْغاسِقُ إذَا وَقَبَ "
-
+= "O ʿĀʾisha, seek refuge with Allah from the evil of this, for this is the ghāsiq when it waqab."
 > وأولى الأقوال في ذلك عندي بالصواب، أن يقال: إن الله أمر نبيه صلى الله عليه وسلم أن يستعيذ { مِنْ شَرِّ غاسِقٍ } وهو الذي يُظْلم، يقال: قد غَسَق الليل يَغْسُق غسوقاً: إذا أظلم.
+= The most correct of the sayings about that in my view is to say: Allah commanded His Prophet ﷺ to seek refuge "from the evil of a ghāsiq," which is what grows dark; one says: ghasaqa al-laylu yaghsuqu ghusūqan, when it grows dark.
 > { إذَا وَقَبَ } يعني: إذا دخل في ظلامه والليل إذا دخل في ظلامه غاسق، والنجم إذا أفل غاسق، والقمر غاسق إذا وقب، ولم يخصص بعض ذلك بل عمّ الأمر بذلك، فكلّ غاسق، فإنه صلى الله عليه وسلم كان يُؤمر بالاستعاذة من شرّه إذا وقب. وكان قتادة يقول في معنى وقب: ذهب.
+= "When it waqab" means: when it enters into its darkness. The night when it enters its darkness is a ghāsiq; the star when it sets is a ghāsiq; the moon is a ghāsiq when it waqab. He did not specify some of that, but made the command general; so every ghāsiq — he ﷺ was commanded to seek refuge from its evil when it waqab. Qatāda used to say about the meaning of waqab: it went.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة { غاسِقٍ إذَا وَقَبَ } قال: إذا ذهب.
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda: "a ghāsiq when it waqab" — he said: when it goes.
 > ولست أعرف ما قال قتادة في ذلك في كلام العرب، بل المعروف من كلامها من معنى وقب: دخل.
+= I do not know what Qatāda said about that in the speech of the Arabs; rather, what is known in their speech of the meaning of waqab is: entered.
+~ Ṭabarī: "ghāsiq" is whatever grows dark (ghasaqa al-layl = night fell), and "waqab" means enters its darkness. Night entering darkness, a setting star and the eclipsed or setting moon are all "ghāsiq"; since Allah did not specify, the Prophet ﷺ was told to seek refuge from every such thing. Qatāda said "waqab" means "goes", but Ṭabarī knows no such usage; in Arabic it means "enters".
+
 > وقوله: { وَمِنْ شَرِّ النَّفَّاثاتِ فِي الْعُقَدِ } يقول: ومن شرّ السواحر اللاتي ينفُثن في عُقَد الخيط، حين يَرْقِين عليها. وبنحو الذي قلنا في ذلك قال أهل التأويل.
-
+= His words "And from the evil of those who blow on knots" — He says: and from the evil of the sorceresses who blow on the knots of thread when they recite incantations over them. The people of interpretation said something like what we have said about that.
 > ذكر من قال ذلك: حدثني محمد بن سعد، قال: ثني أبي، قال: ثني عمي، قال: ثني أبي، عن أبيه، عن ابن عباس: { وَمِنْ شَرِّ النَّفَّاثاتِ فِي الْعُقَدِ } قال: ما خالط السِّحر من الرُّقَى.
+= Mention of who said that: Muḥammad ibn Saʿd told me: my father told me: my uncle told me: my father told me, from his father, from Ibn ʿAbbās: "And from the evil of those who blow on knots" — he said: incantations mixed with sorcery.
 > حدثنا ابن بشار، قال: ثنا ابن أبي عديّ، عن عوف، عن الحسن { وَمِنْ شَرِّ النَّفَّاثاتِ فِي الْعُقَدِ } قال: السواحر والسَّحَرة.
+= Ibn Bashshār told us: Ibn Abī ʿAdī told us, from ʿAwf, from al-Ḥasan: "And from the evil of those who blow on knots" — he said: the sorceresses and sorcerers.
 > حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، قال: تلا قتادة: { وَمِنْ شَرِّ النَّفَّاثاتِ فِي الْعُقَدِ } قال: إياكم وما خالط السِّحر من هذه الرُّقَى.
-
+= Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar: Qatāda recited "And from the evil of those who blow on knots" and said: beware of these incantations that are mixed with sorcery.
 > قال: ثنا ابن ثور، عن معمر، عن ابن طاوس، عن أبيه، قال: ما من شيء أقرب إلى الشرك من رُقْية المجانين.
+= He said: Ibn Thawr told us, from Maʿmar, from Ibn Ṭāwūs, from his father, who said: nothing is nearer to shirk than the incantation for the possessed.
+~ "Those who blow on knots": sorceresses who blow on knotted thread while chanting spells. Ibn ʿAbbās: incantations mixed with sorcery; al-Ḥasan: sorceresses and sorcerers; Qatāda warned against charms mixed with magic; Ṭāwūs: nothing is closer to shirk than charms for the insane.
+
+@ النفاثات في العقد | an-naffāthāt fī l-ʿuqad | those who blow on knots (sorceresses)
 > حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة، قال: كان الحسن يقول إذا جاز { وَمِنْ شَرِّ النَّفَّاثاتِ فِي العُقَدِ } قال: إياكم وما خالط السحر.
+= Bishr told us: Yazīd told us: Saʿīd told us, from Qatāda, who said: al-Ḥasan, when he passed "And from the evil of those who blow on knots," used to say: beware of what is mixed with sorcery.
 > حدثنا ابن حميد، قال: ثنا مهران، عن سفيان، عن جابر، عن مجاهد وعكرِمة { النَّفَّاثاتِ فِي الْعُقَدِ } قال: قال مجاهد: الرُّقى في عُقَد الخيط وقال عكرِمة: الأخذ في عقد الخيط.
+= Ibn Ḥumayd told us: Mihrān told us, from Sufyān, from Jābir, from Mujāhid and ʿIkrima: "those who blow on knots" — Mujāhid said: incantations on the knots of thread; and ʿIkrima said: the binding-spell (akhdh) on the knots of thread.
 > حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قوله: { وَمِنْ شَرّ النَّفَّاثاتِ فِي الْعُقَدِ } قال: النفاثات: السواحر في العقد.
+= Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding His words "And from the evil of those who blow on knots": he said: an-naffāthāt are the sorceresses on the knots.
 > وقوله: { وَمِنْ شَرِّ حاسِدٍ إذَا حَسَدَ }: اختلف أهل التأويل في الحاسد الذي أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ حسده به، فقال بعضهم: ذلك كلّ حاسد أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ عينه ونفسه.
-
+= His words "And from the evil of an envier when he envies": the people of interpretation differed about the envier from the evil of whose envy the Prophet ﷺ was commanded to seek refuge. Some of them said: that is every envier; the Prophet ﷺ was commanded to seek refuge from the evil of his eye and his soul.
 > ذكر من قال ذلك: حدثنا ابن عبد الأعلى، قال: ثنا ابن ثور، عن معمر، عن قتادة { وَمِنْ شَرِّ حاسِدٍ إذَا حَسَدَ } قال: من شرّ عينه ونفسه، وعن عطاء الخُراساني مثل ذلك.
-> قال مَعْمر: وسمعت ابن طاوُس يحدّث عن أبيه، قال: العَينُ حَقٌّ، وَلَو كان شَيءٌ سابق القَدرِ، سَبَقتْه العَينُ، وإذا اسْتُغْسِل أحدُكم فَلْيَغْتَسل.
-> وقال آخرون: بل أُمر النبيّ صلى الله عليه وسلم بهذه الآية أن يستعيذ من شرّ اليهود الذين حسدوه.
-> ذكر من قال ذلك: حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قوله: { وَمِنْ شَرِّ حاسِدٍ إذَا حَسَدَ } قال: يهود، لم يمنعم أن يؤمنوا به إلا حسدهم.
-> وأولى القولين بالصواب في ذلك، قول من قال: أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ كلّ حاسد إذا حسد، فعابه أو سحره، أو بغاه سوءاً.
+= Mention of who said that: Ibn ʿAbd al-Aʿlā told us: Ibn Thawr told us, from Maʿmar, from Qatāda: "And from the evil of an envier when he envies" — he said: from the evil of his eye and his soul; and from ʿAṭāʾ al-Khurāsānī the like of that.
+~ Al-Ḥasan warned against anything mixed with magic. Mujāhid: charms over knotted thread; ʿIkrima: binding spells on knotted thread; Ibn Zayd: sorceresses working on knots. "An envier when he envies": some say every envier — refuge from his evil eye and his ill will (Qatāda, ʿAṭāʾ al-Khurāsānī).
 
+> قال مَعْمر: وسمعت ابن طاوُس يحدّث عن أبيه، قال: العَينُ حَقٌّ، وَلَو كان شَيءٌ سابق القَدرِ، سَبَقتْه العَينُ، وإذا اسْتُغْسِل أحدُكم فَلْيَغْتَسل.
+= Maʿmar said: and I heard Ibn Ṭāwūs narrate from his father, who said: The evil eye is real; if anything were to outstrip destiny, the evil eye would outstrip it; and if one of you is asked to wash, let him wash.
+> وقال آخرون: بل أُمر النبيّ صلى الله عليه وسلم بهذه الآية أن يستعيذ من شرّ اليهود الذين حسدوه.
+= Others said: rather, by this verse the Prophet ﷺ was commanded to seek refuge from the evil of the Jews who envied him.
+> ذكر من قال ذلك: حدثني يونس، قال: أخبرنا ابن وهب، قال: قال ابن زيد، في قوله: { وَمِنْ شَرِّ حاسِدٍ إذَا حَسَدَ } قال: يهود، لم يمنعم أن يؤمنوا به إلا حسدهم.
+= Mention of who said that: Yūnus told me: Ibn Wahb informed us: Ibn Zayd said regarding His words "And from the evil of an envier when he envies": he said: the Jews; nothing prevented them from believing in him except their envy.
+> وأولى القولين بالصواب في ذلك، قول من قال: أمر النبيّ صلى الله عليه وسلم أن يستعيذ من شرّ كلّ حاسد إذا حسد، فعابه أو سحره، أو بغاه سوءاً.
+= The more correct of the two sayings in that is the saying of whoever said: the Prophet ﷺ was commanded to seek refuge from the evil of every envier when he envies — and so faults him, or bewitches him, or seeks evil for him.
 > وإنما قلنا: ذلك أولى بالصواب، لأن الله عزّ وجلّ لم يخصص من قوله { وَمِنْ شَرِّ حاسِدٍ إذَا حَسَدَ } حاسداً دون حاسد، بل عمّ أمرُه إياه بالاستعاذة من شر كلّ حاسد، فذلك على عمومه.
+= We said that is more correct only because Allah, Mighty and Majestic, did not specify by His words "And from the evil of an envier when he envies" one envier to the exclusion of another, but made His command to him general, to seek refuge from the evil of every envier; so it is upon its generality.
+~ Ṭāwūs: the evil eye is real — if anything could outrun destiny it would be the eye — and if asked to wash (for someone you may have harmed), wash. Ibn Zayd: the Jews, whose envy alone kept them from believing. Ṭabarī: it covers every envier who acts on his envy — by finding fault, sorcery or seeking harm — since Allah did not limit it to any one envier.
+
+@ حاسد | ḥāsid | one who envies (wishes another's blessing gone)
 

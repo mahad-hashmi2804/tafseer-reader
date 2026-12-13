@@ -1,42 +1,68 @@
 ### 1
 > فيه مسألتان: الأولى: قوله تعالى: { وَٱلْعَصْرِ } أي الدهر قاله ابن عباس وغيره. فالعصر مِثل الدهر ومنه قول الشاعر:
-
+= There are two issues in it. The first: His words, Exalted, "By al-ʿaṣr" — that is, time (ad-dahr); Ibn ʿAbbās and others said this. Al-ʿaṣr is like ad-dahr, and from it is the poet's saying: [verse not shown at the source]
 > أيّ عصرٍ أقسم الله به عز وجلّ لما فيه من التنبيه بتصرف الأحوال وتبدّلها، وما فيها من الدلالة على الصانع. وقيل: العصر: الليل والنهار. قال حُميد بن ثور:
-
+= Allah, Mighty and Majestic, swore by time because of the alerting it contains in the shifting and changing of states, and the indication it contains of the Maker. It is also said: al-ʿaṣr is the night and the day. Ḥumayd ibn Thawr said: [verse not shown at the source]
 > والعصران أيضاً: الغداة والعشيّ. قال:
-
+= Al-ʿaṣrān also means the morning and the evening. A poet said: [verse not shown at the source]
 > يقول: إذا جاءني أوّل النهار وعدته آخره. وقيل: إنه العشيّ، وهو ما بين زوال الشمس وغروبها قاله الحسن وقتادة. ومنه قول الشاعر:
-
+= He means: if he came to me at the start of the day, I promised him its end. It is also said that it is the late afternoon (al-ʿashī), which is between the sun's declining and its setting; al-Ḥasan and Qatāda said this. And from it is the poet's saying: [verse not shown at the source]
 > وعن قتادة أيضاً: هو آخر ساعة من ساعات النهار. وقيل: هو قَسَم بصلاة العصر، وهي الوسطى لأنها أفضل الصلوات قاله مقاتل. يقال: أُذِّن للعصر أي لصلاة العصر. وصُلِّيت العصر أي صلاة العصر. وفي الخبر الصحيح:
+= Also from Qatāda: it is the last hour of the hours of the day. It is also said: it is an oath by the ʿAṣr prayer, which is the middle prayer, because it is the most excellent of prayers; Muqātil said this. One says "the call was given for al-ʿaṣr", i.e. for the ʿAṣr prayer, and "al-ʿaṣr was prayed", i.e. the ʿAṣr prayer. And in the sound report:
+~ Qurṭubī raises two issues. First, the meaning of "al-ʿaṣr": time in general (Ibn ʿAbbās and others), sworn by because its changing conditions alert us and point to the Maker; or night and day together; or morning and evening ("the two ʿaṣrs"); or the late afternoon from the sun's decline to sunset (al-Ḥasan, Qatāda), or the last hour of the day (Qatāda); or the ʿAṣr prayer, the "middle prayer", as the best of prayers (Muqātil). Several of these meanings are backed by lines of Arabic poetry that the source page does not show.
 
+@ العصر | al-ʿaṣr | time/age; late afternoon; the ʿAṣr prayer
 > " الصلاةُ الوسْطَى: صلاة العصر "
-
+= "The middle prayer is the ʿAṣr prayer."
 > وقد مضى في سورة «البقرة» بيانه. وقيل: هو قسم بعصر النبيّ صلى الله عليه وسلم، لفضله بتجديد النبوّة فيه. وقيل: معناه ورب العصر.
+= Its explanation has already passed in Sūrat al-Baqara. It is also said: it is an oath by the era of the Prophet ﷺ, because of its excellence in the renewal of prophethood in it. It is also said: its meaning is "by the Lord of al-ʿaṣr".
 > الثانية: قال مالك: من حلَف ألاّ يكلم رجلاً عَصْراً: لم يكلمه سنة.
+= The second: Mālik said: whoever swears not to speak to a man for an ʿaṣr does not speak to him for a year.
 > قال ابن العربيّ: «إنما حمل مالك يمينَ الحالف ألا يكلم امرأ عصراً على السنة لأنه أكثر ما قيل فيه، وذلك على أصله في تغليظ المعنى في الأيمان.
+= Ibn al-ʿArabī said: "Mālik took the oath of one who swears not to speak to a person for an ʿaṣr as a year only because it is the most that has been said about it, and that is according to his principle of taking the stricter meaning in oaths.
 > وقال الشافعيّ: يَبَرُّ بساعة، إلا أن تكون له نية، وبه أقول إلا أن يكون الحالف عربياً، فيقال له: ما أردت؟
+= Ash-Shāfiʿī said: he fulfils his oath with an hour, unless he had an intention; and that is what I say — unless the one swearing is an Arab, in which case he is asked: What did you mean?
 > فإذا فسره بما يحتمله قُبِل منه، إلا أن يكون الأقل، ويجيء على مذهب مالك أن يحمل على ما يفسر. والله أعلم».
+= If he explains it with something it can bear, it is accepted from him, unless it is the least; and on Mālik's school it would be taken according to what he explains. And Allah knows best."
+~ A sound hadith says the middle prayer is ʿAṣr (discussed under al-Baqara). Other views: it is an oath by the Prophet's ﷺ era, made excellent by renewed prophethood, or it means "by the Lord of the ʿaṣr". Second issue, a ruling on oaths: Mālik held that someone who swears not to speak to a man for "an ʿaṣr" must keep away a year, taking the strictest common meaning, as is his way with oaths; ash-Shāfiʿī held an hour is enough unless he meant more. Ibn al-ʿArabī agrees with ash-Shāfiʿī but would ask an Arabic speaker what he meant and accept any meaning the word can bear.
 
 ### 2
 > هذا جواب القسم. والمراد به الكافر قاله ابن عباس في رواية أبي صالح.
+= This is the answer to the oath. What is meant by it is the disbeliever; Ibn ʿAbbās said this in the narration of Abū Ṣāliḥ.
 > وروى الضحاك عنه قال: يريد جماعة من المشركين: الوليد بن المغيرة، والعاص بن وائل، والأسود بن عبد المطلب بن أسد بن عبد العُزَّي، والأسود بن عبد يغوث. وقيل: يعني بالإنسان جنس الناس. { لَفِى خُسْرٍ }: لفي غَبْن. وقال الأخفش: هَلَكَةٍ. الفرّاء: عقوبة ومنه قوله تعالى:
-
+= Aḍ-Ḍaḥḥāk narrated from him: he means a group of the associators: al-Walīd ibn al-Mughīra, al-ʿĀṣ ibn Wāʾil, al-Aswad ibn ʿAbd al-Muṭṭalib ibn Asad ibn ʿAbd al-ʿUzzā, and al-Aswad ibn ʿAbd Yaghūth. It is also said: by "man" is meant the human species. "Is in loss (khusr)": in being cheated. Al-Akhfash said: in destruction. Al-Farrāʾ: in punishment, and from it is His saying, Exalted:
 > [الطلاق: 9]. ابن زيد: لفي شر. وقيل: لفي نقص المعنى متقارب. وروي عن سلام «والعصِر» بكسر الصاد. وقرأ الأعرج وطلحة وعيسى الثقفِيّ «خُسْرٍ» بضم السين. وروى ذلك هارون عن أبي بكر عن عاصم. والوجه فيهما الاتباع. ويقال: خُسْر وخُسُر مثل عُسْر وعُسُر.
+= [Sura 65:9: "… and the outcome of its affair was loss"]. Ibn Zayd: in evil. It is also said: in deficiency — the meanings are close. It is narrated from Sallām: "wa-l-ʿaṣiri" with kasra on the ṣād. Al-Aʿraj, Ṭalḥa and ʿĪsā ath-Thaqafī read "khusurin" with ḍamma on the sīn, and Hārūn narrated that from Abū Bakr from ʿĀṣim. The reason in both is vowel harmony. One says khusr and khusur, like ʿusr and ʿusur.
 > وكان عليّ يقرؤها «والْعَصْرِ ونَوائِب الدَّهْر، إنّ الإنسان لفي خُسْر. وإنه فيه إلى آخر الدهر».
+= ʿAlī used to read it: "By time and the calamities of time, indeed man is in loss, and he is in it to the end of time."
 > وقال إبراهيم: إن الإنسان إذا عُمِّرَ في الدنيا وهَرِم، لفي نقص وضعف وتراجع إلا المؤمنين، فإنهم تكتب لهم أجورهم التي كانوا يعملونها في حال شبابهم نظيره قوله تعالى:
-
+= Ibrāhīm said: man, when he lives long in this world and grows senile, is in deficiency, weakness and decline — except the believers, for their rewards for what they used to do in their youth are recorded for them; its parallel is His saying, Exalted:
 > [التين: 4 ـ 5]. قال: وقراءتنا «والعصْرِ إنَّ الإنسانَ لَفِي خُسْرٍ، وإنَّهُ في آخر الدهر». والصحيح ما عليه الأمة والمصاحف.
+= [Sura 95:4–5: "We certainly created man in the best of stature; then We returned him to the lowest of the low"]. He said: and our reading is "By time, indeed man is in loss, and he is in it at the end of time." What is correct is what the community and the codices are upon.
 > وقد مضى الردّ في مقدّمة الكتاب على من خالف مصحف عثمان، وأن ذلك ليس بقرآن يتلى فتأمّله هناك.
+= The refutation of whoever contradicts the codex of ʿUthmān has already passed in the introduction of the book, and that this is not Qurʾān to be recited; so consider it there.
+~ "Man is in loss" answers the oath. Ibn ʿAbbās said it means the disbeliever — naming leaders such as al-Walīd ibn al-Mughīra and al-ʿĀṣ ibn Wāʾil — or it means mankind as a whole. "Khusr" is glossed as being cheated, destruction, punishment, evil or deficiency — all close. Variant readings: "al-ʿaṣiri", and "khusur" (vowel harmony, like ʿusr/ʿusur). A reading attributed to ʿAlī adds "and the calamities of time… to the end of time"; Ibrāhīm explained loss as the decline of old age, except for believers, whose youthful deeds keep being credited to them (compare at-Tīn). Qurṭubī says the correct text is the one in the ʿUthmānic codices; such additions are not recited as Qurʾān.
 
 ### 3
 > قوله تعالى: { إِلاَّ ٱلَّذِينَ آمَنُواْ } استثناء من الإنسان إذ هو بمعنى الناس على الصحيح.
+= His words, Exalted: "Except those who believe" — an exception from "man", since it means people, on the correct view.
 > قوله تعالى: { وَعَمِلُواْ ٱلصَّالِحَاتِ } أي أدَّوا الفرائض المفترضة عليهم وهم أصحاب رسول الله صلى الله عليه وسلم.
+= His words, Exalted: "and do righteous deeds" — that is, they performed the obligations made obligatory on them; and they are the Companions of the Messenger of Allah ﷺ.
 > قال أبيّ بن كعب: قرأت على رسول الله صلى الله عليه وسلم «والعصر» ثم قلت: ما تفسيرها يا نبي الله؟ قال:
-
+= Ubayy ibn Kaʿb said: I recited "By time" to the Messenger of Allah ﷺ, then said: "What is its interpretation, O Prophet of Allah?" He said:
 > " «والعَصْر» قَسَم من الله، أقسم ربكم بآخر النهار: { إِنَّ ٱلإِنسَانَ لَفِى خُسْرٍ }: أبو جهل { إِلاَّ ٱلَّذِينَ آمَنُواْ }: أبو بكر، { وَعَمِلُواْ ٱلصَّالِحَاتِ } عمر.
+= "'By time' is an oath from Allah; your Lord swore by the end of the day. 'Indeed man is in loss': Abū Jahl. 'Except those who believe': Abū Bakr. 'And do righteous deeds': ʿUmar.
 > { وَتَوَاصَوْاْ بِٱلْحَقِّ } عثمان { وَتَوَاصَوْاْ بِٱلصَّبْرِ } عليّ "
+= 'And urge one another to the truth': ʿUthmān. 'And urge one another to patience': ʿAlī."
+~ The exception shows "man" means people in general. "Do righteous deeds" means fulfilling their obligations — the Companions. Ubayy ibn Kaʿb reports that the Prophet ﷺ explained the sūrah as an oath by the end of the day, with the loser Abū Jahl, and the four qualities matched to Abū Bakr, ʿUmar, ʿUthmān and ʿAlī.
 
 > رضي الله عنهم أجمعين. وهكذا خطب ابن عباس على المنبر موقوفاً عليه.
+= May Allah be pleased with them all. And Ibn ʿAbbās gave a sermon like this on the pulpit, as his own words (mawqūf).
 > ومعنى { وَتَوَاصَوْاْ } أي تحابُّوا أوصى بعضهم بعضاً، وحث بعضهم بعضاً. { بِٱلْحَقِّ } أي بالتوحيد كذا روى الضحاك عن ابن عباس. قال قتادة: «بِالحقِّ» أي بالقرآن. وقال السدّي الحق هنا هو الله عز وجل.
+= The meaning of "and urge one another" is: they loved one another, advised one another, and encouraged one another. "To the truth": that is, to tawḥīd; so aḍ-Ḍaḥḥāk narrated from Ibn ʿAbbās. Qatāda said: "to the truth" means to the Qurʾān. As-Suddī said: the Truth here is Allah, Mighty and Majestic.
 > { وَتَوَاصَوْاْ بِٱلصَّبْرِ } على طاعة الله عز وجل، والصبر عن معاصيه. وقد تقدم. والله أعلم.
+= "And urge one another to patience": in obeying Allah, Mighty and Majestic, and patience in keeping away from disobeying Him. This has passed before. And Allah knows best.
+~ Ibn ʿAbbās preached the same on the pulpit as his own explanation. "Urge one another" means loving, advising and spurring each other on. "The truth" is tawḥīd (Ibn ʿAbbās), the Qurʾān (Qatāda) or Allah Himself (as-Suddī). "Patience" means patience in obeying Allah and in avoiding sin.
+
+@ تواصوا | tawāṣaw | they urged/enjoined one another
 
