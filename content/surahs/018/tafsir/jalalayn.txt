@@ -1,0 +1,918 @@
+### 1
+> { ٱلْحَمْدُ } وهو الوصف بالجميل، ثابت { لِلَّهِ } تعالى وهل المراد الإِعلام بذلك للإِيمان به أو الثناء أو هما؟
+= {Praise} — which is describing [someone] with what is beautiful — is established {for Allah} the Exalted. Is the intent to inform of this so it may be believed, or to [offer] praise, or both?
+> احتمالات، أفيدها الثالث { ٱلَّذِى أَنْزَلَ عَلَىٰ عَبْدِهِ } محمد صلى الله عليه وسلم { ٱلْكِتَٰبَ } القرآن { وَلَمْ يَجْعَل لَّهُ } أي فيه { عِوَجَا } اختلافاً أو تناقضاً، والجملة حال من(الكتاب).
+= [These are] possibilities; the most beneficial is the third. {Who sent down upon His servant} Muhammad ﷺ {the Book} the Qur'an {and did not place for it} i.e. in it {any crookedness}: discrepancy or contradiction. The clause is a ḥāl (circumstantial clause) of "the Book".
+~ "Praise" means describing someone by their beautiful qualities, and it belongs to Allah. Jalalayn asks whether the sentence is meant to inform us of this fact so we believe it, or is itself an act of praise, or both, and prefers "both" as the richest reading. "His servant" is Muhammad ﷺ, "the Book" is the Qur'an, and "no crookedness" means no inconsistency or contradiction within it. Grammatically, "and did not place in it any crookedness" describes the state of the Book.
+@ الحمد | ḥamd | praise for beautiful qualities, given willingly
+@ الوصف بالجميل | al-waṣf bil-jamīl | describing with what is beautiful (definition of ḥamd)
+@ عوج | ʿiwaj | crookedness (esp. in meanings, abstract things)
+@ تناقض | tanāquḍ | self-contradiction
+@ حال | ḥāl | circumstantial accusative (grammar)
+
+### 2,3
+> { قَيِّماً } مستقيماً حال ثانية مؤكدة { لّيُنذِرَ } يخوّف الكتابُ الكافرين { بَأْسًا } عذاباً { شَدِيدًا مّن لَّدُنْهُ } من قِبَل الله { وَيُبَشّرَ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ أَجْرًا حَسَنًا }.
+= {Upright}: straight — a second, emphasizing ḥāl. {To warn}: the Book frightens the disbelievers {of a punishment}: a torment {severe, from His presence}: from Allah's side; {and to give glad tidings to the believers who do righteous deeds that for them is a fine reward}.
+~ "Upright" (qayyim) means straight, and it is a second circumstantial description of the Book that reinforces the first ("no crookedness"). The Book's purpose is to warn the disbelievers of severe punishment coming from Allah, and to give the believers who act righteously the good news of a fine reward. (Altafsir shows no separate comment from Jalalayn on ayah 3.)
+@ قيّم | qayyim | upright, straight; also "guardian over"
+@ مؤكدة | muʾakkida | emphasizing (a ḥāl that reinforces a meaning already given)
+@ بأس | baʾs | harsh punishment, might
+@ من لدنه | min ladunhu | from His very presence / from Him
+@ يبشّر | yubashshir | to give glad tidings
+
+### 4
+> { وَيُنْذِرَ } من جملة الكافرين { ٱلَّذِينَ قَالُواْ ٱتَّخَذَ ٱللَّهُ وَلَدًا }.
+= {And to warn}, from among the disbelievers, {those who said, "Allah has taken a son."}
+~ This warning singles out, from among the disbelievers in general, those who claim that Allah has taken a son.
+@ من جملة | min jumlat | from among the whole of
+@ اتخذ | ittakhadha | to take (for oneself), adopt
+
+### 5
+> { مَا لَهُمْ بِهِ } بهذا القول { مِنْ عِلْمٍ وَلاَ لأَبَائِهِمْ } من قبلهم القائلين له { كَبُرَتْ } عظمت { كَلِمَةً تَخْرُجُ مِنْ أَفْوَاهِهِمْ } (كلمة) تمييز مفسر للضمير المبهم والمخصوص بالذم محذوف أي مقالتهم المذكورة { إِن } ما { يَقُولُونَ } في ذلك { إِلاَّ } مقولاً { كَذِبًا }.
+= {They have no} — of this statement — {knowledge, nor their forefathers}, those before them who said it. {Grave} — i.e. enormous — {is the word coming out of their mouths}: "word" (kalima) is a tamyīz explaining the vague pronoun, and the thing specifically condemned is omitted, i.e. their aforementioned saying. {In} — i.e. "not" — {do they say} in that {except} a statement that is {a lie}.
+~ They have no knowledge supporting this claim, and neither did the forefathers who said it before them. "How grave a word" is an expression of condemnation: kalima ("word") is a specifying accusative that clarifies the vague subject of "grave", and what is being condemned — their claim — is understood rather than stated. In "in yaqūlūna", the particle in means "not": they say nothing but a lie.
+@ كبرت | kaburat | became great, grave, enormous
+@ تمييز | tamyīz | specifying accusative (grammar)
+@ الضمير المبهم | al-ḍamīr al-mubham | the vague/unspecified pronoun
+@ المخصوص بالذم | al-makhṣūṣ bil-dhamm | the thing specifically condemned (in "biʾsa"-type sentences)
+@ إنْ = ما | in = mā | negative particle "not"
+@ مقالة | maqāla | a saying, statement
+
+### 6
+> { فَلَعَلَّكَ بَٰخِعٌ } مهلك { نَّفْسَكَ عَلَىٰ ءاثَٰرِهِمْ } بعدهم أي بعد توليهم عنك { إِن لَّمْ يُؤْمِنُواْ بِهَٰذَا ٱلْحَدِيثِ } القرآن { أَسَفاً } غيظا وحزناً منك لحرصك على إيمانهم، ونصبه على المفعول له.
+= {Then perhaps you are bākhiʿ} — destroying — {yourself upon their traces}: after them, i.e. after their turning away from you, {if they do not believe in this ḥadīth} — the Qur'an — {out of asaf}: anger and grief on your part, because of your eagerness for their faith. It is in the accusative as a mafʿūl lahu (object of reason).
+~ "Bākhiʿ" means destroying: the Prophet ﷺ was close to wearing himself out with grief "on their traces", that is, after they had turned their backs on him, because they would not believe in "this ḥadīth", the Qur'an. "Asaf" is a mix of anger and sorrow coming from his deep wish for them to believe; grammatically it states the reason for that grief.
+@ باخع | bākhiʿ | one who destroys/consumes (himself with grief)
+@ آثار | āthār | traces, footsteps — "after them"
+@ تولّي | tawallī | turning away
+@ أسف | asaf | grief mixed with anger
+@ حرص | ḥirṣ | eager desire, keenness
+@ المفعول له | al-mafʿūl lahu | object of reason ("out of…")
+
+### 7
+> { إِنَّا جَعَلْنَا مَا عَلَى ٱلأَرْضِ } من الحيوان والنبات والشجر والأنهار وغير ذلك { زِينَةً لَّهَا لِنَبْلُوَهُمْ } لنختبر الناس ناظرين إلى ذلك { أَيُّهُم أَحْسَنُ عَمَلاً } فيه أي أزهد له.
+= {We have made what is on the earth} — animals, plants, trees, rivers and so on — {an adornment for it, so that We may test them}: test people as they look at that, {as to which of them is best in deed} regarding it, i.e. most detached from it.
+~ Everything on the earth — animals, plants, trees, rivers and the rest — was made its adornment so that Allah could test people as they gaze at it. "Best in deed" here means the one who is most detached (azhad) from that adornment.
+@ زينة | zīna | adornment, ornament
+@ نبلو / نختبر | nablū / nakhtabir | to test, try
+@ أزهد | azhad | more ascetic, more detached (from zuhd)
+
+### 8
+> { وَإِنَّا لَجَاعِلُونَ مَا عَلَيْهَا صَعِيداً } فتاتا { جُرُزاً } يابساً لا يُنْبِتُ.
+= {And indeed We will make what is upon it ṣaʿīd} — crumbled bits — {juruz}: dry, growing nothing.
+~ Allah will reduce all that is on the earth to "ṣaʿīd", crumbled debris, that is "juruz": dry and barren, producing no growth.
+@ صعيد | ṣaʿīd | surface soil, dust
+@ فتات | futāt | crumbs, fragments
+@ جرز | juruz | barren land with no vegetation
+@ يابس | yābis | dry
+
+### 9
+> { أَمْ حَسِبْتَ } أي ظننت { أَنَّ أَصْحَٰبَ ٱلْكَهْفِ } الغار في الجبل { وَٱلرَّقِيمِ } اللوح المكتوب فيه أسماؤهم وأنسابهم وقد سئل صلى الله عليه وسلم عن قصتهم { كَانُواْ } في قصتهم { مِنْ } جملة { ءَايَٰتِنَا عَجَبًا } خبر (كان) وما قبله حال، أي كانوا عجباً دون باقي الآيات أو أعجبها؟
+= {Or did you reckon} — i.e. suppose — {that the People of the Kahf} — the cavern in the mountain — {and al-Raqīm} — the tablet in which their names and lineages were written; and he ﷺ had been asked about their story — {were}, in their story, {among} the whole of {Our signs a wonder}: "a wonder" is the predicate of kāna and what precedes it is a ḥāl; i.e. that they were a wonder rather than the rest of the signs, or the most wondrous of them?
+> ليس الأمر كذلك.
+= The matter is not so.
+~ "Did you suppose" asks the Prophet ﷺ, who had been asked about their story, whether he thought the Companions of the Cave were uniquely wondrous among Allah's signs, or the most wondrous of them. The kahf is a cavern in a mountain, and al-Raqīm is the tablet on which their names and lineages were inscribed. The answer implied is: no, that is not the case — Allah's other signs are no less amazing.
+@ حسبت | ḥasibta | you reckoned, supposed
+@ كهف | kahf | cave (large cavern in a mountain)
+@ غار | ghār | cave, cavern
+@ الرقيم | al-raqīm | the inscribed tablet (one view)
+@ أنساب | ansāb | lineages
+@ عجب | ʿajab | a wonder, marvel
+
+### 10
+> اذكر { إِذْ أَوَى ٱلْفِتْيَةُ إِلَى ٱلْكَهْفِ } جمع (فتى) وهو الشاب الكامل خائفين على إيمانهم من قومهم الكفار { فَقَالُواْ رَبَّنَا ءاتِنَا مِن لَّدُنكَ } من قبلك { رَحْمَةً وَهَيّىء } أصلح { لَنَا مِنْ أَمْرِنَا رَشَدًا } هداية.
+= [Recall] {when the fityah took refuge in the cave} — plural of fatā, the young man in his prime — fearing for their faith from their disbelieving people, {and said, "Our Lord, give us from Your presence"} — from You — {"mercy, and prepare"} — set right — {"for us in our affair rushd"}: guidance.
+~ Recall when the "fitya" — plural of fatā, a young man in his full vigour — took shelter in the cave, afraid that their disbelieving people would take their faith from them. They prayed for mercy from Allah Himself, and asked Him to set their affair right with "rashad", meaning guidance.
+@ أوى | awā | to take refuge, shelter
+@ فتية / فتى | fitya / fatā | youths / young man
+@ هيّئ | hayyiʾ | prepare, arrange, set right
+@ رشد | rashad | right guidance, sound direction
+
+### 11
+> { فَضَرَبْنَا عَلَىٰ ءَاذَانِهِمْ } أي أنمناهم { فِى ٱلْكَهْفِ سِنِينَ عَدَدًا } معدودة.
+= {So We struck upon their ears}: i.e. We put them to sleep, {in the cave for a number of years}: counted years.
+~ "We struck upon their ears" means Allah put them to sleep in the cave for a number of years.
+@ أنمناهم | anamnāhum | We put them to sleep
+@ معدودة | maʿdūda | counted, numbered
+
+### 12
+> { ثُمَّ بَعَثْنَٰهُمْ } أيقظناهم { لَنَعْلَمَ } علم مشاهدة { أَيُّ الحِزْبَيْنِ } الفريقين المختلفين في مدّة لبثهم { أَحْصَىٰ } (أفعل) بمعنى (أضبط) { لِمَا لَبِثُواْ } للبثهم متعلق بما بعده { أَمَدًا } غاية.
+= {Then We raised them}: We woke them, {that We might know} — with the knowledge of witnessing — {which of the two parties}: the two groups disagreeing about the length of their stay, {better reckoned} — aḥṣā is an elative (afʿal) meaning "more exact" — {what they stayed}: their staying, connected to what follows, {as a span}: an end-point.
+~ Allah woke them so that He might "know" — as something witnessed — which of the two groups disputing how long they had slept counted it more exactly. Aḥṣā is a comparative meaning "more precise", and amad means a span or end-point.
+@ أيقظناهم | ayqaẓnāhum | We woke them
+@ علم مشاهدة | ʿilm mushāhada | knowledge by witnessing
+@ أضبط | aḍbaṭ | more exact, more precise
+@ أمد | amad | span, limit
+
+### 13
+> { نَحْنُ نَقُصُّ } نقرأ { عَلَيْكَ نبَأَهُم بِٱلْحَقِّ } بالصدق { نَحْنُ نَقُصُّ عَلَيْكَ نبَأَهُم بِٱلْحَقِّ إِنَّهُمْ }.
+= {We relate}: We recite {to you their story in truth}: with truthfulness. {We relate to you their story in truth: indeed they…}
+~ "We relate" means We recite to you their story truthfully. (The text on altafsir repeats the ayah here and breaks off; the commentary on "they were youths who believed…" is missing from the source.)
+@ نقص | naquṣṣu | We relate, narrate
+@ بالصدق | bil-ṣidq | with truthfulness
+
+### 14
+> { وَرَبَطْنَا عَلَىٰ قُلُوبِهِمْ } قوّيناها على قول الحق { إِذْ قَامُواْ } بين يدي ملكهم وقد أمرهم بالسجود للأصنام { فَقَالُواْ رَبُّنَا رَبُّ ٱلسَّمَٰوَاتِ وَٱلأَرْضَ لَن نَّدْعُوَاْ مِن دُونِهِ } أي غيره { إِلٰهاً لَّقَدْ قُلْنَا إِذًا شَطَطًا } أي قولاً ذا شطط: أي إفراط في الكفر إن دعونا إلهاً غير الله فرضاً.
+= {And We bound upon their hearts}: We strengthened them to speak the truth, {when they stood} before their king, who had ordered them to prostrate to idols, {and said, "Our Lord is the Lord of the heavens and the earth; we will never call upon besides Him"} — i.e. other than Him — {"any god; then we would have said an outrage"}: i.e. a saying containing shaṭaṭ — excess in disbelief — if, hypothetically, we called upon a god other than Allah.
+~ "We bound their hearts" means Allah strengthened them to speak the truth when they stood before their king, who had commanded them to bow to idols. They declared their Lord to be Lord of the heavens and earth and refused to call on any other; to do so, even hypothetically, would be "shaṭaṭ" — extreme disbelief.
+@ قوّيناها | qawwaynāhā | We strengthened them
+@ شطط | shaṭaṭ | excess, outrageous transgression
+@ إفراط | ifrāṭ | going to excess
+@ فرضاً | farḍan | hypothetically
+
+### 15
+> { هَؤُلاءِ } مبتدأ { قَوْمُنَا } عطف بيان { ٱتَّخَذْواْ مِن دُونِهِ ءالِهَةً لَّوْلاَ } هلا { يَأْتُونَ عَلَيْهِم } على عبادتهم { بِسُلْطَٰنٍ بَيّنٍ } بحجة ظاهرة { فَمَنْ أَظْلَمُ } أي لا أحد أظلم { مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِباً } بنسبة الشريك إليه تعالى.
+= {These} — subject — {our people} — explanatory apposition — {have taken gods besides Him; why not} — i.e. "if only" — {do they bring for them} — for their worship — {a clear authority}: a manifest proof. {So who is more unjust} — i.e. no one is more unjust — {than one who invents a lie about Allah} by attributing a partner to Him, Exalted.
+~ "These people of ours" have taken other gods; "lawlā" here means "why don't they" bring clear proof for worshipping them? No one is more unjust than someone who lies about Allah by ascribing a partner to Him.
+@ عطف بيان | ʿaṭf bayān | explanatory apposition
+@ هلّا | hallā | why not, if only
+@ حجة ظاهرة | ḥujja ẓāhira | manifest proof
+
+### 16
+> قال بعض الفتية لبعض: { وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إَلاَّ ٱللَّهَ فَأْوُواْ إِلَى ٱلْكَهْفِ يَنْشُرْ لَكُمْ رَبُّكُم مّن رَّحْمَتِهِ وَيُهَيّىءْ لَكُمْ مّنْ أَمْرِكُمْ مِّرْفَقًا } بكسر الميم وفتح الفاء وبالعكس ما ترتفقون به من غداء وعشاء.
+= Some of the youths said to others: {"And since you have withdrawn from them and what they worship except Allah, take refuge in the cave; your Lord will spread out for you of His mercy and prepare for you in your affair mirfaqan"} — with kasra on the mīm and fatḥa on the fāʾ, or the reverse — what you can make use of: morning and evening meals.
+~ The youths said to each other: since you've left your people and their idols, shelter in the cave; your Lord will spread His mercy over you and arrange for you "mirfaq" (or "marfiq") — something to make use of, such as food morning and evening.
+@ مرفق | mirfaq / marfiq | something useful, provision, comfort
+@ ترتفقون | tartafiqūna | you make use of
+@ غداء وعشاء | ghadāʾ wa-ʿashāʾ | morning and evening meals
+
+### 17
+> { وَتَرَى ٱلشَّمْسَ إِذَا طَلَعَت تَّزَاوَرُ } بالتشديد والتخفيف تميل { عَن كَهْفِهِمْ ذَاتَ ٱلْيَمِينِ } ناحيته { وَإِذَا غَرَبَت تَّقْرِضُهُمْ ذَاتَ ٱلشّمَالِ } تتركهم وتتجاوز عنهم فلا تصيبهم ألبتة { وَهُمْ فِى فَجْوَةٍ مّنْهُ } متسع من الكهف ينالهم برد الريح ونسيمها { ذٰلِكَ } المذكور { مِنْ ءَايَٰتِ ٱللَّهِ } دلائل قدرته { مَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِ وَمَن يُضْلِلْ فَلَن تَجِدَ لَهُ وَلِيّاً مُّرْشِدًا }.
+= {And you would see the sun when it rose tazāwaru} — with the doubled and the light form — inclining {from their cave towards the right}: its side, {and when it set, passing them by towards the left}: leaving them and passing beyond them so that it does not touch them at all, {while they are in an open space of it}: a wide part of the cave where the coolness of the wind and its breeze reaches them. {That} — what was mentioned — {is among the signs of Allah}: the proofs of His power. {Whoever Allah guides is the rightly guided, and whoever He leaves astray, you will never find for him a guiding protector}.
+~ When the sun rose it inclined away from their cave to the right, and when it set it passed them by on the left, never touching them, while they lay in a wide part of the cave where the cool breeze reached them. This is one of the proofs of Allah's power. Whoever Allah guides is truly guided; whoever He leaves astray will find no guiding protector.
+@ تزاور | tazāwaru | inclines away
+@ ناحيته | nāḥiyatuhu | its side, direction
+@ تتجاوز عنهم | tatajāwazu ʿanhum | passes beyond them
+@ فجوة | fajwa | open space, gap
+@ نسيم | nasīm | breeze
+
+### 18
+> { وَتَحْسَبُهُمْ } لو رأيتهم { أَيْقَاظًا } أي منتبهين لأن أعينهم منفتحة جمع (يقظ) بكسر القاف { وَهُمْ رُقُودٌ } نيام جمع راقد { وَنُقَلّبُهُمْ ذَاتَ ٱليَمِينِ وَذَاتَ ٱلشّمَالِ } لئلا تأكل الأرض لحومهم { وَكَلْبُهُمْ بَٰسِطٌ ذِرَاعَيْهِ } يديه { بِٱلوَصِيدِ } بفناء الكهف وكانوا إذا انقلبوا انقلب هو مثلهم في النوم واليقظة { لَوِ ٱطَّلَعْتَ عَلَيْهِمْ لَوْلَّيْتَ مِنْهُمْ فِرَارًا وَلَمُلِئْتَ } بالتشديد والتخفيف { مِنْهُمْ رُعْبًا } بسكون العين وضمها منعهم الله بالرعب من دخول أحد عليهم.
+= {And you would think them} — if you saw them — {awake}: i.e. alert, because their eyes were open; plural of yaqiẓ with kasra on the qāf; {while they are asleep}: sleeping, plural of rāqid. {And We turn them towards the right and towards the left} so that the earth would not eat their flesh. {And their dog is stretching its forelegs}: its front legs, {at the waṣīd}: in the forecourt of the cave; when they turned over it turned over like them, in sleep and in waking. {If you had looked upon them you would have turned from them in flight and been filled} — with the doubled and the light form — {with terror of them} — with sukūn on the ʿayn and with ḍamma. Allah prevented anyone entering upon them by means of terror.
+~ Anyone seeing them would think them awake, since their eyes were open, though they were asleep. Allah turned them from side to side so that the ground would not eat away their flesh. Their dog lay with its forelegs stretched at the cave's forecourt, turning as they turned, sleeping and waking with them. Allah protected them by filling anyone who looked in with terror, so that no one would enter.
+@ منتبهين | muntabihīn | alert, awake
+@ راقد / رقود | rāqid / ruqūd | sleeper / sleepers
+@ ذراعيه | dhirāʿayhi | its forelegs
+@ الوصيد | al-waṣīd | threshold, forecourt
+@ فناء | fināʾ | courtyard, open space before a building
+@ رعب | ruʿb | terror
+
+### 19
+> { وَكَذٰلِكَ } كما فعلنا بهم ما ذكرنا { بَعَثْنَٰهُمْ } أيقظناهم { لِيَتَسَاءَلُوا بَيْنَهُمْ } عن حالهم ومدّة لبثهم { قَالَ قَائِلٌ مّنْهُمْ كَم لَبِثْتُمْ قَالُواْ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ } لأنهم دخلوا الكهف عند طلوع الشمس وبُعثوا عند غروبها فظنوا أنه غروب يوم الدخول ثم { قَالُواْ } متوقفين في ذلك { رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ فَٱبْعَثُواْ أَحَدَكُمْ بِوَرِقِكُمْ } بسكون الراء وكسرها بفضتكم { هَٰذِهِ إِلَىٰ ٱلْمَدِينَةِ } يقال إنها المسماة الآن «طَرَسُوس» بفتح الراء { فَلْيَنْظُرْ أَيُّهَا أَزْكَىٰ طَعَامًا } أي: أيّ أطعمة المدينة أَحَلَّ { فَلْيَأْتِكُمْ بِرِزْقٍ مّنْهُ وَلْيَتَلَطَّفْ وَلاَ يُشْعِرَنَّ بِكُمْ أَحَدًا }.
+= {And likewise} — just as We did to them what We mentioned — {We raised them}: We woke them, {that they might ask one another} about their state and the length of their stay. {A speaker among them said, "How long have you stayed?" They said, "We stayed a day or part of a day"} — because they entered the cave at sunrise and were raised at sunset, so they thought it was the sunset of the day they entered. Then {they said}, hesitating about it: {"Your Lord knows best how long you have stayed. So send one of you with this wariq of yours"} — with sukūn or kasra on the rāʾ — with your silver, {"to the city"} — it is said it is the one now called Ṭarasūs, with fatḥa on the rāʾ — {"and let him look which of it is purest in food"}: i.e. which of the city's foods is most lawful, {"and bring you provision from it, and let him be discreet and let no one become aware of you"}.
+~ Just as Allah put them to sleep, He woke them so they would ask one another about their condition. One asked how long they had stayed; they guessed a day or part of a day, since they had entered at sunrise and woke at sunset and assumed it was the same day. Unsure, they left it to their Lord and sent one of them with their silver coins to the city — said to be Tarsus — to find the purest, most lawful food, telling him to be discreet so no one would learn of them.
+@ متوقفين | mutawaqqifīn | hesitating, suspending judgement
+@ ورق | wariq | silver (coins)
+@ أزكى | azkā | purest, most lawful
+@ أحلّ | aḥall | most lawful
+@ يتلطف | yatalaṭṭaf | be discreet, act carefully
+
+### 20
+> { إِنَّهُمْ إِن يَظْهَرُواْ عَلَيْكُمْ يَرْجُمُوكُمْ } يقتلوكم بالرجم { أَوْ يُعِيدُوكُمْ فِى مِلَّتِهِمْ وَلَن تُفْلِحُواْ إِذًا } أي إن عدتم في ملتهم { أَبَدًا }.
+= {"Indeed if they come upon you, they will stone you"}: kill you by stoning, {"or return you to their religion, and you will never succeed then"} — i.e. if you return to their religion — {"ever"}.
+~ If their people discovered them they would kill them by stoning or force them back into their religion — and if they returned to it, they would never succeed.
+@ يظهروا عليكم | yaẓharū ʿalaykum | come upon you, discover you
+@ الرجم | al-rajm | stoning
+@ ملة | milla | religion, creed
+
+### 21
+> { وَكَذٰلِكَ } كما بعثناهم { أَعْثَرْنَا } أطلعنا { عَلَيْهِمْ } قومهم والمؤمنين { لِيَعْلَمُواْ } أي قومهم { أَنَّ وَعْدَ ٱللَّهِ } بالبعث { حَقّ } بطريق أن القادر على إنامتهم المدّة الطويلة وإبقائهم على حالهم بلا غذاء قادر على إحياء الموتى { وَأَنَّ ٱلسَّاعَةَ لاَ رَيْبَ } [لا] شكّ { فِيهَا إِذْ } مفعول ل «أعثرنا» { يَتَنَٰزَعُونَ } أي المؤمنون والكفار { بَيْنَهُمْ أَمْرَهُمْ } أمر الفتية في البناء حولهم { فَقَالُواْ } أي الكفار { ٱبْنُواْ عَلَيْهِمْ } أي حولهم { بُنْيَٰنًا } يسترهم { رَّبُّهُمْ أَعْلَمُ بِهِمْ قَالَ ٱلَّذِينَ غَلَبُواْ عَلَىٰ أَمْرِهِمْ } أمر الفتية وهم المؤمنون { لَنَتَّخِذَنَّ عَلَيْهِمْ } حولهم { مَّسْجِدًا } يصلى فيه، وفعل ذلك على باب الكهف.
+= {And likewise} — as We raised them — {We made [others] come upon} — We made aware {of them} — their people and the believers — {so that they} — i.e. their people — {might know that the promise of Allah} of resurrection {is true}, in that the One able to put them to sleep for a long period and keep them in their state without food is able to bring the dead to life; {and that the Hour, there is no doubt} — [no] uncertainty — {about it. When} — the object of "aʿtharnā" — {they were disputing}, i.e. the believers and the disbelievers, {among themselves their affair}: the affair of the youths, regarding building around them. {So they said} — i.e. the disbelievers — {"Build over them"} — i.e. around them — {"a structure"} to cover them; {"their Lord knows best about them." Those who prevailed over their affair} — the affair of the youths, and they were the believers — {said, "We will surely make over them"} — around them — {"a place of prostration"} in which to pray. And that was done at the entrance of the cave.
+~ In the same way Allah let their people and the believers discover them, so they would know that His promise of resurrection is true: the One who kept them asleep so long without food can surely raise the dead, and there is no doubt about the Hour. Believers and disbelievers then disputed what to do about the youths. The disbelievers said, "Build a structure around them to cover them; their Lord knows them best." The believers, who prevailed, said, "We will build a place of prayer over them," and it was built at the entrance of the cave.
+@ أعثرنا | aʿtharnā | We caused (them) to come upon, made aware
+@ أطلعنا | aṭlaʿnā | We made aware
+@ يتنازعون | yatanāzaʿūna | they dispute
+@ غلبوا على أمرهم | ghalabū ʿalā amrihim | prevailed over their affair
+@ مسجد | masjid | place of prostration, mosque
+
+### 22
+> { سَيَقُولُونَ } أي المتنازعون في عدد الفتية في زمن النبي صلى الله عليه وسلم أي يقول بعضهم لبعض: هم { ثَلَٰثَةٌ رَّابِعُهُمْ كَلْبُهُمْ وَيَقُولُونَ } أي بعضهم { خَمْسَةٌ سَادِسُهُمْ كَلْبُهُمْ } والقولان لنصارى (نجران) { رَجْماً بِٱلْغَيْبِ } أي ظناً في الغيبة عنهم،
+= {They will say} — i.e. those disputing about the number of the youths in the time of the Prophet ﷺ, i.e. some of them saying to others: they are — {"three, the fourth of them their dog"; and they will say} — i.e. some of them — {"five, the sixth of them their dog"} — both sayings are from the Christians of Najrān — {guessing at the unseen}: i.e. supposing, while absent from them,
+> وهو راجع إلى القولين معا، ونصبه على المفعول له أي لظنهم ذلك { وَيَقُولُونَ } أي المؤمنون { سَبْعَةٌ وَثَامِنُهُمْ كَلْبُهُمْ } الجملة من المبتدأ وخبره،
+= and it refers to both sayings together; it is accusative as an object of reason, i.e. because of their supposing that. {And they will say} — i.e. the believers — {"seven, and the eighth of them their dog"}: the clause of subject and predicate
+> صفة سبعة بزيادة الواو، وقيل: تأكيد و دلاله على لصوق الصفة بالموصوف، وَوَصْفُ الأولين بالرجم دون الثالث دليل على أنه مرضيّ وصحيح { قُل رَّبّى أَعْلَمُ بِعِدَّتِهِم مَّا يَعْلَمُهُمْ إِلاَّ قَلِيلٌ } قال ابن عباس:( أنا من القليل)،
+= is an adjective of "seven" with an added wāw; it is also said [the wāw is for] emphasis and to indicate the adjective's close attachment to what it describes. Describing the first two [sayings] as guesswork, but not the third, is evidence that it is approved and correct. {Say: My Lord knows best their number; none knows them but a few}. Ibn ʿAbbās said: "I am among the few,"
+> وذكرهم سبعة { فَلاَ تُمَارِ } تجادل { فِيهِمْ إِلاَّ مِرَآءً ظَٰهِرًا } مما أنزل عليك { وَلاَ تَسْتَفْتِ فِيهِمْ } تطلب الفتيا { مِنْهُمْ } من أهل الكتاب اليهود { أَحَدًا }.
+= and he mentioned them as seven. {So do not tumāri} — dispute — {about them except with an evident disputation}, from what has been revealed to you, {and do not seek a ruling about them} — do not seek a fatwa — {from them} — from the People of the Book, the Jews — {from anyone}.
+~ In the Prophet's time people disputed the number of youths: some said three with the dog as fourth, others five with the dog as sixth — both views of the Christians of Najrān, and both called "guessing at the unseen". The believers said seven with the dog as eighth; the extra "wa" before "the eighth" is either part of the description or for emphasis, and since only the first two views are called guesswork, the third is taken as the correct one. Only a few know their number, and Ibn ʿAbbās said, "I am one of the few — they were seven." The Prophet ﷺ should not argue about them beyond what was revealed, nor ask the People of the Book about them.
+@ رجماً بالغيب | rajman bil-ghayb | guessing at the unseen
+@ نصارى نجران | Naṣārā Najrān | the Christians of Najrān
+@ المفعول له | al-mafʿūl lahu | object of reason
+@ مرضيّ | marḍiyy | approved
+@ تماري | tumārī | dispute, argue
+@ تستفت | tastafti | seek a ruling (fatwa)
+
+### 23
+> وسأله أهل مكة عن خبر أهل الكهف فقال:( أخبركم به غداً) ولم يقل إن شاء الله، فنزل: { وَلاَ تَقْولَنَّ لِشَىْء } أي لأجل شيء { إِنّى فَاعِلٌ ذٰلِكَ غَداً } أي فيما يستقبل من الزمان.
+= The people of Makka asked him about the story of the People of the Cave, and he said, "I will tell you about it tomorrow," and did not say "if Allah wills"; so this was revealed: {And never say of a thing} — i.e. for the sake of a thing — {"I am doing that tomorrow"}: i.e. in what is to come of time.
+~ When the Meccans asked about the People of the Cave, the Prophet ﷺ said he would tell them tomorrow, without adding "in shāʾ Allāh". So this ayah came: never say about anything you intend to do in the future, "I will do it tomorrow"…
+@ لأجل شيء | li-ajli shayʾ | for the sake of something
+@ فيما يستقبل | fīmā yustaqbal | in what is to come
+
+### 24
+> { إِلاَّ أَن يَشَاء ٱللَّهُ } أي إلا ملتبساً بمشيئة الله تعالى بأن تقول إن شاء الله { وَٱذْكُر رَّبَّكَ } أي مشيئته معلِّقاً بها { إِذَا نَسِيتَ } التعليق بها ويكون ذكرها بعد النسيان كذكرها مع القول قال الحسن وغيره: ما دام في المجلس { وَقُلْ عَسَىٰ أَن يَهْدِيَنِ رَبّى لأَقْرَبَ مِنْ هَٰذَا } من خبر أهل الكهف في الدلالة على نبوّتي { رَشَدًا } هداية، وقد فعل الله ذلك.
+= {except that Allah wills}: i.e. except joined with the will of Allah the Exalted, by saying "if Allah wills". {And remember your Lord}: i.e. His will, making it conditional on it, {when you forget} the conditioning; and mentioning it after forgetting is like mentioning it with the statement. Al-Ḥasan and others said: as long as one is still in the gathering. {And say: Perhaps my Lord will guide me to what is nearer than this} — than the story of the People of the Cave, as evidence for my prophethood — {in right guidance}; and Allah did that.
+~ …without tying it to Allah's will by saying "in shāʾ Allāh". If you forget, say it when you remember; that counts as if said at the time — according to al-Ḥasan and others, as long as you are still in the same sitting. And say: perhaps my Lord will guide me to something even clearer than the Cave story as proof of my prophethood — which Allah did.
+@ ملتبساً بمشيئة الله | multabisan bi-mashīʾat Allāh | joined with Allah's will
+@ التعليق | al-taʿlīq | making conditional (on Allah's will)
+@ المجلس | al-majlis | the gathering, sitting
+
+### 25
+> { وَلَبِثُواْ فِى كَهْفِهِمْ ثَلاثَ مِئَةٍ } بالتنوين { سِنِينَ } عطف بيان ل(ثلاثمائة)، وهذه السنون الثلاثمائة عند أهل الكتاب شمسية، وتزيد القمرية عليها عند العرب تسع سنين، وقد ذكرت في قوله { وَٱزْدَادُواْ تِسْعًا } أي تسع سنين، فالثلاثمائة الشمسية: ثلاثمائة وتسع قمرية.
+= {And they stayed in their cave three hundred} — with tanwīn — {years}: explanatory apposition to "three hundred". These three hundred years are solar according to the People of the Book, and lunar years exceed them by nine years according to the Arabs; that is mentioned in His words {and they added nine}, i.e. nine years. So three hundred solar years are three hundred and nine lunar.
+~ They stayed in their cave three hundred years ("mi'atin" read with tanwīn, "sinīna" explaining it). The People of the Book count three hundred solar years; in lunar years, as the Arabs count, that is nine more — hence "and added nine": 300 solar = 309 lunar.
+@ عطف بيان | ʿaṭf bayān | explanatory apposition
+@ شمسية / قمرية | shamsiyya / qamariyya | solar / lunar
+
+### 26
+> { قُلِ ٱللَّهُ أَعْلَمُ بِمَا لَبِثُواْ } ممن اختلفوا فيه وهو ما تقدّم ذكره { لَهُ غَيْبُ ٱلسَّمَٰوٰتِ وَٱلأَرْضِ } أي علمه { أَبْصِرْ بِهِ } أي:الله هي صيغة تعجب { وأَسْمِعْ } به كذلك بمعنى ما أبصرهُ وما أسمعهُ وهما على جهة المجاز،
+= {Say: Allah knows best how long they stayed} — than those who disagreed about it, which is what was mentioned before. {His is the unseen of the heavens and the earth}: i.e. the knowledge of it. {Abṣir bihi}: i.e. Allah — it is a form of exclamation — {wa-asmiʿ}: likewise, in the sense "how well He sees and how well He hears!", both figuratively;
+> والمراد أنه تعالى لا يغيب عن بصره وسمعه شيء { مَا لَهُم } لأهل السموات والأرض { مِّن دُونِهِ مِن وَلِىٍّ } ناصر { وَلاَ يُشْرِكُ فِى حُكْمِهِ أَحَدًا } لأنه غنيّ عن الشريك.
+= what is meant is that nothing is hidden from His sight and hearing. {They have none} — the people of the heavens and the earth — {besides Him of any protector}: helper, {and He does not share His rule with anyone}, because He has no need of a partner.
+~ Allah knows better than those who disagreed how long they stayed. The knowledge of the unseen in the heavens and the earth belongs to Him. "Abṣir bihi wa-asmiʿ" is an exclamation — "how He sees, how He hears!" — meaning nothing escapes His sight or hearing. No one in the heavens or earth has any helper besides Him, and He takes no partner in His rule, having no need of one.
+@ صيغة تعجب | ṣīghat taʿajjub | exclamative form
+@ على جهة المجاز | ʿalā jihat al-majāz | figuratively
+@ ناصر | nāṣir | helper
+@ غنيّ | ghaniyy | self-sufficient, without need
+
+### 27
+> { وَٱتْلُ مآ أُوْحِىَ إِلَيْكَ مِن كِتَٰبِ رَبِّكَ لاَ مُبَدِّلَ لِكَلِمَٰتِهِ وَلَن تَجِدَ مِن دُونِهِ مُلْتَحَدًا } ملجأ.
+= {And recite what has been revealed to you of the Book of your Lord; there is no changer of His words, and you will never find besides Him a multaḥad}: a refuge.
+~ Recite what is revealed to you of your Lord's Book; none can change His words, and you will find no refuge but Him.
+@ ملتحد | multaḥad | refuge
+@ ملجأ | maljaʾ | shelter, refuge
+
+### 28
+> { وَٱصْبِرْ نَفْسَكَ } احبسها { مَعَ ٱلَّذِينَ يَدْعُونَ رَبَّهُم بِٱلْغَدَاةِ وَٱلْعَشِىِّ يُرِيدُونَ } بعبادتهم { وَجْهَهُ } تعالى لا شيئاً من أعراض الدنيا وهم الفقراء { وَلاَ تَعْدُ } تنصرف { عَيْنَاكَ عَنْهُمْ } عبر بهما عن صاحبهما { تُرِيدُ زِينَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا وَلاَ تُطِعْ مَنْ أَغْفَلْنَا قَلْبَهُ عَن ذِكْرِنَا } أي القرآن هو عيينة بن حصن وأصحابه { وَٱتَّبَعَ هَوَاهُ } في الشرك { وَكَانَ أَمْرُهُ فُرُطًا } إسرافاً.
+= {And keep yourself patient}: hold it back {with those who call upon their Lord morning and evening, desiring} by their worship {His face}, Exalted — not anything of the goods of this world; and they are the poor. {And let not your eyes pass beyond}: turn away {from them} — the two [eyes] are used to express their owner — {desiring the adornment of the life of this world; and do not obey one whose heart We have made heedless of Our remembrance}, i.e. the Qur'an — he is ʿUyayna ibn Ḥiṣn and his companions — {and who follows his desire} in idolatry, {and whose affair is furuṭ}: excess.
+~ Hold yourself back with the poor believers who call on their Lord morning and evening, seeking only His face, not worldly gain; do not let your eyes (i.e. you) turn from them seeking worldly glitter. Do not obey one whose heart Allah left heedless of the Qur'an — ʿUyayna ibn Ḥiṣn and his companions — who follows his desire in idolatry and whose way is excess.
+@ احبسها | iḥbishā | hold it back
+@ أعراض الدنيا | aʿrāḍ al-dunyā | worldly goods
+@ لا تعد | lā taʿdu | do not pass beyond, turn away
+@ عيينة بن حصن | ʿUyayna ibn Ḥiṣn | ʿUyayna ibn Ḥiṣn (a tribal chief)
+@ فرطاً / إسرافاً | furuṭan / isrāfan | excess
+
+### 29
+> { وَقُلِ } له ولأصحابه هذا القرآن { ٱلْحَقُّ مِن رَّبِّكُمْ فَمَن شَآء فَلْيُؤْمِن وَمَن شَآء فَلْيَكْفُرْ } تهديد لهم { إِنَّآ أَعْتَدْنَا لِلظَّالِمِينَ } أي الكافرين { نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا } ما أحاط بها { وَإِن يَسْتَغِيثُواْ يُغَاثُواْ بِمَآءٍ كَٱلْمُهْلِ } كعكر الزيت { يَشْوِى ٱلْوُجُوهَ } من حرِّه إذا قُرِّبَ إليها { بِئْسَ ٱلشَّرَابُ } هو { وَسَآءَتْ } أي النار { مُرْتَفَقًا } تمييز منقةل عن الفاعل أي قبح مرتفعها وهو مقابل لقوله الآتي في الجنة «وحسنت مرتفقاً» وإلا فأيّ ارتفاق في النار.
+= {And say} to him and his companions: this Qur'an is {the truth from your Lord; so whoever wills, let him believe, and whoever wills, let him disbelieve} — a threat to them. {Indeed We have prepared for the wrongdoers}, i.e. the disbelievers, {a Fire whose surādiq will surround them}: what surrounds it. {And if they call for relief, they will be relieved with water like muhl} — like the dregs of oil — {that scalds the faces} with its heat when brought near them. {Wretched is the drink} it is, {and evil is it} — i.e. the Fire — {as a murtafaq}: a specification converted from the subject, i.e. evil is its resting-place. It is set against His later words about Paradise, "and excellent as a resting-place" (31) — otherwise what resting (irtifāq) is there in the Fire?
+~ Tell them: this Qur'an is the truth from your Lord; believe or disbelieve as you will — a threat. Allah has prepared for the disbelievers a Fire whose enclosing wall surrounds them. If they cry for relief they get water like the dregs of oil that scalds faces as it nears them — a wretched drink — and the Fire is an evil resting-place. "Resting-place" is used only to match the description of Paradise in ayah 31; there is no real rest in the Fire.
+@ تهديد | tahdīd | a threat
+@ سرادق | surādiq | enclosing wall / pavilion
+@ عكر الزيت | ʿakar al-zayt | the dregs of oil
+@ يشوي | yashwī | scalds, roasts
+@ مرتفق | murtafaq | resting-place
+@ تمييز منقول عن الفاعل | tamyīz manqūl ʿan al-fāʿil | specification converted from the subject
+
+### 30
+> { إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَاتِ إِنَّا لاَ نُضِيعُ أَجْرَ مَنْ أَحْسَنَ عَمَلاً } الجملة خبر «إن الذين» وفيها إقامة الظاهر مقام المضمر، والمعنىأجرهم، أي نثيبهم بما تضمنه.
+= {Indeed those who believe and do righteous deeds — indeed We do not let the reward of one who does well in deed be lost}: the sentence is the predicate of "Indeed those who", with an explicit noun in place of a pronoun; the meaning is "their reward", i.e. We reward them with what it contains.
+~ Those who believe and do good: Allah will not let their reward be lost. Grammatically, "the reward of one who does well" stands in for "their reward".
+@ إقامة الظاهر مقام المضمر | iqāmat al-ẓāhir maqām al-muḍmar | an explicit noun in place of a pronoun
+
+### 31
+> { أُوْلَٰ ئِكَ لَهُمْ جَنَّاتُ عَدْنٍ } إقامة { تَجْرِى مِن تَحْتِهِمُ ٱلأَنْهَٰرُ يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ } قيل «من» زائدة، وقيل للتبعيض،
+= {Those will have gardens of ʿadn} — of residence — {beneath them rivers flow; they will be adorned in them with bracelets} — it is said "min" is extra, and it is said it is partitive;
+> وهي جمع «أَسْوِرة» ك(أحمرة): جمع (سوار) { مِن ذَهَبٍ وَيَلْبَسُونَ ثِيَابًا خُضْرًا مّن سُنْدُسٍ } ما رقّ من الديباج { وَإِسْتَبْرَقٍ } ما غلظ منه وفي آية الرحمن{ بطائنها من إستبرق } [54:55] { مُّتَّكِئِينَ فِيهَا عَلَىٰ ٱلاْرَائِكِ } جمع (أريكة) وهي السرير في الحجلة، وهي بيت يزيّن بالثياب والستور للعروس { نِعْمَ ٱلثَّوَابُ } الجزاء الجنة { وَحَسُنَتْ مُرْتَفَقاً }.
+= it [asāwir] is the plural of "aswira", like "aḥmira", the plural of "siwār" — {of gold, and they will wear green garments of sundus} — the fine silk brocade — {and istabraq} — the thick of it; and in the ayah of al-Raḥmān {their linings of istabraq} (55:54) — {reclining in them on arāʾik} — the plural of "arīka", the couch in the ḥajala, which is a chamber adorned with cloths and curtains for a bride. {Excellent is the reward} — the recompense, Paradise — {and excellent as a resting-place}.
+~ They will have gardens of everlasting residence with rivers flowing below, adorned with gold bracelets, wearing green garments of fine and thick silk brocade, reclining on canopied bridal couches. An excellent reward, an excellent resting-place.
+@ عدن | ʿadn | permanent residence
+@ أساور | asāwir | bracelets
+@ سندس / إستبرق | sundus / istabraq | fine / thick silk brocade
+@ الأرائك | al-arāʾik | couches
+@ الحجلة | al-ḥajala | bridal canopy-chamber
+
+### 32
+> { وَٱضْرِبْ } اجعل { لَهُمْ } للكفار مع المؤمنين { مَّثَلاً رَّجُلَيْنِ } بدل وهو وما بعده تفسير للمثل { جَعَلْنَا لأَحَدِهِمَا } الكافر { جَنَّتَيْنِ } بستانين { مِنْ أَعْنَٰبٍ وَحَفَفْنَاهُمَا بِنَخْلٍ وَجَعَلْنَا بَيْنَهُمَا زَرْعًا } يقتات به.
+= {And strike} — set forth — {for them} — for the disbelievers together with the believers — {an example: two men} — a substitute, and it and what follows explain the example — {We made for one of them} — the disbeliever — {two gardens} — two orchards — {of grapevines, and surrounded them with date-palms, and placed between them crops} to live on.
+~ Set out for the disbelievers and believers the example of two men. To one, the disbeliever, Allah gave two vineyards bordered with palms and with fields of grain between them.
+@ اضرب مثلاً | iḍrib mathalan | set forth an example
+@ حففناهما | ḥafafnāhumā | We surrounded them
+@ يقتات به | yuqtātu bihi | lived on (staple food)
+
+### 33
+> { كِلْتَا ٱلْجَنَّتَيْنِ } كلتا مفرد يدل على التثنية مبتدأ { ءَاتَتْ } خبره { أُكُلُهَا } ثمرها { وَلَمْ تَظْلِم } تنقص { مِّنْهُ شَيْئًا وَفَجَّرْنَا } أي شققنا { خِلَٰلَهُمَا نَهَراً } يجري بينهما.
+= {Both the gardens} — "kiltā" is singular indicating the dual, a subject — {gave} — its predicate — {their produce} — their fruit — {and did not wrong} — diminish — {anything of it; and We caused to gush forth} — i.e. split open — {within them a river} running between them.
+~ Both gardens gave their full fruit, lacking nothing, and Allah made a river flow between them.
+@ كلتا | kiltā | both (singular form, dual meaning)
+@ أكلها | ukulahā | its produce
+@ لم تظلم | lam taẓlim | did not diminish
+
+### 34
+> { وَكَانَ لَهُ } مع الجنتين { ثَمَرٌ } بفتح الثاء والميم وبضمهما وبضم الأوّل وسكون الثاني، وهو جمع( ثمرة)، ك (شَجَرَة) و(شَجَر)، و(خَشَبة) وخُشُب، و(بَدَنة) و(بُدْن) { فَقَالَ لَصَٰحِبِهِ } المؤمن { وَهُوَ يُحَٰوِرُهُ } يفاخره { أَنَاْ أَكْثَرُ مِنكَ مَالاً وَأَعَزُّ نَفَراً } عشيرة.
+= {And he had}, besides the two gardens, {fruit (thamar)} — with fatḥa on the thāʾ and the mīm, with ḍamma on both, and with ḍamma on the first and sukūn on the second; it is the plural of "thamara", like shajara and shajar, khashaba and khushub, badana and budn — {so he said to his companion}, the believer, {while he was conversing with him} — boasting to him — {"I am greater than you in wealth and mightier in men"}: in clan.
+~ He also had abundant fruit (several readings of "thamar"). He boasted to his believing companion: "I have more wealth than you and a stronger clan."
+@ يحاوره | yuḥāwiruhu | converses with / boasts to him
+@ يفاخره | yufākhiruhu | boasts to him
+@ نفراً / عشيرة | nafaran / ʿashīra | men / clan
+
+### 35
+> { وَدَخَلَ جَنَّتَهُ } بصاحبه يطوف به فيها ويُريه أثمارها ولم يقل (جنتيه) إرادة للروضة، وقيل اكتفاء بالواحد { وَهُوَ ظَالِمٌ لِّنَفْسِهِ } بالكفر { قَالَ مآ أَظُنُّ أَن تَبِيدَ } تنعدم { هَٰذِهِ أَبَداً }.
+= {And he entered his garden} with his companion, walking him round it and showing him its fruits — He did not say "his two gardens", meaning the orchard as a whole; and it is said, sufficing with the singular — {while wronging himself} by disbelief. {He said, "I do not think that this will perish (tabīd)"} — cease to exist — {"ever.}
+~ He took his companion into his garden (singular, meaning the estate) to show off its fruit, wronging himself by disbelief, and said: "I don't think this will ever perish.
+@ تبيد | tabīd | perish
+@ اكتفاء بالواحد | iktifāʾ bil-wāḥid | sufficing with the singular
+
+### 36
+> { وَمآ أَظُنُّ ٱلسَّاعَةَ قآئِمَةً وَلَئِن رُّدِدتُّ إِلَىٰ رَبِّى } في الآخرة على زعمك { لأَجِدَنَّ خَيْراً مِّنْهَا مُنْقَلَباً } مرجعاً.
+= {"And I do not think the Hour will come; and if I am returned to my Lord"} in the Hereafter, as you claim, {"I will surely find something better than this as a place of return."}
+~ "Nor do I think the Hour will ever come. And even if I am returned to my Lord, as you claim, I'll find something better than this there."
+@ منقلباً / مرجعاً | munqalaban / marjiʿan | place of return
+
+### 37
+> { قَالَ لَهُ صَٰحِبُهُ وَهُوَ يُحَٰوِرُهُ } يجاوبه { أَكَفَرْتَ بِٱلَّذِى خَلَقَكَ مِن تُرَابٍ } لأن آدم خلق منه { ثُمَّ مِن نُّطْفَةٍ } منيّ { ثُمَّ سَوَّاكَ } عدّلك وصيّرك { رَجُلاً }.
+= {His companion said to him, while conversing with him} — answering him — {"Do you disbelieve in the One who created you from dust} — because Ādam was created from it — {then from a sperm-drop} — semen — {then proportioned you} — made you balanced and formed you — {as a man?}
+~ His companion replied: "Do you deny the One who created you from dust (through Ādam), then from a drop of semen, then shaped you into a man?
+@ نطفة / منيّ | nuṭfa / maniyy | sperm-drop / semen
+@ سوّاك | sawwāka | proportioned you
+
+### 38
+> { لَكِنَّاْ } أصله «لكن أنا» نقلت حركة الهمزة إلى النون، أو حذفت الهمزة ثم أدغمت النون في مثلها { هُوَ } ضمير الشأن تفسِّره الجملة بعده، والمعنى: أنا أقول { ٱللَّهُ رَبِّى لآ أُشْرِكُ بِرَبِّى أَحَدًا }.
+= {"But as for me (lākinnā)"} — its origin is "lākin anā": the vowel of the hamza was moved to the nūn, or the hamza was dropped, then the nūn was assimilated into its like — {"He"} — the pronoun of the matter, explained by the sentence after it; the meaning: I say — {"Allah is my Lord, and I do not associate anyone with my Lord.}
+~ "But as for me (lākinnā = lākin anā), I say: Allah is my Lord, and I associate no one with Him.
+@ لكنّا = لكن أنا | lākinnā = lākin anā | but as for me
+@ ضمير الشأن | ḍamīr al-shaʾn | pronoun of the matter
+
+### 39
+> { وَلَوْلاَ } هلا { إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ } عند إعجابك بها هذا { مَا شَآءَ ٱللَّهُ لاَ قُوَّةَ إِلاَّ بِٱللَّهِ } في الحديث " من أعطي خيراً من أهل أو مال فيقول عند ذلك ما شاء الله لا قوة إلا بالله لم ير فيه مكروهاً " { إِن تَرَنِ أَنَاْ } ضمير فصل بين المفعولين { أَقَلَّ مِنكَ مَالاً وَوَلَدًا }.
+= {"And why} — why not — {when you entered your garden, did you not say"} when it delighted you, this: {"What Allah wills; there is no power except with Allah"?} In the hadith: "Whoever is given some good in family or wealth and says at that, 'What Allah wills; there is no power except with Allah,' will see nothing disliked in it." {"If you see me — I am"} — a separating pronoun between the two objects — {"less than you in wealth and children,}
+~ "When you entered your garden and admired it, why did you not say, 'Mā shāʾ Allāh, lā quwwata illā billāh'?" (A hadith says whoever says this over a blessing in family or wealth will see no harm come to it.) "If you see me with less wealth and fewer children than you,
+@ لولا / هلّا | lawlā / hallā | why not
+@ ما شاء الله لا قوة إلا بالله | mā shāʾ Allāh lā quwwata illā billāh | what Allah wills; no power except with Allah
+@ ضمير فصل | ḍamīr faṣl | separating pronoun
+
+### 40
+> { فَعَسَىٰ رَبِّى أَن يُؤْتِيَنِ خَيْرًا مِّن جَنَّتِكَ } جواب الشرط { وَيُرْسِلَ عَلَيْهَا حُسْبَانًا } جمع (حسبانة) أي صواعق { مِّنَ ٱلسَّمآءِ فَتُصْبِحَ صَعِيدًا زَلَقًا } أرضاً ملساء لا يثبت عليها قدم.
+= {"then perhaps my Lord will give me better than your garden"} — the answer of the condition — {"and send upon it ḥusbān"} — the plural of "ḥusbāna", i.e. thunderbolts — {"from the sky, so it becomes a slippery bare ground"}: a smooth land on which no foot stays firm.
+~ "then perhaps my Lord will give me better than your garden and send thunderbolts on it from the sky, leaving it smooth slippery ground where no foot can stand,
+@ حسبان | ḥusbān | thunderbolts, calamities from the sky
+@ صواعق | ṣawāʿiq | thunderbolts
+@ زلقاً | zalaqan | slippery
+
+### 41
+> { أَوْ يُصْبِحَ مَآؤُهَا غَوْرًا } بمعنى غائراً، عطف على «يرسل» دون «تصبح» لأن غور الماء لا يتسبب عن الصواعق { فَلَن تَسْتَطِيعَ لَهُ طَلَبًا } حيلة تدركه بها.
+= {"or its water becomes sunken (ghawran)"} — in the sense of sunk away; joined to "send" not to "becomes", because the sinking of water is not caused by thunderbolts — {"so you will never be able to seek it"}: any device by which to reach it.
+~ "or make its water sink away beyond your reach." ("Sinks" is joined to "send", since thunderbolts don't drain water.)
+@ غوراً / غائراً | ghawran / ghāʾiran | sunk away
+
+### 42
+> { وَأُحِيطَ بِثَمَرِهِ } - بأوجه الضبط السابقة-.
+= {And his fruit was encompassed} — with the readings mentioned before —
+> مع جنته بالهلاك فهلكت { فَأَصْبَحَ يُقَلّبُ كَفَّيْهِ } ندماً وتحسراً { عَلَى مآ أَنْفَقَ فِيهَا } في عمارة جنته { وَهِىَ خَاوِيَةٌ } ساقطة { عَلَىٰ عُرُوشِهَا } دعائمها بأن سقطت ثم سقط الكَرْمُ { وَيَقُولُ يا } للتنبيه { لَيْتَنِى لَمْ أُشْرِكْ بِرَبِّى أَحَدًا }.
+= along with his garden, by destruction, so it perished. {So he began turning his palms over} in regret and sorrow {for what he had spent on it} in cultivating his garden, {while it lay fallen} — collapsed — {upon its trellises} — its supports: they fell and then the vines fell — {and he was saying, "O"} — for drawing attention — {"would that I had not associated anyone with my Lord!"}
+~ His fruit and garden were destroyed. He wrung his hands in regret over all he had spent on it, its trellises collapsed with the vines on top, and he said: "If only I had not associated anyone with my Lord!"
+@ أحيط بثمره | uḥīṭa bi-thamarihi | his fruit was encompassed (by ruin)
+@ يقلب كفيه | yuqallibu kaffayhi | turns his palms over (in regret)
+@ خاوية على عروشها | khāwiya ʿalā ʿurūshihā | fallen on its trellises
+@ دعائم | daʿāʾim | supports
+
+### 43
+> { وَلَمْ تَكُن } بالتاء والياء { لَّهُ فِئَةٌ } جماعة { يَنصُرُونَهُ مِن دُونِ ٱللَّهِ } عند هلاكها { وَمَا كَانَ مُنْتَصِراً } عند هلاكها بنفسه.
+= {And there was not} — with tāʾ and yāʾ — {for him any party} — group — {to help him besides Allah} at its destruction, {nor could he defend himself} at its destruction by himself.
+~ He had no group to help him against Allah when it was destroyed, nor could he save it himself.
+@ فئة | fiʾa | party, group
+@ منتصراً | muntaṣiran | able to defend himself
+
+### 44
+> { هُنَالِكَ } أي يوم القيامة { ٱلْوَلَٰيَةُ } بفتح الواو (النُّصرة)، وبكسرها (المُلك) { لِلَّهِ ٱلْحَقِّ } بالرفع صفة الولاية، وبالجرّ صفة الجلالة { هُوَ خَيْرٌ ثَوَابًا } من ثواب غيره لو كان يثيب { وَخَيْرٌ عُقْبًا } بضم القاف وسكونها عاقبة للمؤمنين، ونصبهما على التمييز.
+= {There} — i.e. on the Day of Resurrection — {al-walāya} — with fatḥa on the wāw, help; with kasra, sovereignty — {belongs to Allah, the Real} — nominative as an adjective of "walāya", genitive as an adjective of the Majestic Name. {He is best in reward} than the reward of others, if they could reward, {and best in outcome} — "ʿuqub" with ḍamma and with sukūn on the qāf — an outcome for the believers; both are accusative as specifications.
+~ There, on the Day of Resurrection, help (walāya) or sovereignty (wilāya) belongs to Allah, the Real. He gives the best reward and the best outcome to the believers.
+@ الولاية / الوِلاية | al-walāya / al-wilāya | help / sovereignty
+@ عقباً | ʿuqban | outcome
+
+### 45
+> { وَٱضْرِبْ } صيِّر { لَهُمْ } لقومك { مَّثَلُ ٱلْحَيَوٰةِ ٱلدُّنْيَا } مفعول أول { كَمَآءٍ } مفعول ثان { أَنزَلْنَاهُ مِنَ ٱلسَّمآءِ فَٱخْتَلَطَ بِهِ } تكاثف بسبب نزول الماء { نَبَاتُ ٱلأَرْضِ } أو امتزج الماء بالنبات فَرَوِيَ وحَسُنَ { فَأَصْبَحَ } صار النبات { هَشِيمًا } يابساً متفرّقة أجزاؤه { تَذْرُوهُ } تنثره وتفرّقه { ٱلرّيَاحُ } فتذهب به،
+= {And strike} — set forth — {for them} — for your people — {the example of the life of this world} — the first object — {as water} — the second object — {which We send down from the sky, and the plants of the earth mingle with it} — grow dense because of the water's coming down; or the water mixes with the plants, so they are watered and become beautiful — {then it becomes} — the plants become — {hashīm} — dry, its parts scattered — {which the winds blow away} — scatter and disperse, so they carry it off.
+> المعنى: شبَّه الدنيا بنبات حسن فيبس فتكسر ففرّقته الرياح، وفي قراءة «الريح» { وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ مُّقْتَدِرًا } قادراً.
+= The meaning: He likened this world to beautiful plants that dried, were broken and the winds scattered. In one reading "the wind". {And Allah is over all things muqtadir}: able.
+~ Set out for your people the likeness of worldly life: rain from the sky makes the earth's plants thick and lush, then they dry into chaff that the winds scatter. This world is like beautiful vegetation that withers, breaks and blows away. Allah has power over all things.
+@ هشيماً | hashīman | dry broken stalks, chaff
+@ تذروه | tadhrūhu | scatters it
+@ مقتدراً | muqtadiran | All-Able
+
+### 46
+> { ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا } يتجمل بهما فيها { وَٱلْبَٰقِيَاتُ ٱلصَّٰلِحَاتُ } هي:( سبحان الله والحمد لله ولا إله إلا الله والله أكبر)، زاد بعضهم:( ولا حول ولا قوة إلا بالله) { خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلاً } أي ما يأمله الإِنسان ويرجوه عند الله تعالى.
+= {Wealth and sons are the adornment of the life of this world}, with which one beautifies oneself in it; {and the lasting good deeds (al-bāqiyāt al-ṣāliḥāt)} — they are: "Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is greatest"; some added: "and there is no might nor power except with Allah" — {are better with your Lord in reward and better in hope}, i.e. what a person hopes and wishes for with Allah the Exalted.
+~ Wealth and sons are the ornament of this life. The lasting good deeds — subḥān Allāh, al-ḥamdu lillāh, lā ilāha illā Allāh, Allāhu akbar (some add lā ḥawla wa-lā quwwata illā billāh) — are better with your Lord in reward and better to hope for.
+@ زينة | zīna | adornment
+@ الباقيات الصالحات | al-bāqiyāt al-ṣāliḥāt | the lasting good deeds
+@ أملاً | amalan | hope
+
+### 47
+> { وَ } اذكر { يَوْمَ نُسَيِّرُ ٱلْجِبَالَ } يذهب بها عن وجه الأرض فتصير هباء منبثا.
+= {And} remember {the Day We will set the mountains moving}: He takes them off the face of the earth, so they become scattered dust.
+> وفي قراءة بالنون وكسر الياء ونصب(الجبال) { وَتَرَى ٱلأَرْضَ بَارِزَةً } ظاهرة ليس عليها شيء من جبل ولا غيره { وَحَشَرْنَٰهُمْ } المؤمنين والكافرين { فَلَمْ نُغَادِرْ } نترك { مِّنْهُمْ أَحَداً }.
+= In one reading [it is] with the nūn, kasra on the yāʾ, and "the mountains" accusative. {And you will see the earth bārizatan}: exposed, with nothing on it of mountain or anything else; {and We will gather them} — believers and disbelievers — {and We will not leave out (nughādir)} — not leave behind — {any one of them}.
+~ Remember the Day Allah removes the mountains from the face of the earth, turning them to scattered dust, and the earth lies bare with nothing on it. He gathers everyone, believer and disbeliever, and leaves no one behind.
+@ نسير | nusayyiru | We set moving
+@ هباء منبثاً | habāʾan munbaththan | scattered dust
+@ بارزة | bārizatan | exposed, bare
+@ نغادر | nughādiru | We leave out
+
+### 48
+> { وَعُرِضُواْ عَلَىٰ رَبِّكَ صَفَّا } حال أي مصطفين كل أمة صفّ ويقال لهم { لَّقَدْ جِئْتُمُونَا كَمَا خَلَقْنَٰكُمْ أَوَّلَ مَرَّةٍ } أي فرادى حفاة عراة غُرْلاً، ويقال لمنكري البعث { بَلْ زَعَمْتُمْ أ } مخففة من الثقيلة أي أنه { لَنْ نَّجْعَلَ لَكُمْ مَّوْعِدًا } للبعث.
+= {And they will be presented before your Lord in rows (ṣaffan)}: a ḥāl, i.e. lined up, each community a row; and it will be said to them: {You have come to Us as We created you the first time}, i.e. alone, barefoot, naked and uncircumcised. And to the deniers of the resurrection it will be said: {Rather, you claimed that (an)} — lightened from the heavy [anna], i.e. that — {We would never make for you an appointment} for the resurrection.
+~ They are brought before their Lord in rows, each nation a row, and told: you have come to Us as We first created you — alone, barefoot, naked, uncircumcised. To those who denied the resurrection: you claimed We would never set you an appointed time.
+@ صفاً | ṣaffan | in rows
+@ فرادى حفاة عراة غرلاً | furādā ḥufātan ʿurātan ghurlan | alone, barefoot, naked, uncircumcised
+@ مخففة من الثقيلة | mukhaffafa min al-thaqīla | lightened from the heavy (anna)
+@ موعداً | mawʿidan | an appointed time
+
+### 49
+> { وَوُضِعَ ٱلْكِتَٰبُ } كتاب كل امرىء في يمينه من المؤمنين، وفي شماله من الكافرين { فَتَرَى ٱلْمُجْرِمِينَ } الكافرين { مُشْفِقِينَ } خائفين { مِمَّا فِيهِ وَيَقُولُونَ } عند معاينتهم ما فيه من السيئات { يَا } للتنبيه { ويْلَتَنَا } هلكتنا وهو مصدر لا فعل له من لفظه { مَالِ هَٰذَا ٱلْكِتَٰبِ لاَ يُغَادِرُ صَغِيرَةً وَلاَ كَبِيرَةً } من ذنوبنا { إِلاَّ أَحْصَاهَا } عدّها وأثبتها؟
+= {And the book will be placed}: the book of every person — in the right hand of the believers and in the left of the disbelievers; {and you will see the criminals} — the disbelievers — {fearful (mushfiqīn)} — afraid — {of what is in it, and they will say}, on seeing the evil deeds in it: {yā} — for calling attention — {waylatanā} — our ruin; it is a verbal noun that has no verb from its own wording — {what is with this book, it leaves nothing small or great} of our sins {except that it has enumerated it} — counted it and recorded it?
+> تعجبوا منه في ذلك { وَوَجَدُواْ مَا عَمِلُواْ حَاضِرًا } مثبتاً في كتابهم { وَلاَ يَظْلِمُ رَبُّكَ أَحَدًا } لا يعاقبه بغير جرم ولا ينقص من ثواب مؤمن.
+= They were astonished at it in that. {And they will find what they did present}, recorded in their book; {and your Lord does not wrong anyone}: He does not punish him without a crime, nor diminish the reward of a believer.
+~ Each person's record is laid down — in the right hand for believers, the left for disbelievers. The guilty are terrified at what it holds and cry, "Woe to us! What kind of book is this that leaves out no sin small or great but counts it?" They find all they did written there; and your Lord wrongs no one — no punishment without crime, no believer's reward reduced.
+@ مشفقين | mushfiqīna | fearful
+@ يا ويلتنا | yā waylatanā | woe to us! (our ruin)
+@ مصدر لا فعل له من لفظه | maṣdar lā fiʿla lahu min lafẓihi | a verbal noun with no verb of its own root
+@ أحصاها | aḥṣāhā | counted it
+@ حاضراً | ḥāḍiran | present
+
+### 50
+> { وَإِذْ } منصوب ب(اذكر) { قُلْنَا لِلْمَلَٰئِكَةِ ٱسْجُدُواْ لأَدَمَ } سجود انحناء لاوضع جبهة تحية له { فَسَجَدُواْ إِلاَّ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ } قيل: هم نوع من الملائكة، فالاستثناء متصل وقيل هو منقطع و(إبليس) هو أبو الجنّ فله ذرية ذُكِرَت معه بَعْدُ،
+= {And when}: accusative by "remember"; {We said to the angels: Prostrate to Ādam} — a prostration of bowing, not placing the forehead, as a greeting to him; {so they prostrated, except Iblīs; he was of the jinn}: it is said they are a kind of angels, so the exception is connected; and it is said it is disconnected, and Iblīs is the father of the jinn, so he has offspring, mentioned with him afterwards,
+> والملائكة لا ذرّية لهم { فَفَسَقَ عَنْ أَمْرِ رَبِّهِ } أي خرج عن طاعته بترك السجود { أَفَتَتَّخِذُونَهُ وَذُرِّيَّتَهُ } الخطاب لآدم وذرّيته، والهاء في الموضعين لإِبليس { أَوْلِيآءَ مِن دُونِى } تطيعونهم { وَهُمْ لَكُمْ عَدُوٌّ } أي أعداء، حال { بِئْسَ لِلظَّٰلِمِينَ بَدَلاً } إبليس وذرّيته في إطاعتهم بدل إطاعة الله.
+= while the angels have no offspring. {So he departed (fasaqa) from the command of his Lord}, i.e. went out from obeying Him by leaving the prostration. {Will you then take him and his offspring} — the address is to Ādam's offspring, and the "him" in both places is Iblīs — {as allies besides Me}, obeying them, {while they are an enemy to you?}, i.e. enemies — a ḥāl. {Wretched for the wrongdoers is the exchange}: Iblīs and his offspring, in obeying them instead of obeying Allah.
+~ Remember when the angels were told to prostrate to Ādam — a bow of greeting, not forehead on the ground — and all did except Iblīs. He was of the jinn: either a kind of angel (so the exception is of the same kind) or not (the exception is of another kind), Iblīs being father of the jinn — he has offspring, and angels have none. He stepped outside his Lord's command. Will you then take him and his offspring as allies, obeying them instead of Me, when they are your enemies? What a wretched exchange for the wrongdoers.
+@ سجود انحناء | sujūd inḥināʾ | a prostration of bowing
+@ تحية له | taḥiyyatan lahu | as a greeting to him
+@ الاستثناء متصل / منقطع | al-istithnāʾ muttaṣil / munqaṭiʿ | the exception is connected / disconnected
+@ أبو الجن | abū al-jinn | father of the jinn
+@ فسق عن | fasaqa ʿan | departed from
+@ بدلاً | badalan | exchange, substitute
+
+### 51
+> { مَّآ أَشْهَدتُّهُمْ } أي إبليس وذرّيته { خَلْقَ ٱلسَّمَٰوَاتِ وَٱلأَرْضَ وَلاَ خَلْقَ أَنفُسِهِمْ } أي لم أُحْضِر بعضهم خلق بعض { وَمَا كُنتُ مُتَّخِذَ ٱلْمُضِلّينَ } الشياطين { عَضُداً } أعواناً في الخلق، فكيف تطيعونهم؟.
+= {I did not make them witness} — i.e. Iblīs and his offspring — {the creation of the heavens and the earth, nor the creation of themselves}, i.e. I did not have some of them present at the creation of others; {nor was I one to take those who mislead} — the devils — {as helpers (ʿaḍudan)} — aides in creation; so how do you obey them?
+~ Allah did not have Iblīs and his offspring present at the creation of the heavens and earth, nor at their own creation, and He would never take misleaders as helpers in creating. So how can you obey them?
+@ ما أشهدتهم | mā ashhadtuhum | I did not make them witness
+@ المضلين | al-muḍillīn | those who mislead
+@ عضداً | ʿaḍudan | helpers, support
+
+### 52
+> { وَيَوْمَ } منصوب ب(اذْكُرْ) { يَقُولُ } بالياء والنون { نَادُواْ شُرَكَائِىَ } الأوثان { ٱلَّذِينَ زَعَمْتُمْ } ليشفعوا لكم بزعمكم { فَدَعَوْهُمْ فَلَمْ يَسْتَجِيبُواْ لَهُمْ } لم يجيبوهم { وَجَعَلْنَا بَيْنَهُم } بين الأوثان وعابديها { مَّوْبِقاً } وادياً من أودية جهنم يهلكون فيه جميعاً، وهو من (وَبَقَ) بالفتح:(هَلَكَ).
+= {And the Day}: accusative by "remember"; {He will say} — with yāʾ and nūn — {Call My partners} — the idols — {whom you claimed} would intercede for you, by your claim; {so they will call them, but they will not respond to them} — not answer them; {and We will place between them} — between the idols and their worshippers — {a mawbiq}: a valley of the valleys of Jahannam in which they will all perish. It is from "wabaqa", with fatḥa: he perished.
+~ On that Day Allah will say: call the partners you claimed would intercede for you. They call, but get no answer, and Allah sets between idols and worshippers a "mawbiq" — a valley of Hell where they all perish (from "wabaqa", to perish).
+@ شركائي | shurakāʾī | My (alleged) partners
+@ فلم يستجيبوا | fa-lam yastajībū | they did not respond
+@ موبقاً | mawbiqan | a place of perdition
+@ وبق | wabaqa | to perish
+
+### 53
+> { وَرَءَاٱلْمُجْرِمُونَ ٱلنَّارَ فَظَنُّواْ } أي أيقنوا { أَنَّهُم مُّوَاقِعُوهَا } أي واقعون فيها { وَلَمْ يَجِدُواْ عَنْهَا مَصْرِفًا } معدلاً.
+= {And the criminals will see the Fire and think} — i.e. be certain — {that they are falling into it (muwāqiʿūhā)} — i.e. falling into it — {and they will find no escape (maṣrif) from it}: no turning-away.
+~ The guilty see the Fire and know for certain they are about to fall into it, and find no way to turn aside.
+@ ظنوا: أيقنوا | ẓannū: ayqanū | "thought" here = were certain
+@ مواقعوها | muwāqiʿūhā | falling into it
+@ مصرفاً | maṣrifan | a way out
+
+### 54
+> { وَلَقَدْ صَرَّفْنَا } بيّنّا { فِى هَٰذَا ٱلْقُرْءانِ لِلنَّاسِ مِن كُلِّ مَثَلٍ } صفة لمحذوف أي مثلاًمن جنس كل مثل ليتعظوا { وَكَانَ ٱلإِنْسَٰنُ } أي الكافر { أَكْثَرَ شَىْءٍ جَدَلاً } خصومة في الباطل، وهو تمييز منقول من اسم (كان)، المعنى: وكان جدل الإِنسان أكثر شيء فيه.
+= {And We have certainly diversified (ṣarrafnā)} — made clear — {in this Qur'an for people of every example}: an adjective of something omitted, i.e. an example of the genus of every example, that they may take admonition; {and man} — i.e. the disbeliever — {has ever been, more than anything, given to dispute (jadalan)}: contention in falsehood. It is a specification converted from the noun of "kāna"; the meaning: man's disputing is the most of anything in him.
+~ In this Qur'an Allah has set out every kind of example for people so they might take heed; but man — the disbeliever — is more argumentative than anything, disputing for falsehood. (Grammatically: his disputing is the greatest thing about him.)
+@ صرفنا | ṣarrafnā | We have varied, set out
+@ من كل مثل | min kulli mathal | of every (kind of) example
+@ جدلاً | jadalan | disputation
+@ تمييز منقول | tamyīz manqūl | a converted specification
+
+### 55
+> { وَمَا مَنَعَ ٱلنَّاسَ } أي كفار مكة { أَن يُؤْمِنُواْ } مفعول ثان { إِذْ جَآءَهُمُ ٱلْهُدَىٰ } القرآن { وَيَسْتَغْفِرُواْ رَبَّهُمْ إِلاَّ أَن تَأْتِيَهُمْ سُنَّةُ ٱلاْوَّلِينَ } فاعل أي سنتنا فيهم وهي الإِهلاك المقدّر عليهم { أَوْ يَأْتِيَهُمُ ٱلْعَذَابُ قُبُلاً } مقابلة وعياناً وهو القتل يوم بدر.
+= {And nothing prevented the people} — i.e. the disbelievers of Makka — {from believing} — second object — {when the guidance} — the Qur'an — {came to them, and from asking forgiveness of their Lord, except that the way of the former peoples (sunnat al-awwalīn) should come to them} — the subject, i.e. Our way with them, which is the destruction decreed for them — {or the punishment should come to them face to face (qubulan)}: facing them and before their eyes, and it is the killing on the day of Badr.
+> وفي قراءة بضمتين جمع (قبيل) أي أنواعاً.
+= In one reading, with two ḍammas [qubulan], plural of qabīl, i.e. of various kinds.
+~ Nothing stopped the Makkan disbelievers from believing and seeking forgiveness when the Qur'an came to them, except [their waiting for] what befell earlier peoples — destruction — or for punishment to confront them face to face, as happened in the killing at Badr. Read "qubulan": punishment of various kinds.
+@ الهدى: القرآن | al-hudā: al-Qurʾān | the guidance = the Qur'an
+@ سنة الأولين | sunnat al-awwalīn | the way (dealt) with the former peoples
+@ قبلاً | qibalan / qubulan | face to face / of various kinds
+@ القتل يوم بدر | al-qatl yawma Badr | the killing on the day of Badr
+
+### 56
+> { وَمَا نُرْسِلُ ٱلْمُرْسَلِينَ إِلاَّ مُبَشِّرِينَ } للمؤمنين { وَمُنذِرِينَ } مخوّفين للكافرين { وَيُجَٰدِلُ ٱلَّذِينَ كَفَرُواْ بِٱلْبَٰطِلِ } بقولهم:{ أَبَعَثَ اللهُ بَشَرَاً رَّسُولاً } [17: 93-94]؟
+= {And We do not send the messengers except as bearers of good news} to the believers {and warners} — frightening the disbelievers; {and those who disbelieve dispute with falsehood}, by their saying {Has Allah sent a human as a messenger?} (al-Isrāʾ 94)
+> ونحوه { لِيُدْحِضُواْ بِهِ } ليبطلوا بجدالهم { ٱلْحَقّ } القرآن { وَٱتَّخَذُواْ ءَايَٰتِى } أي القرآن { وَمَآ أُنْذِرُواْ } به من النار { هُزُواً } سخرية.
+= and the like, {in order to refute (yudḥiḍū) by it} — to nullify by their disputing — {the truth} — the Qur'an — {and they have taken My signs} — i.e. the Qur'an — {and what they were warned of} by it, of the Fire, {in ridicule} — mockery.
+~ Messengers are sent only to give good news to believers and warnings to disbelievers. The disbelievers argue with falsehood — "has Allah sent a human being as messenger?" — trying to topple the truth, the Qur'an, and they mock it and the Fire they are warned of.
+@ مبشرين ومنذرين | mubashshirīna wa-mundhirīna | bringers of good news and warners
+@ ليدحضوا | li-yudḥiḍū | to refute, to topple
+@ هزواً | huzuwan | ridicule
+
+### 57
+> { وَمَنْ أَظْلَمُ مِمَّن ذُكِّرَ بِئَايَِٰتِ رَبِّهِ فَأَعْرَضَ عَنْهَا وَنَسِىَ مَا قَدَّمَتْ يَدَاهُ } ما عمل من الكفر والمعاصي { إِنَّا جَعَلْنَا عَلَىٰ قُلُوبِهِمْ أَكِنَّةً } أغطية { أَن يَفْقَهُوهُ } أي أن يفهموا القرآن أي فلا يفهمونه { وَفي ءَاذَانِهِم وَقْراً } ثقلاً،
+= {And who does greater wrong than one who is reminded of the signs of his Lord, then turns away from them and forgets what his hands have put forward} — what he did of disbelief and sins? {We have indeed placed over their hearts coverings (akinna)} — wrappings — {lest they understand it}, i.e. lest they understand the Qur'an — i.e. so they do not understand it — {and in their ears heaviness (waqr)} — dullness —
+> فلا يسمعونه { وَإِن تَدْعُهُمْ إِلَىٰ ٱلْهُدَىٰ فَلَنْ يَهْتَدُواْ إِذاً } أي بالجعل المذكور { أَبَدًا }.
+= so they do not hear it. {And if you call them to guidance, they will never be guided then}, i.e. because of the mentioned placing, {ever}.
+~ Who is more unjust than someone reminded of his Lord's signs who turns away and forgets the disbelief and sins he has sent ahead? Allah has covered their hearts so they do not understand the Qur'an, and made their ears heavy so they do not hear it; call them to guidance and, because of this, they will never be guided.
+@ أكنة: أغطية | akinna: aghṭiya | coverings
+@ وقراً: ثقلاً | waqran: thiqalan | heaviness, deafness
+@ ما قدمت يداه | mā qaddamat yadāhu | what his hands have sent ahead
+
+### 58
+> { وَرَبُّكَ ٱلْغَفُورُ ذُو ٱلرَّحْمَةِ لَوْ يُؤَاخِذُهُم } في الدنيا { بِمَا كَسَبُواْ لَعَجَّلَ لَهُمُ ٱلْعَذَابَ } فيها { بَل لَّهُم مَّوْعِدٌ } وهو يوم القيامة { لَّن يَجِدُواْ مِن دُونِهِ مَوْئِلاً } ملجأ.
+= {And your Lord is the Forgiving, Owner of mercy. Were He to take them to account} in this world {for what they have earned, He would have hastened punishment for them} in it. {Rather, they have an appointment} — the Day of Resurrection — {from which they will find no refuge (mawʾil)} — shelter.
+~ Your Lord is All-Forgiving and full of mercy. If He seized them in this world for what they have earned, He would punish them at once; instead they have an appointed time, the Day of Resurrection, from which they will find no refuge.
+@ يؤاخذهم | yuʾākhidhuhum | take them to account
+@ لعجل | la-ʿajjala | He would have hastened
+@ موئلاً: ملجأ | mawʾilan: maljaʾan | refuge
+
+### 59
+> { وَتِلْكَ ٱلْقُرَىٰ } أي أهلها كعاد وثمود وغيرهما { أَهْلَكْنَٰهُمْ لَمَّا ظَلَمُواْ } كفروا { وَجَعَلْنَا لِمَهْلِكِهِم } لإِهلاكهم.
+= {And those towns} — i.e. their people, like ʿĀd, Thamūd and others — {We destroyed them when they did wrong} — disbelieved — {and We set for their destruction (mahlik)} — for destroying them.
+> وفي قراءة بفتح الميم أي لهلاكهم { مَّوْعِدًا }.
+= In one reading with fatḥa on the mīm, i.e. for their perishing — {an appointed time}.
+~ Those towns — ʿĀd, Thamūd and the like — Allah destroyed when they disbelieved, and He fixed a time for their destruction ("mahlik"; read "mahlak", their perishing).
+@ القرى: أهلها | al-qurā: ahluhā | the towns = their people
+@ لما ظلموا | lammā ẓalamū | when they did wrong
+@ لمهلكهم | li-muhlikihim / li-mahlakihim | for their destruction / perishing
+
+### 60
+> { وَ } اذكر { إِذْ قَالَ مُوسَىٰ } هو ابن عمران { لِفَتَٰهُ } يوشع بن نون كان يتبعه ويخدمه ويأخذ منه العلم { لاَ أَبْرَحُ } لا أزال أسير { حَتَّىٰ أَبْلُغَ مَجْمَعَ ٱلْبَحْرَيْنِ } ملتقى بحر الروم وبحر فارس مما يلي المشرق: أي المكان الجامع لذلك { أَوْ أَمْضِىَ حُقُباً } دهراً طويلاً في بلوغه إن بعُدَ.
+= {And} remember {when Mūsā said} — he is the son of ʿImrān — {to his young man (fatāhu)} — Yūshaʿ ibn Nūn, who followed him, served him and took knowledge from him — {I will not cease} — I will not stop travelling — {until I reach the meeting-place of the two seas (majmaʿ al-baḥrayn)}: the junction of the sea of the Romans and the sea of Persia, on the side of the east, i.e. the place combining that; {or I go on for ḥuquban}: a long age in reaching it, if it is far.
+~ Remember when Mūsā son of ʿImrān said to his young servant Yūshaʿ ibn Nūn — who followed him, served him and learned from him — "I will keep travelling until I reach the meeting-place of the two seas" (where the Roman and Persian seas meet, towards the east) "even if I go on for ages."
+@ فتاه | fatāhu | his young man, servant
+@ لا أبرح | lā abraḥu | I will not cease
+@ مجمع البحرين | majmaʿ al-baḥrayn | the meeting-place of the two seas
+@ بحر الروم وبحر فارس | baḥr al-Rūm wa-baḥr Fāris | the sea of the Romans and the sea of Persia
+@ حقباً | ḥuquban | a long age
+
+### 61
+> { فَلَمَّا بَلَغَا مَجْمَعَ بَيْنِهِمَا } بين البحرين { نَسِيَا حُوتَهُمَا } نسي يوشع حَمْلَه عند الرحيل،ونسي موسى تذكيره { فَٱتَّخَذَ } الحوت { سَبِيلَهُ فِى ٱلْبَحْرِ } أي جعله بجعل الله { سَرَباً } أي مثل السرب وهو الشق الطويل لا نفاذ له، وذلك أن الله تعالى أمسك عن الحوت جري الماء فانجاب عنه فبقي كالكوَّة لم يلتئم وجَمَدَ ما تحته منه.
+= {So when they reached the meeting-place between them} — between the two seas — {they forgot their fish}: Yūshaʿ forgot to carry it at departure, and Mūsā forgot to remind him; {and it took} — the fish — {its way into the sea}, i.e. Allah made it so, {as a tunnel (saraban)}, i.e. like a sarab, which is a long cleft with no outlet. That was because Allah the Exalted held back the flow of water from the fish, so it parted from it and remained like an opening that did not close, and the water beneath it solidified.
+~ When they reached the meeting of the two seas, they forgot their fish — Yūshaʿ forgot to bring it when they set off, and Mūsā forgot to remind him. By Allah's doing the fish made its way into the sea through a tunnel: Allah held back the water from it, leaving a passage like a window that did not close, the water beneath set firm.
+@ مجمع بينهما | majmaʿa baynihimā | the meeting-place between them
+@ نسيا حوتهما | nasiyā ḥūtahumā | they forgot their fish
+@ سرباً | saraban | a tunnel
+@ الشق الطويل لا نفاذ له | al-shaqq al-ṭawīl lā nafādha lahu | a long cleft with no outlet
+@ كالكوة | kal-kuwwa | like an opening, window
+
+### 62
+> { فَلَمَّا جَاوَزَا } ذلك المكان بالسير إلى وقت الغداء من ثاني يوم { قَالَ } موسى { لِفَتَٰهُ ءَاتِنَا غَدَاءَنَا } هو ما يؤكل أول النهار { لَقَدْ لَقِينَا مِن سَفَرِنَا هَٰذَا نَصَباً } تعباً، وحصوله بعد المجاوزة.
+= {So when they had passed beyond} that place, travelling until lunchtime of the second day, {he} — Mūsā — {said to his young man: Bring us our morning meal (ghadāʾanā)} — what is eaten at the start of the day; {we have certainly met with fatigue (naṣaban) on this journey of ours}: tiredness — and it came only after passing beyond.
+~ After they had gone past the place and travelled until mealtime the next day, Mūsā said to his servant, "Bring our morning meal; this journey has worn us out" — the tiredness came only after they passed the spot.
+@ جاوزا | jāwazā | they passed beyond
+@ غداءنا | ghadāʾanā | our morning meal
+@ نصباً | naṣaban | fatigue
+
+### 63
+> { قَالَ أَرءَيْتَ } أي تنبه { إِذْ أَوَيْنَآ إِلَى ٱلصَّخْرَةِ } بذلك المكان { فَإِنّى نَسِيتُ ٱلْحُوتَ وَمَا أَنْسَانِيهُ إِلاَّ ٱلشَّيْطَٰنُ } يُبدل من الهاء { أَنْ أَذْكُرَهُ } بدل اشتمال أي أنساني ذكره { وَٱتَّخَذَ } الحوت { سَبِيلَهُ فِى ٱلْبَحْرِ عَجَبًا } مفعول ثان.
+= {He said: Did you see?} — i.e. take note — {when we took shelter at the rock} in that place, {indeed I forgot the fish; and none made me forget it but Satan} — replaced from the pronoun — {that I should mention it} — a substitution of inclusion, i.e. he made me forget to mention it — {and it took} — the fish — {its way into the sea, amazingly (ʿajaban)}: a second object.
+> أي يتعجب منه موسى وفتاه، لما تقدّم في بيانه.
+= I.e. Mūsā and his young man wondered at it, because of what preceded in explaining it.
+~ The servant said, "Remember when we rested at the rock? I forgot the fish — only Satan made me forget to mention it — and it made its way into the sea in an amazing manner," which amazed Mūsā and his servant.
+@ أرأيت | a-raʾayta | did you see? (take note)
+@ أوينا إلى الصخرة | awaynā ilā al-ṣakhra | we took shelter at the rock
+@ بدل اشتمال | badal ishtimāl | substitution of inclusion
+@ عجباً | ʿajaban | amazingly
+
+### 64
+> { قَالَ } موسى { ذٰلِكَ } أي فقدنا الحوت { مَا } أي الذي { كُنَّا نَبْغِ } نطلبه فإنه علامة لنا على وجود من نطلبه { فَٱرْتَدَّا } رجعا { عَلَىٰ ءَاثَارِهِمَا } يقصانها { قَصَصًا } فأتيا الصخرة.
+= {He said} — Mūsā — {That} — i.e. our losing the fish — {is what} — i.e. that which — {we were seeking (nabghi)}, for it is a sign for us of the presence of the one we seek. {So they returned} — went back — {upon their tracks}, following them {closely (qaṣaṣan)}, and came to the rock.
+~ Mūsā said, "That — losing the fish — is just what we were looking for," since it was the sign of the man they sought. So they retraced their steps exactly and came back to the rock.
+@ نبغ | nabghi | we were seeking
+@ فارتدا | fa-rtaddā | they returned
+@ على آثارهما قصصاً | ʿalā āthārihimā qaṣaṣan | following their own tracks closely
+
+### 65
+> { فَوَجَدَا عَبْدًا مّنْ عِبَادِنَآ } هو الخضر { رَحْمَةً مّنْ عِندِنَا وَءَاتيْنَاهُ } نبوّة في قول وولاية في آخر، وعليه أكثر العلماء { وَعَلَّمْنَاهُ مِن لَّدُنَّا } من قبلنا { عِلْمًا } مفعول ثان أي معلوماً من المغيبات روى البخاري حديث " أن موسى قام خطيباً في بني إسرائيل فسُئل أي الناس أعلم؟
+= {Then they found a servant of Our servants} — he is al-Khiḍr — {whom We had given mercy from Us} — prophethood in one view and sainthood in another, and most scholars hold the latter — {and taught him from Our presence (min ladunnā)} — from Us — {knowledge}: second object, i.e. something known of the unseen. Al-Bukhārī narrated the hadith: "Mūsā stood up preaching among the Children of Israel and was asked: Who is the most knowledgeable of people?
+> فقال: أنا، فعتب الله عليه إذ لم يردّ العلم إليه، فأوحى الله إليه: إن لي عبداً بمجمع البحرين هو أعلم منك، قال موسى: يا رب فكيف لي به؟
+= He said: I. So Allah reproached him, since he did not refer knowledge back to Him, and Allah revealed to him: I have a servant at the meeting-place of the two seas who is more knowledgeable than you. Mūsā said: My Lord, how can I reach him?
+> قال: تأخذ معك حوتاً فتجعله في مكتل فحيثما فقدت الحوت فهو ثمّ، فأخذ حوتا فجعله في مكتل ثم انطلق وانطلق معه فتاه: يوشع بن نون حتى أتيا الصخرة ووضعا رأسيهما فناما، واضطرب الحوت في المكتل فخرج منه فسقط في البحر (فاتخذ سبيله في البحر سرباً)، وأمسك الله عن الحوت جرية الماء فصار عليه مثل الطاق، فلما استيقظ نسي صاحبه أن يخبره بالحوت.
+= He said: Take with you a fish and put it in a basket; wherever you lose the fish, he is there. So he took a fish and put it in a basket, then set off, and with him set off his young man Yūshaʿ ibn Nūn, until they came to the rock, laid down their heads and slept. The fish stirred in the basket, came out of it and fell into the sea, {and took its way into the sea as a tunnel}; and Allah held back the flow of water from the fish, so it became like an arch over it. When he woke, his companion forgot to tell him about the fish.
+> فانطلقا بَقِيَّةَ يومهما وليلتهما، حتى إذا كانا من الغداة قال موسى لفتاه (ءَاتنا غَدَآءَنَا) إلى قوله { وَاتَّخَذَ سَبِيلَهُ فِي البَحْرِ عَجَباً } قال: وكان للحوت سرباً ولموسى ولفتاه عجباً...
+= So they set off for the rest of their day and night, until in the morning Mūsā said to his young man {Bring us our morning meal} — to His words — {and it took its way into the sea amazingly}. He said: For the fish it was a tunnel, and for Mūsā and his young man an amazement…
+> "
+= "
+~ They found one of Allah's servants — al-Khiḍr — to whom Allah had given mercy (prophethood, or sainthood, the view of most scholars) and taught knowledge of the unseen directly from Himself. Al-Bukhārī's hadith: Mūsā, asked in a sermon who was most knowledgeable, said "I", and Allah reproached him for not attributing knowledge to Him, revealing that a servant at the meeting of the two seas knew more. Told to carry a fish in a basket and look where he lost it, Mūsā set off with Yūshaʿ; they slept at the rock, the fish slipped into the sea through a water-arch, and Yūshaʿ forgot to tell him; they travelled on until the next morning's meal… "For the fish it was a tunnel; for Mūsā and his servant, a wonder."
+@ الخضر | al-Khiḍr | al-Khiḍr
+@ نبوة / ولاية | nubuwwa / wilāya | prophethood / sainthood
+@ من لدنا | min ladunnā | from Our presence
+@ من المغيبات | min al-mughayyabāt | of the unseen
+@ عتب الله عليه | ʿataba Allāh ʿalayhi | Allah reproached him
+@ مكتل | miktal | a basket
+@ مثل الطاق | mithl al-ṭāq | like an arch
+
+### 66
+> { قَالَ لَهُ مُوسَىٰ هَلْ أَتَّبِعُكَ عَلَىٰ أَن تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْداً } أي صواباً أرشد به وفي قراءة بضم الراء وسكون الشين وسأله ذلك لأن الزيادة في العلم مطلوبة.
+= {Mūsā said to him: May I follow you on condition that you teach me of what you have been taught of right guidance (rushdan)?}, i.e. correctness by which I may be guided. In one reading, with ḍamma on the rāʾ and sukūn on the shīn. He asked him that because increase in knowledge is sought.
+~ Mūsā asked, "May I follow you so that you teach me some of the right guidance you have been taught?" ("rushdan" or "rashadan") — for more knowledge is always worth seeking.
+@ هل أتبعك | hal attabiʿuka | may I follow you
+@ رشداً | rushdan / rashadan | right guidance
+@ الزيادة في العلم مطلوبة | al-ziyāda fī al-ʿilm maṭlūba | increase in knowledge is sought
+
+### 68
+> { وَكَيْفَ تَصْبِرُ عَلَىٰ مَا لَمْ تُحِطْ بِهِ خُبْراً } في الحديث السابق عقب هذه الآية " يا موسى إني على علم من الله علمنيه لا تعلمه، وأنت على علم من الله علمكه الله لا أعلمه " وقوله «خبراً» مصدر بمعنى لم نحط: أي لم تخبر حقيقته.
+= {And how can you be patient with what you have not encompassed in knowledge (khubran)?} In the preceding hadith, after this ayah: "O Mūsā, I am upon a knowledge from Allah that He taught me which you do not know, and you are upon a knowledge from Allah that Allah taught you which I do not know." His words "khubran" are a verbal noun in the sense of "you have not encompassed", i.e. you have not been informed of its reality.
+~ "How can you be patient with things you have no knowledge of?" The hadith continues: "Mūsā, I have knowledge Allah taught me that you do not know, and you have knowledge Allah taught you that I do not know." "Khubran": you have not grasped its reality.
+@ لم تحط به خبراً | lam tuḥiṭ bihi khubran | you have not encompassed in knowledge
+@ لم تخبر حقيقته | lam takhbur ḥaqīqatahu | you have not been informed of its reality
+
+### 69
+> { قَالَ سَتَجِدُنِى إِن شَآءَ ٱللَّهُ صَابِرًا وَلاَ أَعْصِى } أي وغير عاص { لَكَ أمْراً } تأمرني به وقيد بالمشيئة لأنه لم يكن على ثقة من نفسه فيما التزم، وهذه عادة الأنبياء والأولياء أن لا يثقوا إلى أنفسهم طرفة عَيْنٍ.
+= {He said: You will find me, if Allah wills, patient, and I will not disobey} — i.e. and not disobeying — {any command of yours} that you command me. He made it conditional on [Allah's] will because he was not confident of himself in what he undertook; and this is the custom of the prophets and saints: not to trust themselves for the blink of an eye.
+~ Mūsā said, "You will find me patient, if Allah wills, and I will not disobey any order of yours." He added "if Allah wills" because he was not sure of himself — the way of prophets and saints, who never trust themselves even for an instant.
+@ صابراً | ṣābiran | patient
+@ لا أعصي لك أمراً | lā aʿṣī laka amran | I will not disobey any command of yours
+@ لم يكن على ثقة من نفسه | lam yakun ʿalā thiqa min nafsihi | he was not confident of himself
+
+### 70
+> { قَالَ فَإِنِ ٱتَّبَعْتَنِى فَلاَ تَسْأَلْنى } وفي قراءة بفتح اللام وتشديد النون { عَن شَىْءٍ } تنكره مني في عملك واصبر { حَتَّىٰ أُحْدِثَ لَكَ مِنْهُ ذِكْراً } أي أذكره لك بعلته فقبل موسى شرطه رعاية لأدب المتعلم مع العالم.
+= {He said: Then if you follow me, do not ask me} — in one reading with fatḥa on the lām and doubled nūn — {about anything} you object to in my action, and be patient, {until I make mention of it to you}, i.e. mention it to you with its reason. So Mūsā accepted his condition, observing the etiquette of the learner with the scholar.
+~ Al-Khiḍr said, "If you follow me, do not ask me about anything you object to in what I do — be patient — until I explain it to you myself, with its reason." Mūsā accepted, as a student should with a scholar.
+@ فلا تسألني | fa-lā tasʾalnī | do not ask me
+@ حتى أحدث لك منه ذكراً | ḥattā uḥditha laka minhu dhikran | until I make mention of it to you
+@ أدب المتعلم مع العالم | adab al-mutaʿallim maʿa al-ʿālim | the etiquette of the learner with the scholar
+
+### 71
+> { فَٱنطَلَقَا } يمشيان على ساحل البحر { حَتَّى إِذَا رَكِبَا فِى ٱلسَّفِينَةِ } التي مرت بهما { خَرَقَهَا } الخضر بأن اقتلع لوحاً أو لوحين منها من جهة البحر بفأس لما بلغت اللج { قَالَ } له موسى { أَخَرَقْتَهَا لِتُغْرِقَ أَهْلَهَا } وفي قراءة بفتح التحتانية والراء ورفع أهلُها { لَقَدْ جِئْتَ شَيْئًا إِمْرًا } أي عظيماً منكراً.
+= {So they set off}, walking along the seashore, {until, when they boarded the ship} that passed by them, {he holed it} — al-Khiḍr — by pulling out one or two planks from it on the sea side with an axe, when it reached the open deep water. {He said} — Mūsā to him — {Have you holed it to drown its people?} (in one reading, "li-yaghraqa ahluhā", "so that its people drown", with fatḥa on the yāʾ and rāʾ and ahluhā nominative) {You have certainly done a grave (imr) thing}, i.e. an enormous, objectionable thing.
+> روي أن الماء لم يدخلها.
+= It is narrated that the water did not enter it.
+~ They walked along the shore and boarded a passing ship; out in deep water al-Khiḍr pulled out a plank or two on the sea side with an axe. Mūsā: "Have you holed it to drown its people (or: so its people drown)? You've done a monstrous thing." Reportedly no water got in.
+@ اقتلع لوحاً | iqtalaʿa lawḥan | pulled out a plank
+@ بفأس | bi-faʾs | with an axe
+@ اللج | al-lujj | the open deep water
+@ عظيماً منكراً | ʿaẓīman munkaran | enormous, objectionable
+
+### 72
+> { قَالَ أَلَمْ أَقُلْ إِنَّكَ لَن تَسْتَطِيعَ مَعِىَ صَبْراً }.
+= {He said: Did I not say that you would never be able to have patience with me?}
+~ "Didn't I tell you you'd never manage to bear with me?"
+
+### 73
+> { قَالَ لاَ تُؤَاخِذْنِى بِمَا نَسِيتُ } أي غفلت عن التسليم لك وترك الإِنكار عليك { وَلاَ تُرْهِقْنِى } تكلفني { مِنْ أَمْرِى عُسْراً } مشقة في صحبتي إياك أي عاملني فيها بالعفو واليسر.
+= {He said: Do not take me to task for what I forgot}, i.e. I was heedless of submitting to you and leaving off objecting to you, {and do not burden (turhiqnī)} — impose on me — {from my affair hardship}: difficulty in my accompanying you, i.e. treat me in it with pardon and ease.
+~ "Don't blame me for forgetting" — I lapsed from deferring to you and holding back objections — "and don't make things hard for me": deal with me in this companionship with forgiveness and leniency.
+@ غفلت عن التسليم لك | ghafaltu ʿan al-taslīm laka | I was heedless of submitting to you
+@ تكلفني | tukallifunī | impose on me
+@ عاملني فيها بالعفو واليسر | ʿāmilnī fīhā bil-ʿafw wal-yusr | treat me in it with pardon and ease
+
+### 74
+> { فَٱنطَلَقَا } بعد خروجهما من السفينة يمشيان { حَتَّىٰ إِذَا لَقِيَا غُلاَمًا } لم يبلغ الحنث يلعب مع الصبيان أحسنهم وجهاً { فَقَتَلَهُ } الخضر بأن ذبحه بالسكين مضطجعاً أو اقتلع رأسه بيده أو ضرب رأسه بالجدار أقوال وأتى هنا بالفاء العاطفة لأن القتل عقب اللقاء.
+= {So they set off}, after leaving the ship, walking, {until, when they met a boy} who had not reached maturity, playing with the children, the most handsome of them in face, {he killed him} — al-Khiḍr — by slaughtering him with a knife while lying down, or by pulling off his head with his hand, or by striking his head against the wall: [various] views. Here the conjunctive fāʾ was brought because the killing followed immediately on the meeting.
+> وجواب إذا { قَالَ } له موسى { أَقَتَلْتَ نَفْسًا زَكِيَّة } بتشديد الياء بلا ألف أي طاهرة لم تبلغ حدّ التكليف وفي قراءة «زاكية» { بِغَيْرِ نَفْسٍ } أي لم تقتل نفساً { لَّقَدْ جِئْتَ شَيْئاً نُّكْراً } بسكون الكاف وضمها أي منكراً.
+= The answer of "idhā" is: {he said} — Mūsā to him — {Have you killed a pure (zakiyya) soul} — with doubled yāʾ and no alif, i.e. pure, not having reached the limit of legal responsibility; and in a reading "zākiya" — {not for a soul}, i.e. it had not killed a soul? {You have certainly done a terrible (nukr) thing} — with sukūn on the kāf or ḍamma — i.e. objectionable.
+~ Off the ship, they walked on and met a boy — not yet mature, playing with other children, the handsomest of them — and al-Khiḍr killed him (by knife, by pulling off his head, or by striking it against a wall: views differ); the "fa" shows it happened right on meeting. Mūsā: "You killed a pure soul" ("zakiyya"/"zākiya" — innocent, below the age of accountability) "who killed no one? You've done a terrible thing."
+@ لم يبلغ الحنث | lam yablugh al-ḥinth | had not reached maturity (age of sin)
+@ أحسنهم وجهاً | aḥsanuhum wajhan | the most handsome of them
+@ عقب اللقاء | ʿaqiba al-liqāʾ | immediately after the meeting
+@ لم تبلغ حد التكليف | lam tablugh ḥadd al-taklīf | not reached the limit of legal responsibility
+
+### 75
+> { قَالَ أَلَمْ أَقُلْ لَّكَ إِنَّكَ لَن تَسْتَطِيعَ مَعِىَ صَبْراً } زاد «لك» على ما قبله لعدم العذر هنا.
+= {He said: Did I not tell you that you would never be able to have patience with me?} He added "to you" (laka) to what preceded because there was no excuse here.
+~ "Didn't I tell you…?" — this time with "to you" added, since now there was no excuse.
+@ لعدم العذر هنا | li-ʿadam al-ʿudhr hunā | because there was no excuse here
+
+### 76
+> ولهذا { قَالَ إِن سَأَلْتُكَ عَن شَىْء بَعْدَهَا } أي بعد هذه المرة { فَلاَ تُصَاحِبْنِى } لا تتركني أتبعك { قَدْ بَلَغْتَ مِن لَّدُنّى } بالتشديد والتخفيف.
+= Hence {he said: If I ask you about anything after it}, i.e. after this time, {then do not keep me as a companion}: do not let me follow you; {you have received from me (min ladunnī)} — with doubled and single nūn —
+> من قبلي { عُذْراً } في مفارقتك لي.
+= from my side, {an excuse} for your parting from me.
+~ So Mūsā said: if I question you again after this, don't let me follow you any more; you'll have had every excuse from me for leaving me.
+@ لا تتركني أتبعك | lā tatruknī attabiʿuka | do not let me follow you
+@ من قبلي | min qibalī | from my side
+
+### 77
+> { فَٱنطَلَقَا حَتَّىٰ إِذَا أَتَيَا أَهْلَ قَرْيَةٍ } هي أنطاكية { ٱسْتَطْعَمَا أَهْلَهَا } طلبا منهم الطعام بضيافة { فَأَبَوْاْ أَن يُضَيّفُوهُمَا فَوَجَدَا فِيهَا جِدَاراً } ارتفاعه مائة ذراع { يُرِيدُ أَن يَنقَضَّ } أي يقرب أن يسقط لميلانه { فَأَقَامَهُ } الخضر بيده { قَالَ } له موسى { لَوْ شِئْتَ لَتَخِذْتَ } وفي قراءة لاتَخذت { عَلَيْهِ أَجْراً } جُعلاً حيث لم يضيفونا مع حاجتنا إلى الطعام.
+= {So they set off until, when they came to the people of a town} — it is Antioch — {they asked its people for food}: they sought food from them by way of hospitality; {but they refused to host them. And they found in it a wall} — its height a hundred cubits — {wanting to collapse}, i.e. about to fall because of its leaning; {so he set it up} — al-Khiḍr — with his hand. {He said} — Mūsā to him — {Had you wished, you could have taken (la-takhidhta)} — in a reading "la-ttakhadhta" — {a wage for it}: a fee, since they did not host us, despite our need of food.
+~ They reached a town (Antioch) and asked its people for hospitality, but were refused. There was a wall a hundred cubits high, leaning and about to fall, and al-Khiḍr straightened it with his hand. Mūsā: "If you'd wanted, you could have charged for it" — seeing they gave us no hospitality though we needed food.
+@ أنطاكية | Anṭākiya | Antioch
+@ طلبا منهم الطعام بضيافة | ṭalabā minhum al-ṭaʿām bi-ḍiyāfa | sought food from them as hospitality
+@ يقرب أن يسقط لميلانه | yaqrubu an yasquṭa li-mayalānihi | about to fall because of its leaning
+@ جعلاً | juʿlan | a fee
+
+### 78
+> { قَالَ } له الخضر { هَٰذَا فِرَاقُ } أي وقت فراق { بَيْنِى وَبَيْنَكَ } فيه إضافة «بين» إلى غير متعدد سوغها تكريره بالعطف بالواو { سَأُنَبِّئُكَ } قبل فراقي لك { بِتَأْوِيلِ مَا لَمْ تَسْتَطِع عَّلَيْهِ صَبْراً }.
+= {He said} — al-Khiḍr to him — {This is the parting}, i.e. the time of parting, {between me and you} — in it is the annexation of "bayn" to what is not plural, made permissible by its repetition with conjunction by wāw — {I will inform you} before my parting from you {of the interpretation of that with which you could not have patience}.
+~ Al-Khiḍr: "This is the time we part. Before I go, I'll tell you the meaning of what you couldn't bear." ("Bayn" with a single noun is allowed because it is repeated: "between me and between you".)
+@ وقت فراق | waqt firāq | the time of parting
+@ قبل فراقي لك | qabla firāqī laka | before my parting from you
+
+### 79
+> { أَمَّا ٱلسَّفِينَةُ فَكَانَتْ لِمَسَٰكِينَ } عشرة { يَعْمَلُونَ فِى ٱلْبَحْرِ } بها مؤاجرة لها طلبا للكسب { فَأَرَدتُّ أَنْ أَعِيبَهَا وَكَانَ وَرَاءَهُم } إذا رجعوا أو أمامهم الآن { مَلِكٌ } كافر { يَأْخُذُ كُلَّ سَفِينَةٍ } صالحة { غَصْباً } نصبه على المصدر المبين لنوع الأخذ.
+= {As for the ship, it belonged to poor people} — ten — {who worked on the sea} with it, hiring it out seeking earnings; {so I wished to damage it, for there was behind them} — when they returned — or before them now — {a king} — a disbeliever — {seizing every ship} — sound one — {by force}: accusative as a verbal noun clarifying the kind of seizing.
+~ The ship belonged to ten poor men who hired it out on the sea for a living. I wanted to damage it because ahead of them (or behind them on their return) was an unbelieving king who seized every sound ship by force.
+@ مؤاجرة لها طلبا للكسب | muʾājaratan lahā ṭalaban lil-kasb | hiring it out seeking earnings
+@ وراءهم إذا رجعوا أو أمامهم | warāʾahum idhā rajaʿū aw amāmahum | behind them on their return, or before them
+@ صالحة | ṣāliḥa | a sound one
+
+### 80
+> { وَأَمَّا ٱلْغُلَٰمُ فَكَانَ أَبَوَاهُ مُؤْمِنَيْنِ فَخَشِينَا أَن يُرْهِقَهُمَا طُغْيَٰناً وَكُفْراً } فإنه كما في حديث مسلم طبع كافراً ولو عاش لأرهقهما ذلك لمحبتهما له يتبعانه في ذلك.
+= {And as for the boy, his parents were believers, and we feared he would burden them with transgression and disbelief}; for he was, as in the hadith of Muslim, created by nature a disbeliever; and had he lived he would have burdened them with that, since out of their love for him they would follow him in it.
+~ The boy's parents were believers; we feared he would drag them into transgression and disbelief — for, as a hadith in Muslim says, he was stamped a disbeliever, and had he lived their love for him would have led them to follow him.
+@ طبع كافراً | ṭubiʿa kāfiran | created by nature a disbeliever
+@ لمحبتهما له يتبعانه | li-maḥabbatihimā lahu yattabiʿānihi | out of love for him they would follow him
+
+### 81
+> { فَأَرَدْنَا أَن يُبْدِلَهُمَا } بالتشديد والتخفيف { رَبُّهُمَا خَيْراً مّنْهُ زَكَوٰةً } أي صلاحاً وتقى { وَأَقْرَبَ } منه { رُحْماً } بسكون الحاء وضمها.
+= {So we wished that their Lord would give them in exchange (yubdilahumā)} — with doubled and single dāl — {one better than him in purity (zakātan)}, i.e. righteousness and piety, {and nearer} than him {in mercy (ruḥman)} — with sukūn on the ḥāʾ and ḍamma —
+> رحمة وهي البرّ بوالديه فأبدلهما تعالى جارية تزوجت نبياً فولدت نبياً فهدى الله تعالى به أمة.
+= mercy, which is dutifulness to his parents. So Allah the Exalted gave them in exchange a girl who married a prophet and bore a prophet, through whom Allah the Exalted guided a nation.
+~ So we wanted their Lord to give them instead a child better in righteousness and piety and kinder to them — "ruḥm" here is dutifulness to parents. Allah gave them a daughter who married a prophet and bore a prophet, through whom Allah guided a whole people.
+@ صلاحاً وتقى | ṣalāḥan wa-tuqan | righteousness and piety
+@ البر بوالديه | al-birr bi-wālidayhi | dutifulness to his parents
+@ جارية تزوجت نبياً فولدت نبياً | jāriya tazawwajat nabiyyan fa-waladat nabiyyan | a girl who married a prophet and bore a prophet
+
+### 82
+> { وَأَمَّا ٱلْجِدَارُ فَكَانَ لِغُلَٰمَيْنِ يَتِيمَيْنِ فِى ٱلْمَدِينَةِ وَكَانَ تَحْتَهُ كَنزٌ } مال مدفون من ذهب وفضة { لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحاً } فحفظا بصلاحه أنفسهما ومالهما { فَأَرَادَ رَبُّكَ أَن يَبْلُغَا أَشُدَّهُمَا } أي إيناس رشدهما { وَيَسْتَخْرِجَا كَنزَهُمَا رَحْمَةً مّن رَّبّكَ } مفعول له عامله «أراد» { وَمَا فَعَلْتُهُ } أي ما ذكر من خرق السفينة وقتل الغلام وإقامة الجدار { عَنْ أَمْرِى } أي اختياري بل بأمر إلهام من الله { ذَلِكَ تَأْوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْراً } يقال اسطاع واستطاع بمعنى أطاق،
+= {And as for the wall, it belonged to two orphan boys in the city, and beneath it was a treasure} — buried wealth of gold and silver — {for them, and their father was righteous}, so by his righteousness the two were protected in themselves and their wealth; {so your Lord wished that they reach their maturity}, i.e. the perceiving of their right judgement, {and bring out their treasure, as a mercy from your Lord} — object of purpose, governed by "wished"; {and I did not do it}, i.e. what was mentioned of holing the ship, killing the boy and setting up the wall, {of my own command}, i.e. my own choice, but by a command of inspiration from Allah. {That is the interpretation of that with which you could not (lam tasṭiʿ) have patience}: one says "isṭāʿa" and "istaṭāʿa" with the meaning "was able";
+> ففي هذا وما قبله جمع بين اللغتين ونوعت العبارة في:فأردت، فأردنا فأراد ربك.
+= so in this and what preceded is a combining of the two dialectal forms; and the expression was varied in: "I wished", "we wished", and "your Lord wished".
+~ The wall belonged to two orphan boys of the city; beneath it was buried gold and silver belonging to them, and their father had been righteous — his righteousness protected them and their wealth. Your Lord wanted them to reach maturity, when sound judgement is seen in them, and dig out their treasure themselves, as a mercy from your Lord. None of it — the ship, the boy, the wall — was my own choice, but by inspired command from Allah. That is the meaning of what you couldn't bear ("tasṭiʿ" and earlier "tastaṭiʿ": two forms of the same verb, both used). Note the shift: "I wished", "we wished", "your Lord wished".
+@ مال مدفون من ذهب وفضة | māl madfūn min dhahab wa-fiḍḍa | buried wealth of gold and silver
+@ فحفظا بصلاحه | fa-ḥufiẓā bi-ṣalāḥihi | they were protected by his righteousness
+@ إيناس رشدهما | īnās rushdihimā | the perceiving of their right judgement
+@ بأمر إلهام من الله | bi-amr ilhām min Allāh | by a command of inspiration from Allah
+@ جمع بين اللغتين | jamʿ bayna al-lughatayn | combining the two dialectal forms
+
+### 83
+> { وَيَسْئَلُونَكَ } أي اليهود { عَن ذِى ٱلْقَرْنَيْنِ } اسمه الإسكندر ولم يكن نبياً { قُلْ سَأَتْلُواْ } سأقص { عَلَيْكُم مِّنْهُ } من حاله { ذِكْراً } خبراً.
+= {And they ask you} — i.e. the Jews — {about Dhu'l-Qarnayn}: his name was al-Iskandar (Alexander), and he was not a prophet. {Say: I will recite} — I will narrate — {to you of him} — of his state — {a mention}: a report.
+~ The Jews ask you about Dhu'l-Qarnayn — Alexander, who was not a prophet. Say: I will tell you an account of him.
+@ اسمه الإسكندر | ismuhu al-Iskandar | his name was Alexander
+@ ولم يكن نبياً | wa-lam yakun nabiyyan | and he was not a prophet
+@ سأقص | saʾaquṣṣu | I will narrate
+
+### 84
+> { إِنَّا مَكَّنَّا لَهُ فِى ٱلأَرْضِ } بتسهيل السير فيها { وَءَاتَيْنَٰهُ مِن كُلِّ شَىْءٍ } يحتاج إليه { سَبَباً } طريقاً يوصله إلى مراده.
+= {Indeed We established him in the land} by making travel in it easy, {and gave him of everything} he needed {a means (sababan)}: a way that would bring him to what he wanted.
+~ We established him on earth by making travel easy for him, and gave him a way to everything he needed — a road to reach whatever he aimed at.
+@ بتسهيل السير فيها | bi-tashīl al-sayr fīhā | by making travel in it easy
+@ طريقاً يوصله إلى مراده | ṭarīqan yūṣiluhu ilā murādihi | a way bringing him to what he wanted
+
+### 86
+> { حَتَّىٰ إِذَا بَلَغَ مَغْرِبَ ٱلشَّمْسِ } موضع غروبها { وَجَدَهَا تَغْرُبُ فِى عَيْنٍ حَمِئَةٍ } ذات حمأة وهي الطين الأسود وغروبها في العين في رأي العين وإلا فهي أعظم من الدنيا { وَوَجَدَ عِندَهَا } أي العين { قَوْماً } كافرين { قُلْنَا يٰذَا ٱلْقَرْنَيْنِ } بإلهام { إِمَّا أَن تُعَذّبَ } القوم بالقتل { وَإِمَّا أَن تَتَّخِذَ فِيهِمْ حُسْناً } بالأسر.
+= {Until, when he reached the setting of the sun} — the place of its setting — {he found it setting in a muddy (ḥamiʾa) spring}, having ḥamaʾa, which is black mud; its setting in the spring is to the sight of the eye, otherwise it is greater than the world. {And he found near it} — i.e. the spring — {a people} — disbelievers. {We said: O Dhu'l-Qarnayn} — by inspiration — {either you punish} the people by killing, {or you take among them a good course} by capture.
+~ When he reached the place where the sun sets, he saw it setting in a spring of black mud — so it appeared to the eye, since the sun is bigger than the whole world. Beside it was a disbelieving people. We told him (by inspiration): either punish them by killing, or treat them well by taking them captive.
+@ ذات حمأة وهي الطين الأسود | dhāt ḥamaʾa wa-hiya al-ṭīn al-aswad | having ḥamaʾa, black mud
+@ في رأي العين | fī raʾy al-ʿayn | to the sight of the eye
+@ أعظم من الدنيا | aʿẓam min al-dunyā | greater than the world
+@ بإلهام | bi-ilhām | by inspiration
+@ بالأسر | bil-asr | by capture
+
+### 87
+> { قَالَ أَمَّا مَن ظَلَمَ } بالشرك { فَسَوْفَ نُعَذِّبُهُ } نقتله { ثُمَّ يُرَدُّ إِلَىٰ رَبّهِ فَيُعَذّبُهُ عَذَاباً نُّكْراً } بسكون الكاف وضمها شديداً في النار.
+= {He said: As for whoever does wrong} by associating partners, {we will punish him} — we will kill him — {then he will be returned to his Lord, who will punish him with a terrible (nukr) punishment} — with sukūn on the kāf and ḍamma — severe, in the Fire.
+~ He said: whoever does wrong by associating partners with Allah, we will kill; then he goes back to his Lord, who will punish him severely in the Fire.
+@ بالشرك | bil-shirk | by associating partners
+@ نقتله | naqtuluhu | we will kill him
+@ شديداً في النار | shadīdan fī al-nār | severe, in the Fire
+
+### 88
+> { وَأَمَّا مَنْ ءَامَنَ وَعَمِلَ صَٰلِحاً فَلَهُ جَزَاءً ٱلْحُسْنَىٰ } أي الجنة والإِضافة للبيان وفي قراءة بنصب «جزاءً» وتنوينه قال الفراء: ونصبه على التفسير أي لجهة النسبة { وَسَنَقُولُ لَهُ مِنْ أَمْرِنَا يُسْراً } أي نأمره بما يسهل عليه.
+= {And as for whoever believes and does righteous deeds, for him is the reward of the best (jazāʾan al-ḥusnā)}, i.e. Paradise; the annexation is explanatory; in a reading "jazāʾan" is accusative with tanwīn — al-Farrāʾ said: its accusative is as specification, i.e. in respect of the attribution. {And we will speak to him of our command with ease}, i.e. we will command him with what is easy for him.
+~ Whoever believes and does good will have the best reward, Paradise (reading "jazāʾan": as a reward); and we will give him easy instructions.
+@ الإضافة للبيان | al-iḍāfa lil-bayān | the annexation is explanatory
+@ نأمره بما يسهل عليه | naʾmuruhu bimā yashulu ʿalayhi | we command him with what is easy for him
+
+### 90
+> { حَتَّىٰ إِذَا بَلَغَ مَطْلِعَ ٱلشَّمْسِ } موضع طلوعها { وَجَدَهَا تَطْلُعُ عَلَىٰ قَوْمٍ } هم الزنج { لَّمْ نَجْعَل لَّهُمْ مّن دُونِهَا } أي الشمس { سِتْراً } من لباس ولا سقف،لأن أرضهم لا تحمل بناء ولهم سروب يغيبون فيها عند طلوع الشمس ويظهرون عند ارتفاعها.
+= {Until, when he reached the rising of the sun} — the place of its rising — {he found it rising on a people} — they are the Zanj — {for whom We had not made, against it} — i.e. the sun — {any shelter} of clothing or roof, because their land does not bear building; they have tunnels in which they disappear when the sun rises and appear when it is high.
+~ When he reached where the sun rises, he found it rising on a people — the Zanj — with no shelter from it, neither clothes nor roofs, since their land could bear no buildings; they hid in tunnels at sunrise and came out when it was high.
+@ هم الزنج | hum al-Zanj | they are the Zanj
+@ من لباس ولا سقف | min libās wa-lā saqf | of clothing or roof
+@ سروب يغيبون فيها | surūb yaghībūna fīhā | tunnels in which they disappear
+
+### 91
+> { كَذٰلِكَ } أي الأمر كما قلنا { وَقَدْ أَحَطْنَا بِمَا لَدَيْهِ } أي عند ذي القرنين من الآلات والجند وغيرهما { خُبْراً } علما.
+= {So} — i.e. the matter is as We said — {and We had encompassed what was with him} — i.e. with Dhu'l-Qarnayn of equipment, troops and other things — {in knowledge (khubran)}: knowledge.
+~ So it was — and We knew fully all he had: equipment, troops and the rest.
+@ من الآلات والجند | min al-ālāt wal-jund | of equipment and troops
+
+### 93
+> { حَتَّىٰ إِذَا بَلَغَ بَيْنَ السَّدَّيْنِ } بفتح السين وضمها هنا وَبْعدُ، جبلان بمنقطع بلاد الترك،سدّ الإسكندر ما بينهما كما سيأتي { وَجَدَ مِن دُونِهِمَا } أي أمامهما { قَوْماً لاَّ يَكَادُونَ يَفْقَهُونَ قَوْلاً } أي لا يفهمونه إلا بعد بطء وفي قراءة بضم الياء وكسر القاف.
+= {Until, when he reached between the two barriers (al-saddayn)} — with fatḥa on the sīn and ḍamma, here and later — two mountains at the far end of the lands of the Turks; al-Iskandar dammed what was between them, as will come; {he found before them}, i.e. in front of them, {a people who could hardly understand speech}, i.e. they do not understand it except after slowness; and in a reading with ḍamma on the yāʾ and kasra on the qāf [could hardly make understood].
+~ Then he reached the gap between two mountains at the edge of the Turks' lands — which Alexander later blocked — and in front of them found a people who could barely understand speech (or: make themselves understood).
+@ جبلان بمنقطع بلاد الترك | jabalān bi-munqaṭaʿ bilād al-Turk | two mountains at the far end of the Turks' lands
+@ لا يفهمونه إلا بعد بطء | lā yafhamūnahu illā baʿda buṭʾ | they understand it only after slowness
+
+### 94
+> { قَالُواْٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ } بالهمز وتركه هما اسمان أعجميان لقبيلتين فلم ينصرفا { مُفْسِدُونَ فِى ٱلأَرْضِ } بالنهب والبغي عند خروجهم إلينا { فَهَلْ نَجْعَلُ لَكَ خَرْجاً } جُعْلاً من المال وفي قراءة خَرَاجاً { عَلَىٰ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدّا } حاجزا فلا يصلون إلينا.
+= {They said: O Dhu'l-Qarnayn, indeed Yaʾjūj and Maʾjūj} — with hamza and without it; they are two foreign names of two tribes, so they are diptotes — {are causing corruption in the land} by plunder and oppression when they come out to us. {So may we assign you a tribute (kharjan)} — a payment of wealth; in a reading "kharājan" — {on condition that you make between us and them a barrier}: a partition, so that they do not reach us?
+~ They said: Gog and Magog (two foreign tribal names) ravage the land, plundering and oppressing when they come out against us; shall we pay you a levy to build a barrier between us and them so they can't reach us?
+@ اسمان أعجميان لقبيلتين | ismān aʿjamiyyān li-qabīlatayn | two foreign names of two tribes
+@ بالنهب والبغي | bil-nahb wal-baghy | by plunder and oppression
+@ جعلاً من المال | juʿlan min al-māl | a payment of wealth
+
+### 95
+> { قَالَ مَا مَكَّنّى } وفي قراءة بنونين من غير إدغام { فِيهِ رَبّى } من المال وغيره { خَيْرٌ } من خَرْجِكم الذي تجعلونه لي فلا حاجة بي إليه وأجعل لكم السد تبرعاً { فَأَعِينُونِى بِقُوَّةٍ } لما أطلبه منكم { أَجْعَلْ بَيْنَكُمْ وَبَيْنَهُمْ رَدْمًا } حاجزاً حصيناً.
+= {He said: What my Lord has established me in} — in a reading with two nūns without assimilation — of wealth and other things {is better} than your tribute which you would assign me; so I have no need of it, and I will make the barrier for you voluntarily. {So help me with strength} for what I ask of you; {I will make between you and them a rampart (radman)}: a fortified partition.
+~ He said: what my Lord has given me is better than your money — I don't need it; I'll build it freely. Just help me with labour and I'll put a solid rampart between you and them.
+@ فلا حاجة بي إليه | fa-lā ḥājata bī ilayhi | I have no need of it
+@ تبرعاً | tabarruʿan | voluntarily
+@ حاجزاً حصيناً | ḥājizan ḥaṣīnan | a fortified partition
+
+### 96
+> { ءَاتُونِي زُبَرَ ٱلْحَدِيدِ } قَطَعهُ على قدر الحجارة التي يُبْنى بها فبنى بها وجعل بينها الحطب والفحم { حَتَّىٰ إِذَا سَاوَىٰ بَيْنَ ٱلصَّدَفَيْنِ } بضم الحرفين وفتحهما وضم الأول وسكون الثاني أي جانبي الجبلين بالبناء ووضع المنافخ والنار حول ذلك { قَالَ ٱنفُخُواْ } فنفخوا { حَتَّىٰ إِذَا جَعَلَهُ } أي الحديد { نَارًا } أي كالنار { قَالَ ءَاتُونِى أُفْرِغْ عَلَيْهِ قِطْراً } هو النحاس المذاب تنازع فيه الفعلان وحذف من الأول لإِعمال الثاني فأفرغ النحاس المذاب على الحديد المحمى فدخل بين زبره فصارا شيئاً واحداً.
+= {Bring me sheets (zubar) of iron}: pieces of it the size of the stones built with; so he built with them, and put firewood and charcoal between them; {until, when he had levelled between the two cliffs (al-ṣadafayn)} — with ḍamma on both letters, fatḥa on both, and ḍamma on the first with sukūn on the second — i.e. the two sides of the two mountains with the building, and placed bellows and fire around that, {he said: Blow} — so they blew — {until, when he had made it} — i.e. the iron — {fire}, i.e. like fire, {he said: Bring me, I will pour over it molten copper (qiṭran)} — it is molten copper; the two verbs contend for it, and it was omitted from the first to give government to the second. So he poured the molten copper over the heated iron, and it entered between its pieces, and they became one thing.
+~ "Bring me blocks of iron" — stone-sized pieces; he built with them, packing firewood and charcoal between. When the wall reached the height of the two mountainsides, he set bellows and fire around it: "Blow!" When the iron glowed like fire: "Bring me molten copper to pour on it" — it ran between the blocks and fused them into one mass.
+@ قطعه على قدر الحجارة | qiṭaʿuhu ʿalā qadr al-ḥijāra | pieces the size of stones
+@ الحطب والفحم | al-ḥaṭab wal-faḥm | firewood and charcoal
+@ جانبي الجبلين | jānibay al-jabalayn | the two sides of the two mountains
+@ المنافخ | al-manāfikh | the bellows
+@ النحاس المذاب | al-nuḥās al-mudhāb | molten copper
+@ فصارا شيئاً واحداً | fa-ṣārā shayʾan wāḥidan | they became one thing
+
+### 97
+> { فَمَا ٱسْطَٰعُواْ } أي يأجوج ومأجوج { أَن يَظْهَرُوهُ } يعلوا ظهره لارتفاعه وملاسته { وَمَا ٱسْتَطَٰعُواْ لَهُ نَقْبًا } خرقاً لصلابته وسمكه.
+= {So they were not able} — i.e. Gog and Magog — {to scale it}: to climb onto its back, because of its height and smoothness; {nor were they able to make a hole in it}: a breach, because of its hardness and thickness.
+~ Gog and Magog could neither climb it — too high and smooth — nor breach it — too hard and thick.
+@ لارتفاعه وملاسته | li-rtifāʿihi wa-malāsatihi | because of its height and smoothness
+@ لصلابته وسمكه | li-ṣalābatihi wa-samkihi | because of its hardness and thickness
+
+### 98
+> { قَالَ } ذو القرنين { هَٰذَا } أي السد أي الإِقدار عليه { رَحْمَةٌ مّن رَّبّى } نعمة لأنه مانع من خروجهم { فَإِذَا جَاء وَعْدُ رَبّى } بخروجهم القريب من البعث { جَعَلَهُ دَكَّاءَ } مدكوكاً مبسوطاَ { وَكَانَ وَعْدُ رَبّى } بخروجهم وغيره { حَقّاً } كائناً.
+= {He said} — Dhu'l-Qarnayn — {This} — i.e. the barrier, i.e. the enabling to [build] it — {is a mercy from my Lord}: a blessing, because it prevents their coming out. {But when the promise of my Lord comes} of their coming out near the Resurrection, {He will make it level (dakkāʾ)}: crushed and flattened; {and the promise of my Lord} of their coming out and other things {is ever true}: bound to happen.
+~ He said: this barrier — being able to build it — is a mercy from my Lord, holding them back. But when my Lord's promise comes — their emergence near the Resurrection — He will flatten it to the ground; and His promise is sure.
+@ نعمة لأنه مانع من خروجهم | niʿma li-annahu māniʿ min khurūjihim | a blessing, preventing their coming out
+@ القريب من البعث | al-qarīb min al-baʿth | near the Resurrection
+@ مدكوكاً مبسوطاً | madkūkan mabsūṭan | crushed and flattened
+
+### 99
+> فال تعالى: { وَتَرَكْنَا بَعْضَهُمْ يَوْمَئِذٍ } يوم خروجهم { يَمُوجُ فِى بَعْضٍ } يختلط به لكثرتهم { وَنُفِخَ فِى ٱلصُّورِ } أي القرن للبعث { فَجَمَعْنَٰهُمْ } أي الخلائق في مكان واحد يوم القيامة { جَمْعاً }.
+= The Exalted said: {And We will leave some of them that day} — the day of their coming out — {surging into others}, mixing with them because of their great number; {and the Horn will be blown} — i.e. the horn, for the Resurrection — {and We will gather them} — i.e. the creatures, in one place on the Day of Resurrection — {all together}.
+~ On the day they emerge, We will leave them surging into one another, so many are they; then the Horn will be blown for the Resurrection, and We will gather all creatures together.
+@ يختلط به لكثرتهم | yakhtaliṭu bihi li-kathratihim | mixing with them because of their number
+@ القرن للبعث | al-qarn lil-baʿth | the horn, for the Resurrection
+
+### 100
+> { وَعَرَضْنَا } قربنا { جَهَنَّمَ يَوْمَئِذٍ لّلْكَٰفِرِينَ عَرْضاً }.
+= {And We will present} — bring near — {Hell that day to the disbelievers, a presentation}.
+~ That day We will bring Hell close to the disbelievers for them to see.
+@ قربنا | qarrabnā | We brought near
+
+### 101
+> { ٱلَّذِينَ كَانَتْ أَعْيُنُهُمْ } بدل من الكافرين { فِى غِطَاءٍ عَن ذِكْرِى } أي القرآن فهم عميٌ لا يهتدون به { وَكَانُواْ لاَ يَسْتَطِيعُونَ سَمْعاً } أي لا يقدرون أن يسمعوا من النبي ما يتلوه عليهم بغضاً له فلا يؤمنون به.
+= {Those whose eyes were} — a substitute for "the disbelievers" — {under a cover from My remembrance}, i.e. the Qur'an, so they are blind, not guided by it; {and were not able to hear}, i.e. they could not bear to hear from the Prophet what he recited to them, out of hatred for him, so they did not believe in it.
+~ Those whose eyes were veiled from My remembrance — the Qur'an — blind to its guidance, and who couldn't bear to listen to what the Prophet recited, out of hatred for him, and so didn't believe.
+@ فهم عمي لا يهتدون به | fa-hum ʿumy lā yahtadūna bihi | so they are blind, not guided by it
+@ بغضاً له | bughḍan lahu | out of hatred for him
+
+### 102
+> { أَفَحَسِبَ ٱلَّذِينَ كَفَرُواْ أَن يَتَّخِذُواْ عِبَادِى } أي ملائكتي وعيسى وعزيراً { مِن دُونِى أَوْلِيَاءَ } أرباباً مفعول ثان ل «يتخذوا» والمفعول الثاني ل «حسب» محذوف.
+= {Do those who disbelieve think that they may take My servants} — i.e. My angels, ʿĪsā and ʿUzayr — {besides Me as protectors?} — as lords; the second object of "take"; the second object of "think" is omitted.
+> المعنى: أظنوا أن الاتخاذ المذكور لا يغضبني ولا أعاقبهم عليه؟
+= The meaning: did they think that the mentioned taking would not anger Me and that I would not punish them for it?
+> كلا «إنَّا أَعْتَدْنَا جَهَنَّمَ لِلْكَافِرِينَ } هؤلاء وغيرهم { نُزُلاً } أي هي معدة لهم كالمنزل المعد للضيف.
+= No! {Indeed We have prepared Hell for the disbelievers} — these and others — {as a lodging}, i.e. it is prepared for them like the lodging prepared for a guest.
+~ Do the disbelievers think they can take My servants — angels, ʿĪsā, ʿUzayr — as lords besides Me without angering Me or being punished? Not at all: Hell is made ready for them like a lodging prepared for a guest.
+@ ملائكتي وعيسى وعزيراً | malāʾikatī wa-ʿĪsā wa-ʿUzayran | My angels, ʿĪsā and ʿUzayr
+@ أرباباً | arbāban | as lords
+@ كالمنزل المعد للضيف | kal-manzil al-muʿadd lil-ḍayf | like the lodging prepared for a guest
+
+### 103
+> { قُلْ هَلْ نُنَبّئُكُم بِٱلأَخْسَرِينَ أَعْمَٰلاً } تمييز طابق المميز، وبيَّنهم بقوله:
+= {Say: Shall We inform you of the greatest losers in deeds?} — a specifier matching what it specifies [in being plural]; and He explained them with His words:
+~ "Shall We tell you who lose most in their deeds?" — "deeds" is a plural specifier; the next ayah names them.
+@ تمييز طابق المميز | tamyīz ṭābaqa al-mumayyaz | a specifier agreeing with what it specifies
+
+### 104
+> { ٱلَّذِينَ ضَلَّ سَعْيُهُمْ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا } بطل عملهم { وَهُمْ يَحْسَبُونَ } يظنون { أَنَّهُمْ يُحْسِنُونَ صُنْعًا } عملاً يجازون عليه.
+= {Those whose effort is lost in the life of this world} — their work is void — {while they think} — suppose — {that they are doing well in work} — work for which they will be rewarded.
+~ Those whose labour in this life comes to nothing, while they suppose they are doing work that will earn reward.
+@ بطل عملهم | baṭala ʿamaluhum | their work is void
+@ عملاً يجازون عليه | ʿamalan yujāzawna ʿalayh | work they will be rewarded for
+
+### 105
+> { أُوْلَئِكَ ٱلَّذِينَ كَفَرُواْ بِئَايَٰتِ رَبّهِمْ } بدلائل توحيده من القرآن وغيره { وَلِقَائِهِ } أي وبالبعث والحساب والثواب والعقاب { فَحَبِطَتْ أَعْمَالُهُمْ } بطلت { فَلاَ نُقِيمُ لَهُمْ يَوْمَ ٱلْقِيَٰمَةِ وَزْناً } أي لا نجعل لهم قدرا.
+= {Those are the ones who disbelieved in the signs of their Lord} — the proofs of His oneness, from the Qur'an and elsewhere — {and the meeting with Him}, i.e. and in the Resurrection, the reckoning, the reward and the punishment; {so their deeds have become void}, null; {and We will not assign to them on the Day of Resurrection any weight}, i.e. We will not give them any worth.
+~ They denied the proofs of His oneness and the meeting with Him — resurrection, reckoning, reward and punishment — so their deeds are void, and on the Day of Resurrection they will be given no worth at all.
+@ بدلائل توحيده | bi-dalāʾil tawḥīdih | the proofs of His oneness
+@ لا نجعل لهم قدراً | lā najʿalu lahum qadran | We give them no worth
+
+### 106
+> { ذٰلِكَ } أي الأمر الذي ذكرت من حُبوط أعمالهم وغيره مبتدأ خبره { جَزَاؤُهُمْ جَهَنَّمُ بِمَا كَفَرُواْ وَٱتَّخَذُواْ ءايَٰتِى وَرُسُلِى هُزُواً } أي مهزوءاً بهما.
+= {That}, i.e. the matter I mentioned of the voiding of their deeds and so on — a subject whose predicate is — {is their recompense: Hell, because they disbelieved and took My signs and My messengers in ridicule}, i.e. as objects of mockery.
+~ That — the voiding of their deeds — is their recompense, Hell, for their disbelief and for mocking My signs and messengers.
+@ مهزوءاً بهما | mahzūʾan bihimā | mocked
+
+### 107
+> { إِنَّ ٱلَّذِينَ ءامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَاتِ كَانَتْ لَهُمْ } في علم الله { جَنَّٰتُ ٱلْفِرْدَوْسِ } هو وسط الجنة وأعلاها والإِضافة إليه للبيان { نُزُلاً } منزلاً.
+= {Indeed those who believe and do righteous deeds — for them will be}, in Allah's knowledge, {the Gardens of Firdaws} — it is the middle of Paradise and its highest, and the annexation to it is explanatory — {as a lodging}, a dwelling.
+~ For believers who do good deeds, by Allah's knowledge, are the Gardens of Firdaws — the middle and highest part of Paradise — as their lodging.
+@ وسط الجنة وأعلاها | wasaṭ al-janna wa-aʿlāhā | the middle and highest of Paradise
+@ الإضافة للبيان | al-iḍāfa lil-bayān | explanatory annexation
+
+### 108
+> { خَٰلِدِينَ فِيهَا لاَ يَبْغُونَ } يطلبون { عَنْهَا حِوَلاً } تحولاً إلى غيرها.
+= {Abiding in it eternally; they will not desire} — seek — {from it any transfer} — a moving to something else.
+~ They stay there forever, never wishing to move elsewhere.
+@ تحولاً إلى غيرها | taḥawwulan ilā ghayrihā | moving to something else
+
+### 109
+> { قُل لَّوْ كَانَ ٱلْبَحْرُ } أي ماؤه { مِدَاداً } هو ما يكتب به { لّكَلِمَٰتِ رَبّى } الدالة على حكمه وعجائبه بأن تكتب به { لَنَفِدَ ٱلْبَحْرُ } في كتابتها { قَبْلَ أَن تَنفَدَ } بالتاء والياء: تفرغ { كَلِمَٰتُ رَبّى وَلَوْ جِئْنَا بِمِثْلِهِ } أي البحر { مَدَداً } زيادة فيه لنفِد، ولم تفرغ هي، ونصبه على التمييز.
+= {Say: If the sea}, i.e. its water, {were ink} — that with which one writes — {for the words of my Lord}, which indicate His wisdom and wonders, by their being written with it, {the sea would be exhausted} in writing them {before the words of my Lord were exhausted} — "tanfada" with tāʾ and yāʾ: are finished — {even if We brought the like of it}, i.e. of the sea, {as a supplement} — an addition to it, it would be exhausted, and they would not be finished; and its accusative is as a specifier.
+~ If the sea's water were ink to write Allah's words — which point to His wisdom and wonders — it would run out before His words, even with another sea added; "madadan" is a specifier.
+@ ما يكتب به | mā yuktabu bihi | that with which one writes
+@ الدالة على حكمه وعجائبه | al-dālla ʿalā ḥikamihi wa-ʿajāʾibih | indicating His wisdom and wonders
+@ زيادة فيه | ziyāda fīh | an addition to it
+
+### 110
+> { قُلْ إِنَّمَا أَنَاْ بَشَرٌ } آدميّ { مِّثْلُكُمْ يُوحَىٰ إِلَىَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ } أن المكفوفة ب «ما» باقية على مصدريتها والمعنى: يُوحَى إليّ وحدانيةُ الإِلٰه { فَمَن كَانَ يَرْجُو } يأمل { لِقَاء رَبّهِ } بالبعث والجزاء { فَلْيَعْمَلْ عَمَلاً صَٰلِحاً وَلاَ يُشْرِكْ بِعِبَادَةِ رَبّهِ } أي فيها بأن لا يرائي { أَحَدًا }.
+= {Say: I am only a human} — a son of Adam — {like you; it is revealed to me that your god is one God} — "anna", restrained by "mā", keeps its verbal-noun sense, and the meaning is: the oneness of God is revealed to me; {so whoever hopes} — expects — {to meet his Lord}, by the Resurrection and recompense, {let him do righteous work and not associate in the worship of his Lord}, i.e. in it, by showing off, {anyone}.
+~ I am only a human like you; what is revealed to me is that your God is One. Whoever hopes to meet his Lord at the Resurrection should do good deeds and not associate anyone in His worship — that is, not show off.
+@ آدمي | ādamī | a son of Adam, a human
+@ أن المكفوفة بما | anna al-makfūfa bi-mā | "anna" restrained by "mā"
+@ بأن لا يرائي | bi-an lā yurāʾī | by not showing off
+

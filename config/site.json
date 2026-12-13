@@ -1,0 +1,17 @@
+{
+  "_help": "Site-wide settings. Edit and rebuild.",
+  "title": "Tafsir Reader",
+  "tagline": "Classical tafaseer in Arabic beside English",
+  "description": "A bilingual Qur'an commentary reader. Classical tafaseer shown in Arabic beside an English translation, sentence by sentence or as flowing prose, with glossaries, a compare view and a topics view that maps where the commentators agree.",
+  "baseUrl": "",
+  "corrections": {
+    "_help": "How readers report a mistake. type: \"github\" (opens a prefilled issue), \"email\" (opens a prefilled email) or \"none\".",
+    "type": "none",
+    "githubRepo": "your-name/tafsir-reader",
+    "email": ""
+  },
+  "footer": [
+    "Arabic text from altafsir.com (Royal Aal al-Bayt Institute) and, for Fi Zilal, quran-tafsir.net. English renderings, ayah translations and glossaries were written for this reader by Claude, an AI, and may contain mistakes. Check them against the Arabic, which is why it sits beside every line.",
+    "Tafheem ul Qur'an and Bayan ul Qur'an are still in copyright, so they appear as links to where they can be read. Tadabbur-i-Qur'an appears as short study notes in our own words with page references; you can load your own copy of the book, which is read and kept only in your browser."
+  ]
+}

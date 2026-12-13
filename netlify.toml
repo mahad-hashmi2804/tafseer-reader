@@ -1,0 +1,6 @@
+# Netlify (and Cloudflare Pages uses the same two settings):
+#   build command: python3 tools/build.py
+#   publish directory: site
+[build]
+  command = "python3 tools/build.py"
+  publish = "site"

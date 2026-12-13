@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="{{description}}">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Figtree:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#/"><img src="assets/icon.svg" alt="">{{title}}</a>
+      <span class="spacer"></span>
+      <select class="surahSel" id="surahSel" aria-label="Choose surah" hidden></select>
+    </div>
+    <div id="surahHead" hidden>
+      <h1 class="stitle" id="stitle"></h1>
+      <div class="navrow"><div class="pick"><label for="ayahSel">Ayah</label><select id="ayahSel" aria-label="Choose ayah"></select></div><form class="goto" id="goto"><label for="gotoIn">Go to ayah</label><input id="gotoIn" type="number" min="1" inputmode="numeric"></form></div>
+      <div class="hero">
+        <button class="arrow" id="next" aria-label="Next ayah" title="Next ayah">←</button>
+        <div><p class="ayah-ar" id="ayahAr"></p><div class="wbw" id="wbw"></div><p class="ayah-en" id="ayahEn"></p><div class="ayah-ref"><span id="ayahRef"></span><span id="wsep"> · </span><button class="wtog" id="wtog"></button></div></div>
+        <button class="arrow" id="prev" aria-label="Previous ayah" title="Previous ayah">→</button>
+      </div>
+    </div>
+    <div class="home-hero" id="homeHead" hidden><h2>{{title}}</h2><p>{{tagline}}</p></div>
+  </div>
+</header>
+<div class="bar" id="bar" hidden><div class="wrap">
+  <div class="grp"><div class="seg" id="mode"><button data-v="read">Read one</button><button data-v="compare">Compare</button><button data-v="topics">Topics</button></div></div>
+  <div class="grp"><span class="lbl">English</span><div class="seg" id="style"><button data-v="close" title="Sentence by sentence, close to the Arabic">Close</button><button data-v="natural" title="Paragraph by paragraph, smoother English">Natural</button></div></div>
+  <div class="grp"><span class="lbl">Show</span><div class="seg" id="show"><button data-v="both">Both</button><button data-v="ar">Arabic</button><button data-v="en">English</button></div></div>
+  <div class="grp"><span class="lbl">Text</span><div class="seg size" id="size"><button data-v="-1" aria-label="Smaller text">A−</button><button data-v="1" aria-label="Larger text">A+</button></div></div>
+</div></div>
+<main><div class="wrap" id="view"><p class="loading">Loading…</p></div></main>
+<div class="pop" id="pop" hidden></div>
+<footer><div class="wrap" id="foot"></div></footer>
+<script src="assets/owncopy.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

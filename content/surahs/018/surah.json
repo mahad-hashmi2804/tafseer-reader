@@ -1,0 +1,24 @@
+{
+  "number": 18,
+  "ruku": [
+    12,
+    17,
+    22,
+    31,
+    44,
+    49,
+    53,
+    59,
+    70,
+    82,
+    101,
+    110
+  ],
+  "ownCopy": {
+    "tadabbur": {
+      "volume": "Vol. 4",
+      "startPage": 1
+    }
+  },
+  "notes": "Complete: all 110 ayat, 9 tafaseer, Tadabbur notes pp. 1–61, 141 topics."
+}

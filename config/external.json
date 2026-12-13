@@ -1,0 +1,22 @@
+{
+  "_help": "Links shown under \"External\" for every ayah. Placeholders: {s} surah, {s3} zero-padded surah, {a} ayah, {r} rukuʿ number within the surah, {rFrom}/{rTo} first and last ayah of that rukuʿ. Links with needs:\"ruku\" only appear for surahs whose surah.json lists rukuʿ ends.",
+  "links": [
+    {
+      "name": "Tafheem ul Qur'an (Urdu)",
+      "by": "Maududi · tafheemonline.com, opens at this ayah's rukuʿ",
+      "url": "https://www.tafheemonline.com/tafheem.asp?mode=search&s={s3}&r={r}",
+      "needs": "ruku"
+    },
+    {
+      "name": "Tafheem ul Qur'an (English)",
+      "by": "Maududi · authorised translation, islamicstudies.info",
+      "url": "https://islamicstudies.info/tafheem-orig.php?sura={s}&verse={rFrom}&to={rTo}",
+      "needs": "ruku"
+    },
+    {
+      "name": "Bayan ul Qur'an",
+      "by": "Dr Israr Ahmed · Urdu, via surahquran.com",
+      "url": "https://surahquran.com/tafsir-Urdu-aya-{a}-sora-{s}.html#Bayan-Quran"
+    }
+  ]
+}
