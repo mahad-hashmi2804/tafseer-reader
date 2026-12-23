@@ -1,45 +1,74 @@
 ### 1,2
 > قوله: {لإِيلاَفِ قُرَيْشٍ} : في متعلَّقِ هذه اللامِ، أوجهٌ، أحدُها: أنه ما في السورةِ قبلَها مِنْ قولِه {فَجَعَلَهُمْ كَعَصْفٍ} [قريش: ٥].
+= His words {li-īlāfi quraysh}: there are several views on what this lām is attached to. The first: it is what is in the sūra before it, His words {fa-jaʿalahum ka-ʿaṣfin} [al-Fīl: 5].
 > قال الزمخشري: «وهذا بمنزلةِ التَّضْمينِ في الشِّعْرِ» وهو أَنْ يتعلَّقَ معنى البيتِ بالذي قبلَه تَعَلُّقاً لا يَصِحُ إلا‍َّ به، وهما في مصحفِ أُبَي سورةٌ واحدٍ بلا فَصْلٍ.
+= Al-Zamakhsharī said: "This is like taḍmīn in poetry," which is when the meaning of a line depends on the line before it so that it is only sound with it. "In the Muṣḥaf of Ubayy they are one sūra, without separation.
 > وعن عُمَرَ أنه قرأهما في الثانية من صلاة المغرب وفي الأولى بسورةِ «والتين» انتهى.
+= And it is reported of ʿUmar that he recited them both in the second rakʿa of the Maghrib prayer, and in the first Sūrat al-Tīn." End of quotation.
 > وإلى هذا ذهبَ أبو الحسنِ الأخفشُ إلاَّ أنَّ الحوفيَّ قال: «ورَدَّ هذا القولَ جماعةٌ: بأنَّه لو كان كذا لكان» لإِيلافِ «بعضَ سورةِ» ألم تَرَ «وفي إجماعِ الجميعِ على الفَصْلِ بينهما ما يدلُّ على عَدَمِ ذلك» الثاني: أنَّه مضمرٌ تقديرُه: فَعَلْنا ذلك، أي: إهلاكَ أصحابِ الفيل لإِيلافِ قريش. وقيل: تقديرُه اعْجَبوا. الثالث: أنه قولُه «فَلْيَعْبُدوا».
+= Abū l-Ḥasan al-Akhfash held this view. But al-Ḥawfī said: "A group rejected this view, [saying] that if it were so, li-īlāfi would be part of Sūrat A-lam tara, while everyone's agreement on separating them shows that this is not so." The second: it is attached to something understood: "We did that", that is, destroying the people of the elephant, "for the īlāf of Quraysh". It has also been said: understood as "wonder at". The third: it is His words fa-l-yaʿbudū.
 > وإنما دَخَلَتْ الفاءُ لِما في الكلامِ مِنْ معنى الشرطِ، أي: فإنْ لم يَعْبُدوه لسائرِ نِعَمِه فَلْيَعْبدوه لإِيلافِهم فإنَّها أَظْهَرُ نعمِهِ عليهم، قاله الزمخشري وهو قولُ الخليلِ قبلَه.
-
+= The fāʾ entered only because of the conditional sense in the words, that is: if they do not worship Him for His other favours, let them worship Him for their īlāf, for it is the most evident of His favours to them. Al-Zamakhsharī said this, and it was the view of al-Khalīl before him.
 > وقرأ ابن عامر «لإِلافِ» دونَ ياءٍ قبل اللامِ الثانيةِ، والباقون «لإِيلافِ» بياءٍ قبلَها، وأَجْمَعَ الكلُّ على إثبات الياءِ في الثاني، وهو «إيلافِهِمْ» ومِنْ غريبِ ما اتَّفَق في هذَيْن الحرفَيْنِ أنَّ القرَّاءَ اختلفوا في سقوطِ الياءِ وثبوتِها في الأولِ، مع اتفاقِ المصاحفِ على إثباتِها خَطَّاً، واتفقوا على إثباتِ الياءِ في الثاني مع اتفاقِ المصاحفِ على سقوطِها فيه خَطَّاً، فهو أَدَلُّ دليلٍ على أنَّ القُرَّاءَ مُتَّبِعون الأثَر والروايةَ لا مجرَّدَ الخطِّ.
+= Ibn ʿĀmir read "li-ilāfi", without a yāʾ before the second lām; the rest read "li-īlāfi", with a yāʾ before it. All agree on keeping the yāʾ in the second word, "īlāfihim". Among the curious things about these two words is that the readers differ over dropping or keeping the yāʾ in the first, while the Muṣḥafs all agree on writing it; and they agree on keeping the yāʾ in the second, while the Muṣḥafs all agree on dropping it in writing. This is the clearest proof that the readers follow transmission and narration, not merely the script.
 > فأمَّا قراءةُ ابنِ عامرٍ ففيها وجهان، أحدُهما: أنه مصدرٌ ل أَلِف ثلاثياً يُقال: أَلِفْتُه إلافاً، نحو: كتبتُه كِتاباً، يُقال: أَلِفْتُه إلْفاً وإلافاً.
+= Ibn ʿĀmir's reading has two explanations. First, it is the verbal noun of the three-letter alifa: one says aliftuhu ilāfan, like katabtuhu kitāban; one says aliftuhu ilfan and ilāfan.
 > وقد جَمَعَ الشاعرُ بينَهما في قولِه: ٤٦٤٧ - زَعَمْتُمْ أنَّ إخْوَتَكُمْ قُرَيْشٌ … لهم إلْفٌ وليس لكُمْ إلافُ والثاني: أنَّه مصدرُ آلَفَ رباعياً نحو: قاتَلَ قِتالاً. وقال الزمخشري: «أي: لمُؤالَفَةِ قريشٍ».
+= The poet combined the two in his words: (4647) You claimed that your brothers are Quraysh … they have ilf, and you have no ilāf. Second, it is the verbal noun of the four-letter ālafa, like qātala qitālan. Al-Zamakhsharī said: "that is, for the mutual attachment (muʾālafa) of Quraysh."
 > وأمَّا قراءةُ الباقين فمصدرُ آلَفَ رباعياً بزنةِ أَكْرَم يقال: آلَفْتُه أُوْلِفُه إيْلافاً.
+= The others' reading is the verbal noun of the four-letter ālafa on the pattern akrama: one says ālaftuhu, ūlifuhu, īlāfan.
 > قال الشاعر: ٤٦٤٨ - مِنَ المُؤْلِفاتِ الرَّمْلِ أَدْماءُ حُرَّةٍ … شعاعُ الضُّحى في مَتْنِها يَتَوضَّحُ وقرأ عاصمٌ في روايةٍ «إإْلافِهم» بمهزتين: الأولى مسكورةٌ والثانية ساكنةٌ، وهي شاذَّةٌ، لأنه يجب في مثلِه إبدالُ الثانية حرفاً مجانساً كإِيمان.
-
+= The poet said: (4648) Of those accustomed (al-muʾlifāt) to the sand, a tawny one of noble breed … the forenoon's rays gleam on her back. ʿĀṣim, in one transmission, read "iʾlāfihim", with two hamzas, the first with kasra and the second quiescent. This is irregular, because in such a case the second must be changed into a matching letter, as in īmān.
 > ورُويَ عنه أيضاً بِهَمْزَتين مَكْسورَتَيِن بعدهما ياءٌ ساكنةٌ.
+= It is also narrated from him with two hamzas, both with kasra, followed by a quiescent yāʾ.
 > وخُرِّجَتْ على أنه أَشْبَعَ كسرةً الهمزةِ الثانية فتولَّد منها ياءٌ، وهذه أَشَذُ مِنْ الأولى ونَقَلَ أبو البقاء أشَذَّ منها فقال: «بهمزةٍ مكسورةٍ بعدها ياءٌ ساكنةٌ، بعدها همزةٌ مسكورةٌ، وهو بعيدٌ.
+= It has been explained as his lengthening the kasra of the second hamza until a yāʾ was produced from it; this is more irregular than the first. Abū l-Baqāʾ reported something still more irregular, saying: "With a hamza with kasra, then a quiescent yāʾ, then a hamza with kasra; this is far-fetched.
 > ووَجْهُها أنه أشبعَ الكسرةَ فنشَأَتْ الياءُ، وقَصَد بذلك الفصلَ بين الهمزتَيْن كالألفِ في {أَأَنذَرْتَهُمْ} [البقرة: ٦]. وقرأ أبو جعفر «لإِلْفِ قُرَيْشٍ» بزنة قِرْد.
+= Its explanation is that he lengthened the kasra so that a yāʾ arose, intending to separate the two hamzas, like the alif in {a-ʾandhartahum} [al-Baqara: 6]." Abū Jaʿfar read "li-ilfi quraysh", on the pattern of qird.
 > وقد تقدَم أنه مصدرٌ لأَلِفَ كقوله: ٤٦٤٩ -.................
+= It was mentioned that this is a verbal noun of alifa, as in his words: (4649) …
 > … لهم إلْفٌ وليس لكم إلافُ وعنه أيضاً وعن ابن كثير «إلْفِهم» وعنه أيضاً وعن ابن عامر «إلا فِهِمْ» مثل: كِتابهم.
-
+= … they have ilf, and you have no ilāf. Also from him and from Ibn Kathīr: "ilfihim"; and also from him and from Ibn ʿĀmir: "ilāfihim", like kitābihim.
 > وعنه أيضاً «لِيْلافِ» بياءٍ ساكنةٍ بعد اللامِ؛ وذلك أنه لَمَّا أبدل الثانيةَ حَذَفَ الأولى على غير قياسٍ.
+= Also from him: "li-yilāfi", with a quiescent yāʾ after the lām; that is because, having changed the second [hamza], he dropped the first, irregularly.
 > وقرأ عكرمةُ «لِتَأْلَفْ قُرَيْش» فعلاً مضارعاً وعنه «لِيَأْلَفْ على الأمر، واللامُ مكسورةٌ، وعنه فَتْحُها مع الأمرِ وهي لُغَيَّةٌ. وقُرَيْش اسمٌ لقبيلةٍ.
+= ʿIkrima read "li-taʾlaf quraysh", as an imperfect verb; and from him "li-yaʾlaf", as a command, with kasra on the lām; and from him fatḥa on it with the command, which is a minor dialect. Quraysh is the name of a tribe.
 > قيل: هم وَلَدُ النَّضْرِ بنِ كِنانَةَ، وكلُّ مَنْ وَلَدُه النَّضْرُ فهو قُرَشِيٌّ دونَ كِنانةَ، وهو الصحيحُ وقيل: هم وَلَدُ فِهْرِ بن مالك ابن النَّضْر بنِ كِنانةَ.
+= It has been said: they are the descendants of al-Naḍr ibn Kināna, and everyone descended from al-Naḍr is a Qurashī, but not [all of] Kināna; this is the correct view. It has also been said: they are the descendants of Fihr ibn Mālik ibn al-Naḍr ibn Kināna,
 > فَمَنْ لم يَلِدْه فِهْرٌ فليس بقُرَشيٍّ، فوقع الوِفاقُ على أنَّ بني فِهْرٍ قرشيُّون. وعلى أنًَّ كنانةَ ليسوا بقرشيين. ووقع الخلافُ في النَّضْر ومالكٍ.
+= so whoever is not descended from Fihr is not a Qurashī. So there is agreement that Banū Fihr are Qurashīs, and that Kināna are not; the disagreement is over al-Naḍr and Mālik.
 > واخْتُلِفَ في اشتقاقِه على أوجه، أحدها: أنه من التَّقَرُّشِ وهو التجمُّعُ سُمُّوا بذلك لاجتماعِهم بعد افتراقِهم.
-
+= Its derivation is disputed. First: from al-taqarrush, which is gathering together; they were named so for gathering after being scattered.
 > قال الشاعر: ٤٦٥٠ - أبونا قُصَيُّ كان يدعى مُجَمِّعاً … به جَمَّعَ اللَّهُ القبائلَ مِنْ فِهْرِ والثاني: أنه من القَرْشِ وهو الكَسْبُ. وكانت قريشٌ تُجَّاراً. يقال: قَرَشَ يَقْرِشُ أي: اكتسب. والثالث: أنه مِنْ التفتيش. يقال قَرَّشَ يُقَرِّشُ عني، أي: فَتَّش.
+= The poet said: (4650) Our father Quṣayy was called "the gatherer" … through him Allah gathered the clans of Fihr. Second: from al-qarsh, which is earning; Quraysh were merchants; one says qarasha yaqrishu, that is, he earned. Third: from searching out; one says qarrasha yuqarrishu ʿannī, that is, he searched [about me].
 > وكانت قريشٌ يُفَتِّشون على ذوي الخُلاَّنِ ليَسُدُّوا خُلَّتَهم.
+= Quraysh used to search out those in need to meet their need.
 > قال الشاعر: ٤٦٥١ - أيُّها الشامِتُ المُقَرِّشُ عنا … عند عمروٍ فهَلْ له إبْقاءُ وقد سأل معاويةُ ابنَ عباس.
+= The poet said: (4651) O you who gloat, searching (al-muqarrish) into us … before ʿAmr: will he spare [us]? Muʿāwiya asked Ibn ʿAbbās [about the name],
 > فقال: سُمِّيَتْ بدابةٍ في البحرِ يقال لها: القِرْش، تأكلُ ولا تُؤكَل، وتَعْلو ولا تعلى وأنشد قولَ تُبَّعٍ: ٤٦٥٢ - وَقُرَيْشٌ هي التي تَسْكُنُ البَحْ … رَ سُمِّيَتْ قُرَيْشٌ قُرَيْشَا … تأكلُ الغَثَّ والسَّمينَ ولا تَتْ … رُكُ فيها لذي جناحَيْنِ رِيشا … هكذا في البلادِ حَيُّ قُرَيْشٍ … يأكلونَ البلادَ أكْلاً كَميشا … ولهم آخِرَ الزمان نَبيٌّ … يُكْثِرُ القَتْلَ فيهمُ والخُموشا ثم قريشٌ: إمَّا أَنْ يكونَ مصغراً مِنْ مزيدٍ على الثلاثةِ، فيكونَ تصغيرُه تصغيرَ ترخيمٍ.
+= and he said: they were named after a creature in the sea called al-qirsh [the shark], which eats and is not eaten, and rises over [others] and is not risen over. And he recited the words of Tubbaʿ: (4652) And quraysh is the one that lives in the sea … by it Quraysh was named Quraysh … it eats the lean and the fat and does not … leave in it a feather for any two-winged creature … So in the lands is the tribe of Quraysh … devouring the lands with a swift devouring … and they will have at the end of time a prophet … who will bring much killing and wounding among them. Then Quraysh is either a diminutive of a word of more than three letters, in which case its diminutive is a "trimmed" diminutive,
 > فقيل: الأصلُ: مُقْرِش. وقيل: قارِش، وإمَّا أَنْ يكونَ مُصَغَّراً مِنْ ثلاثيٍّ نحوَ القَرْشِ.
-
+= the original being, it has been said, muqrish, or, it has been said, qārish; or it is the diminutive of a three-letter word like al-qarsh.
 > وأجمعوا على صَرْفِه هنا مُراداً به الحيُّ ولو أُريد به القبيلةُ لا متنعَتْ مِنْ الصرفِ كقولِ الشاعر: ٤٦٥ - ٣- غَلَبَ المَساميحَ الوليدُ سَماحةً … وكفى قُرَيْشَ المُعْضِلاتِ وسادَها قال سيبويه في مَعَدّ وقُرَيْش وثَقِيْف وكِنانةَ:» هذه للأحياءِ «وإنْ جعلَتها اسماً للقبائلِ فهو جائزٌ حَسَنٌ» .
-
+= They agree on declining it fully here, meaning the tribe as a people (ḥayy); had the tribe (qabīla) been meant, it would have been a diptote, as in the poet's words: (4653) Al-Walīd surpassed the generous in generosity … and spared Quraysh (Qurayshā) its troubles and led it. Sībawayh said of Maʿadd, Quraysh, Thaqīf and Kināna: "These are for peoples; and if you make them names of tribes, that is allowed and good."
 > قوله: {إِيلاَفِهِمْ} مُؤَكِّدٌ للأولِ تأكيداً لفظياً؛ ولذلك اتّصَلَ بضميرِ ما أُضيف إليه الأولُ كما تقولَ: لِقيامِ زيدٍ لقيامِه أكرمْتُه «وأعربه أبو البقاء بدلاً والأول أولى.
-
+= His words {īlāfihim} emphasise the first by verbal repetition; that is why it is attached to the pronoun of what the first was joined to, as you say: "for Zayd's standing, for his standing, I honoured him". Abū l-Baqāʾ analysed it as a substitute, but the first is better.
 > قوله: {رِحْلَةَ} معفولٌ به بالمصدرِ، والمصدرُ مضافٌ لفاعِله، أي: لأَنْ أَلِفوا رحلةَ.
+= His words {riḥlata}: an object of the verbal noun, and the verbal noun is in iḍāfa with its subject, that is, because they became used to the journey.
 > والأصلُ: رحلَتْي الشتاءِ والصيفِ، ولكنه أُفْرِدَ لأَمْنِ اللَّبْسِ كقولِه: ٤٦٥٤ - كُلوا في بَعْضِ بطنِكُمُ تَعِفُّوا … ...........................
+= The original is "the two journeys (riḥlatay) of winter and summer", but it was made singular because there is no danger of confusion, as in his words: (4654) Eat in part of your belly (baṭnikum), you will be chaste …
 > قاله الزمخشري وفيه نظرٌ؛ لأنَّ سيبويهِ يجعلُ هذا ضرورةً كقولِه: ٤٦٥٥ - حَمامةً بَطْنِ الوادِيَيْنِ تَرَنَّمي … ....................... وقيل:» رِحْلة «اسمُ جنسٍ. وكانت لهم أربعُ رِحَلٍ. وجعلَه بعضُهم غَلَطاً وليس كذلكَ. وقرأ العامَّةُ بكسرِ الراءِ وهي مصدرٌ.
+= Al-Zamakhsharī said this, but it needs consideration, because Sībawayh treats this as poetic licence, as in his words: (4655) O dove of the belly of the two valleys, sing … It has also been said that riḥla is a generic noun; they had four journeys. Some made that a mistake, but it is not. The majority read with kasra on the rāʾ, and it is a verbal noun.
 > وأبو السَّمَّال بضمِّها وهي الجهةُ التي يُرْحَلُ إليها.
+= Abū l-Sammāl read it with ḍamma [ruḥla], which is the destination travelled to.
 > والشتاءُ لامُه واوٌ لقولِهم: الشَّتْوَةُ وشتا يَشْتُو. وشَذُّوا في النسبِ إليه فقالوا فيه: شَتَوِيّ. والقياس: شِتائيّ أو شِتاويّ ككِسائيّ وكِساوِيّ.
+= The final root letter of al-shitāʾ is wāw, because of their saying al-shatwa and shatā yashtū. They were irregular in the relative adjective from it, saying shatawī, while the regular form is shitāʾī or shitāwī, like kisāʾī and kisāwī.
+~ {Li-īlāfi quraysh}: "for the accustoming of Quraysh". The lām attaches either to the previous sūra ("He made them like eaten straw… for Quraysh's sake"; in Ubayy's Muṣḥaf the two were one), to an understood "We did this" or "wonder!", or to "let them worship" (al-Khalīl: if not for His other favours, then for this one). The readings of īlāf vary widely (ilāf, īlāf, ilf, iʾlāf…); al-Samīn notes the readers kept or dropped the yāʾ against the script, proving they followed transmission. Quraysh are the descendants of al-Naḍr (or Fihr); the name is linked to "gathering", "earning", "searching out", or the shark (qirsh), "which eats and is not eaten". {Īlāfihim} repeats the first word for emphasis; {riḥlata l-shitāʾi wa-l-ṣayf} is singular for the two journeys.
 
 ### 4
 > قوله: {مِّن جُوعٍ} : و {مِّنْ خَوْفٍ} : للتعليلِ، أي: مِنْ أجلِ جوعٍ وخوفٍ، والتنكيرُ للتعظيمِ. أي: مِنْ جوعٍ عظيمٍ وخوفٍ عظيمٍ.
+= His words {min jūʿin} and {min khawfin}: for cause, that is, because of hunger and fear; the indefinite is for magnifying, that is, from great hunger and great fear.
 > وقال أبو البقاء: «ويجوزُ أَنْ يكونَ في موضعِ الحالِ مِنْ مفعولِ أَطْعَمهم» وأخفى نونَ «مِنْ» في الخاء نافعٌ في روايةٍ، وكذلك في الغينِ، وهي لغةٌ حكاها سيبويه.
+= Abū l-Baqāʾ said: "It may be in the position of a circumstantial of the object of aṭʿamahum." Nāfiʿ, in one transmission, concealed the nūn of min before the khāʾ, and likewise before the ghayn; this is a dialect reported by Sībawayh.
+~ "Fed them against hunger and secured them against fear": the min gives the cause, and the indefinite nouns magnify (a great hunger, a great fear).
 

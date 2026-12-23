@@ -88,6 +88,14 @@ In `config/site.json`, set `corrections.type` to:
 - `"email"` with your address: the same details in a prefilled email.
 - `"none"`: no button.
 
+### Option 4: Vercel, with accounts and synced notes
+
+The same repository can also run on Vercel with sign-in (Google, email link, or email and password) so notes and lectures follow you across devices. The GitHub Pages site keeps working without accounts. Step-by-step setup: **[SETUP-BACKEND.md](SETUP-BACKEND.md)**.
+
+## Search
+
+`tools/build.py` also writes a word index (`site/data/sidx/`, about 7 MB in ~1,000 small files, built by `tools/search_index.py`). A search fetches only the few files for its words, then loads the passages it shows. Arabic matching ignores vowel marks, hamza forms and the prefixes و ف ال; a word also matches longer words that begin with it. Extremely common words (the, of, من, في …) are not indexed and are left out of searches.
+
 ## Copyright
 
 Before publishing publicly, note that two of the Arabic tafaseer are by authors who died within the last 70 years, so they may still be under copyright in many countries: **Fi Zilal al-Qur'an** (Sayyid Qutb, d. 1966) and **al-Tahrir wa'l-Tanwir** (Ibn ʿAshur, d. 1973). To hide one without deleting any work, set `"enabled": false` on it in `config/tafsirs.json` and rebuild. The topics view adjusts its counts automatically.

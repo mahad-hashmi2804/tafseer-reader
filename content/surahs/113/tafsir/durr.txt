@@ -1,28 +1,48 @@
 ### 1
 > قوله: {الفلق} : هو الصُّبْحُ. وهو فَعَل بمعنى مَفْعُول كالقَبَضِ، اي: مَفْلوق.
+= His words {al-falaq}: it is the daybreak. It is faʿal in the sense of mafʿūl, like al-qabaḍ, that is, "what is split".
 > وفي الحديث: «الرُّؤْيا مِثْلُ فَلَقِ الصُّبح» قال الشاعر: ٤٦٨٢ - يا ليلةً لم أَنَمْها بِتُّ مُرْتَقِباً … أَرْعَى النجومَ إلى أنْ نَوَّرَ الفَلَقُ وقال ذو الرمة: ٤٦٨٣ - حتى إذا ما انجلى عن وَجْهِه فَلَقٌ … هادِيْهِ في أُخْرَياتِ الليلِ مُنْتَصِبُ وقيل: هو جُبُّ في جهنَّمَ. وقيل: المطمئِنُّ من الأرض. وجمعُه فُلْقان. وقيل: كلُّ ما فُلِقَ كالحَبِّ والأرضِ عن النبات.
+= In the hadith: "The [true] dream is like the breaking (falaq) of dawn." The poet said: (4682) O night in which I did not sleep, I spent it watchful … tending the stars until the daybreak (al-falaq) shone. And Dhū l-Rumma said: (4683) Until, when a daybreak (falaq) cleared from his face … its leading edge standing upright at the end of the night. It has also been said to be a pit in Hell; or low-lying ground, plural fulqān; or everything that is split, like seeds, and the earth split open by plants.
+~ {Al-falaq}: daybreak, "that which is split open" (as in the hadith "like the breaking of dawn"); others say a pit in Hell, a hollow in the ground, or anything split open, such as seeds and soil.
 
 ### 2
 > قوله: {مِن شَرِّ مَا خَلَقَ} : متعلقٌ ب «أعوذُ» والعامَّةُ على إضافةِ «شَرِّ» إلى «ما» وقرأ عمرو بن فائد بتنوينه.
+= His words {min sharri mā khalaq}: attached to aʿūdhu. The majority put sharr in iḍāfa with mā; ʿAmr ibn Fāʾid read it with tanwīn.
 > وقال ابنُ عطية: «عمروُ بن عبيد وبعضُ المعتزلة الذين يَرَوْن أنَّ اللَّهَ لم يَخْلُقِ الشرَّ:» مِنْ شَرٍ «بالتنوين» ما خلقَ «على النفي، وهي قراءةٌ مردودةٌ مبنيَّةٌ على مذهبٍ باطلٍ» انتهى ولا يتعيَّن أَنْ تكونَ «ما» نافيةً، بل يجوزُ أن تكونَ موصولةً بدلاً مِنْ «شر» على حذفِ مضافٍ، أي: من شَرٍ شَرِّ ما خَلَقَ.
+= Ibn ʿAṭiyya said: "ʿAmr ibn ʿUbayd and some of the Muʿtazila, who hold that Allah did not create evil, [read] 'min sharrin', with tanwīn, 'mā khalaq', as a negation [what He did not create]. It is a rejected reading built on a false doctrine." End of quotation. But mā need not be negative; it may be a relative, a substitute for sharr, with a governing noun omitted, that is, "from an evil, the evil of what He created":
 > عَمَّم أولاً [ثم خَصَّص ثانياً] وقال ابو البقاء: «وما على هذا بدلٌ مِنْ» شرّ «أو زائدةٌ.
+= first general, [then specific]. Abū l-Baqāʾ said: "On this [reading], mā is a substitute for sharr, or extra.
 > ولا يجوزُ أَنْ تكونَ نافيةٌ؛ لأنَّ النافيةَ لا يتقدَّمُ عليها ما في حَيِّزِها.
+= It cannot be negative, because nothing within the scope of the negative mā can precede it;
 > فلذلك لم يَجُزْ أَنْ يكونَ التقدير: ما خَلَقَ مِنْ شر، ثم هو فاسِدُ المعنى» قلت: وهو رَدٌّ حسنٌ صناعيٌّ.
-
+= so the understood text cannot be 'He did not create of evil'; besides, the meaning would then be corrupt." I say: this is a fine, technical rebuttal.
 > ولا يقال: إنَّ «مِنْ شرّ» متعلقٌ ب «أعوذُ» وحُذِفَ مفعولُ «خَلَق» لأنه خلافُ الأصلِ.
+= And it is not to be said that min sharrin is attached to aʿūdhu and the object of khalaqa is omitted, because that goes against the basic rule.
 > وقد أَنْحى مكيُّ على هذا القائلِ، ورَدَّه بما تقدَّم أقبحَ رَدّ. [و «ما» مصدريةٌ، أو بمعنى الذي].
+= Makkī went after whoever said this and refuted him in the harshest way, as mentioned. [And mā is a verbal-noun particle or means "that which".]
+~ "From the evil of what He created" is attached to "I seek refuge". A Muʿtazilī reading with tanwīn ("from evil, which He did not create") is rejected; Abū l-Baqāʾ shows mā cannot be negative here because words governed by a negative mā cannot come before it. Mā is "what" or makes a verbal noun ("the evil of His creating").
 
 ### 3
 > قوله: {وَقَبَ} : وَقَبَ الليلُ: أظلم، والعذابُ: حَلَّ، والشمسُ: [غَرَبَتْ: وقيل: وَقَبَ، أي: دَخَلَ] قال الشاعر: ٤٦٨٤ - وَقَبَ العذابُ عليهمُ فكأنَّهمْ … لَحِقَتْهُمُ نارُ الس‍َّمومِ فأُحْصِدوا والغاسِقُ قيل: الليلُ. وقيل: القمر. سُمِّي الليلُ غاسِقاً لبُرودته. وقد تقدَّم الكلامُ على هذه المادةِ في سورة ص. واسْتُعيذ من الليل لِما يبيتُ فيه من الآفاتِ.
+= His words {waqab}: waqaba l-layl, the night grew dark; [waqaba] the punishment, it descended; the sun, [it set; it has also been said that waqaba means "entered"]. The poet said: (4684) The punishment fell (waqaba) upon them, so it was as if … the fire of the scorching wind caught them and they were mown down. Al-ghāsiq has been said to be the night, and also the moon. The night was called ghāsiq for its coldness. This root was discussed in Sūrat Ṣād. Refuge is sought from the night because of the harms that come by night.
 > قال الشاعر: ٤٦٨٥ - يا طيفَ هندٍ لقد أَبْقَيْتَ لي أَرَقا … إذ جِئْتَنا طارقاً والليلُ قد غَسَقا أي: أظلمَ واعْتَكَرَ.
+= The poet said: (4685) O phantom of Hind, you have left me sleepless … when you came to us by night, as the night grew dark (ghasaqā); that is, darkened and thickened.
 > و «إذا» منصوب ب «أعوذُ»، أي: أعوذُ باللَّهِ مِنْ هذا في وقتِ كذا.
+= Idhā is accusative by aʿūdhu, that is, I seek refuge in Allah from this at such a time.
+~ {Waqab}: grows dark, sets in, or descends (as punishment does). {Ghāsiq}: the night (from its cold or darkness), or the moon. Refuge is sought from the night's harms; {idhā} ("when") depends on "I seek refuge".
 
 ### 4
 > قوله: {النفاثات} : جمع نَفَّاثَة مثالُ مبالغةٍ. من نَفَثَ، أي: نَفَخَ.
+= His words {al-naffāthāt}: the plural of naffātha, an intensive form, from nafatha, that is, blew.
 > واخْتُلِفَ فيه فقال أبو الفضل: شَبَّه النَّفْخَ من الفمِ في الرُّقْيَةِ ولا شيءَ معه.
+= It is disputed. Abū l-Faḍl said: it is likened to blowing from the mouth in a charm with nothing [no spittle] with it;
 > فإذا كان بِرِيْقٍ فهو التَّفْلُ وأنشد: ٤٦٨٦ - فإنْ يَبْرَأْ فلم أَنْفُِثْ عليهِ … وإنْ يَفْقَدْ فَحَقَّ له الفُقُودُ وقال الزمخشري: «نَفْخٌ معه رِيْقٌ» وقرأ الحسن «النُّفَّاثات» بضم النون، وهي اسم كالنُّفَّاخَة.
+= if it is with spittle, it is tafl. He recited: (4686) If he recovers, I did not blow (anfuth) on him … and if he is lost, he deserves to be missed. Al-Zamakhsharī said: "blowing with spittle". Al-Ḥasan read "al-nuffāthāt", with ḍamma on the nūn, which is a noun like al-nuffākha.
 > ويعقوب وعبدُ الله بن القاسم «النافِثات» وهي محتملةٌ لقراءةِ العامة، والحسن ايضاً وأبو الرَّبيع «النَّفِثات» دونَ ألفٍ كحاذِر وحَذِر.
+= Yaʿqūb and ʿAbdallāh ibn al-Qāsim read "al-nāfithāt", which may carry the sense of the majority reading; and al-Ḥasan too, and Abū l-Rabīʿ, "al-nafithāt", without alif, like ḥādhir and ḥadhir.
 > ونَكِّر غاسِقاً وحاسداً لأنه قد يَتَخَلَّفُ الضَّرَرُ فيهما. فالتنكيرُ يفيد التبعيضَ.
-
+= He made ghāsiq and ḥāsid indefinite because harm may fail to come from them, so the indefinite indicates "some".
 > وعَرَّفَ «النفَّاثات» : إمَّا للعَهْدِ كما يروى في التفسير، وإمَّا للمبالغةِ في الشَّرِّ.
+= He made al-naffāthāt definite, either to refer to known ones, as narrated in the commentaries, or to stress the evil.
+~ {Al-naffāthāt fī l-ʿuqad}: women (or souls) who blow on knots in sorcery, with or without spittle; other readings: nuffāthāt, nāfithāt, nafithāt. "A darkness", "an envier" are indefinite because not every night or envier harms; "the blowers" is definite, pointing to known sorceresses or stressing their evil.
 

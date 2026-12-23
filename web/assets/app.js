@@ -10,7 +10,7 @@ let CAT = null;                 // catalog: site, tafsirs, external, surahs
 const META = {}, TAF = {};      // caches: META[n], TAF[`${n}/${key}`]
 let M = null;                   // current surah meta
 const S = {v: 2, theme: 'auto', surah: null, ayah: 1, wv: 'tap', wl: 'en', roots: false, tr: null, study: 'about', topic: null, mode: 'read', style: 'close', show: 'both', fs: 1,
-           taf: 'ibnkathir', cmp: ['ibnkathir', 'qurtubi', 'kashshaf', 'ibnashur'], last: {}};
+           layout: 'desk', rail: true, lecDock: true, fview: 'ayah', cmpView: 'phrase', taf: 'ibnkathir', cmp: ['ibnkathir', 'qurtubi', 'kashshaf', 'ibnashur'], last: {}};
 try {
   const old = localStorage.getItem('kahf-reader');
   Object.assign(S, JSON.parse(localStorage.getItem('tafsir-reader') || old || '{}'));
@@ -137,19 +137,21 @@ function readView() {
     main = `${meta(cur, s)}${main}`;
   }
   return strip() + `<div class="read"><nav class="tlist" aria-label="Tafsir">${items}${extLinks(true)}</nav><article data-sec="${cur.key}">
-    <div class="shead"><h2>${esc(cur.name)}</h2><span class="arname">${esc(cur.ar)}</span></div>${about(cur)}${main}</article></div>`;
+    <div class="shead"><h2>${esc(cur.name)}</h2><span class="arname">${esc(cur.ar)}</span></div>${about(cur)}${main}${S.layout !== 'classic' && S.layout !== 'folio' ? extLinks(false) : ''}</article>${margins(cur)}</div>`;
 }
 function cmpView() {
   const list = here();
   const pick = list.map(t => `<button data-c="${t.key}" aria-pressed="${S.cmp.includes(t.key)}">${esc(t.name)}</button>`).join('');
-  const cols = S.cmp.map(REG).filter(t => t && M.index[t.key]).map(t => {
+  const chosen = S.cmp.map(REG).filter(t => t && M.index[t.key]);
+  const pv = S.cmpView !== 'cols';
+  const cols = pv ? '' : chosen.map(t => {
     const secs = taf(M.n, t.key), s = secFor(secs, S.ayah);
     return `<section class="col" data-sec="${t.key}"><h3>${esc(t.name)}</h3><div class="arname">${esc(t.ar)}</div>${about(t)}${secs ? meta(t, s) : ''}
       <div class="${showCls()}">${!secs ? loading(t.name) : s ? body(t, s, true) : '<div class="empty">No separate comment on this ayah at the source.</div>'}</div></section>`;
   }).join('');
-  return strip() + `<div class="cmp-pick">${pick}<span>Pick the tafaseer to set side by side.</span></div>
+  return strip() + `<div class="cmphead"><div class="opts">${opt('cmpView', 'phrase', 'Phrase by phrase', pv ? 'phrase' : 'cols')}${opt('cmpView', 'cols', 'Ayah by ayah', pv ? 'phrase' : 'cols')}</div>${pv && chosen.length > 1 ? `<label class="chk2"><input type="checkbox" id="phMerge"${S.phMerge !== false ? ' checked' : ''}> Join phrases only one work comments on</label>` : ''}<span class="sub">${pv ? 'Rows follow the phrases of the ayah.' : 'Each work’s whole comment on the ayah, in columns.'}</span></div><div class="cmp-pick">${pick}<span>Pick the tafaseer to compare.</span></div>
     <p class="cmpnote">Side by side for comparison only. These works differ in period, method, school and scholarly standing, and placing them together does not imply they carry equal authority. Open “About this tafsir” on each column for its background.</p>
-    <div class="cols">${cols || '<div class="empty">Pick at least one tafsir above.</div>'}</div>${extLinks(false)}`;
+    ${!chosen.length ? '<div class="empty">Pick at least one tafsir above.</div>' : pv ? phraseView(chosen) : `<div class="cols">${cols}</div>`}${extLinks(false)}`;
 }
 const held = p => [...new Set(p.refs.filter(r => r[0] === 'h').map(r => r[1]))];
 const reported = p => [...new Set(p.refs.map(r => r[1]))].filter(k => !held(p).includes(k));
@@ -212,6 +214,94 @@ function ownBlock(t) {
   return `<section class="own"><h3>Full text from your copy${r && r.pg ? ` · p. ${r.pg}` : ''}</h3>${head ? `<p class="sub">${esc(head)}</p>` : ''}${r ? r.p.map(x => `<p>${OwnCopy.text(x)}</p>`).join('') : ''}<p class="sub">Stored only in this browser. <button class="lnk" id="ownClear" data-k="${t.key}">Remove it</button></p></section>`;
 }
 
+/* ---------- layouts ---------- */
+const gist = s => { const p = s.paras.find(p => p.nat || p.segs.some(x => x[1])); if (!p) return ''; const t = (p.nat || p.segs.map(x => x[1]).filter(Boolean).join(' ')).replace(/[{}]/g, ''); return t.length > 320 ? t.slice(0, t.lastIndexOf(' ', 320)) + '…' : t; };
+function margins(cur) {
+  if (S.layout !== 'folio') return '';
+  const ks = [...new Set([...S.cmp, 'jalalayn', 'ibnkathir', 'tabari'])].filter(k => k !== cur.key && REG(k) && REG(k).kind !== 'notes' && hasSec(k, S.ayah)).slice(0, 3);
+  if (!ks.length) return '';
+  return `<aside class="margin" aria-label="In the margins">${ks.map(k => { const t = REG(k), secs = taf(M.n, k), s = secs && secFor(secs, S.ayah), g = s ? gist(s) : '';
+    return `<div><h4>${esc(t.name)}</h4><p>${!secs ? 'Loading…' : g ? esc(g) : '<i>English for this passage is in progress.</i>'}</p><button class="lnk" data-t="${k}">Read in full</button></div>`; }).join('')}<p class="sub">Opening lines from other tafaseer. The list follows your Compare picks.</p></aside>`;
+}
+function dock() {
+  const d = $('#dock'), on = S.layout === 'focus' && S.surah != null && M && M.n === S.surah;
+  d.hidden = !on; document.body.classList.toggle('fa', on && S.fview === 'ayah'); if (!on) return;
+  const fv = S.fview === 'ayah', b = (attr, v, label, pressed) => `<button data-${attr}="${v}" aria-pressed="${pressed}">${label}</button>`;
+  const ic = (v, label, svg, cls = '') => `<button class="ic ${cls}" data-dk="${v}" aria-label="${label}" title="${label}">${svg}</button>`;
+  d.innerHTML = b('fv', 'ayah', 'Ayah', fv) + b('fm', 'read', 'Tafsir', !fv && S.mode === 'read') + b('fm', 'compare', 'Compare', !fv && S.mode === 'compare') + b('fm', 'topics', 'Topics', !fv && S.mode === 'topics') +
+    `<button data-dk="study" aria-pressed="${!!S.studyOpen}">Study</button><span class="sep"></span>` +
+    ic('next', 'Next ayah', '←') + ic('prev', 'Previous ayah', '→') +
+    ic('lec', 'Lecture', '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>', 'lk');
+}
+/* phrase-by-phrase compare: rows follow the words of the ayah each commentary quotes in {braces} */
+const qn = w => w.replace(/[\u064B-\u065F\u0670\u0640\u06D6-\u06ED]/g, '').replace(/[اأإآٱءؤئ]/g, '').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\u0621-\u064A\s]/g, ' ').replace(/\s+/g, ' ').trim();
+const IXC = {};
+function ayIx(n) {
+  const k = M.n + ':' + n; if (IXC[k]) return IXC[k];
+  const orig = [], norm = []; for (const w of M.ayat[n - 1].ar.split(/\s+/)) { const x = qn(w); if (x) { orig.push(w); norm.push(x); } }
+  return IXC[k] = {orig, norm};
+}
+const qeq = (a, b) => a === b || a === 'و' + b || a === 'ف' + b || b === 'و' + a || b === 'ف' + a;
+function qFind(ix, q) {
+  const ws = qn(q).split(' ').filter(Boolean); if (!ws.length) return -1;
+  for (const n of [3, 2, 1]) {
+    if (n > ws.length) continue; if (n === 1 && (ws.length > 1 && ws[0].length < 4 || ws[0].length < 3)) continue;
+    for (let i = 0; i + n <= ix.norm.length; i++) if (ws.slice(0, n).every((w, j) => qeq(ix.norm[i + j], w))) return i;
+  }
+  return -1;
+}
+function anchored(sec) {
+  const cur = ayIx(S.ayah), others = sec.ayat.filter(n => n !== S.ayah && n <= M.ayat.length).map(ayIx), out = [];
+  let at = 'gen', k = 0;
+  for (const p of sec.paras) for (const x of p.segs) {
+    for (const m of (x[0] || '').matchAll(/\{([^}]*)\}/g)) { const qw = qn(m[1]).split(' ').filter(Boolean).length; if (cur.norm.length > 3 && qw >= Math.max(4, cur.norm.length * .6)) continue; const i = qFind(cur, m[1]); if (i >= 0) { at = i; break; } if (others.some(ix => qFind(ix, m[1]) >= 0)) { at = 'other'; break; } }
+    if (at !== 'other') out.push([at, x, k]);
+    k++;
+  }
+  return out;
+}
+function phraseView(list) {
+  const ix = ayIx(S.ayah), cols = list.map(t => { const secs = taf(M.n, t.key), s = secs && secFor(secs, S.ayah); return {t, secs, s, a: s ? anchored(s) : []}; });
+  let anchors = [...new Set(cols.flatMap(c => c.a.map(x => x[0])).filter(x => x !== 'gen'))].sort((a, b) => a - b);
+  if (cols.length > 1 && S.phMerge !== false) {   // a phrase only one work comments on joins the phrase before it, so rows are not mostly empty
+    const keep = [], to = {};
+    for (const r of anchors) { const n = cols.filter(c => c.a.some(x => x[0] === r)).length; if (n >= 2 || !keep.length) keep.push(r); to[r] = n >= 2 || keep[keep.length - 1] === r ? r : keep[keep.length - 1]; }
+    if (keep.length > 1 && cols.filter(c => c.a.some(x => x[0] === keep[0])).length < 2) { const f = keep.shift(); for (const r in to) if (to[r] === f) to[r] = keep[0]; }
+    cols.forEach(c => c.a = c.a.map(x => x[0] === 'gen' ? x : [to[x[0]], x[1], x[2]]).sort((a, b) => a[2] - b[2]));
+    anchors = keep;
+  }
+  const rows = (cols.some(c => c.a.some(x => x[0] === 'gen')) || cols.some(c => c.secs && !c.s) ? ['gen'] : []).concat(anchors);
+  const segHTML = (key, x, k) => `<div class="row" data-k="${k}">${x[1] ? `<p class="en">${enHTML(x[1])}</p>` : ''}${x[0] ? `<p class="ar">${arHTML(x[0])}</p>` : ''}</div>`;
+  const cell = (c, r) => {
+    if (!c.secs) return `<td><span class="none">Loading…</span></td>`;
+    if (!c.s) return `<td>${r === 'gen' ? '<span class="none">No separate comment on this ayah.</span>' : ''}</td>`;
+    const xs = c.a.filter(x => x[0] === r); if (!xs.length) return `<td><span class="none" aria-label="Nothing on this phrase">—</span></td>`;
+    const vis = xs.slice(0, 4).map(x => segHTML(c.t.key, x[1], x[2])).join(''), more = xs.slice(4);
+    return `<td data-sec="${c.t.key}">${vis}${more.length ? `<details><summary>${more.length} more</summary>${more.map(x => segHTML(c.t.key, x[1], x[2])).join('')}</details>` : ''}</td>`;
+  };
+  const label = (r, i) => r === 'gen' ? `<span class="pg2">General remarks</span>` : `<span class="pa2">${esc(ix.orig.slice(r, rows[i + 1] ?? ix.orig.length).join(' '))}</span>`;
+  const silent = cols.filter(c => c.s && c.a.length && c.a.every(x => x[0] === 'gen')).map(c => c.t.name);
+  return `<div class="ptwrap ${showCls()}"><table class="ptab" style="--nc:${cols.length}"><colgroup><col class="ph">${cols.map(() => '<col>').join('')}</colgroup>
+    <thead><tr><th scope="col">Phrase</th>${cols.map(c => `<th scope="col">${esc(c.t.name)}<small>${esc(c.t.author)} · d. ${esc(c.t.died)}</small></th>`).join('')}</tr></thead>
+    <tbody>${rows.map((r, i) => `<tr><th scope="row">${label(r, i)}</th>${cols.map(c => cell(c, r)).join('')}</tr>`).join('')}</tbody></table></div>
+    <p class="ptnote">Rows follow the words of the ayah that each commentary quotes, matched automatically, so a passage can land a row early or late.${S.phMerge !== false && cols.length > 1 ? ' A phrase only one work comments on is joined to the phrase before it.' : ''} “General remarks” holds what comes before a commentary's first quotation.${silent.length ? ` ${esc(silent.join(' and '))} ${silent.length > 1 ? "don't" : "doesn't"} quote the ayah word by word, so ${silent.length > 1 ? 'they sit' : 'it sits'} there whole.` : ''} Comment on neighbouring ayat in the same passage is left out.</p>`;
+}
+const railOn = () => S.layout === 'desk' && S.rail && S.surah != null && innerWidth >= 1024;
+const dockOn = () => S.layout === 'desk' && S.lecDock && S.surah != null && innerWidth >= 1280;
+const lecMarked = (n, a) => !!(NOTES[`${n}:${a}`] || '').trim() || lec().clips.some(c => c.s === n && c.a === a);
+function rail() {
+  const r = $('#rail'), on = railOn() && M && M.n === S.surah;
+  r.hidden = !on; document.body.classList.toggle('has-rail', on); if (!on) return;
+  if (r.dataset.s !== String(M.n)) {
+    const info = surahInfo(M.n);
+    r.innerHTML = `<div class="rhead"><b>${esc(info.name)}</b><span class="sar">${esc(info.ar)}</span><small>${M.ayat.length} ayat</small></div><input class="rfind" id="rfind" type="search" placeholder="Filter by number or words" aria-label="Filter ayat"><ol class="alist">${M.ayat.map(a => `<li><a href="#/${M.n}/${a.n}" data-ra="${a.n}"><span class="rn">${a.n}</span><span class="rt">${esc(a.en)}</span><i aria-hidden="true"></i></a></li>`).join('')}</ol>`;
+    r.dataset.s = M.n;
+  }
+  r.querySelectorAll('a[data-ra]').forEach(x => { const n = +x.dataset.ra; if (n === S.ayah) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); x.classList.toggle('mk', lecMarked(M.n, n)); x.title = lecMarked(M.n, n) ? 'You have notes or clips here' : ''; });
+  const cur = r.querySelector('[aria-current=page]'), box = r.querySelector('.alist');
+  if (cur && box) { const a = cur.getBoundingClientRect(), b = box.getBoundingClientRect(); if (a.top < b.top || a.bottom > b.bottom) box.scrollTop += a.top - b.top - b.height / 2 + a.height / 2; }
+}
+
 /* ---------- render ---------- */
 function header() {
   const home = S.surah == null, nc = lec().clips.length;
@@ -222,7 +312,7 @@ function header() {
   sel.innerHTML = `<option value="">All surahs</option>` + av.map(s => `<option value="${s.n}">${s.n}. ${esc(s.name)}</option>`).join('');
   sel.value = home ? '' : String(S.surah);
   document.title = home ? CAT.site.title : `${surahInfo(S.surah).name} ${S.surah}:${S.ayah} · ${CAT.site.title}`;
-  if (home || !M || M.n !== S.surah) return;
+  if (home || !M || M.n !== S.surah) { document.body.classList.remove('has-dock'); if (home) { $('#lect').hidden = !S.lecOpen; document.body.classList.toggle('sd', !!S.lecOpen); if (S.lecOpen && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('#lect textarea,#lect input'))) $('#lect').innerHTML = lecPanel(); } return; }
   const info = surahInfo(M.n), A = M.ayat[S.ayah - 1];
   $('#stitle').innerHTML = `Sūrat ${esc(info.name)} <span class="sar">${esc(info.ar)}</span> <small>${M.n} · ${info.ayat} ayat</small>`;
   const asel = $('#ayahSel');
@@ -240,9 +330,9 @@ function header() {
   const tabs = studyTabs(A);
   $('#studyBtn').hidden = !tabs.length;
   $('#studyBtn').setAttribute('aria-expanded', !!S.studyOpen && !!tabs.length);
-  const sOpen = !!S.studyOpen && !!tabs.length; $('#study').hidden = !sOpen; document.body.classList.toggle('sd', sOpen || !!S.lecOpen);
+  const sOpen = !!S.studyOpen && !!tabs.length, dk = dockOn(), lOpen = !!S.lecOpen || dk; $('#study').hidden = !sOpen; document.body.classList.toggle('sd', !dk && (sOpen || !!S.lecOpen)); document.body.classList.toggle('has-dock', dk);
   $('#studyBtn').classList.toggle('dot', !!(NOTES[noteKey()] || '').trim());
-  $('#lect').hidden = !S.lecOpen; if (S.lecOpen && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('#lect textarea,#lect input'))) { const lb = $('#lect .sbody'), top = lb ? lb.scrollTop : 0; $('#lect').innerHTML = lecPanel(); if ($('#lect .sbody')) $('#lect .sbody').scrollTop = top; }
+  $('#lect').hidden = !lOpen; if (lOpen && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('#lect textarea,#lect input'))) { const lb = $('#lect .sbody'), top = lb ? lb.scrollTop : 0; $('#lect').innerHTML = lecPanel(); if ($('#lect .sbody')) $('#lect .sbody').scrollTop = top; }
   if (sOpen && !(document.activeElement && document.activeElement.id === 'noteBox' && $('#noteBox').dataset.nk === noteKey())) { const sb = $('#study .sbody'), top = sb ? sb.scrollTop : 0, same = $('#study').dataset.k === M.n + ':' + A.n + S.study; $('#study').innerHTML = studyPanel(A, tabs); $('#study').dataset.k = M.n + ':' + A.n + S.study; if (same && $('#study .sbody')) $('#study .sbody').scrollTop = top; }
   if ($('#setDlg').open) $('#setDlg').innerHTML = settingsPanel();
   $('#prev').disabled = S.ayah <= 1; $('#next').disabled = S.ayah >= M.ayat.length;
@@ -251,10 +341,10 @@ function header() {
 }
 function render() {
   if (!CAT) return;
-  document.documentElement.style.setProperty('--fs', S.fs);
+  document.documentElement.style.setProperty('--fs', S.fs); document.documentElement.dataset.layout = S.layout;
   if (S.theme === 'light' || S.theme === 'dark') document.documentElement.dataset.theme = S.theme; else delete document.documentElement.dataset.theme;
-  if (S.surah != null && (!M || M.n !== S.surah)) { header(); $('#view').innerHTML = loading('the surah'); return; }
-  header();
+  if (S.surah != null && (!M || M.n !== S.surah)) { header(); rail(); dock(); $('#view').innerHTML = loading('the surah'); return; }
+  header(); rail(); dock();
   $('#view').innerHTML = S.surah == null ? homeView() : S.mode === 'read' ? readView() : S.mode === 'compare' ? cmpView() : topicView();
   save(); flash();
 }
@@ -295,7 +385,13 @@ const opt = (grp, v, label, cur) => `<button data-o="${grp}" data-v="${v}" aria-
 function settingsPanel() {
   const sel = trSel(), pill = t => `<button class="pill" data-trk="${esc(t.key)}" aria-pressed="${sel.includes(t.key)}" title="${esc(t.licence || '')}">${esc(t.short || t.name)}</button>`;
   const row = (label, inner, note) => `<div class="srow"><div class="slab">${label}${note ? `<small>${note}</small>` : ''}</div><div class="sctl">${inner}</div></div>`;
+  const yn = (k, a, b) => `<div class="opts">${opt(k, '1', a, S[k] ? '1' : '')}${opt(k, '', b, S[k] ? '1' : '')}</div>`;
   return `<div class="sethead"><h2>Settings</h2><form method="dialog"><button class="sx" aria-label="Close">✕</button></form></div>
+  <section><h3>Layout</h3>
+    ${row('Layout', `<div class="opts">${opt('layout', 'desk', 'Desk', S.layout)}${opt('layout', 'focus', 'Focus', S.layout)}${opt('layout', 'folio', 'Folio', S.layout)}${opt('layout', 'classic', 'Classic', S.layout)}</div>`, {desk: 'Ayah list, reading and lecture side by side.', focus: 'One thing at a time. Switch with the bar at the bottom.', folio: 'A manuscript page, with other tafaseer in the margin.', classic: 'The original design.'}[S.layout] || '')}
+    ${row('Theme', `<div class="opts">${opt('theme', 'auto', 'Match device', S.theme)}${opt('theme', 'light', 'Light', S.theme)}${opt('theme', 'dark', 'Dark', S.theme)}</div>`)}
+    ${S.layout === 'desk' ? row('Ayah list', yn('rail', 'Show', 'Hide'), 'Down the left side, on wide screens.') + row('Lecture panel', yn('lecDock', 'Keep open', 'Only when I ask'), 'Docked on the right, on wide screens.') : ''}
+  </section>
   <section><h3>Ayah</h3>
     ${row('Translations', `<div class="pills">${TRC().filter(t => t.lang === 'en').map(pill).join('')}</div><div class="pills ur">${TRC().filter(t => t.lang === 'ur').map(pill).join('')}</div>`, 'Shown under the Arabic. Pick any.')}
     ${row('Word by word', `<div class="opts">${opt('wv', 'off', 'Off', S.wv)}${opt('wv', 'tap', 'Tap a word', S.wv)}${opt('wv', 'grid', 'Under each word', S.wv)}</div>`)}
@@ -308,9 +404,9 @@ function settingsPanel() {
   </section>
   <section><h3>Appearance</h3>
     ${row('Text size', `<div class="opts"><button data-fs="-1" aria-label="Smaller text">A−</button><span class="fsv">${Math.round(S.fs * 100)}%</span><button data-fs="1" aria-label="Larger text">A+</button></div>`)}
-    ${row('Theme', `<div class="opts">${opt('theme', 'auto', 'Match device', S.theme)}${opt('theme', 'light', 'Light', S.theme)}${opt('theme', 'dark', 'Dark', S.theme)}</div>`)}
   </section>
-  <p class="sfoot">Saved in this browser. <button class="lnk" id="srcBtn">Sources and licences</button></p>`;
+  <section><h3>Your notes and lectures</h3>${row('Backup', `<div class="lacts"><button class="tool2 q" id="expBtn">Export to a file</button><label class="tool2 q">Import a file<input type="file" id="impFile" accept=".json,application/json" hidden></label></div>`, SYNC.user ? 'They also sync to your account.' : 'Kept in this browser. Export a copy now and then, or to move them to another device.')}</section>
+  <p class="sfoot">Settings are saved in this browser. <button class="lnk" id="srcBtn">Sources and licences</button></p>`;
 }
 function trPicker() { return ''; }
 /* Study drawer: extra material, one tab at a time */
@@ -432,7 +528,7 @@ const siteURL = (s, a, t) => location.href.split('#')[0] + `#/${s}/${a}${t ? '/'
 const sName = n => (surahInfo(n) || {}).name || 'Surah ' + n;
 
 /* ---------- personal notes on each ayah ---------- */
-let NOTES = store('ct-notes') || {};
+let NOTES = store('ct-notes') || {}, NOTE_TS = store('ct-notes-ts') || {};
 const noteKey = () => M ? `${M.n}:${S.ayah}` : '';
 const asbParas = t => t.split(/(?<=[".”]\s?"?)\s+(?=[A-Z‘'][^.]{0,140}?(?:informed us|reported that|related that|related to us|reported from|narrated|informed me))/).filter(Boolean);
 function asbabBlock(A) {
@@ -491,8 +587,11 @@ let CLIP = null;
 
 /* ---------- lectures ---------- */
 let LEC = store('ct-lectures') || {cur: 0, list: [{title: 'My lecture', clips: []}]};
-const lec = () => LEC.list[LEC.cur] || (LEC.cur = 0, LEC.list[0] ||= {title: 'My lecture', clips: []});
-const saveLec = () => store('ct-lectures', LEC);
+const lec = () => LEC.list[LEC.cur] || (LEC.cur = 0, LEC.list[0] ||= {id: newId(), ts: 0, title: 'My lecture', clips: []});
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+LEC.list.forEach(l => { l.id ||= newId(); l.ts ||= 0; }); LEC.gone ||= {};
+const saveLecRaw = () => store('ct-lectures', LEC);
+const saveLec = () => { const l = lec(); l.ts = Date.now(); SYNC.mark('l', l.id); saveLecRaw(); };   // the current lecture changed
 function addClip(c) { lec().clips.push({...c, id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), note: ''}); saveLec(); render(); toast(`Added to “${lec().title}” (${lec().clips.length})`); }
 function lecPanel() {
   const L = lec(), cs = L.clips;
@@ -559,12 +658,13 @@ let FIND = {q: '', scope: 'surah', taf: '', res: null, busy: false, done: 0, tot
 function findPanel() {
   const opts = CAT.tafsirs.map(t => `<option value="${t.key}"${FIND.taf === t.key ? ' selected' : ''}>${esc(t.name)}</option>`).join('');
   let res = '';
-  if (FIND.busy) res = `<p class="loading">Searching… ${FIND.done} of ${FIND.total} texts</p>`;
-  else if (FIND.res) res = FIND.res.length ? `<p class="fcount">${FIND.res.length >= 300 ? 'First 300' : FIND.res.length} result${FIND.res.length === 1 ? '' : 's'}</p><ol class="fres">${FIND.res.map((r, i) => `<li><button data-fr="${i}"><span class="fh">${esc(REG(r.t).name)} · ${esc(sName(r.s))} ${r.s}:${r.ayat[0]}${r.ayat.length > 1 ? '–' + r.ayat[r.ayat.length - 1] : ''}</span><span class="fx${r.ar ? ' ar' : ''}"${r.ar ? ' dir="rtl" lang="ar"' : ''}>${r.snip}</span></button></li>`).join('')}</ol>` : `<p class="fcount">No matches.</p>`;
+  const total = FIND.ids ? FIND.ids.length : FIND.res ? FIND.res.length : 0;
+  if (FIND.busy && !(FIND.res && FIND.res.length)) res = `<p class="loading">Searching…${FIND.total ? ` ${FIND.done} of ${FIND.total} texts` : ''}</p>`;
+  else if (FIND.res) res = FIND.res.length || FIND.busy ? `<p class="fcount">${FIND.ids ? `${total} result${total === 1 ? '' : 's'}${total > FIND.res.length ? `, showing ${FIND.res.length}` : ''}` : `${FIND.res.length >= 300 ? 'First 300' : FIND.res.length} result${FIND.res.length === 1 ? '' : 's'}`}</p>${FIND.note ? `<p class="srcnote">${esc(FIND.note)}</p>` : ''}<ol class="fres">${FIND.res.map((r, i) => `<li><button data-fr="${i}"><span class="fh">${esc(REG(r.t).name)} · ${esc(sName(r.s))} ${r.s}:${r.ayat[0]}${r.ayat.length > 1 ? '–' + r.ayat[r.ayat.length - 1] : ''}</span><span class="fx${r.ar ? ' ar' : ''}"${r.ar ? ' dir="rtl" lang="ar"' : ''}>${r.snip == null ? '<i class="ld">Loading the passage…</i>' : r.snip}</span></button></li>`).join('')}</ol>${FIND.busy ? '' : FIND.ids && FIND.res.length < FIND.ids.length ? '<p><button class="tool2" id="fMore">Show more</button></p>' : ''}` : `<p class="fcount">No matches.</p>${FIND.note ? `<p class="srcnote">${esc(FIND.note)}</p>` : ''}`;
   return `<div class="sethead"><h2>Search the tafaseer</h2><form method="dialog"><button class="sx" aria-label="Close">✕</button></form></div>
   <form class="fform" id="findForm"><input id="findQ" type="search" value="${esc(FIND.q)}" placeholder="English or Arabic, e.g. rashad, Dajjal, الرقيم" aria-label="Search text" autocomplete="off">
   <div class="frow"><div class="opts">${opt('fscope', 'surah', M ? 'This surah' : 'This surah', FIND.scope)}${opt('fscope', 'all', 'All surahs', FIND.scope)}</div><select id="findT" aria-label="Which tafsir"><option value="">All tafaseer</option>${opts}</select><button class="tool2" type="submit">Search</button></div></form>
-  <div class="fbody">${res}<p class="srcnote">Arabic search ignores vowel marks and hamza forms. English search ignores accents.</p></div>`;
+  <div class="fbody">${res}<p class="srcnote">Finds passages that contain all your words, in any order. Arabic ignores vowel marks, hamza forms and the prefixes و ف ال; English ignores accents and case. A word also matches longer words that start with it.</p></div>`;
 }
 function snippet(text, idx, len, isAr) {
   const a = Math.max(0, idx - 90), b = Math.min(text.length, idx + len + 110);
@@ -578,7 +678,69 @@ function findIn(text, q, isAr) {   // returns [index, length] in the original te
   const st = map[j]; let e2 = map[j + q.length - 1] + 1; while (e2 < text.length && (strip.test(text[e2]) || /[\u0300-\u036f]/.test(text[e2]))) e2++;
   return [st, e2 - st];
 }
+/* fast search: the build writes a word index (data/sidx/), so a search fetches a few small files */
+let SIDX = null; const SHARD = {};
+const arStem = t => { if (t.length > 3 && 'وف'.includes(t[0])) t = t.slice(1); if (t.startsWith('الله') || t.startsWith('لله')) return t; for (const p of ['بال', 'كال', 'فال', 'وال', 'لل', 'ال']) if (t.startsWith(p) && t.length - p.length >= 2) return t.slice(p.length); return t; };
+const shardName = t => String([...t.slice(0, 2)].reduce((h, c) => (h * 31 + c.codePointAt(0)) % 1000003, 0) % 128);   // same as tools/search_index.py
+function qWords(raw) {
+  const ar = (arNorm(raw).match(/[\u0621-\u064A]+/g) || []).map(arStem).filter(t => t.length >= 2);
+  const en = (enNorm(raw).match(/[a-z0-9]+/g) || []).filter(t => t.length >= 2);
+  return [...new Set([...ar, ...en])];
+}
+function locate(id) {
+  const F = SIDX.files; let lo = 0, hi = F.length - 1;
+  while (lo < hi) { const m = (lo + hi + 1) >> 1; if (F[m][2] <= id) lo = m; else hi = m - 1; }
+  const [n, key, base, counts] = F[lo]; let k = id - base, si = 0;
+  while (si < counts.length && k >= counts[si]) { k -= counts[si]; si++; }
+  return {n, key, si, k, a: F[lo][4][si], fi: lo};
+}
+async function idxSearch(raw) {
+  if (!SIDX) { try { SIDX = await getJSON('data/sidx/files.json'); } catch (e) { return null; } }
+  const all = qWords(raw), common = all.filter(w => SIDX.common.includes(w)), words = all.filter(w => !SIDX.common.includes(w));
+  FIND.note = common.length ? `Very common words are left out of the search: ${common.join(', ')}.` : '';
+  if (!words.length) return null;
+  let hit = null;
+  for (const w of words) {
+    const name = shardName(w), sh = await (SHARD[name] ||= getJSON(`data/sidx/s/${name}.json`).catch(() => ({})));
+    const ids = new Set();
+    for (const t in sh) if (t === w || (w.length >= 3 && t.startsWith(w))) { let v = 0; for (const d of sh[t]) { v += d; ids.add(v); } }
+    hit = hit ? new Set([...hit].filter(i => ids.has(i))) : ids;
+    if (!hit.size) break;
+  }
+  const inSurah = FIND.scope === 'all' || !M ? null : M.n;
+  const ord = CAT.tafsirs.map(t => t.key), L = [...hit].map(id => [id, locate(id)]).filter(([, l]) => (inSurah == null || l.n === inSurah) && (!FIND.taf || l.key === FIND.taf));
+  L.sort((x, y) => x[1].n - y[1].n || x[1].a - y[1].a || ord.indexOf(x[1].key) - ord.indexOf(y[1].key) || x[0] - y[0]);   // by surah, then ayah, then tafsir
+  return L.map(x => x[0]);
+}
+function fillSnip(r, words, isAr) {
+  const s = (TAF[`${r.s}/${r.t}`] || [])[r.si]; if (!s) { r.snip = ''; return; }
+  const x = s.paras.flatMap(p => p.segs)[r.k]; if (!x) { r.snip = ''; return; }
+  for (const [txt, a] of isAr ? [[x[0], true], [x[1], false]] : [[x[1], false], [x[0], true]])
+    for (const w of words) { const f = findIn(txt, w, a); if (f) { r.snip = snippet(txt, f[0], f[1]); r.ar = a; return; } }
+  const txt = (isAr ? x[0] : x[1]) || x[0] || x[1] || ''; r.snip = esc(txt.slice(0, 200)) + (txt.length > 200 ? '…' : ''); r.ar = isAr ? !!x[0] : !x[1];
+}
+async function showMore() {
+  const isAr = /[\u0600-\u06FF]/.test(FIND.q), words = qWords(FIND.q).filter(w => !(SIDX && SIDX.common.includes(w))).sort((a, b) => b.length - a.length), gen = FIND.gen;
+  const add = FIND.ids.slice(FIND.res.length, FIND.res.length + 50).map(locate).map(l => ({s: l.n, t: l.key, si: l.si, ayat: (l.a ? [l.a] : []), k: l.k, ar: isAr, snip: null}));
+  FIND.res.push(...add); FIND.busy = true; drawFind();          // references show at once; snippets fill in as each tafsir arrives
+  const byFile = {}; add.forEach(r => (byFile[`${r.s}/${r.t}`] ||= []).push(r));
+  await Promise.all(Object.entries(byFile).map(async ([id, rs]) => {
+    if (!TAF[id]) { const [n, k] = id.split('/'); try { TAF[id] = (await getJSON(`data/${pad3(+n)}/${k}.json`)).secs; } catch (e) { TAF[id] = []; } }
+    if (FIND.gen !== gen) return;
+    rs.forEach(r => { const s = TAF[id][r.si]; if (s) r.ayat = s.ayat; fillSnip(r, words, isAr); }); drawFind();
+  }));
+  if (FIND.gen === gen) { FIND.busy = false; drawFind(); }
+}
 async function runFind() {
+  const raw = FIND.q.trim(); if (raw.length < 2) return;
+  FIND = {...FIND, busy: true, done: 0, total: 0, res: null, ids: null, note: '', gen: (FIND.gen || 0) + 1}; drawFind();
+  const ids = await idxSearch(raw).catch(() => null);
+  if (ids === null) return runScan();
+  FIND.ids = ids; FIND.res = [];
+  if (!ids.length) { FIND.busy = false; return drawFind(); }
+  return showMore();
+}
+async function runScan() {
   const raw = FIND.q.trim(); if (raw.length < 2) return;
   const isAr = /[\u0600-\u06FF]/.test(raw), q = isAr ? arNorm(raw) : enNorm(raw);
   const surahs = FIND.scope === 'all' || !M ? CAT.surahs.filter(s => s.available).map(s => s.n) : [M.n];
@@ -602,6 +764,173 @@ async function runFind() {
 function drawFind() { const d = $('#findDlg'); if (!d.open) return; const sc = d.querySelector('.fbody') ? d.querySelector('.fbody').scrollTop : 0, f = document.activeElement && document.activeElement.id === 'findQ';
   d.innerHTML = findPanel(); if (f) { const i = $('#findQ'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); } if (d.querySelector('.fbody')) d.querySelector('.fbody').scrollTop = sc; }
 
+/* ---------- sync: notes and lectures across devices (only where the site has a backend) ----------
+   The browser copy stays the working copy. Each note (per ayah) and each lecture carries the time it
+   was last changed; the newer copy wins, item by item. Deletions are kept as markers so they spread too.
+   Sites without a backend (GitHub Pages, the preview) never load any of this beyond one failed request. */
+const SYNC = {
+  auth: {},
+  sb: null, user: null, state: 'off', last: store('ct-sync-last') || null, err: '', timer: null, busy: false,
+  dirty: (() => { const d = store('ct-dirty') || {}; return {n: new Set(d.n || []), l: new Set(d.l || [])}; })(),
+  since: store('ct-sync-since') || {},
+  saveDirty() { store('ct-dirty', {n: [...this.dirty.n], l: [...this.dirty.l]}); },
+  mark(kind, key) { this.dirty[kind].add(key); this.saveDirty(); if (this.user) { clearTimeout(this.timer); this.timer = setTimeout(() => this.run(), 1500); } this.badge(); },
+  badge() { const b = $('#acctBtn'); if (!b) return; b.dataset.st = !this.user ? 'out' : this.err ? 'err' : (this.dirty.n.size || this.dirty.l.size || this.busy) ? 'pending' : 'ok'; },
+  async start() {
+    let cfg; try { const r = await fetch('api/config', {cache: 'no-store'}); if (!r.ok) return; cfg = await r.json(); } catch (e) { return; }
+    if (!cfg.supabaseUrl || !cfg.supabaseAnonKey) return;
+    this.auth = cfg.auth || {};   // {google, email}: extra sign-in options the site owner has switched on
+    if (!window.supabase) await new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = 'assets/vendor/supabase.js'; sc.onload = ok; sc.onerror = no; document.head.appendChild(sc); }).catch(() => null);
+    if (!window.supabase) return;
+    this.sb = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {auth: {flowType: 'pkce', detectSessionInUrl: true, persistSession: true, autoRefreshToken: true}});
+    $('#acctBtn').hidden = false; this.state = 'on';
+    this.sb.auth.onAuthStateChange((ev, session) => {
+      const was = this.user && this.user.id; this.user = session ? session.user : null;
+      if (/[?&](code|error)=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash);   // tidy the address after a sign-in link
+      if (ev === 'PASSWORD_RECOVERY') { ACCT.view = 'newpw'; openAcct(); }
+      if (this.user && this.user.id !== was) { this.adopt(); setTimeout(() => this.run(), 0); }
+      this.badge(); drawAcct();
+    });
+    const {data} = await this.sb.auth.getSession(); this.user = data.session ? data.session.user : null;
+    if (this.user) { this.adopt(); this.run(); }
+    this.badge();
+    setInterval(() => { if (this.user && document.visibilityState === 'visible') this.run(); }, 45000);
+    addEventListener('visibilitychange', () => { if (this.user && document.visibilityState === 'visible') this.run(); });
+    addEventListener('online', () => this.user && this.run());
+  },
+  adopt() {   // first sign-in on this browser (or a different account): send everything here, untouched items as oldest
+    if (store('ct-sync-user') === this.user.id) return;
+    store('ct-sync-user', this.user.id); this.since = {}; store('ct-sync-since', {});
+    for (const k of Object.keys(NOTES)) { NOTE_TS[k] ||= 1; this.dirty.n.add(k); }
+    for (const l of LEC.list) if (l.clips.length || l.ts || l.title !== 'My lecture') { l.ts ||= 1; this.dirty.l.add(l.id); }
+    store('ct-notes-ts', NOTE_TS); saveLecRaw(); this.saveDirty();
+  },
+  async run() {
+    if (!this.sb || !this.user || this.busy) return; this.busy = true; this.badge();
+    try { await this.push(); await this.pull(); this.err = ''; this.last = Date.now(); store('ct-sync-last', this.last); }
+    catch (e) { this.err = navigator.onLine === false ? 'You’re offline. Changes will sync when you’re back.' : (e && e.message) || 'Sync failed.'; }
+    this.busy = false; this.badge(); drawAcct();
+    if (this.dirty.n.size || this.dirty.l.size) { clearTimeout(this.timer); this.timer = setTimeout(() => this.run(), 1500); }
+  },
+  async push() {
+    const nk = [...this.dirty.n].slice(0, 400), lk = [...this.dirty.l].slice(0, 80);
+    if (!nk.length && !lk.length) return;
+    const notes = nk.map(k => ({k, body: NOTES[k] || '', deleted: !(NOTES[k] || '').trim(), ts: NOTE_TS[k] || Date.now()}));
+    const lectures = lk.map(id => { const l = LEC.list.find(x => x.id === id); return l ? {id, title: l.title, clips: l.clips, deleted: false, ts: l.ts || Date.now()} : {id, title: '', clips: [], deleted: true, ts: LEC.gone[id] || Date.now()}; });
+    const {error} = await this.sb.rpc('sync_push', {p_notes: notes, p_lectures: lectures});
+    if (error) throw new Error(error.message);
+    notes.forEach(x => { if ((NOTE_TS[x.k] || 0) <= x.ts) this.dirty.n.delete(x.k); });       // unless it changed again meanwhile
+    lectures.forEach(x => { const l = LEC.list.find(y => y.id === x.id); if (!l || l.ts <= x.ts) this.dirty.l.delete(x.id); });
+    this.saveDirty();
+  },
+  async pull() {
+    let changed = false;
+    for (const t of ['notes', 'lectures']) {
+      const since = this.since[t] || '1970-01-01T00:00:00Z';
+      const {data, error} = await this.sb.from(t).select('*').gt('updated_at', since).order('updated_at', {ascending: true}).limit(1000);
+      if (error) throw new Error(error.message);
+      for (const r of data || []) {
+        if (t === 'notes') changed = this.takeNote(r.k, r.deleted ? '' : r.body, +r.ts) || changed;
+        else changed = this.takeLecture(r.id, r.deleted ? null : {title: r.title, clips: r.clips}, +r.ts) || changed;
+        if (!this.since[t] || r.updated_at > this.since[t]) this.since[t] = r.updated_at;
+      }
+    }
+    store('ct-sync-since', this.since);
+    if (changed) { store('ct-notes', NOTES); store('ct-notes-ts', NOTE_TS); saveLecRaw(); render(); }
+  },
+  takeNote(k, body, ts) {
+    if ((NOTE_TS[k] || 0) >= ts) { if ((NOTE_TS[k] || 0) > ts) this.dirty.n.add(k); return false; }
+    if (document.activeElement && document.activeElement.id === 'noteBox' && document.activeElement.dataset.nk === k) return false;   // you're typing here
+    if ((body || '').trim()) NOTES[k] = body; else delete NOTES[k]; NOTE_TS[k] = ts; this.dirty.n.delete(k); return true;
+  },
+  takeLecture(id, v, ts) {
+    const i = LEC.list.findIndex(x => x.id === id), l = LEC.list[i];
+    const mine = l ? l.ts : LEC.gone[id] || 0;
+    if (mine >= ts) { if (mine > ts) this.dirty.l.add(id); return false; }
+    if (!v) { if (l) { LEC.list.splice(i, 1); if (LEC.cur >= LEC.list.length) LEC.cur = 0; } LEC.gone[id] = ts; }
+    else if (l) Object.assign(l, v, {ts});
+    else {
+      const e = LEC.list.findIndex(x => !x.clips.length && !x.ts && x.title === 'My lecture');   // drop this browser's empty starter lecture
+      if (e >= 0 && LEC.list.length === 1) LEC.list.splice(e, 1);
+      LEC.list.push({id, ...v, ts}); delete LEC.gone[id];
+    }
+    if (!LEC.list.length) LEC.list.push({id: newId(), ts: 0, title: 'My lecture', clips: []});
+    if (LEC.cur >= LEC.list.length) LEC.cur = 0;
+    this.dirty.l.delete(id); return true;
+  },
+};
+
+/* account dialog */
+const ACCT = {view: 'main', msg: '', err: '', busy: false};
+function openAcct() { const d = $('#acctDlg'); drawAcct(true); if (!d.open) d.showModal(); }
+function drawAcct(force) {
+  const d = $('#acctDlg'); if (!d || (!d.open && !force)) return;
+  const U = SYNC.user, f = document.activeElement && d.contains(document.activeElement) ? document.activeElement.id : null;
+  const vals = {}; d.querySelectorAll('input').forEach(i => vals[i.id] = i.value);
+  const msg = (ACCT.err ? `<p class="aerr" role="alert">${esc(ACCT.err)}</p>` : '') + (ACCT.msg ? `<p class="amsg" role="status">${esc(ACCT.msg)}</p>` : '');
+  let body;
+  if (ACCT.view === 'newpw') body = `<p>Choose a new password.</p><form class="aform" id="aNewPw"><label>New password<input id="aPw2" type="password" autocomplete="new-password" minlength="8" required></label><button class="tool2" ${ACCT.busy ? 'disabled' : ''}>Save password</button></form>`;
+  else if (U) {
+    const pend = SYNC.dirty.n.size + SYNC.dirty.l.size;
+    body = `<p>Signed in as <b>${esc(U.email || 'your account')}</b>.</p>
+      <p class="sub">${SYNC.err ? esc(SYNC.err) : SYNC.busy ? 'Syncing…' : pend ? `${pend} change${pend > 1 ? 's' : ''} waiting to sync.` : SYNC.last ? `Your notes and lectures are in sync (last checked ${new Date(SYNC.last).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})}).` : 'Ready.'}</p>
+      <div class="lacts"><button class="tool2" id="aSync">Sync now</button><button class="tool2 q" id="aOut">Sign out</button></div>
+      <details class="adel"><summary>Change password</summary><form class="aform" id="aChPw"><label>New password<input id="aPw3" type="password" autocomplete="new-password" minlength="8" required></label><button class="tool2" ${ACCT.busy ? 'disabled' : ''}>Save new password</button></form></details>
+      <label class="chk2"><input type="checkbox" id="aWipe"> When I sign out, also remove my notes and lectures from this browser</label>
+      <details class="adel"><summary>Delete my account</summary><p class="sub">This deletes your account and every note and lecture stored with it, on all devices' synced copies. The copy in this browser stays unless you remove it. This can't be undone.</p><button class="tool2 danger" id="aDel" ${ACCT.busy ? 'disabled' : ''}>Delete my account</button></details>`;
+  } else if (ACCT.view === 'reset') body = `<p>We'll email you a link to choose a new password.</p><form class="aform" id="aReset"><label>Email<input id="aEmail" type="email" autocomplete="email" required></label><button class="tool2" ${ACCT.busy ? 'disabled' : ''}>Send reset link</button></form><p><button class="lnk" data-av="main">Back</button></p>`;
+  else body = `<p>Sign in to keep your notes and lectures in step across your devices. Reading needs no account.</p>
+      ${SYNC.auth.google ? `<button class="tool2 gbtn" id="aGoogle" ${ACCT.busy ? 'disabled' : ''}>Continue with Google</button>
+      <div class="aor"><span>or with email</span></div>` : ''}
+      <form class="aform" id="aPwForm"><label>Email<input id="aEmail" type="email" autocomplete="email" required></label><label>Password<input id="aPw" type="password" autocomplete="current-password" minlength="8"></label>
+      <div class="lacts"><button class="tool2" data-am="in" ${ACCT.busy ? 'disabled' : ''}>Sign in</button><button class="tool2 q" data-am="up" ${ACCT.busy ? 'disabled' : ''}>Create account</button></div></form>
+      ${SYNC.auth.email ? '<p class="sub"><button class="lnk" id="aLink">Email me a sign-in link instead</button> · <button class="lnk" data-av="reset">Forgot password?</button></p>' : '<p class="sub">New here? Type an email and a password, then <b>Create account</b>. There is no password reset by email yet, so keep your password somewhere safe, and export a backup of your notes now and then (Settings).</p>'}
+      <p class="srcnote">Your notes are stored with Supabase and only you can read them. Passwords need at least 8 characters.</p>`;
+  d.innerHTML = `<div class="sethead"><h2>${U ? 'Your account' : 'Sign in'}</h2><form method="dialog"><button class="sx" aria-label="Close">✕</button></form></div><section class="abody">${msg}${body}</section>`;
+  d.querySelectorAll('input').forEach(i => { if (vals[i.id] != null && i.type !== 'checkbox') i.value = vals[i.id]; });
+  if (f && $('#' + f)) $('#' + f).focus();
+}
+const redirectTo = () => location.origin + location.pathname;
+async function acct(fn, ok) { ACCT.busy = true; ACCT.err = ''; ACCT.msg = ''; drawAcct(); try { const r = await fn(); if (r && r.error) throw r.error; if (ok) ACCT.msg = ok; } catch (e) { ACCT.err = (e && e.message) || 'Something went wrong.'; } ACCT.busy = false; drawAcct(); }
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const em = () => ($('#aEmail') || {}).value || '', pw = () => ($('#aPw') || {}).value || '';
+  if (b.id === 'acctBtn') { ACCT.view = 'main'; ACCT.err = ACCT.msg = ''; return openAcct(); }
+  if (b.dataset.av) { e.preventDefault(); ACCT.view = b.dataset.av; ACCT.err = ACCT.msg = ''; return drawAcct(); }
+  if (b.id === 'aGoogle') return acct(() => SYNC.sb.auth.signInWithOAuth({provider: 'google', options: {redirectTo: redirectTo()}}));
+  if (b.dataset.am) { e.preventDefault(); const form = $('#aPwForm'); if (!form.reportValidity()) return; if (pw().length < 8) { ACCT.err = 'Passwords need at least 8 characters.'; return drawAcct(); }
+    if (b.dataset.am === 'in') return acct(() => SYNC.sb.auth.signInWithPassword({email: em(), password: pw()}));
+    return acct(async () => { const r = await SYNC.sb.auth.signUp({email: em(), password: pw(), options: {emailRedirectTo: redirectTo()}}); if (!r.error && !r.data.session) ACCT.msg = 'Check your email to confirm your account, then come back here.'; return r; }); }
+  if (b.id === 'aLink') { e.preventDefault(); const i = $('#aEmail'); if (!i.reportValidity()) return; return acct(() => SYNC.sb.auth.signInWithOtp({email: em(), options: {emailRedirectTo: redirectTo()}}), 'Check your email for a sign-in link. Open it on this device.'); }
+  if (b.id === 'aSync') return SYNC.run();
+  if (b.id === 'aOut') { const wipe = $('#aWipe') && $('#aWipe').checked; return acct(async () => { await SYNC.run(); const r = await SYNC.sb.auth.signOut(); if (wipe) { NOTES = {}; NOTE_TS = {}; LEC = {cur: 0, list: [{id: newId(), ts: 0, title: 'My lecture', clips: []}], gone: {}}; store('ct-notes', NOTES); store('ct-notes-ts', NOTE_TS); saveLecRaw(); } store('ct-sync-user', null); SYNC.dirty = {n: new Set(), l: new Set()}; SYNC.saveDirty(); render(); return r; }, wipe ? 'Signed out and removed from this browser.' : 'Signed out. Your notes stay in this browser.'); }
+  if (b.id === 'aDel') { if (!confirm('Delete your account and all synced notes and lectures? This can’t be undone.')) return;
+    return acct(async () => { const {data} = await SYNC.sb.auth.getSession(); const r = await fetch('api/delete-account', {method: 'POST', headers: {Authorization: 'Bearer ' + data.session.access_token}}); if (!r.ok) throw new Error('The account could not be deleted. Try again later.'); await SYNC.sb.auth.signOut(); store('ct-sync-user', null); }, 'Your account has been deleted.'); }
+});
+document.addEventListener('submit', e => {
+  if (e.target.id === 'aPwForm') { e.preventDefault(); $('#aPwForm [data-am=in]').click(); }
+  if (e.target.id === 'aReset') { e.preventDefault(); return acct(() => SYNC.sb.auth.resetPasswordForEmail(($('#aEmail') || {}).value, {redirectTo: redirectTo()}), 'If that email has an account, a reset link is on its way.'); }
+  if (e.target.id === 'aChPw') { e.preventDefault(); const v = $('#aPw3').value; return acct(async () => { const r = await SYNC.sb.auth.updateUser({password: v}); if (!r.error) $('#aPw3').value = ''; return r; }, 'Password changed.'); }
+  if (e.target.id === 'aNewPw') { e.preventDefault(); return acct(async () => { const r = await SYNC.sb.auth.updateUser({password: $('#aPw2').value}); if (!r.error) ACCT.view = 'main'; return r; }, 'Password changed.'); }
+});
+
+/* export / import: a backup file of notes and lectures, merged by the same newest-wins rule */
+function exportData() {
+  const blob = new Blob([JSON.stringify({app: 'comparative-tafseer', v: 1, exported: new Date().toISOString(), notes: NOTES, noteTimes: NOTE_TS, lectures: LEC.list, deletedLectures: LEC.gone}, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `comparative-tafseer-notes-${new Date().toISOString().slice(0, 10)}.json`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+async function importData(file) {
+  let d; try { d = JSON.parse(await file.text()); } catch (e) { return toast('That file isn’t a notes backup.'); }
+  if (!d || d.app !== 'comparative-tafseer') return toast('That file isn’t a notes backup from this site.');
+  let n = 0, l = 0;
+  for (const [k, body] of Object.entries(d.notes || {})) if (/^\d{1,3}:\d{1,3}$/.test(k) && SYNC.takeNote(k, String(body), +(d.noteTimes || {})[k] || 1)) { n++; SYNC.dirty.n.add(k); }
+  for (const x of d.lectures || []) if (x && x.id && Array.isArray(x.clips) && SYNC.takeLecture(String(x.id), {title: String(x.title || 'Lecture'), clips: x.clips}, +x.ts || 1)) { l++; SYNC.dirty.l.add(String(x.id)); }
+  store('ct-notes', NOTES); store('ct-notes-ts', NOTE_TS); saveLecRaw(); SYNC.saveDirty(); if (SYNC.user) SYNC.run(); render();
+  toast(n || l ? `Imported ${n} note${n === 1 ? '' : 's'} and ${l} lecture${l === 1 ? '' : 's'}.` : 'Nothing new in that file.');
+}
+document.addEventListener('click', e => { if (e.target.closest('#expBtn')) exportData(); });
+document.addEventListener('change', e => { if (e.target.id === 'impFile' && e.target.files[0]) { importData(e.target.files[0]); e.target.value = ''; } });
+
 /* ---------- routing ---------- */
 function parseHash() {
   const h = location.hash;
@@ -617,7 +946,7 @@ async function route() {
   const info = surahInfo(r.surah);
   if (!info || !info.available) { location.replace('#/'); return; }
   S.surah = r.surah;
-  if (r.taf && REG(r.taf)) { S.taf = r.taf; S.mode = 'read'; }
+  if (r.taf && REG(r.taf)) { S.taf = r.taf; S.mode = 'read'; S.fview = 'read'; }
   S.ayah = Math.max(1, Math.min(r.ayah || S.last[r.surah] || 1, info.ayat));
   if (!M || M.n !== r.surah) {
     render();
@@ -638,11 +967,17 @@ document.addEventListener('click', e => {
   if (b.dataset.ca) { const c = CLIP; $('#clipbar').hidden = true; window.getSelection().removeAllRanges(); if (!c) return;
     if (b.dataset.ca === 'copy') { copyText(clipText(c)).then(ok => toast(ok ? 'Copied with citation' : 'Copy failed: your browser blocked it')); return; }
     return addClip(c); }
-  if (b.id === 'lecBtn') { S.lecOpen = !S.lecOpen; if (S.lecOpen) S.studyOpen = false; return render(); }
-  if (b.id === 'lecClose') { S.lecOpen = false; return render(); }
+  if (b.dataset.fv) { S.fview = 'ayah'; render(); window.scrollTo({top: 0}); return; }
+  if (b.dataset.fm) { const was = S.fview; S.fview = 'read'; S.mode = b.dataset.fm; render(); window.scrollTo({top: was === 'ayah' ? $('main').offsetTop - 20 : Math.min(scrollY, $('main').offsetTop - 20), behavior: 'smooth'}); return; }
+  if (b.dataset.dk === 'study') { S.studyOpen = !S.studyOpen; if (S.studyOpen) S.lecOpen = false; return render(); }
+  if (b.dataset.dk === 'prev') return go(S.ayah - 1);
+  if (b.dataset.dk === 'next') return go(S.ayah + 1);
+  if (b.dataset.dk === 'lec') { S.lecOpen = !S.lecOpen; if (S.lecOpen) S.studyOpen = false; return render(); }
+  if (b.id === 'lecBtn') { if (S.layout === 'desk' && S.surah != null && innerWidth >= 1280) { S.lecDock = !(dockOn()); S.lecOpen = false; S.studyOpen = false; } else { S.lecOpen = !S.lecOpen; if (S.lecOpen) S.studyOpen = false; } return render(); }
+  if (b.id === 'lecClose') { if (dockOn()) S.lecDock = false; S.lecOpen = false; return render(); }
   if (b.id === 'lecAyah' && M) { const A = M.ayat[S.ayah - 1]; return addClip({kind: 'ayah', s: M.n, a: A.n, ayar: A.ar, aytr: ayahTrText(A)}); }
-  if (b.id === 'lecNew') { LEC.list.push({title: 'Lecture ' + (LEC.list.length + 1), clips: []}); LEC.cur = LEC.list.length - 1; saveLec(); render(); const t = $('#lecTitle'); if (t) { t.focus(); t.select(); } return; }
-  if (b.id === 'lecDel') { if (!confirm(`Delete “${lec().title}” and its ${lec().clips.length} item(s)? This can't be undone.`)) return; LEC.list.splice(LEC.cur, 1); LEC.cur = 0; if (!LEC.list.length) LEC.list.push({title: 'My lecture', clips: []}); saveLec(); return render(); }
+  if (b.id === 'lecNew') { LEC.list.push({id: newId(), ts: 0, title: 'Lecture ' + (LEC.list.length + 1), clips: []}); LEC.cur = LEC.list.length - 1; saveLec(); render(); const t = $('#lecTitle'); if (t) { t.focus(); t.select(); } return; }
+  if (b.id === 'lecDel') { if (!confirm(`Delete “${lec().title}” and its ${lec().clips.length} item(s)? This can't be undone.`)) return; const gone = LEC.list.splice(LEC.cur, 1)[0]; LEC.gone[gone.id] = Date.now(); SYNC.mark('l', gone.id); LEC.cur = 0; if (!LEC.list.length) LEC.list.push({id: newId(), ts: 0, title: 'My lecture', clips: []}); saveLecRaw(); return render(); }
   if (b.dataset.cm) { const [i, d] = b.dataset.cm.split(':'), cs = lec().clips; if (d === 'x') cs.splice(+i, 1); else { const j = +i + +d; [cs[i], cs[j]] = [cs[j], cs[i]]; } saveLec(); return render(); }
   if (b.id === 'lecCopy') { copyText(lecMarkdown()).then(ok => toast(ok ? 'Lecture copied as text' : 'Copy failed: your browser blocked it')); return; }
   if (b.id === 'lecPrint') return printLecture();
@@ -651,14 +986,15 @@ document.addEventListener('click', e => {
   if (b.id === 'presX') return endPresent();
   if (b.id === 'notesCopy') { copyText(allNotesText()).then(ok => toast(ok ? 'All notes copied' : 'Copy failed: your browser blocked it')); return; }
   if (b.id === 'findBtn') { const d = $('#findDlg'); d.innerHTML = findPanel(); d.showModal(); $('#findQ').focus(); return; }
+  if (b.id === 'fMore') { showMore(); return; }
   if (b.dataset.o === 'fscope') { FIND.scope = b.dataset.v; return drawFind(); }
-  if (b.dataset.fr) { const r = FIND.res[+b.dataset.fr]; $('#findDlg').close(); S.mode = 'read'; S.taf = r.t; S.flash = {t: r.t, k: r.k}; const h = `#/${r.s}/${r.ayat[0]}`; if (location.hash === h) render(); else location.hash = h; return; }
+  if (b.dataset.fr) { const r = FIND.res[+b.dataset.fr]; $('#findDlg').close(); S.mode = 'read'; S.fview = 'read'; S.taf = r.t; S.flash = {t: r.t, k: r.k}; const h = `#/${r.s}/${r.ayat[0]}`; if (location.hash === h) render(); else location.hash = h; return; }
   if (b.id === 'setBtn') { const d = $('#setDlg'); d.innerHTML = settingsPanel(); d.showModal(); return; }
   if (b.dataset.fs) { S.fs = Math.min(1.5, Math.max(.8, +(S.fs + (+b.dataset.fs) * .1).toFixed(2))); return render(); }
   if (b.id === 'studyBtn') { S.studyOpen = !S.studyOpen; return render(); }
   if (b.id === 'studyClose') { S.studyOpen = false; return render(); }
   if (b.dataset.st) { S.study = b.dataset.st; S.hadPages = 1; S.refPage = 1; return render(); }
-  if (b.dataset.o) { S[b.dataset.o] = b.dataset.o === 'roots' ? !!b.dataset.v : b.dataset.v; return render(); }
+  if (b.dataset.o) { S[b.dataset.o] = ['roots', 'rail', 'lecDock'].includes(b.dataset.o) ? !!b.dataset.v : b.dataset.v; if (b.dataset.o === 'layout') $('#rail').dataset.s = ''; return render(); }
   if (b.dataset.trk) { const k = b.dataset.trk, sel = trSel(); S.tr = TRC().map(t => t.key).filter(x => x === k ? !sel.includes(k) : sel.includes(x)); return render(); }
   if (b.dataset.w !== undefined && M) {
     const x = M.ayat[S.ayah - 1].w[+b.dataset.w]; if (!x) return;
@@ -671,7 +1007,7 @@ document.addEventListener('click', e => {
   if (b.id === 'hadMore') { S.hadPages = (S.hadPages || 1) + 1; return render(); }
   if (b.dataset.rp) { S.refPage = Math.max(1, (S.refPage || 1) + +b.dataset.rp); return render(); }
   if (b.id === 'srcBtn') { if ($('#setDlg').open) $('#setDlg').close(); const d = $('#srcDlg'); d.querySelector('.body').innerHTML = sources(); d.showModal(); return; }
-  if (b.dataset.topic !== undefined) { S.topic = +b.dataset.topic; S.mode = 'topics'; render(); window.scrollTo({top: $('main').offsetTop - 60}); return; }
+  if (b.dataset.topic !== undefined) { S.topic = +b.dataset.topic; S.mode = 'topics'; S.fview = 'read'; render(); window.scrollTo({top: $('main').offsetTop - 60}); return; }
   if (b.id === 'prev') return go(S.ayah - 1);
   if (b.id === 'next') return go(S.ayah + 1);
   const seg = b.closest('.seg');
@@ -704,7 +1040,7 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => {
   if (PRES) { if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); PRES.i = Math.min(PRES.slides.length - 1, PRES.i + 1); drawSlide(); } else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); PRES.i = Math.max(0, PRES.i - 1); drawSlide(); } else if (e.key === 'Escape') endPresent(); return; }
   if (e.target.closest('input,textarea,select') || S.surah == null) return; if (e.key === 'ArrowLeft') go(S.ayah + 1); if (e.key === 'ArrowRight') go(S.ayah - 1); if (e.key === 'Escape') { if (!$('#pop').hidden) $('#pop').hidden = true; else if (S.studyOpen || S.lecOpen) { S.studyOpen = S.lecOpen = false; render(); } } });
-document.addEventListener('input', e => { if (e.target.id === 'sfind') $('#allgrid').innerHTML = allGrid(e.target.value); });
+document.addEventListener('input', e => { if (e.target.id === 'rfind') { const q = enNorm(e.target.value.trim()); $('#rail').querySelectorAll('li').forEach(li => { const a = li.firstElementChild; li.hidden = !!q && a.dataset.ra !== q && !enNorm(a.textContent).includes(q); }); return; } if (e.target.id === 'sfind') $('#allgrid').innerHTML = allGrid(e.target.value); });
 document.addEventListener('change', async e => {
   if (e.target.id === 'ayahSel') return go(+e.target.value);
   if (e.target.id === 'surahSel') { location.hash = e.target.value ? `#/${e.target.value}` : '#/'; return; }
@@ -718,6 +1054,7 @@ document.addEventListener('change', async e => {
 $('#setDlg').addEventListener('click', e => { if (e.target.id === 'setDlg') e.target.close(); });
 $('#goto').addEventListener('submit', e => { e.preventDefault(); const n = +$('#gotoIn').value; if (M && n >= 1 && n <= M.ayat.length) { $('#gotoIn').value = ''; go(n); } });
 addEventListener('hashchange', route);
+let rzT = null; addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => { if (CAT) render(); }, 200); });
 addEventListener('scroll', () => { $('#pop').hidden = true; $('#clipbar').hidden = true; }, {passive: true});
 let selT = null;
 document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(() => {
@@ -727,19 +1064,20 @@ document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = 
   const c = rowClip(row, txt.replace(/\s+/g, ' ')); if (c) clipBar(c, sel.getRangeAt(0).getBoundingClientRect());
 }, 350); });
 document.addEventListener('input', e => {
-  if (e.target.id === 'noteBox') { const k = e.target.dataset.nk; NOTES[k] = e.target.value; if (!NOTES[k].trim()) delete NOTES[k]; store('ct-notes', NOTES); const sv = $('#noteStat'); if (sv) sv.innerHTML = noteStat(true); $('#studyBtn').classList.toggle('dot', !!(NOTES[noteKey()] || '').trim()); }
+  if (e.target.id === 'noteBox') { const k = e.target.dataset.nk; NOTES[k] = e.target.value; if (!NOTES[k].trim()) delete NOTES[k]; NOTE_TS[k] = Date.now(); store('ct-notes', NOTES); store('ct-notes-ts', NOTE_TS); SYNC.mark('n', k); const sv = $('#noteStat'); if (sv) sv.innerHTML = noteStat(true); $('#studyBtn').classList.toggle('dot', !!(NOTES[noteKey()] || '').trim()); }
   if (e.target.dataset.cn !== undefined) { lec().clips[+e.target.dataset.cn].note = e.target.value; saveLec(); }
   if (e.target.id === 'lecTitle') { lec().title = e.target.value || 'Untitled lecture'; saveLec(); }
   if (e.target.id === 'findQ') FIND.q = e.target.value;
 });
 document.addEventListener('change', e => {
-  if (e.target.id === 'lecSel') { LEC.cur = +e.target.value; saveLec(); render(); }
-  if (e.target.id === 'lecNotes') { LEC.withNotes = e.target.checked; saveLec(); }
+  if (e.target.id === 'lecSel') { LEC.cur = +e.target.value; saveLecRaw(); render(); }
+  if (e.target.id === 'phMerge') { S.phMerge = e.target.checked; return render(); }
+  if (e.target.id === 'lecNotes') { LEC.withNotes = e.target.checked; saveLecRaw(); }
   if (e.target.id === 'findT') FIND.taf = e.target.value;
 });
 document.addEventListener('submit', e => { if (e.target.id === 'findForm') { e.preventDefault(); FIND.q = $('#findQ').value; runFind(); } });
 $('#findDlg').addEventListener('click', e => { if (e.target.id === 'findDlg') e.target.close(); });
-addEventListener('storage', e => { if (e.key === 'ct-lectures') { LEC = store('ct-lectures') || LEC; render(); } if (e.key === 'ct-notes') { NOTES = store('ct-notes') || {}; render(); } });
+addEventListener('storage', e => { if (e.key === 'ct-lectures') { LEC = store('ct-lectures') || LEC; LEC.gone ||= {}; render(); } if (e.key === 'ct-notes') { NOTES = store('ct-notes') || {}; NOTE_TS = store('ct-notes-ts') || {}; render(); } });
 
 function notice(force) {
   const F = CAT.site.firstVisit; if (!F) return;
@@ -763,7 +1101,7 @@ getJSON('data/catalog.json').then(c => {
   CAT = c;
   $('#foot').innerHTML = (c.site.notice ? `<p class="fnotice">${esc(c.site.notice)}</p>` : '') + (c.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('') + `<p><button class="lnk" data-notice="1">Scope and limitations</button> · <button class="lnk" id="srcBtn">Sources and licences</button></p>`;
   $('#strip').innerHTML = `<span>Academic research aid · Tafsir English is AI-assisted and unverified · Not a source of religious rulings</span><button class="lnk" data-notice="1">Details</button>`;
-  notice();
+  notice(); SYNC.start();
   if (!location.hash) {                          // open straight into the only surah, or the last one read
     const av = c.surahs.filter(s => s.available);
     const n = S.surah && av.find(s => s.n === S.surah) ? S.surah : av.length === 1 ? av[0].n : null;

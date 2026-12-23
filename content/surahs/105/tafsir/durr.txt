@@ -1,21 +1,36 @@
 ### 1
 > يُجْمع على فُيول وفِيَلَة في الكثرة، وأَفْيال في القلة.
-
+= [Al-fīl, the elephant,] has the plurals fuyūl and fiyala for many, and afyāl for few.
 > قوله: {أَلَمْ تَرَ} : هذه قراءةُ الجمهورِ، أعني فتحَ الراءِ، وحَذْفُ الألفِ للجزم.
+= His words {a-lam tara}: this is the reading of the majority, that is, with fatḥa on the rāʾ, the alif being dropped for the jussive.
 > وقرأ «السُّلَمِيُّ» تَرْ «بسكونِ الراءِ كأنه لم يَعْتَدَّ بحَذْفِ الألفِ كقولِهم:» لم أُبَلْهُ «وقرأ أيضاً» تَرْءَ «بسكونِ الراءِ وهمزةٍ مفتوحةٍ وهو الأصلُ و» كيف «مُعَلِّقَةٌ للرؤيةِ، وهي منصوبةٌ بفعلٍ بعدها.
+= Al-Sulamī read "tar", with sukūn on the rāʾ, as if he did not count the dropping of the alif [and made the verb jussive again], as in their saying "lam ubal-hu". He also read "tarʾa", with sukūn on the rāʾ and a hamza with fatḥa, which is the original form. Kayfa suspends the verb of seeing [from governing], and it is accusative by the verb after it.
+~ {Al-fīl}: plurals fuyūl, fiyala, afyāl. {A-lam tara} ("have you not seen") is the jussive of tarā with its alif dropped; al-Sulamī's rare readings "tar" and "tarʾa" (the original hamza) are noted. {Kayfa} ("how") stops "see" from governing directly and is itself the object of "dealt".
 
 ### 3
 > قوله: {أَبَابِيلَ} : نعتٌ لطير، لأنَّه اسمُ جمعٍ. وأبابيل قيل: لا واحدَ له كأساطير وعَباديد، وقيل: واحدُهُ إبَّوْل كعِجَّوْل. وقيل: إبَّال وقيل: إبِّيْل مثلَ سِكِّين. وحكى الرقاشي أنه سُمع إبَّالة بالتشديد. وحكى الفراء إبالة مخففة. والأبابيل: الجماعات شيئاً بعد شيء.
+= His words {abābīl}: an adjective of ṭayr, because [ṭayr] is a collective noun. Of abābīl it has been said that it has no singular, like asāṭīr and ʿabādīd; it has also been said that its singular is ibbawl, like ʿijjawl; or ibbāl; or ibbīl, like sikkīn. Al-Raqāshī reported that ibbāla, with doubling, was heard, and al-Farrāʾ reported ibāla, without doubling. Al-abābīl are groups, one after another.
 > وقال الشاعر: ٤٦٤٤ - طريقٌ وَجبَّارٌ رِواءٌ أصولُهُ … عليه أبابيلٌ من الطيرِ تَنْعَبُ وقد يُسْتعارُ لغيرِ الطَيْرِ كقولِه: ٤٦٤٥ - كادَتْ تُهَدُّ مِنَ الأصوات راحلتي … إذ سالَتِ الأرضُ بالجُرْدِ الأبابيلِ
+= The poet said: (4644) A road, and a tall palm whose roots are well watered … over which flocks (abābīl) of birds are croaking. It may be borrowed for things other than birds, as in his words: (4645) My mount was almost shaken apart by the noise … when the land flowed with short-haired horses in troops (al-abābīl).
+~ {Abābīl}: "in flocks", one group after another; it describes the birds. Its singular is disputed (perhaps it has none), and poets also use it of horses in troops.
 
 ### 4
 > قوله: {تَرْمِيهِم} : صفةٌ لطير. والعامَّةُ «تَرْميهم» بالتأنيثِ.
+= His words {tarmīhim}: an adjective of ṭayr. The majority read "tarmīhim" with the feminine [prefix tāʾ].
 > وأبو حنيفة وابن يعمر وعيسى وطلحةُ بالياءِ مِنْ أسفلُ، وهما واضحتان؛ لأنَّ اسمَ الجمعِ يُذَكَّرُ ويُؤَنَّثُ ومِنَ التأنيث قولُه: ٤٦٤٦ -..........................
+= Abū Ḥanīfa, Ibn Yaʿmar, ʿĪsā and Ṭalḥa read it with the yāʾ [yarmīhim]. Both are clear, because a collective noun may be masculine or feminine. Of the feminine are his words: (4646) …
 > … كالطَّيْرِ تَنْجو مِنْ الشُّؤْبوب ذي البَرَدِ وقيل: الضميرُ ل «ربُّك» أي: يَرْميهم رَبُّك. و «مِنْ سِجِّيل» صفةٌ لحِجارة.
+= … like birds (al-ṭayr) escaping (tanjū) from a downpour with hail. It has also been said that the pronoun refers to "your Lord", that is, your Lord pelted them. Min sijjīl is an adjective of ḥijāra.
 > «وكعَصْفٍ» هو المفعولُ الثاني للجَعْلِ معنى التَّصييرِ. وفيه مبالغةٌ حسنة.
+= Ka-ʿaṣfin is the second object of jaʿala in the sense of "making into". There is a fine hyperbole in it:
 > لم يَكْفِه أَنْ جَعَله أهونَ شيءٍ في الزَّرْع، وهو ما لا يُجْدي طائلاً، حتى جَعَله رَجيعاً.
+= it was not enough for Him to make them the least valuable thing in a crop, what is of no use at all, until He made them dung [ʿaṣf eaten and passed out].
+~ {Tarmīhim} ("pelting them") is read with tāʾ by most, or yāʾ by a few, since "birds" may be masculine or feminine; or the pelter is "your Lord". "Like eaten straw (ka-ʿaṣfin maʾkūl)" is the second object of "made them", an intensification: not just chaff but chaff that has been eaten.
 
 ### 5
 > " وكعَصْفٍ " هو المفعولُ الثاني للجَعْلِ معنى التَّصييرِ. وفيه مبالغةٌ حسنة.
+= Ka-ʿaṣfin is the second object of jaʿala in the sense of "making into". There is a fine hyperbole in it:
 > لم يَكْفِه أَنْ جَعَله أهونَ شيءٍ في الزَّرْع، وهو ما لا يُجْدي طائلاً، حتى جَعَله رَجيعاً.
+= it was not enough for Him to make them the least valuable thing in a crop, what is of no use at all, until He made them dung [ʿaṣf eaten and passed out].
+~ (The same note on "like eaten straw", repeated at the source for ayah 5.)
 

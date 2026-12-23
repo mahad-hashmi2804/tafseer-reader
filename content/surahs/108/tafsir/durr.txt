@@ -1,41 +1,69 @@
 ### 1
 > قوله: {أَعْطَيْنَاكَ} : قرأ الحسن وابنُ محيصن وطلحة والزعفراني «اَنْطَيْناك» قال الرازيُّ والتبريزيُ: «أبدلَ من العين نوناً، فإنْ عَنَيا البدلَ الصناعيَّ فليس بمُسَلَّمٍ؛ لأنَّ كلاً من المادتَيْنِ مستقلةٌ بنفسِها بدليلِ كمال تَصْريفِهما، وإنْ عَنَيا بالبدلِ أنَّ هذه وقعَتْ موقعَ هذه لغةً فقريبٌ، ولا شك أنها لغةٌ ثابتةٌ.
+= His words {aʿṭaynāka}: al-Ḥasan, Ibn Muḥayṣin, Ṭalḥa and al-Zaʿfarānī read "anṭaynāka". Al-Rāzī and al-Tabrīzī said: "The ʿayn was changed to nūn." If they meant a technical substitution, that is not granted, because each of the two roots stands on its own, as shown by the complete conjugation of both; if they meant that this word occurs in place of that one as a dialect, that is close [to the truth], and there is no doubt it is an established dialect.
 > قال التبريزي:» هي لغةُ العربِ العاربةِ مِنْ أُوْلي قُرَيْشٍ «وفي الحديث عنه صلَّى الله عليه وسلَّم:» اليدُ العليا المُنْطِيَةُ، واليدُ السفلى المُنْطاة «وقال الشاعر - هو الأعشى-: ٤٦٥٨ - جِيادُك خيرُ جيادِ الملُوك … تُصان الجِلالَ وتُنْطِي الشَّعيرا والكَوْثر: فَوْعَل من الكَثْرَةِ، وصفُ مبالغةٍ في المُفْرِطِ الكثرةِ.
+= Al-Tabrīzī said: "It is the dialect of the pure Arabs, of the earliest of Quraysh." In the hadith from him ﷺ: "The upper hand is the giving one (al-munṭiya), and the lower hand is the one given to (al-munṭāh)." The poet, al-Aʿshā, said: (4658) Your horses are the best of kings' horses … they are kept in coverings and given (tunṭā) barley. Al-kawthar is fawʿal from al-kathra (abundance), an intensive description of what is exceedingly abundant.
 > قال الشاعر: ٤٦٥٩ - وأنت كثيرُ با بنَ مروانَ طَيِّبٌ … وكان ابوكَ ابنَ العَقائلِ كَوْثَرا وسُئِلَتْ أعرابيَّةٌ عن ابنها: بمَ آبَ ابْنُكِ؟ فقالت:» آب بكَوْثَرٍ «أي: بخيرٍ كثيرٍ.
+= The poet said: (4659) And you are much [good], Ibn Marwān, and good … and your father, son of noble women, was abundant (kawthar). A Bedouin woman was asked about her son: "With what did your son return?" She said: "He returned with a kawthar", that is, with much good.
+~ {Aʿṭaynāka} ("We have given you") is also read anṭaynāka, an old dialect (as in the hadith "the upper hand is the giving one"). {Al-kawthar} is an intensive form of kathra, "abundance": overflowing good (a Bedouin mother said her son "came back with a kawthar").
 
 ### 2
 > قوله: {وانحر} : أمرٌ من النَّحْر وهو الإِبِلِ بمنزلة الذَّبْحِ في البقر والغنم.
+= His words {wa-nḥar}: a command from al-naḥr, which for camels is like slaughter (dhabḥ) for cattle and sheep.
 > وقيل: اجعَلْ يديك عند نَحْرِك أو تحت نَحْرِك في الصلاة والشانِئُ: المُبْغِضُ. يُقال: شَنَأه يَشْنَؤُه، أي: أَبْغَضَه. وقد تقدَّم في المائدة.
+= It has also been said: place your hands at your upper chest (naḥr), or below it, in prayer. Al-shāniʾ is the one who hates; one says shanaʾahu yashnaʾuhu, that is, he hated him. This was mentioned in al-Māʾida.
+~ {Wa-nḥar}: "and sacrifice" (camels are slaughtered at the throat, naḥr); some take it as placing the hands on the upper chest in prayer. {Shāniʾ}: one who hates.
 
 ### 3
 > قوله: {هُوَ الأبتر} : يجوزُ أَنْ يكونَ «هو» مبتدأً، و «الأبترُ» خبرُه والجملةُ خبرُ «إنَّ»، وأَنْ يكون فصلاً وقال أبو البقاء: «أو توكيدٌ» وهو غَلَطٌ منه لأنَّ المُظْهَرَ لا يُؤَكِّدُ بالمضمر.
+= His words {huwa l-abtar}: huwa may be a subject with al-abtar its predicate, the sentence being the predicate of inna; or it may be a separating pronoun. Abū l-Baqāʾ said: "or emphasis", which is a mistake on his part, because an explicit noun is not emphasised by a pronoun.
 > والأبترُ: الذي لا عَقِبَ له، وهو في الأصلِ الشيءُ المقطوع، مِنْ بَتَرَه، أي: قطعه. وحمارٌ ابترُ: لا ذَنَبَ له.
+= Al-abtar is one who has no posterity; originally it is the thing cut off, from batarahu, that is, he cut it. A ḥimār abtar is a donkey with no tail.
 > ورجلٌ أُباتِرٌ بضم الهمزة: قاطعُ رَحِمِه قال: ٤٦٦٠ - لَئيمٌ نَزَتْ في أَنْفِه خُنْزُوانَةٌ … على قَطْعِ ذي القربى أَحَدُّ أُباتِرُ وبَتِر هو بالكسرِ: انقطعَ ذَنَبُه.
+= A man is ubātir, with ḍamma on the hamza, who cuts off his kin. [The poet] said: (4660) A mean man, arrogance leaping up in his nose … quickest to cut off his relatives, a severer (ubātir). And batira, with kasra: its tail was cut off.
 > وقرأ العامة «شانِئَك» بالألفِ اسمُ فاعل بمعنى الحالِ أو الاستقبالِ أو الماضي. وقرأ ابن عباس «شَنِئَك» بغيرِ ألفٍ.
+= The majority read "shāniʾaka", with alif, an active participle meaning the present, the future or the past. Ibn ʿAbbās read "shaniʾaka" without alif.
 > فقيل: يجوزُ أَنْ يكونَ بناءَ مبالغةٍ كفَعَّال ومِفْعال.
-
+= It has been said that this may be an intensive form, like faʿʿāl and mifʿāl.
 > وقد أثبته سيبويهِ، وأنشد: ٤٦٦١ - حَذِرٌ أُموراً لا تَضِيرُ وآمِنُ … ما ليسَ مُنْجِيَه من الأقْدارِ وقال زيد الخيل: ٤٦٦٢ - أتاني أنهم مَزِقون عِرْضي … جِحاشٌ الكِرْمَلَيْنِ لها فَديدُ فإنْ كانَ بمعنى الحالِ أو الاستقبالِ فإضافتُه لمفعولِه مِنْ نصبٍ. وإن كان بمعنى المُضِيِّ فهي لا مِنْ نصبٍ.
+= Sībawayh established it [as governing an object], reciting: (4661) Wary (ḥadhirun) of things that do no harm, and secure … from what will not save him from the decrees. And Zayd al-Khayl said: (4662) It reached me that they tear (maziqūna) my honour … asses of al-Karmalayn, braying. If it means the present or future, its iḍāfa to its object is in place of an accusative; if it means the past, it is not.
 > وقيل: يجوزُ أن يكونَ مقصوراً مِنْ فاعِل كقولِهم: «بَرُّ وبارٌّ، وبَرِدٌ وبارِدٌ.
-
+= It has also been said that it may be a shortened form of fāʿil, as in their saying barr and bārr, barid and bārid.
 > قوله: {فَصَلِّ} الفاء للتعقيب والتسبيبِ، أي: تَسَبَّبَ عن هذه المِنَّةِ العظيمة وعَقَبها أَمْرُك بالتخَلِّي لعبادةِ المُنْعِمِ عليكَ وقَصْدِك إليه بالنَّحْرِ، لا كما تفعلُ قُرَيْشٌ مِنْ صَلاتِها ونَحْرِها لأصنامِها.
+= His words {fa-ṣalli}: the fāʾ is for sequence and causation, that is: as a result of this great favour, and following it, comes your command to devote yourself to worshipping the One who favoured you and to turn to Him with sacrifice, not as Quraysh do with their prayer and sacrifice to their idols.
 > وقال أهل العلم: قد احتوَتْ هذه السورةُ، على كونِها أَقْصَرَ سورةٍ في القرآن، على معانٍ بليغةٍ وأساليبَ بديعةٍ وهي اثنان وعشرون.
+= The scholars said: this sūra, despite being the shortest sūra in the Qurʾān, contains eloquent meanings and splendid styles, twenty-two in number.
 > الأول: دلالةُ استهلالِ السورةِ على أنه إعطاءٌ كثيرٌ من كثير. الثاني: إسنادُ الفعل للمتكلم المعظِّم نفسَه.
+= First: the opening of the sūra indicates that it is much given by One who has much. Second: attributing the act to the speaker who honours Himself [the plural "We"].
 > الثالث: إيرادُه بصيغةِ الماضي تحقيقاً لوقوعِه ك {أتى أَمْرُ الله} [النحل: ١]. الرابع: تأكيدُ الجملةِ ب إنَّ.
+= Third: giving it in the past tense to affirm that it will happen, like {The command of Allah has come} [al-Naḥl: 1]. Fourth: emphasising the sentence with inna.
 > الخامس: بناءُ الفعلِ على الاسمِ ليُفيدَ الإِسنادَ مرتين.
-
+= Fifth: building the verb on the noun, so that it gives the attribution twice.
 > السادس: الإِتيانُ بصيغةٍ تَدُلُّ على مبالغةِ الكثرةِ.
+= Sixth: using a form that indicates intense abundance.
 > السابع: حَذْفُ الموصوفِ بالكَوْثَر؛ لأنَّ في حَذْفِه مِنْ فَرْطِ الشِّياعِ والإِبهامِ ما ليس في إثباتِه.
+= Seventh: omitting what al-kawthar describes, because omitting it gives a breadth and vagueness that stating it does not.
 > الثامن: تعريفُه بأل الجنسيةِ الدالَّةِ على الاستغراق.
+= Eighth: making it definite with the generic al, which indicates totality.
 > التاسع: فاءُ التَّعْقيب، فإنَّها كما تقدَّم دالَّةٌ على التَّسْبيب، فإنَّ الإِنعامَ سببٌ للشُّكر والعبادةِ.
+= Ninth: the fāʾ of sequence, which, as mentioned, indicates causation, for favour is the cause of gratitude and worship.
 > العاشر: التَّعْريضُ بمَنْ كانَتْ صلاتُه ونَحْرُه لغيرِ اللَّهِ تعالى.
-
+= Tenth: the implied reference to those whose prayer and sacrifice were for other than Allah, exalted is He.
 > الحادي عشر: أنَّ الأمرَ بالصَّلاةِ إشارةٌ إلى الأعمالِ الدينية التي الصلاةُ قِوامُها وأفضلُها، والأمرُ بالنَّحْرِ إشارةٌ إلى الأعمالِ البدنيةِ التي النَّحْرُ أَسْناها.
+= Eleventh: the command to pray points to the religious works of which prayer is the pillar and the best, and the command to sacrifice points to the physical works of which sacrifice is the highest.
 > الثاني عشر: حَذْفُ متعلَّقِ» انحَرْ «إذ التقديرُ: فَصَلِّ لربِّك وانْحَرْ له.
+= Twelfth: omitting what "sacrifice" relates to, since the understood text is "so pray to your Lord and sacrifice to Him".
 > الثالثَ عشرَ: مراعاةُ السَّجْعِ فإنَّه من صناعةِ البديعِ العاري عن التَّكلُّفِ.
+= Thirteenth: observing the rhyme, which belongs to the art of embellishment, free of artifice.
 > الرابعَ عشرَ قوله: {رَبِّك} في الإِتْيان بهذه الصفةِ دونَ سائرِ صفاتِه الحسنى دلالةُ على أنَّه هو المُصْلحُ له المُرَبِّي لنِعَمِه فلا تلتمِسْ كلَّ خيرٍ إلاَّ منه.
+= Fourteenth: His words {rabbika}: using this attribute rather than His other beautiful attributes indicates that He is the one who sets him right and nurtures him with His favours, so seek no good except from Him.
 > الخامسَ عشرَ: الالتفاتُ من ضميرِ المتكلمِ إلى الغائب في قولِه:» لربِّك «السادسَ عشرَ: جَعْلُ الأمْرِ بتَرْكِ الاهتبالِ بشانِئيه للاستئناف، وجَعْلُه خاتمةً للإِعراضِ عن الشانىءِ، ولم يُسَمِّه ليشملَ كلَّ مَنْ اتَّصَفَ - والعياذُ بالله - بهذه الصفةِ القبيحة، وإن كان المرادُ به شخصاً مَعْنِيَّاً.
-
+= Fifteenth: the turn from the first person to the third in His words "li-rabbika". Sixteenth: making the command to disregard those who hate him a new sentence, and making it a conclusion to turning away from the hater; He did not name him, so that it would include everyone who has, Allah protect us, this ugly quality, even if a particular person is meant.
 > السابعَ عشرَ: التنبيُه بذِكْرِ هذه الصفةِ القبيحةِ على أنه لم يَتَّصِفْ إلاَّ بمجرَّدِ قيامِ الصفةِ به، مِنْ غير أَنْ يُؤَثِّرَ في مَنْ يَشْنَؤُه شيئاً البتةَ؛ لأنَّ مَنْ يَشْنَأُ شخصاً قد يُؤَثِّر فيه شَنَآنُه شيئاً.
+= Seventeenth: drawing attention, by mentioning this ugly quality, to the fact that he has it only as a quality in himself, without its affecting the one he hates at all; for one who hates someone may affect him somewhat with his hatred.
 > الثامنَ عشرَ: تأكيدُ الجملةِ ب «إنَّ» المُؤْذِنَةِ بتأكيدِ الخبرِ، ولذلك يتلقى بها القسمُ، وتقديرُ القسمِ يَصْلُح هنا، التاسعَ عشرَ: الإِتيانُ بضميرِ الفَصْلِ المؤْذِنِ بالاختصاصِ والتأكيدِ إنْ جَعَلْنا «هو» فصلاً، وإنْ جَعَلْناه مبتدأً فكذلك يُفيد التأكيدَ إذ يصيرُ الإِسنادُ مَرَّتَيْن العشرون: تعريفُ الأبترِ ب أل المُؤْذِنَةِ بالخصوصيَّةِ بهذه الصفةِ، كأنه قيل: الكامِلُ في هذه الصفةِ الحادي والعشرون: الإِتيانُ بصيغة أَفْعَل الدالَّةِ على التناهي في هذه الصفةِ.
+= Eighteenth: emphasising the sentence with inna, which signals emphasis of the statement; that is why an oath is answered with it, and supplying an oath is fitting here. Nineteenth: using the separating pronoun, which signals restriction and emphasis, if we make huwa a separating pronoun; and if we make it a subject, it likewise gives emphasis, since the attribution then occurs twice. Twentieth: making al-abtar definite with al, which signals that he is particularly marked by this quality, as if it were said: the one perfect in this quality. Twenty-first: using the form afʿal, which indicates the utmost degree in this quality.
 > الثاني والعشرون: إقبالُه على رسولِه عليه السلام بالخطاب مِنْ أول السورةِ إلى آخرها.
+= Twenty-second: His addressing His Messenger, upon him be peace, directly from the beginning of the sūra to its end.
+~ {Huwa l-abtar}: "he is the one cut off" (without posterity, from batr, cutting); huwa is a subject or a separating pronoun, not emphasis as Abū l-Baqāʾ said. Ibn ʿAbbās read shaniʾaka, an intensive form. The fāʾ of {fa-ṣalli} means "so, because of this favour, pray". The scholars count twenty-two points of eloquence in this shortest sūra, among them: "We" of majesty; the past tense to affirm the gift; the intensive kawthar with its described noun left open; prayer and sacrifice standing for all worship of heart and body, in contrast to idol-worship; "your Lord", the One who nurtures you; the unnamed hater; inna and the separating pronoun; and the address to the Prophet throughout.
 

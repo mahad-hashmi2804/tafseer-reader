@@ -1,63 +1,106 @@
 ### 2
 > [قوله] :{لاَ أَعْبُدُ مَا تَعْبُدُونَ} :«ما» في هذه السورةِ يجوزُ فيها وجهان، أحدُهما: أنها بمعنى الذي.
+= [His words] {lā aʿbudu mā taʿbudūn}: mā in this sūra may be taken in two ways. First, it means "that which".
 > فإنْ كان المرادُ الأصنامَ - كما في الأولى والثالثة - فالأمرُ واضحٌ لأنهم غيرُ عقلاءَ. و «ما» أصلُها أَنْ تكونَ لغيرِ العقلاءِ.
+= If what is meant is the idols, as in the first and third [occurrences], the matter is clear, because they are not rational beings, and mā is basically for non-rational things.
 > وإذا أُريد بها الباري تعالى، كما في الثانيةِ والرابعةِ، فاسْتَدَلَّ به مَنْ جوَّز وقوعَها على أولي العلمِ. ومَنْ مَنَعَ جَعَلَها مصدريةً.
+= When the Creator, exalted is He, is meant by it, as in the second and fourth, those who allow it to refer to rational beings have cited this as evidence; those who do not allow it make it a verbal-noun particle,
 > والتقديرُ: ولا أنتم عابدون عبادتي، أي: مثلَ عبادتي.
+= the understood text being "nor are you worshippers of my worship", that is, of worship like mine.
 > وقال أبو مسلم: «ما» في الأَوَّلَيْن بمعنى الذي، والمقصودُ المعبودُ و «ما» في الأخيرَيْن مصدريةٌ، أي: لا أَعْبُدُ عبادتَكم المبنيَّةَ على الشكِّ وتَرْكِ النظرِ، ولا أنتم تعبدون مثلَ عبادتي المبنيةِ على اليقين.
-
+= Abū Muslim said: mā in the first two means "that which", and what is meant is the one worshipped; and mā in the last two is a verbal-noun particle, that is, I do not worship with your worship, built on doubt and neglect of reflection, nor do you worship with worship like mine, built on certainty.
 > فتحصَّل مِنْ مجموعِ ذلك ثلاثةُ أقوالٍ: أنها كلَّها بمعنى الذي أو مصدريةٌ، أو الأُوْلَيان بمعنى الذي، والأَخيرتان مصدريَّتان ولِقائلٍ أَنْ يقولَ: لو قيل: بأنَّ الأولى والثالثةَ بمعنى الذي، والثانيةَ والرابعةَ مصدريةٌ، لكان حسناً حتى لا يَلْزَمَ وقوعُ «ما» على أولي العلمِ، وهو مقتضى قولِ مَنْ يمنعُ وقوعَها على أولي العلمِ كما تقدَّم.
+= So from all this there are three views: they all mean "that which"; or they are all verbal-noun particles; or the first two mean "that which" and the last two are verbal-noun particles. One might say: had it been said that the first and third mean "that which" and the second and fourth are verbal-noun particles, that would be good, so that mā would not have to refer to rational beings; and that is what follows from the view of those who do not allow it to refer to rational beings, as mentioned.
 > واختلف الناسُ: هل التَّكرارُ في هذه السورةِ للتأكيد أم لا؟
+= People differ over whether the repetition in this sūra is for emphasis or not;
 > وإذا لم يكنْ للتأكيدِ فبأيِّ طريقٍ حَصَلَتِ المغايرةُ حتى انتفى التأكيدُ؟
+= and if it is not for emphasis, in what way is there a difference [between the sentences] so that emphasis is excluded?
 > ولا بُدَّ مِنْ إيرادِ أقوالِهم في ذلك فقال جماعة: هو للتوكيدِ.
+= Their views on this must be given. A group said: it is for emphasis.
 > فقولُه {وَلاَ أَنَآ عَابِدٌ مَّا عَبَدتُّمْ} تأكيدٌ لقولِه {لاَ أَعْبُدُ مَا تَعْبُدُونَ} وقوله: {وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ} ثانياً توكيدٌ لقولِه {وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ} أولاً، ومثلُه قولُه {فَبِأَيِّ آلاء رَبِّكُمَا تُكَذِّبَانِ} [الرحمن: ١٣] و {وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ} [المرسلات: ١٥] في سورتَيْهما،
-
+= So His words {wa-lā ana ʿābidun mā ʿabadtum} emphasise His words {lā aʿbudu mā taʿbudūn}, and the second {wa-lā antum ʿābidūna mā aʿbud} emphasises the first {wa-lā antum ʿābidūna mā aʿbud}. Similar are His words {Which then of your Lord's favours will you two deny?} [al-Raḥmān: 13] and {Woe on that day to the deniers} [al-Mursalāt: 15] in their sūras,
 > و {كَلاَّ سَوْفَ تَعْلَمُونَ ثُمَّ كَلاَّ سَوْفَ تَعْلَمُونَ} [التكاثر: ٣٤] و {كَلاَّ سَيَعْلَمُونَ ثُمَّ كَلاَّ سَيَعْلَمُونَ} [النبأ: ٤٥].
+= and {No! You will come to know. Then no! You will come to know} [al-Takāthur: 3–4] and {No! They will come to know. Then no! They will come to know} [al-Nabaʾ: 4–5].
 > وفي الحديث: «فلا آذَنُ ثم لا آذَنُ، إنما فاطمةُ بَضْعَةٌ مني» قال الشاعر: ٤٦٦٣ - هَلاَّ سَأَلْتَ جنودَ كِنْ … دَةَ يومَ وَلَّوْا أين أَيْنا وقال آخر: ٤٦٦٤ - يا علقمَهْ يا عَلْقَمَهْ يا علقَمَهْ … خيرَ تميمٍ كلِّها وأكرمَهْ وقال آخر: ٤٦٦٥ - يا أقرعُ بنَ حابسٍ يا أقرعُ … إنك إن يُصْرَعْ أخوكَ تُصْرَعُ وقال آخر: ٤٦٦٦ - ألا يا اسْلَمي ثُمَّ اسْلَمي ثُمَّتَ اسْلَمي … ثلاثُ تحيَّاتٍ وإن لم تَكَلَّمِ وقال آخر: ٤٦٦٧ - يا
+= In the hadith: "I do not permit it, then I do not permit it; Fāṭima is only a part of me." The poet said: (4663) Did you not ask the troops of Kinda … on the day they fled: where, where [to]? Another said: (4664) O ʿAlqama, O ʿAlqama, O ʿAlqama … best of all Tamīm, and most noble. Another said: (4665) O Aqraʿ ibn Ḥābis, O Aqraʿ … if your brother is thrown down, you will be thrown down. Another said: (4666) Ah, be safe, then be safe, then be safe … three greetings, even if you do not speak. Another said: (4667) O
 > لَبَكْرٍ أَنْشِرُوا لي كُلَيْباً … يا لَبَكْرٍ أينَ أينَ الفِرارُ قالوا: والقرآنُ جاء على أساليبِ كلامِ العربِ.
+= Bakr, bring Kulayb back to life for me … O Bakr, where, where is the escape? They said: the Qurʾān came in the styles of Arab speech.
 > وفائدةُ التوكيد هنا قَطْعُ أَطْماعِ الكفارِ وتحقيقُ الإِخبارِ بموافاتِهم على الكفرِ، وأنّهم لا يُسْلِمون إبداً.
+= The benefit of the emphasis here is to cut off the hopes of the disbelievers and to confirm the news that they would die in disbelief and would never accept Islam.
 > وقال جماعةٌ: ليس للتوكيدِ فقال الأخفش: «لا أعبد الساعةَ ما تعبدون، ولا أنتم عابِدون السنةَ ما أعبدُ، ولا أنا عابدٌ في المستقبلِ ما عَبَدْتُمْ، ولا أنتم عابدون في المستقبلِ ما أعبد، فزال التوكيدُ، إذ قد تقيَّدَتْ كلُّ جملةٍ بزمانٍ غيرِ الزمانِ الآخر» انتهى.
-
+= A group said: it is not for emphasis. Al-Akhfash said: "I do not worship now what you worship, nor do you worship this year what I worship, nor will I worship in the future what you have worshipped, nor will you worship in the future what I worship. So the emphasis is removed, since each sentence is restricted to a time other than the other's." End of quotation.
 > وفيه نظرٌ كيف يُقَيِّدُ رسولُ الله صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَفْيَ عبادتِه لِما يَعْبُدون بزمانٍ، هذا لا يَصِحُّ.
+= This needs consideration: how could the Messenger of Allah ﷺ restrict his denial of worshipping what they worship to a time? That is not sound.
 > وفي الأسبابِ: أنهم سَأَلوه أَنْ يَعْبُدَ آلِهَتَهُم سنةً ويَعْبُدون إلهَه سنةً، فنزَلَتْ فكيف يَسْتقيم هذا؟
+= And in the occasions [of revelation it is reported] that they asked him to worship their gods for a year and they would worship his God for a year, and it was revealed; how then could this be right?
 > وجعل أبو مسلمٍ التغايُرَ بما قَدَّمْتُه عنه: وهو كونُ «ما» في الأوَّلَيْن بمعنى الذي، وفي الآخِرَيْنِ مصدريةً.
+= Abū Muslim made the difference by what I quoted from him: mā in the first two means "that which", and in the last two is a verbal-noun particle.
 > وفيه نظرٌ أيضاً: مِنْ حيث إنَّ التكرارَ إنما هو مِنْ حيث المعنى وهذا موجودٌ كيف قَدَّرَتْ «ما» وقال ابن عطية: «لَمَّا كان قولُه» لا أَعْبُدُ «محتمِلاً أَنْ يُرادَ به الآن ويبقى المستقبلُ منتظراً ما يكونُ فيه جاء البيانُ بقولِه {وَلاَ أَنَآ عَابِدٌ مَّا عَبَدتُّمْ} أي: أبداً وما حَيِيْتُ، ثم جاء قولُه {وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ} الثاني حَتْماً عليهم أنهم لا يُؤمنون أبداً كالذي كَشَف الغيبَ،
+= This too needs consideration, because the repetition is in meaning, and that remains however mā is taken. Ibn ʿAṭiyya said: "Since His words lā aʿbudu could mean now, leaving the future open as to what would happen in it, the clarification came with His words {wa-lā ana ʿābidun mā ʿabadtum}, that is, ever, as long as I live. Then came the second {wa-lā antum ʿābidūna mā aʿbud}, a decree upon them that they would never believe, like one who reveals the unseen,
 > كما قيل لنوح عليه السلام: {أَنَّهُ لَن يُؤْمِنَ مِن قَوْمِكَ إِلاَّ مَن قَدْ آمَنَ} [هود: ٣٦] فهذا معنى الترديدِ في هذه السورةِ وهو بارعُ الفصاحةِ، وليس بتَكْرارٍ فقط، بل فيه ما ذكْرَتُه».
-
+= as was said to Noah, upon him be peace: {None of your people will believe except those who have already believed} [Hūd: 36]. This is the meaning of the repetition in this sūra; it is of consummate eloquence, and not mere repetition; rather there is in it what I have mentioned."
 > وقال الزمخشريُّ: «لا أعبدُ أُريد به العبادةُ فيما يُسْتقبل؛ لأنَّ» لا «لا تدخُلُ إلاَّ على مضارع في معنى الاستقبال، كما أنَّ» ما «لا تدخُلُ إلاَّ على مضارعٍ في معنى الحال.
+= Al-Zamakhsharī said: "Lā aʿbudu means worship in the future, because lā enters only an imperfect with a future meaning, just as mā enters only an imperfect with a present meaning.
 > والمعنى: لا أفعلُ في المستقبل ما تَطْلبونه مني مِنْ عبادةِ آلهتِكم، ولا أنتم فاعلونَ فيه ما أَطْلُبُه منكم مِنْ عبادةِ إلهي، ولا أنا عابدٌ ما عبَدُتُمْ، أي: وما كنتُ قطُّ عابداً فيما سَلَفَ ما عبدتُمْ فيه، يعني ما عُهِدَ مني قَطُّ عبادةُ صنم في الجاهلية. فكيف ترجى مني في الإِسلامِ؟
+= The meaning is: I will not do in the future what you ask of me, namely worshipping your gods, nor will you do in it what I ask of you, namely worshipping my God. Wa-lā ana ʿābidun mā ʿabadtum, that is: and I was never in the past a worshipper of what you worshipped then; that is, I was never known to worship an idol in the Jāhiliyya, so how can it be hoped of me in Islam?
 > ولا أنتم عبادون ما أعبدُ، أي: وما عبَدْتُمْ في وقتٍ ما أنا على عبادتِه.
+= Wa-lā antum ʿābidūna mā aʿbud, that is: and you did not, at any time, worship what I worship.
 > فإنْ قلتَ: فهلاَّ قيل: ما عَبَدْتُ كما قيل ما عبدتُمْ.
+= If you say: then why was it not said 'mā ʿabadtu', as it was said 'mā ʿabadtum'?
 > قلت: لأنهم كانوا يَعْبُدون الأصنامَ قبل المَبْعَثِ، وهو لم يَكُنْ يعبدُ اللَّهَ تعالى في ذلك الوقتِ. فإن قلت: فلِمَ جاء على» ما «دونَ مَنْ؟
-
+= I say: because they worshipped idols before the mission, while he was not worshipping Allah, exalted is He, at that time. If you say: why did it come with mā rather than man?
 > قلت: لأنَّ المرادَ الصفةُ كأنه قيل: لا أعبدُ الباطلَ، ولا تعبدون الحقَّ.
+= I say: because the quality is meant, as if it were said: I do not worship falsehood, and you do not worship the truth.
 > وقيل: إن» ما «مصدريةٌ، أي: لا أعبد عبادتَكم ولا تعبُدون عبادتي» انتهى.
+= It has also been said that mā is a verbal-noun particle, that is: I do not worship with your worship, nor do you worship with mine." End of quotation.
 > يعني بقولِه «لأن المرادَ الصفةُ» يعني أنه أريدُ ب «ما» الوصفُ، وقد قَدَّمْتُ تحقيقَ هذا قريباً في سورةِ والشمس وضحاها، واعتراضَ الشيخِ عليه، والجوابَ عنه، وأصلُه في سورة النساء عند قوله: {فانكحوا مَا طَابَ لَكُمْ مِّنَ النسآء} [النساء: ٣].
+= By his words "because the quality is meant" he means that mā is meant to express description. I established this recently in Sūrat al-Shams wa-Ḍuḥāhā, with the Shaykh's objection to it and the answer, and its source is in Sūrat al-Nisāʾ at His words {then marry what (mā) seems good to you of the women} [al-Nisāʾ: 3].
 > وناقشه الشيخ هنا فقال: «أمَّا حَصْرُه في قولِه:» لأن «لا» لا تَدْخُل «إلى آخره.
+= The Shaykh disputed with him here, saying: "As for his restriction in his words 'because lā enters only' …
 > وفي قوله:» كما أن «ما» لا تَدْخُلُ «إلى آخرِه؛ فليس بصحيحٍ، بل ذلك غالِبٌ فيها لا مُتحتِّمٌ.
-
+= and in his words 'just as mā enters only' …, it is not correct; rather that is the usual case for them, not a necessity.
 > وقد ذكر النحاةُ دخولَ «لا» على المضارع يُرادُ به الحالُ، ودخول «ما» على المضارع يُراد به الاستقبالُ.
+= The grammarians have mentioned lā entering an imperfect meant for the present, and mā entering an imperfect meant for the future.
 > وذلك مذكورٌ في المبسوطات مِنْ كتب النحوِ، ولذلك لم يَذْكُرْ سيبويه ذلك بأداة الحصرِ إنما قال: «وتَكونُ» لا «نفياً لقولِه يَفْعَلُ ولم يقع الفعلُ» وقال: «وأمَّا» ما «فهي نفيٌ لقولِه: هو يفعلُ إذا كان في حالِ الفعل» فذكر الغالبَ فيهما.
+= That is mentioned in the extensive grammar books. That is why Sībawayh did not state it with a particle of restriction; he only said: 'lā is a negation of one's saying yafʿalu when the act has not happened', and said: 'as for mā, it is a negation of one's saying huwa yafʿalu when he is in the state of doing it'. So he mentioned what is usual for both.
 > وأمَّا قولُه، في قولِه: {وَلاَ أَنَآ عَابِدٌ مَّا عَبَدتُّمْ} أي: وما كنت قَطُّ عابداً فيما سلفَ ما عبدتُمْ فيه، فلا يَسْتقيم لأنَّ عباداً اسمُ فاعلٍ قد عَمِلَ في «ما عَبَدْتُمْ» فلا يُفَسَّر بالماضي إنما يُفَسَّر بالحالِ أو الاستقبالِ، وليس مذهبُه في اسمِ الفاعلِ مذهبَ الكسائي وهشام مِنْ جوازِ إعمالِه ماضياً.
+= As for his saying about His words {wa-lā ana ʿābidun mā ʿabadtum}, 'that is, I was never in the past a worshipper of what you worshipped then', that is not right, because ʿābid is an active participle governing mā ʿabadtum, so it cannot be explained as past; it can only be explained as present or future. His school on the active participle is not that of al-Kisāʾī and Hishām, who allow it to govern when past.
 > وأمَّا قولُه: «ولا أنتم عابدون ما أعبدُ»، أي: وما عَبَدْتُمْ في وقتٍ ما أنا على عبادتِه فعابِدون قد أعملَه في «ما أعبد» فلا يُفَسَّر بالماضي.
+= As for his saying 'wa-lā antum ʿābidūna mā aʿbud, that is, and you did not at any time worship what I worship', he made ʿābidūn govern mā aʿbud, so it cannot be explained as past.
 > وأمَّا قولُه «وهو لم يكن» إلى آخره فسوءُ أدبٍ على منصبِ النبوةِ، وغيرُ صحيح، لأنه صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لم يَزْلَ مُوَحِّداً لله تعالى، مُنَزِّهاً عن كلِّ ما لا يليق بجلالِه، مُجْتنباً لأصنامِهم، يقفُ على مشاعر أبيه إبراهيمَ عليه السلام ويَحُجُّ البيتَ، وهذه عبادةٌ، وأيُّ عبادةٍ أعظمُ مِنْ توحيدِ اللَّهِ تعالى ونَبْذِ أصنامِهم؟ ومعرفةُ اللَّهِ تعالى أعظمُ العباداتِ.
-
+= As for his saying 'while he was not …' etc., it is bad manners towards the station of prophethood, and incorrect, because he ﷺ was always a believer in the oneness of Allah, exalted is He, holding Him above all that does not befit His majesty, avoiding their idols, standing at the sites of his father Ibrāhīm, upon him be peace, and performing pilgrimage to the House. This is worship; and what worship is greater than affirming the oneness of Allah, exalted is He, and casting off their idols? Knowing Allah, exalted is He, is the greatest of acts of worship.
 > قال تعالى: {وَمَا خَلَقْتُ الجن والإنس إِلاَّ لِيَعْبُدُونِ} [الذاريات: ٥٦].
+= He, exalted is He, said: {I did not create the jinn and mankind except to worship Me} [al-Dhāriyāt: 56].
 > قال المفسِّرون: إلاَّ ليَعْرِفونِ، فسمى المَعْرِفَةَ بالله تعالى عبادةً «انتهى ما ناقَشَه به ورَدُّه عليه.
+= The commentators said: except to know Me; so He called knowledge of Allah, exalted is He, worship." End of what he disputed and his rejection.
 > ويُجابُ عن الأولِ: أنه بنى أمرَه على الغالبِ فلذلك أتى بالحَصْرِ وأمَّا ما حكاه عن سيبويهِ فظاهرُه معه حتى يقومَ دليلٌ على غيرِه.
+= The first point may be answered: he built his statement on the usual case, which is why he used restriction; as for what he reported from Sībawayh, its apparent sense is on his side until there is evidence otherwise.
 > وعن إعمالِه اسمَ الفاعل مُفَسِّراً له بالماضي بأنه على حكايةِ الحالِ كقوله تعالى: {وَكَلْبُهُمْ بَاسِطٌ ذِرَاعَيْهِ} [الكهف: ١٨] وقوله: {والله مُخْرِجٌ مَّا كُنْتُمْ تَكْتُمُونَ} [البقرة: ٧٢] نحوهُ.
+= And to his making the active participle govern while explaining it as past: that is by way of narrating a past state, as in His words, exalted is He, {and their dog stretching its forelegs} [al-Kahf: 18], and His words {and Allah was to bring out what you were concealing} [al-Baqara: 72], and the like.
 > وأمَّا قولُه:» كان مُوَحِّداً مُنَزِّهاً «فمُسَلَّمٌ. وقوله:» وهذه أعظمُ العباداتِ «مُسَلَّم أيضاً.
-
+= As for his saying "he was a believer in His oneness, holding Him above [all imperfection]", it is granted; and his saying "this is the greatest of acts of worship" is also granted.
 > ولكنَّ المرادَ في الآية عبادةٌ مخصوصةٌ، وهي الصلاةُ المخصوصةُ؛ لأنَّها يُقابِلُ بها ما كان المشركون يَفْعَلونه من سجودِهم لأصنامِهم وصلاتِهم لها، فقابَلَ هذا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بصَلاتِه للهِ تباركَ تعالى.
+= But what is meant in the ayah is a particular worship, namely the particular prayer, because it is set against what the polytheists used to do, prostrating to their idols and praying to them; he ﷺ set against this his prayer to Allah, blessed and exalted is He.
 > ولكنَّ نَفْيَ كلامِ الزمخشريِّ يُفْهِمُ أنه صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لم يكُنْ مُتعبِّداً قبل المبعَثِ، وهو مذهبٌ مرجوحٌ جداً ساقطُ الاعتبارِ؛ لأنَّ الأحاديث الصحيحة تَرُدُّه وهي: كان يتحنَّث، كان يتعبَّدُ، كان يصومُ، كان يطوفُ كان يَقفُ، ولم يقُلْ بخلافه إلاَّ شذوذٌ مِنْ الناسِ. وفي الجملةِ فالمسألةٌ خلافيةٌ. وإذا كان متعبِّداً فبأيِّ شَرْعٍ كان يتعبَّد؟ قيل: بشرعِ نوحٍ: وقيل: إبراهيم. وقيل: موسى.
+= Still, the denial in al-Zamakhsharī's words suggests that he ﷺ did not practise worship before the mission, which is a very weak view of no account, because the authentic hadiths refute it: he used to devote himself [in Ḥirāʾ], he used to worship, he used to fast, he used to circumambulate, he used to stand [at ʿArafa]; only a few odd people held otherwise. In short, the question is disputed. And if he worshipped, by which law did he worship? It has been said: by the law of Noah; it has been said: of Ibrāhīm; it has been said: of Moses;
 > وقيل: عيسى، ودلائلُ هذه في الأصولِ فلا نتعرَّضُ لها.
+= and it has been said: of Jesus. The proofs of these are in the works on principles, so we will not go into them.
 > ثم قال الشيخ: «والذي أَختارُ في هذه الجملِ أنه نفى عبادتَه في المستقبل؛ لأن الغالِبَ في» لا «أَنْ تنفي المستقبلَ، ثم عَطَفَ عليه {وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ} نَفْياً للمستقبلِ، على سبيل المقابلةِ.
+= Then the Shaykh said: "What I choose for these sentences is that He denied his worship in the future, because lā usually negates the future; then joined to it {wa-lā antum ʿābidūna mā aʿbud}, negating the future, by way of correspondence.
 > ثم قال: {وَلاَ أَنَآ عَابِدٌ مَّا عَبَدتُّمْ} نَفْياً للحال؛ لأنَّ اسمَ الفاعلِ العاملَ الحقيقةُ فيه دلالتُه على الحالِ، ثم عَطَفَ عليه {وَلاَ أَنتُمْ عَابِدُونَ مَآ أَعْبُدُ} نَفْياً للحال على سبيل المقابلةِ، فانتظم المعنى أنَّه عليه السلام لا يَعْبُدُ ما يعبدون حالاً ولا مستقبلاً. وهم كذلك إذ حَتَم الله تعالى موافاتَهم على الكفر.
-
+= Then He said {wa-lā ana ʿābidun mā ʿabadtum}, negating the present, because the literal sense of an active participle that governs is the present; then joined to it {wa-lā antum ʿābidūna mā aʿbud}, negating the present, by way of correspondence. So the meaning is ordered: he, upon him be peace, does not worship what they worship, now or in the future, and so are they, since Allah, exalted is He, decreed that they would die in disbelief.
 > ولَمَّا قال:» لا أعبدُ ما تبعدون «فأطلق» ما «على الأصنامِ قابلَ الكلام ب» ما «في قولِه» ما أعبد «وإنْ كان المرادُ بها اللَّهَ تعالى؛ لأنَّ المقابلةَ يسوغُ فيها ما لا يَسُوغ في الانفرادِ.
+= And since He said 'lā aʿbudu mā taʿbudūn', applying mā to the idols, He matched the words with mā in His words 'mā aʿbud', even though Allah, exalted is He, is meant by it; for correspondence allows what is not allowed on its own.
 > وهذا على مذهبِ مَنْ يقول: إنَّ» ما «لا تقع على آحادِ أولي العلمِ.
+= This is on the view of those who say mā does not refer to individual rational beings.
 > أمَّا مَنْ يُجَوِّزُ ذلك - وهو مذهبُ سيبويهِ - فلا يَحْتاج إلى الاستعذارِ بالتقابلِ» .
+= As for those who allow that, which is the view of Sībawayh, they need no excuse of correspondence."
+~ The repeated sentences of Sūrat al-Kāfirūn. Mā ("what") refers to the idols, and also to Allah (or makes a verbal noun, "worship like mine"), perhaps matched by correspondence. Is the repetition simply emphasis, as in "then no, you will know", in hadith and in poetry, cutting off the pagans' hopes? Or does each line differ: al-Akhfash by time (rejected: the Prophet would never limit his refusal to a time), Abū Muslim by meaning, Ibn ʿAṭiyya by "now" versus "ever", al-Zamakhsharī by future versus past? Abū Ḥayyān rebuts al-Zamakhsharī, especially his claim that the Prophet did not worship Allah before his mission; al-Samīn partly defends al-Zamakhsharī's grammar but agrees the Prophet always worshipped. Abū Ḥayyān's own view: the first pair denies the future, the second pair the present.
 
 ### 6
 > قوله: {لَكُمْ دِينُكُمْ وَلِيَ دِينِ} أتى بهاتَيْنِ الجملتين الإِثباتِيَّتَيْن بعد جملٍ منفيةٍ؛ لأنه لَمَّا كان الأهمُّ انتفاءَه عليه السلام مِنْ دينهم بدأ بالنفي في الجملِ السابقةِ بالمنسوبِ إليه، فلمَّا تحقَّقَ النفيُ رَجَعَ إلى خطابِهم بقولِه {لَكُمْ دِينُكُمْ وَلِيَ دِينِ} مهادنةً لهم، ثم نَسَخَ ذلك بالأمرِ بالقتال.
+= His words {lakum dīnukum wa-liya dīn}: He brought these two affirmative sentences after negative ones because, since the most important thing was his, upon him be peace, being clear of their religion, He began with negation in the previous sentences about what was attributed to him. When the negation was established, He returned to addressing them with His words {lakum dīnukum wa-liya dīn}, as a truce with them; then that was abrogated by the command to fight.
 > وفتح الياءَ مِنْ «لي» نافعٌ وهشامٌ وحفصٌ والبزيُّ بخلافٍ عنه، وأسكنها الباقون، وحَذَفَ ياءَ الإِضافةِ مِنْ «ديني» وقفاً ووَصْلاً السبعةُ وجمهور القراء، وأثبتها في الحالَيْن سلامٌ ويعقوب، وأمرُها واضحٌ ممَّا تقدَّم.
+= Nāfiʿ, Hishām, Ḥafṣ and al-Bazzī (with variation from him) gave the yāʾ of lī fatḥa [liya], and the rest made it quiescent. The seven and most readers dropped the possessive yāʾ of dīnī in pausing and continuing; Sallām and Yaʿqūb kept it in both. Its matter is clear from what was mentioned before.
+~ "To you your religion and to me mine": after the denials, two affirmations — al-Samīn takes it as a truce later superseded by the command to fight. Readings: liya / lī; dīn / dīnī.
 

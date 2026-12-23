@@ -1,58 +1,100 @@
 ### 1
 > قرأ الكسائي {أرَيْتَ} بسقوطِ الهمزةِ. وقد تقدَّم تحقيقُه في سورة الأنعام.
+= Al-Kisāʾī read {a-rayta}, dropping the hamza. This was established in Sūrat al-Anʿām.
 > وقال الزمخشري: «وليس بالاختيارِ؛ لأنَّ حَذْفَها مختصٌّ بالمضارعِ، ولم يَصِحَّ عن العرب» رَيْتَ «.
+= Al-Zamakhsharī said: "It is not the preferred reading, because dropping it belongs to the imperfect, and 'rayta' is not authentic from the Arabs.
 > والذي سَهَّلَ مِنْ أمرِها وقوعُ حرفِ الاستفهامِ في أولِ الكلامِ ونحوُه: ٤٦٥٦ - صاحِ هل رَيْتَ أو سَمِعْتَ براعٍ … رَدَّ في الضَّرْعِ ما قرى في العِلابِ وفي» أَرَأَيْتَ «هذه وجهان، أحدهما: أنَّها بَصَرِيَّةُ فتتعدى لواحدٍ وهو الموصولُ، كأنه [قال] : أبْصَرْتَ المكذِّبَ.
+= What eased the matter is the question particle at the start of the words, and similar to it is: (4656) My friend, have you seen (rayta) or heard of a herdsman … who put back into the udder what he had collected in the milking-pails?" On this a-raʾayta there are two views. First, it is visual, taking one object, which is the relative clause, as if [He said]: did you see the one who denies?
 > والثاني: أنَّها بمعنى: أَخْبِرْني، فتتعدى لاثنينِ، فقدَّره الحوفيُّ:» أليس مُسْتَحِقَّاً للعذابِ «. والزمخشريُّ» مَنْ هو «.
+= Second, it means "tell me", taking two objects. Al-Ḥawfī supplied [the second] as "does he not deserve punishment?", and al-Zamakhsharī as "who is he?".
 > ويَدُلُّ على ذلك قراءةُ عبدِ الله» أَرَأَيْتَك «بكافِ الخطابِ والكافُ لا تَلْحْقُ البَصَريَّةَ.
+= This is supported by ʿAbdallāh [ibn Masʿūd]'s reading "a-raʾaytaka", with the kāf of address, since the kāf is not attached to visual raʾā.
+~ {A-raʾayta}: "have you seen" or "tell me about"; al-Kisāʾī read a-rayta without the hamza (al-Zamakhsharī finds it weak). Ibn Masʿūd's a-raʾaytaka supports "tell me", with the second object understood ("does he not deserve punishment?").
 
 ### 2
 > قوله: {فَذَلِكَ} : فيه وجهان، أحدهما: أنَّ الفاءَ جوابُ ُشرطٍ مقدرٍ، أي: إن تأمَّلْتَه، أو إنْ طَلَبْتَ عِلْمَه فذلك.
+= His words {fa-dhālika}: two views. First, the fāʾ is the answer of an understood condition, that is: if you consider him, or if you seek to know him, then that is…
 > والثاني: أنَّها عاطفةٌ «فذلك» على «الذي يَكَذِّبُ» إمَّا عَطْفَ ذاتٍ على ذاتٍ، أو صفةٍ على صفةٍ.
+= Second, it joins fa-dhālika to alladhī yukadhdhibu, either joining one person to another, or one quality to another;
 > ويكونُ جوابُ أَرَأَيْتَ «محذوفاً لدلالةِ ما بعدَه عليه.
+= and the answer of a-raʾayta is omitted, because what comes after indicates it.
 > كأنه قيل: أَخْبِرْني، وما تقولُ فيمَنْ يُكَذِّبُ بالجزاءِ وفيمَنْ يُؤْذِي اليتيمَ ولا يُطْعِمُ المسكينَ أنِعْمَ ما يصنعُ؟
+= As if it were said: tell me, what do you say of one who denies the Recompense, and of one who harms the orphan and does not feed the poor: is what he does good?
 > فعلى الأولِ يكونُ اسمُ الإِشارةِ في محلِّ رَفْعٍ بالابتداءِ، والخبرُ الموصولُ بعده، وإمَّا على أنه خبرٌ لمبتدأ مضمرٍ، أي: فهو ذاك والموصولُ نعتُه.
-
+= On the first view the demonstrative is in the nominative position as a subject, with the relative after it as its predicate; or it is the predicate of an understood subject, that is, "then he is that one", with the relative as its adjective.
 > وعلى الثاني يكونُ منصوباً لِنَسَقِه على ما هو منصوبٌ.
+= On the second view it is accusative, being joined to what is accusative.
 > إلاَّ أنَّ الشيخَ رَدَّ الثاني فقال:» فجعل ذلك «في موضعِ نصبٍ عطفاً على المفعولِ، وهو تركيبٌ غريبٌ كقولِك:» أَكرَمْتُ الذي يَزورُنا فذلك الذي يُحْسِنُ إلينا «فالمتبادَرُ إلى الذهنِ أنَّ» فذلك «مرفوعٌ بالابتداء.
+= But the Shaykh rejected the second, saying: "He made dhālika in the accusative position, joined to the object. This is a strange construction, as if you said 'I honoured the one who visits us, so that one who is good to us'; what comes to mind first is that fa-dhālika is nominative as a subject.
 > وعلى تقديرِ النصبِ يكونُ التقديرُ: أَكرمْتُ الذي يزورُنا فأكرَمْتُ ذلك الذي يُحْسِنُ إلينا.
+= On the accusative reading, the understood text would be: I honoured the one who visits us, so I honoured that one who is good to us.
 > فاسمُ الإِشارةِ في هذا التقديرِ غيرُ متمكِّنٍ تَمَكُّنَ ما هو فصيحٌ؛ إذ لا حاجةَ أَنْ يُشارَ إلى الذي يزورُنا؛ بل الفصيحُ: أَكرَمْتُ الذي يزورُنا، فالذي يُحْسِن إلينا، أو أكَرَمْتُ الذي يزورُنا فيُحْسِنُ إلينا.
+= The demonstrative on this reading is not as well placed as is eloquent, since there is no need to point to the one who visits us; rather the eloquent thing is 'I honoured the one who visits us and the one who is good to us', or 'I honoured the one who visits us and is good to us'.
 > وأمَّا قولُه» إمَّا عَطْفُ ذاتٍ على ذاتٍ «فلا يَصِحُّ لأنَّ» فذلك «إشارةٌ إلى الذي يُكَذِّبُ فليسا بذاتَيْنِ؛ لأنَّ المشارَ إليه ب» ذلك «واحدٌ.
-
+= As for his saying 'either joining one person to another', that is not sound, because fa-dhālika points to the one who denies, so they are not two persons; what is pointed to by dhālika is one.
 > وأمَّا قولُه:» ويكونُ جوابُ أرأيتَ محذوفاً «فهذا لا يُسَمَّى جواباً بل هو في موضع المفعولِ الثاني ل» أرَأيْتَ «وأمَّا تقديرُه» أنِعْمَ ما يصنعُ «؟
+= As for his saying 'and the answer of a-raʾayta is omitted', this is not called an answer; it is in the position of the second object of a-raʾayta. As for his supplying 'is what he does good (a-niʿma mā yaṣnaʿ)?',
 > فهمزةُ الاستفهام لا نعلُم دخولَها على نِعْم ولا بئسَ؛ لأنهما إنشاءٌ، والاستفهامٌ لا يدخلُ إلاَّ على الخبر» انتهى.
+= we do not know the question hamza to enter niʿma or biʾsa, because they are performative, and the question enters only statements." End of quotation.
 > والجوابُ عن قولِه: «فاسمُ الإِشارةِ غيرُ ممتكِّنٍ» إلى آخره: أنَّ الفرقَ بينهما أنَّ في الآيةِ الكريمةِ استفهاماً وهو «أرأيْتَ» فحَسُنَ أَنْ يُفَسِّرَ ذلك المُسْتَفْهَمَ عنه، بخلافِ المثالِ الذي مَثَّل به، فمِنْ ثَمَّ حَسُنَ التركيبُ المذكورُ وعن قولِه: «لأنَّ» فذلك «إشارةٌ إلى» الذي يُكَذِّب «بالمنعِ» بل مُشارٌ به إلى ما بعدَه كقولِك: «اضْرِبْ زيداً، فذلك القائمُ» إشارةٌ إلى القائمِ لا إلى زيد، وإنْ كان يجوزُ أَنْ يكونَ إشارةً إليه.
+= The answer to his saying "the demonstrative is not well placed", etc., is that the difference between the two is that in the noble ayah there is a question, a-raʾayta, so it is fine for that to explain what was asked about, unlike the example he gave; hence the construction is good. To his saying "because fa-dhālika points to the one who denies", by denying it: rather it points to what comes after it, as in your saying "strike Zayd, for that is the one standing", pointing to the one standing, not to Zayd, though it could point to him.
 > وعن قولِه «فلا يسمى جواباً» أنَّ النحاةَ يقولون: جوابُ الاستفهام، وهذا قد تَقَدَّمه استفهامٌ فَحَسُنَ ذلك.
+= To his saying "it is not called an answer": the grammarians do say "the answer of a question", and here a question has come before, so it is fine.
 > وعن قولِه: «والاستفهامُ لا يَدْخُلُ إلاَّ على الخبر» ؛ بالمعارضةِ بقولِه تعالى: {فَهَلْ عَسَيْتُمْ} [محمد: ٢٢] فإنَّ «عسى» إنشاءٌ، فما كان جواباً له فهو جوابٌ لنا.
-
+= To his saying "the question enters only statements": by the counter-example of His words, exalted is He, {fa-hal ʿasaytum} [Muḥammad: 22], for ʿasā is performative; whatever answer he gives to that is our answer too.
 > وقرأ العامَّةُ بضمِّ الدال وتشديد العينِ مِنْ دَعَّه، أي: دَفَعه وأمير المؤمنين والحسن وأبو رجاء «يَدَعُ» بفتحِ الدالِ وتخفيفِ العين، أي: يَتْرُكُ ويُهْمِلُ وزيدُ بن علي «ولا يُحاضُّ» مِن المَحَاضَّةُ وتقدَّم في الفجر.
+= The majority read [yaduʿʿu] with ḍamma on the dāl and a doubled ʿayn, from daʿʿahu, that is, he pushed him; the Commander of the Believers [ʿAlī], al-Ḥasan and Abū Rajāʾ read "yadaʿu", with fatḥa on the dāl and a single ʿayn, that is, leaves and neglects; and Zayd ibn ʿAlī read "wa-lā yuḥāḍḍu", from al-muḥāḍḍa, which was mentioned in al-Fajr.
+~ {Fa-dhālika}: "that is the one who…" — either the start of a new sentence (answering an understood "if you would know him"), or, as al-Zamakhsharī holds, joined to "the one who denies", with the question's second part ("is what he does good?") left unsaid. Abū Ḥayyān objects at length; al-Samīn defends al-Zamakhsharī point by point. {Yaduʿʿu l-yatīm}: "roughly pushes away the orphan"; ʿAlī and others read yadaʿu, "neglects".
 
 ### 4
 > قوله: {لِّلْمُصَلِّينَ} خبرٌ لقولِه: «فوَيْلٌ» والفاءُ للتسَبُّبِ، أي: تَسَبَّبَ عن هذه الصِّفاتِ الذَّميمةِ الدعاءُ عليهم بالوَيْلِ لهم.
+= His words {li-l-muṣallīn}: the predicate of fa-waylun; the fāʾ is for causation, that is, the prayer of woe against them results from these blameworthy qualities.
 > قال الزمخشري بعد قولِه: «كأنَّه قيل: أخْبِرْني، وما تقول فيمَنْ يُكذِّبُ بالدين إلى قوله: أنِعْمَ ما يصنعُ» ثم قال الله تعالى: {فَوَيْلٌ لِّلْمُصَلِّينَ}، أي: إذا عُلِمَ أنَّه مُسِيْءٌ فوَيْلٌ للمُصَلِّيْنَ على معنى فوَيْلٌ لهم، إلاَّ أنَّه وَضَعَ صفتَهم موضعَ ضميرِهم، لأنهم كانوا مع التكذيب وما أُضيفَ إليه ساهين عن الصلاة مُرائين غيرَ مُزكِّيْنَ أموالَهم.
+= Al-Zamakhsharī said, after his words "as if it were said: tell me, what do you say of one who denies the Religion … is what he does good?": "Then Allah, exalted is He, said {fa-waylun li-l-muṣallīn}, that is, since it is known that he is an evildoer, woe to those who pray, meaning woe to them; but He put their description in place of their pronoun, because along with the denial and what was added to it, they were heedless of prayer, showing off, and did not pay the zakāt on their wealth.
 > فإنْ قلتَ: كيف جَعَلْتَ المُصَلِّين قائماً مَقامَ ضميرِ الذي يُكَذِّبُ وهو واحدٌ؟
+= If you say: how did you make 'those who pray' stand in place of the pronoun of 'the one who denies', which is singular?
 > قلت: لأنَّ معناه الجمعُ، لأنَّ المرادَ به الجنسُ «.
+= I say: because its meaning is plural, since the genus is meant."
 > قال الشيخ:» وأمَّا وَضْعُه المُصَلِّين موضعَ الضميرِ، وأنَّ المُصَلِّيْنَ جمعٌ؛ لأنَّ ضميرَ الذي يُكذِّبُ معناه الجمعُ فتكلُّفٌ واضحٌ.
-
+= The Shaykh said: "As for his putting 'those who pray' in place of the pronoun, and [saying] that 'those who pray' is plural because the pronoun of 'the one who denies' has a plural meaning, that is obviously strained.
 > ولا يَنْبغي أَنْ يُحْمَلَ القرآنُ إلاَّ على ما عليه الظاهرُ، وعادةُ هذا الرجلِ تكلُّفُ اشياءَ في فَهْمِ القرآنِ ليسَتْ بواضحةٍ «انتهى.
+= The Qurʾān should only be taken according to its apparent sense; this man's habit is to strain at things in understanding the Qurʾān that are not clear." End of quotation.
 > قلت: وعادةُ شيخِنا - رحمه الله - التَّحامُل على الزمخشري حتى يَجْعلَ حسَنَه قبيحاً.
+= I say: and our Shaykh's habit, may Allah have mercy on him, is to be biased against al-Zamakhsharī, to the point of making his good ugly.
 > وكيف يُرَدُّ ما قاله وفيه ارتباطُ الكلامِ بعضِه ببعضٍ، وجَعْلُه شيئاً واحداً، وما تضمَّنه من المبالغةِ في الوعيدِ في إبرازِ وَصْفِهم الشَّنيعِ؟
+= How can what he said be rejected, when it links the speech together and makes it one thing, and contains a powerful threat by bringing out their vile description?
 > ولا يُشَكُّ أنَّ الظاهرَ من الكلامِ أن السورةَ كلَّها في وصفِ قومٍ جَمَعوا بين هذه الأوصافِ كلِّها: من التكذيبِ بالدِّين ودَفْعِ اليتيمِ وعَدَمِ الحَضِّ على طعامِه، والسَّهْوِ في الصلاة، والمُراءاةِ ومَنْعِ الخيرِ.
+= There is no doubt that the apparent sense of the speech is that the whole sūra describes a people who combined all these qualities: denying the Religion, pushing away the orphan, not urging the feeding [of the poor], being heedless in prayer, showing off, and withholding good.
+~ {Fa-waylun li-l-muṣallīn}: "so woe to those who pray…": the fāʾ shows the woe is caused by the qualities just described. Al-Zamakhsharī reads "those who pray" as standing for "the one who denies" (a class, hence plural); Abū Ḥayyān calls this strained, and al-Samīn defends it: the whole sūra describes one kind of people with all these traits.
 
 ### 5
 > قوله: {الذين هُمْ} : يجوزُ أَنْ يكونَ مرفوعَ المَحَلِّ، وأَنْ يكونَ منصوبَه، وأَنْ يكونَ مجرورَه تابعاً.
+= His words {alladhīna hum}: it may be nominative, accusative or genitive in position, following [al-muṣallīn]
 > نعتاً أو بدلاً أو بياناً، وكذلك الموصولُ الثاني، إلاَّ أنَّه يُحْتمل أَنْ يكونَ تابعاً للمُصَلِّيْنَ، وأَنْ يكونَ تابعاً للموصولِ الأولِ. وقوله: «يُراؤُون» أصلُه يُرائِيُوْنَ كيُقاتِلون.
+= as an adjective, a substitute or an explanation; likewise the second relative, except that it may follow either al-muṣallīn or the first relative. His words yurāʾūna are originally yurāʾiyūna, like yuqātilūna.
 > ومعنى المُراءاة، أنَّ المُرائيَ يُري الناسَ عملَه، وهم يُرُونَه الثناءَ عليه، فالمفاعَلَةُ فيها واضحةٌ. وقد تقدَّم تحقيقُ ذلك.
+= The meaning of murāʾāt is that the one showing off shows people his deeds, and they show him praise for it, so the reciprocal form is clear in it. This was established earlier.
+~ {Alladhīna hum ʿan ṣalātihim sāhūn} describes "those who pray". {Yurāʾūna}, "they show off", is reciprocal: they show their deeds and people show them praise.
 
 ### 6
 > وقوله :{يُراؤُون} أصلُه يُرائِيُوْنَ كيُقاتِلون. ومعنى المُراءاة، أنَّ المُرائيَ يُري الناسَ عملَه، وهم يُرُونَه الثناءَ عليه، فالمفاعَلَةُ فيها واضحةٌ. وقد تقدَّم تحقيقُ ذلك.
+= His words yurāʾūna are originally yurāʾiyūna, like yuqātilūna. The meaning of murāʾāt is that the one showing off shows people his deeds, and they show him praise for it, so the reciprocal form is clear in it. This was established earlier.
+~ (The note on {yurāʾūna}, repeated at the source for ayah 6.)
 
 ### 7
 > قوله: {الماعون} : أوجهٌ، أحدُها: أنه فاعُول من المَعْنِ وهو الشيءُ القليل. يُقال: «مالُه مَعْنَةٌ» أي: قليلٌ، قاله قطرب. الثاني: أنَّه اسمُ مفعولٍ مِنْ أعانه يُعينه. والأصلُ: مَعْوُوْن.
+= His words {al-māʿūn}: several views. First, it is fāʿūl from al-maʿn, which is a small thing; one says "he has no maʿna", that is, little; Quṭrub said this. Second, it is a passive participle from aʿānahu yuʿīnuhu, the original being maʿwūn.
 > وكان مِنْ حَقِّه على هذا أَنْ يقال: مَعُوْن كمَقُوْل ومَصُون اسمَيْ مفعول مِنْ قال وصان، ولكنه قُلِبَتِ الكلمةُ: بأنْ قُدِّمَتْ عينُها قبل فائِها فصار مَوْعُوْن، ثم قُلِبَتِ الواوُ الأولى ألفاً كقولِهم «تابَةٌ» و «صامَةٌ» في تَوْبة وصَوْمَة، فوزنُه الآن مَعْفُوْل.
+= On this view it ought to be maʿūn, like maqūl and maṣūn, the passive participles of qāla and ṣāna; but the word was inverted, its middle root letter put before its first, so it became mawʿūn; then the first wāw was changed to alif, as in their saying tāba and ṣāma for tawba and ṣawma; so its pattern now is maʿfūl.
 > وفي هذا الوجه شذوذٌ من ثلاثةِ أوجهٍ، أوَّلُها: كَوْنُ مَفْعول جاء من أَفْعَل وحقُّه أَنْ يكونَ على مُفْعَل كمُكْرَم فيقال: مُعان كمُقام. وإمَّا مَفْعول فاسمُ مفعولِ الثلاثي.
+= This view is irregular in three ways. First: the pattern mafʿūl comes from afʿala, while it ought to be mufʿal, like mukram, so one would say muʿān, like muqām; mafʿūl is the passive participle of the three-letter verb.
 > الثاني: القَلْبُ وهو خلافُ الأصلِ: الثالث: قَلْبُ حرفِ العلةِ ألفاً، وإنْ لم يتحرَّكْ، وقياسُه على تابة وصامة بعيدٌ لشذوذِ المَقيسِ عليه.
+= Second: the inversion, which is against the rule. Third: changing the weak letter to alif although it has no vowel; analogy with tāba and ṣāma is far-fetched, since what is compared to is itself irregular.
 > وقد يُجاب عن الثالث: بأنَّ الواوَ متحركةٌ في الأصل قبل القلبِ فإنه بزنةِ مَعْوُوْن.
-
+= The third may be answered by saying that the wāw had a vowel originally, before the inversion, since it is on the pattern maʿwūn.
 > الثالث: من الأوجه الأُوَل: أنَّ أصله مَعُوْنَة والألفُ عوضٌ من الهاء، ووزنُه مَفُعْل كمَلُوْم ووزنُه بعد الزيادة: ما فُعْل.
+= Third of the views listed first: its origin is maʿūna, the alif substituting for the hāʾ; its pattern is mafuʿl, like malūm, and after the addition māfuʿl.
 > واختلفَتْ عباراتُ أهلِ التفسير فيه، وأحسنُها: أنَّه كلُّ ما يُستعان به ويُنتفع به كالفَأْس والدَّلْوِ والمِقْدحة وأُنْشِد قولُ الأعشى: ٤٦٥٧ - بأَجْوَدَ مِنْه بماعُوْنِه … إذا ما سماؤُهمُ لم تَغِمّْ ولم يَذْكُرِ المفعولَ الأولَ للمَنْع: إمَّا للعِلْمِ به، أي: يَمْنعون الناسَ أو الطالبين، وإمَّا لأنَّ الغَرَضَ ذِكْرُ ما يمنعونه لا مَنْ يمنعون، تنبيهاً على خساسَتِهم وضَنِّهم بالأشياءِ التافهةِ المُسْتَقْبَحِ مَنْعُها عند كلِّ أحدٍ.
+= The commentators' wordings about it differ; the best is that it is anything that is used for help and benefit, like an axe, a bucket and a flint. Al-Aʿshā's words were recited: (4657) More generous than he with his household goods (māʿūn) … when their sky gives no rain. The first object of "withholding" is not mentioned, either because it is known, that is, they withhold from people or from those who ask, or because the aim is to mention what they withhold, not from whom, to draw attention to their meanness and their stinginess with trivial things that everyone finds ugly to withhold.
+~ {Al-māʿūn}: small acts of help, everyday household items (an axe, a bucket, a flint) that people lend; its derivation (from maʿn, "a little", or from "help") is debated. The people withheld from are not named, to stress how petty the withholding is.
 

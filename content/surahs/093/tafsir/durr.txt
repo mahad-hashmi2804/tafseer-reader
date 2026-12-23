@@ -1,49 +1,83 @@
 ### 2
 > قوله: {سجى} : قيل: معناه سَكَن، ومنه: سجا البحر يَسْجُو سَجْواً، أي: سَكَنَتْ أمواجُه، وطَرْفٌ ساجٍ، أي: فاتر، ومنه اسْتُعِير تَسْجِيَةُ الميتِ، أي: تَغْطِيَتُه بالثوبِ، قاله الراغب وقال الأعشى: ٤٥٨٩ - وما ذَنْبُنا إنْ جاش بَحْرُ ابنِ عَمِّكُمْ … وبَحْرُكَ ساجٍ لا يُوارِي الدَّعامِصا وقيل: سجا، أي: أَدْبَرَ وقيل بعكسِه. وقال الفراء: «أظلم».
+= His words {sajā}: it has been said to mean "became still"; from it: sajā the sea, yasjū sajwan, that is, its waves became still; and ṭarf sājin, a languid eye; and from it was borrowed tasjiyat al-mayyit, covering the dead with a cloth. Al-Rāghib said this. Al-Aʿshā said: (4589) What is our fault if your cousin's sea surged … while your sea is still (sājin), not hiding [even] the tadpoles? It has also been said that sajā means "turned away", and the reverse [came on]. Al-Farrāʾ said: "grew dark".
 > وقال ابن الأعرابي: «اشتدَّ ظلامُه» وقال الشاعر: ٤٥٩٠ - يا حَبَّذا القَمْراءُ والليلُ السَّاجْ … وطُرُقٌ مِثْلُ مُلاءِ النِّسَّاجْ وهو من ذواتِ الواوِ، وإنما أُميل لموافقةِ رؤوسِ الآيِ، كالضُّحى فإنه من ذواتِ الواوِ ايضاً.
+= Ibn al-Aʿrābī said: "its darkness grew intense". The poet said: (4590) How lovely the moonlit night and the still (al-sāj) night … and roads like the weaver's sheets. It is a verb with final wāw; it was given imāla only to match the ends of the ayat, like al-ḍuḥā, which is also a verb with final wāw.
+~ {Sajā}: "grew still" (the root of a calm sea and of covering the dead), or "grew dark", or "departed". It ends in wāw, but is pronounced with imāla to match the rhyme of the sūra.
 
 ### 3
 > قوله: {مَا وَدَّعَكَ} : هذا هو الجوابُ. والعامَّةُ على تشديد الدالِ من التَوْديع.
+= His words {mā waddaʿaka}: this is the answer [of the oath]. The majority read with doubled dāl, from tawdīʿ.
 > [وقرأ] عروة بن الزبير وابنه هشام وأبو حيوة وابن أبي عبلة بتخفيفِها مِنْ قولِهم: وَدَعَه، أي: تركه والمشهورُ في اللغةِ الاستغناءُ عن وَدَعَ ووَذَرَ واسمِ فاعِلهما واسمِ مفعولِهما ومصدرِهما ب «تَرَكَ» وما تصرَّفَ منه، وقد جاء وَدَعَ ووَذَرَ.
+= ʿUrwa ibn al-Zubayr, his son Hishām, Abū Ḥaywa and Ibn Abī ʿAbla read it without doubling [wadaʿaka], from their saying wadaʿahu, that is, he left him. The well-known usage of the language is to make do, instead of wadaʿa and wadhara, their active and passive participles and their verbal nouns, with taraka and its forms; yet wadaʿa and wadhara do occur.
 > قال الشاعر: ٤٥٩١ - سَلْ أميري ما الذي غَيَّرَهْ … عن وِصالي اليومَ حتى وَدَعَهْ وقال الشاعر: ٤٥٩٢ - وثُمَّ وَدَعْنا آلَ عمروٍ وعامرٍ … فرائِسَ أَطْرافِ المُثَقَّفةِ السُّمْرِ قيل: والتوديعُ مبالغةٌ في الوَدْع؛ لأن مَنْ وَدَّعك مفارقاً فقد بالغ في تَرْكِك.
-
+= The poet said: (4591) Ask my lord what changed him … from union with me today, so that he left (wadaʿah) [me]. And the poet said: (4592) Then we left (wadaʿnā) the family of ʿAmr and ʿĀmir … as prey for the tips of the straightened brown spears. It has been said that tawdīʿ is an intensive of wadʿ, because whoever bids you farewell on parting has gone far in leaving you.
 > قوله: {وَمَا قلى} أي: ما أَبْغَضَك، قلاه يَقْليه بكسر العين في المضارع، وطيِّىء تقول: قلاه يقلاه بالفتح قال الشاعر: ٤٥٩٣ - أيا مَنْ لَسْتُ أَنْساه … ولا واللَّهِ أَقْلاه … لكَ اللَّهُ على ذاكَ … لكَ اللَّهُ [لكَ اللَّهُ] وحُذِفَ مفعولُ «قَلَى» مراعاةً للفواصلِ مع العِلْم به وكذا بعدَ «فآوى» وما بعدَه.
+= His words {wa-mā qalā}, that is, He has not hated you; qalāhu yaqlīhi, with kasra on the middle letter in the imperfect; the tribe of Ṭayyiʾ say qalāhu yaqlāhu, with fatḥa. The poet said: (4593) O you whom I do not forget … and, by Allah, do not hate (aqlāh) … Allah be your witness to that … Allah, Allah be your witness. The object of qalā is dropped for the sake of the verse endings, since it is known; likewise after fa-āwā and what follows.
+~ {Mā waddaʿaka}: "He has not bid you farewell", the answer to the oath; a rare reading has wadaʿaka, "abandoned you" (a verb Arabs seldom used, preferring taraka). {Wa-mā qalā}: "nor has He hated", with its object ("you") dropped to keep the rhyme, as in "sheltered", "guided" and "enriched".
 
 ### 4
 > قوله: {وَلَلآخِرَةُ} : الظاهرُ في هذه اللامِ أنَّها جوابُ القسم، وكذلك في «ولَسَوْفَ» أَقْسم تعالى على أربعةِ أشياءَ: اثنان منفيَّان وهما توديعُه وقِلاه، واثنان مُثْبَتان مؤكَّدان، وهما كونُ الآخرةِ خيراً له من الدنيا، وأنه سوف يُعْطيه ما يُرضيه.
+= His words {wa-la-l-ākhiratu}: what is apparent about this lām is that it is the answer of the oath, and so too in wa-la-sawfa. He, exalted is He, swore to four things: two negated, His bidding him farewell and hating him; and two affirmed and emphasised: that the Hereafter is better for him than this world, and that He will give him what pleases him.
 > وقال الزمخشري: «فإنْ قلتَ: ما هذه اللامُ الداخلةُ على» سَوْف «؟
+= Al-Zamakhsharī said: "If you say: what is this lām that enters sawfa?
 > قلت: هي لامُ الابتداءِ المؤكِّدةُ لمضمون الجملة، والمبتدأُ محذوفٌ تقديرُه: ولأنت سَوْفَ يُعْطيك، كما ذَكَرْنا في {لاَ أُقْسِمُ} [القيامة: ١] أن المعنى: لأَنا أُقْسِمُ.
+= I say: it is the lām of the beginning, emphasising the content of the sentence, and the subject is omitted, understood as 'and you, He will give you', as we mentioned at {lā uqsimu} [al-Qiyāma: 1], where the meaning is 'I indeed swear'.
 > وذلك أنها لا تَخْلو: مِنْ أَنْ تكونَ لامَ قسمٍ أو ابتداء.
+= For it must be either the lām of the oath or the lām of the beginning.
 > فلامُ القسم لا تدخلُ على المضارع إلاَّ مع نونِ التوكيد، فبقي أن تكونَ لامَ ابتداءِ، ولامُ الابتداء لا تدخل إلاَّ على الجملة من المبتدأ والخبرِ فلا بُدَّ من تقدير [مبتدأ] وخبره، وأصله: ولأنت سوف يعطيك» ونقل الشيخ عنه أنه قال: «وخُلِع من اللامِ دلالتُها على الحال» انتهى.
-
+= The lām of the oath does not enter the imperfect except with the nūn of emphasis, so it remains that it is the lām of the beginning; and the lām of the beginning enters only a sentence of subject and predicate, so a [subject] and its predicate must be supplied. The original is: and you, He will give you." The Shaykh reported him as saying: "and the lām has been stripped of its indication of the present." End of quotation.
 > وهذا الذي رَدَّده الزمخشري يُختار منه أنها لامُ القسم.
-
+= Of the alternatives al-Zamakhsharī weighed, the one to choose is that it is the lām of the oath.
 > قوله: «لا تَدْخُلُ على المضارع إلاَّ مع نونِ التوكيد» هذا استثنى النحاة منه صورتَيْنِ، إحداهما: أَنْ لا يُفْصَلَ بينها وبين الفعل حرفُ تنفيسٍ كهذه الآيةِ، كقولِك: واللَّهِ لَسَأُعْطيك.
+= His saying "it does not enter the imperfect except with the nūn of emphasis": the grammarians made two exceptions to this. The first is when a particle of the future [sa- or sawfa] separates it from the verb, as in this ayah, as in your saying "by Allah, I shall give you (la-saʾuʿṭīka)".
 > والثانية: أن لا يُفْصَلَ بينهما بمعمولِ الفعل كقولِه تعالى: {لإِلَى الله تُحْشَرُونَ} [آل عمران: ١٥٨].
+= The second is when an object of the verb separates them, as in His words, exalted is He, {it is to Allah that you will be gathered (la-ilā llāhi tuḥsharūn)} [Āl ʿImrān: 158].
 > ويَدُلُّ لِما قُلْتُه ما قال الفارسيُّ: «ليسَتْ هذه اللامُ هي التي في قولك:» إنَّ زيداً لَقائمٌ، بل هي التي في قولِك: «لأَقومَنَّ» ونابَتْ «سوفَ» عن إحدى نونَيْ التوكيدِ، فكأنه قال: ولَيُعْطِيَنَّك.
+= What I said is shown by what al-Fārisī said: "This lām is not the one in your saying 'inna Zaydan la-qāʾim'; rather it is the one in your saying 'la-aqūmanna', and sawfa stands in for one of the two nūns of emphasis, as if He said 'wa-la-yuʿṭiyannaka'."
 > وقوله: «خُلِع منها دلالتُها على الحال» يعني أنَّ لامَ الابتداءِ الداخلةَ على المضارع تُخَلِّصُه للحال، وهنا لا يُمْكِنُ ذلك لأجلِ حَرْفِ التنفيسِ، فلذلك خُلِعَتِ الحاليةُ منها.
+= His saying "it has been stripped of its indication of the present" means that the lām of the beginning entering the imperfect restricts it to the present, which is impossible here because of the future particle; so its present sense was stripped from it.
 > وقال الشيخ: «واللامُ في» ولَلآخرةُ «لامُ ابتداء وَكَّدَتْ مضمونَ الجملةِ» ثم حكى بعضَ ما ذكَرْتُه عن الزمخشري وأبي علي ثم قال: «ويجوز عندي أَنْ تكونَ اللامُ في» وللآخرةُ خيرٌ «وفي» ولَسَوْفَ يُعْطيك « اللامَ التي يُتَلَقَّى بها القسمُ، عَطَفَها على جوابِ القسم، وهو قولُه: {مَا وَدَّعَكَ} فيكون قد أقسم على هذه الثلاثة» انتهى.
-
+= The Shaykh said: "The lām in wa-la-l-ākhiratu is the lām of the beginning that emphasises the content of the sentence." Then he reported some of what I mentioned from al-Zamakhsharī and Abū ʿAlī, and said: "I think it possible that the lām in 'wa-la-l-ākhiratu khayrun' and in 'wa-la-sawfa yuʿṭīka' is the lām with which an oath is answered, joined to the answer of the oath, which is His words {mā waddaʿaka}; so He swore to these three." End of quotation.
 > فظاهرُه أنَّ اللامَ في «ولَلآخرةُ» لامُ ابتداء غيرُ مُتَلَقَّى بها القسمُ، بدليلِ قولِه ثانياً: «ويجوز عندي» ولا يظهرُ انقطاعُ هذه الجملةِ عن جواب القسم البتةَ، وكذلك في {ولَسَوْفَ} وتقديرُ الزمخشري مبتدأً بعدها لا يُنافي كونَها جواباً للقسم، وإنما مَنَعَ أن تكونَ جواباً داخلةً على المضارع لفظاً وتقديراً.
+= What appears from him is that the lām in wa-la-l-ākhiratu is a lām of the beginning not answering the oath, as shown by his saying next "I think it possible". But this sentence clearly is not cut off from the answer of the oath at all, and the same is true of {wa-la-sawfa}. Al-Zamakhsharī's supplying a subject after it does not conflict with its being an answer to the oath; he only ruled out its being an answer while entering an imperfect, in wording and in understanding.
+~ The lām in {wa-la-l-ākhiratu} and {wa-la-sawfa} most likely answers the oath, so Allah swore to four things: He has not left him, nor hated him; the Hereafter is better for him; and He will give him until he is pleased. Al-Zamakhsharī calls the second lām "of the beginning", supplying "and you, He will give you"; al-Samīn, with al-Fārisī, points out that an oath's lām can enter a verb with sawfa without the nūn of emphasis.
 
 ### 6
 > قوله: {فآوى} : العامَّة على «آوى» بألفٍ بعد الهمزة رباعياً، مِنْ آواه يُؤْوِيْهِ. وأبو الأشهب «فأوى» ثلاثياً.
+= His words {fa-āwā}: the majority read āwā with an alif after the hamza, a four-letter verb, from āwāhu yuʾwīhi. Abū l-Ashhab read "fa-awā", a three-letter verb.
 > قال الزمخشري: «وهو على معنيين: إمَّا مِنْ» أواه «بمعنى آواه.
+= Al-Zamakhsharī said: "It has two meanings: either from awāhu meaning āwāhu [gave him shelter] —
 > سُمع بعضُ الرعاة يقول:» أين آوي هذه «، وإمَّا مِنْ أوى له إذا رحمه» انتهى.
+= a shepherd was heard saying 'where shall I shelter (āwī) these [sheep]?' — or from awā lahu, when he pitied him." End of quotation.
 > وعلى الثاني قولُه: ٤٥٩ - ٤- أراني - ولا كفرانَ لله - أيَّةُ … لنفسي لقد طالَبْتُ غيرَ مُنيلِ أي: رحمةً لنفسي. ووجهُ الدلالةِ مِنْ قولِه: «يقول: أين آوي هذه» ؟
+= On the second meaning are his words: (4594) I see — and no ingratitude to Allah — what pity (ayya) … for myself; I have asked one who does not give; that is, pity for myself. The proof in his saying "where shall I shelter (āwī) these"
 > أنه لو كان من الرباعي لقال: «أُؤْوي» بضم الهمزةِ الأولى وسكونِ الثانيةِ؛ لأنه مضارعُ «آوى» مثل أَكْرَمَ، وهذه الهمزةُ المضمومةُ هي حرفُ المضارعةِ، والثانيةُ هي فاءُ الكلمةِ، وأمَّا همزةُ أَفْعَل فمحذوفةٌ على القاعدةِ، ولم تُبْدَلْ هذه الهمزةُ كما أُبْدِلَتْ في «أُوْمِنُ أنا» لئلا تثقلَ بالإِدغام، ولذلك نصَّ القراءُ على أنَّ «تُؤْويه» من قوله «وفَصيلتِه التي تُؤْويه» لا يجوزُ إبْدالُها للثِّقَلِ.
+= is that had it been from the four-letter verb, he would have said "uʾwī", with ḍamma on the first hamza and sukūn on the second, because it would be the imperfect of āwā, like akrama. This ḍamma-hamza is the imperfect prefix and the second is the first root letter; the hamza of afʿala is dropped, as is the rule. This hamza was not changed [to wāw] as it is in "ūminu ana", lest it become heavy with merging; that is why the Qurʾān reciters stipulated that tuʾwīhi in His words "and his clan that sheltered him (tuʾwīhi)" may not be changed, because of the heaviness.
+~ {Fa-āwā}: "and gave [you] shelter"; a rare reading is fa-awā, which al-Zamakhsharī explains as either "sheltered" (a shepherd's "where shall I shelter them?") or "took pity".
 
 ### 8
 > قوله: {عَآئِلاً} : أي: فقيراً. وهذه قراءةُ العامَّةِ. يقال: عال زيدٌ أي: افتقر.
+= His words {ʿāʾilan}: that is, poor. This is the majority reading. One says ʿāla Zayd, that is, he became poor.
 > قال جرير: ٤٥٩٥ - اللهُ نَزَّل في الكتابِ فريضةً … لابنِ السبيل وللفقيرِ العائلِ وأعال: كَثُرَ عيالُه قال: ٤٥٩٦ - ومايَدْري الفقيرُ متى غِناه … وما يَدْري الغَنِيُّ متى يُعيلُ وقرأ اليماني «عَيِّلاً» بكسر الياء المشددة كسَيِّد.
+= Jarīr said: (4595) Allah sent down in the Book a share … for the wayfarer and for the poor, the needy (al-ʿāʾil). And aʿāla: his dependants (ʿiyāl) became many. [The poet] said: (4596) The poor man does not know when he will be rich … nor does the rich man know when he will be poor (yuʿīl). Al-Yamānī read "ʿayyilan", with a doubled yāʾ with kasra, like sayyid.
+~ {ʿĀʾilan}: poor, needy (from ʿāla, "to become poor"); a rare reading is ʿayyilan.
 
 ### 9
 > قوله: {فَأَمَّا اليتيم} : منصوبٌ ب تَقْهَرْ. وبه استدل الشيخ ابن مالك - رحمه الله - على أنه لا يَلْزَمُ من تقديمِ المعمولِ تقديمُ العامل.
+= His words {fa-ammā l-yatīma}: accusative by taqhar. By it Shaykh Ibn Mālik, may Allah have mercy on him, argued that putting the dependent word first does not require putting the governing word first.
 > ألا ترى أن «اليتيمَ» منصوبٌ بالمجزوم، وقد تقدَّم على الجازمِ، ولو قَدَّمْتَ «تَقْهَرْ» على «لا» لامتنع؛ لأنَّ المجزومَ لا يتقدَّمُ على جازِمِه، كالمجرورِ لا يتقدَّمُ على جارِّه، وتقدَّم ذلك في سورة هود عند قولِه تعالى: {أَلاَ يَوْمَ يَأْتِيهِمْ لَيْسَ مَصْرُوفاً عَنْهُمْ} [هود: ٨]. وقراءةُ العامَّةِ «تَقْهَرْ» بالقاف من الغلبةِ. وابن مسعود والشعبي وإبراهيم التيمي بالكاف. يقال: كَهَرَ في وجهه، أي: عَبَسَ. وفلان ذو كُهْرُوْرة، أي عابسُ الوجه.
+= Do you not see that al-yatīm is accusative by the jussive verb, and has come before the particle that makes it jussive? If you put taqhar before lā, it would not be allowed, because a jussive verb does not come before what makes it jussive, just as a genitive noun does not come before its preposition. This was mentioned in Sūrat Hūd at His words, exalted is He, {Surely, on the day it comes to them, it will not be turned away from them} [Hūd: 8]. The majority read "taqhar", with qāf, from domination. Ibn Masʿūd, al-Shaʿbī and Ibrāhīm al-Taymī read it with kāf [takhar]. One says kahara in his face, that is, frowned; and so-and-so has kuhrūra, that is, a frowning face.
 > ومنه الحديث «فبأبي وأمي هو ما كَهَرني» قاله الزمخشري.
+= From it is the hadith: "May my father and mother be his ransom, he did not frown at me (mā kaharanī)." Al-Zamakhsharī said this.
 > وقال الشيخ: «وهي لغةٌ بمعنى قراءةِ الجمهور» انتهى.
+= The Shaykh said: "It is a dialect form with the meaning of the majority reading." End of quotation.
 > والكَهْرُ في الأصل: ارتفاعُ النهارِ مع شدَّةِ الحَرِّ
+= Al-kahr is originally the rising of the day with intense heat.
+~ {Fa-ammā l-yatīma fa-lā taqhar}: "as for the orphan, do not oppress him"; the object comes before "do not", which Ibn Mālik used to show an object can precede a particle its verb cannot. Ibn Masʿūd read "takhar", "do not frown at him".
 
 ### 11
 > قوله: {بِنِعْمَةِ رَبِّكَ} : متعلقٌ ب حَدِّثْ، والفاء غيرُ مانعةٍ من ذلك. وقد تقدَّم هذا.
+= His words {bi-niʿmati rabbika}: attached to ḥaddith; the fāʾ does not prevent that. This was mentioned before.
+~ {Bi-niʿmati rabbika} ("of your Lord's favour") depends on "proclaim", despite the fāʾ between them.
 

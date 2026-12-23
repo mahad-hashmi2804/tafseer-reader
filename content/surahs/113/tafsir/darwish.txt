@@ -1,18 +1,27 @@
 ### 1,2,3,4,5
 > بِسْمِ اللَّهِ الرَّحْمنِ الرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (١) مِنْ شَرِّ ما خَلَقَ (٢) وَمِنْ شَرِّ غاسِقٍ إِذا وَقَبَ (٣) وَمِنْ شَرِّ النَّفَّاثاتِ فِي الْعُقَدِ (٤) وَمِنْ شَرِّ حاسِدٍ إِذا حَسَدَ (٥)
-
+= In the name of Allah, the Most Merciful, the Bestower of mercy. {Qul aʿūdhu bi-rabbi l-falaq} (1) {min sharri mā khalaq} (2) {wa-min sharri ghāsiqin idhā waqab} (3) {wa-min sharri l-naffāthāti fī l-ʿuqad} (4) {wa-min sharri ḥāsidin idhā ḥasad} (5)
 > — اللغة —
-
+= — Vocabulary —
 > (الْفَلَقِ) : الصبح قال الزمخشري: «الفلق والفرق: الصبح لأن الليل يفلق عنه ويفرق فعل بمعنى مفعول يقال في المثل: هو أبين من فلق الصبح ومن فرق الصبح ومنه قولهم سطح الفرقان إذا طلع الفجر» وقال الشاعر: يا ليلة لم أنمها بتّ مرتقبا … أرعى النجوم إلى أن قدر الفلق وقال آخر يصف الثور الوحشي: حتى إذا ما انجلى عن وجهه فلق … هاديه في أخريات الليل منتصب وهناك أقوال أخرى في المراد به يرجع فيها إلى المطولات، والأول أولى ولهذا ضربنا صفحا عنها.
+= (Al-falaq): the dawn. Al-Zamakhsharī said: "Al-falaq and al-faraq are the dawn, because the night is split (yuflaq) and parted (yufraq) from it; faʿal in the sense of mafʿūl. In the proverb: clearer than the falaq of dawn and the faraq of dawn. From this is their saying: saṭaʿa l-furqān, when the dawn rises." The poet said: O night in which I did not sleep, watching … tending the stars until the dawn (al-falaq) was due. Another said, describing the wild bull: Until, when a dawn (falaq) cleared from his face … his neck upright in the last part of the night. There are other views about what is meant, to be found in the longer works; the first is preferable, so we have passed over them.
 > (غاسِقٍ) الغاسق: الليل إذا اعتكر ظلامه قال الشاعر: يا طيف هند لقد أبقيت لي أرقا … إذ جئتنا طارقا والليل قد غسقا (وَقَبَ) دخل ظلامه كل شيء ويقال وقبت الشمس إذا غابت وفي الحديث «لما رأى الشمس قد وقبت» قال هذا حين حلّها يعني صلاة المغرب وهناك أقوال أخرى ليس هذا موضعها.
+= (Ghāsiq): al-ghāsiq is the night when its darkness deepens. The poet said: O phantom of Hind, you have left me sleepless … when you came to us by night and the night had grown dark (ghasaqa). (Waqaba): its darkness entered everything. One says waqabat al-shams when the sun sets; in the hadith: "when he saw that the sun had set (waqabat)", he said, "This is its time", meaning the sunset prayer. There are other views, for which this is not the place.
 > (النَّفَّاثاتِ) السواحر اللواتي تنفث في العقد التي تعقدها والنفث كما في المختار «شبيه بالنفخ وهو أقل من التفل وقد نفث الراقي من باب ضرب ونصر والنفاثات في العقد السواحر» وسيأتي المزيد من معناها في باب الفوائد.
+= (Al-naffāthāt): the sorceresses who blow on the knots they tie. Nafth, as in al-Mukhtār, "is like blowing (nafkh), and less than spitting (tafl); nafatha the charmer, on the patterns of ḍaraba and naṣara; and al-naffāthāt fī l-ʿuqad are the sorceresses." More on its meaning will come under Further notes.
+~ {Al-falaq} is the dawn, which "splits" from the night; verses show the word. {Ghāsiq} is the night when its darkness deepens, and {waqab} means its darkness has entered and covered everything; the same verb is used of the sun setting. {Al-naffāthāt} are women who practise sorcery by blowing on knots; nafth is a light blowing, less than spitting.
 
 > — الإعراب —
-
+= — Grammatical analysis —
 > (قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ مِنْ شَرِّ ما خَلَقَ) قل فعل أمر وفاعله مستتر تقديره أنت وجملة أعوذ مقول القول وأعوذ فعل مضارع مرفوع وفاعله مستتر تقديره أنا وبرب الفلق متعلقان بأعوذ ومن شر متعلقان بأعوذ وما اسم موصول مضاف إليه وجملة خلق صلة والعائد محذوف أي خلقه ويجوز أن تكون مصدرية (وَمِنْ شَرِّ غاسِقٍ إِذا وَقَبَ) عطف على ما تقدم وإذا ظرف لمجرد الظرفية وجملة وقب في محل جر بإضافة الظرف إليها (وَمِنْ شَرِّ
+= ({Qul aʿūdhu bi-rabbi l-falaqi min sharri mā khalaq}): qul is an imperative verb, its subject hidden, understood as "you"; the clause aʿūdhu is what is said; aʿūdhu is an imperfect verb, nominative, its subject hidden, understood as "I"; bi-rabbi l-falaq is attached to aʿūdhu; min sharri is attached to aʿūdhu; mā is a relative noun, the second term of the iḍāfa; the clause khalaqa is the relative clause, and the referring pronoun is omitted, that is, "He created it"; it may also be a verbal-noun mā. ({Wa-min sharri ghāsiqin idhā waqab}): joined to what precedes; idhā is an adverb of pure time, and the clause waqaba is in the position of the genitive, because the adverb is joined to it. ({Wa-min sharri
 > النَّفَّاثاتِ فِي الْعُقَدِ) عطف على ما تقدم أيضا وفي العقد متعلقان بالنفاثات (وَمِنْ شَرِّ حاسِدٍ إِذا حَسَدَ) عطف على ما تقدم وإعرابه ظاهر.
+= l-naffāthāti fī l-ʿuqad}): also joined to what precedes, and fī l-ʿuqad is attached to al-naffāthāt. ({Wa-min sharri ḥāsidin idhā ḥasad}): joined to what precedes, and its analysis is clear.
+~ {Aʿūdhu} ("I seek refuge") is what "Say" introduces, and every "from the evil of…" attaches to it. {Mā khalaq} is "what He created" or "His creating". {Idhā} here marks time only, with no conditional sense.
 
 > — الفوائد —
-
+= — Further notes —
 > عرف بعض المستعاذ منه ونكر بعضه للتعميم والتخصيص، فكل نفاثة شريرة أما الحسد فمنه المحمود ومنه المذموم، قال ﷺ لا حسد إلا في اثنتين وقال أبو تمام «إن العلا حسن في مثلها الحسد» وقال «وما حاسد في المكرمات بحاسد» .
+= Some of the things from which refuge is sought are made definite and some indefinite, to generalise and to specify. Every blower on knots is evil; but envy includes the praiseworthy and the blameworthy. He, Allah bless him and give him peace, said: "There is no envy except in two"; Abū Tammām said: "High rank is fine, and in its like envy is fitting"; and he said: "In noble deeds, no envier is truly an envier."
+~ Al-Darwīsh notes that "the blowers" are definite, since all of them are evil, while "an envier" is indefinite, since not every envy is evil: the hadith "No envy except in two" and verses of Abū Tammām show a praiseworthy envy, the wish to match another in good.
 

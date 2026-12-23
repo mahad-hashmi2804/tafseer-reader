@@ -1,24 +1,39 @@
 ### 1
 > قوله: {نَصْرُ الله} : مصدرٌ مضافٌ لفاعلِه، ومفعولُه محذوفٌ لفَهْمِ المعنى، أي: نَصْرُ اللَّهِ إياك والمؤمنين. وكذلك مفعولَيْ «الفتح» ومُتَعَلَّقَهُ. والفتح، أي: فَتْحُ البلادِ عليك وعلى أمتِك.
+= His words {naṣru llāh}: a verbal noun in iḍāfa with its subject, and its object is omitted because the meaning is understood, that is, Allah's help to you and the believers. So too the objects of al-fatḥ and what it relates to: the opening, that is, the opening of lands to you and your community.
 > أو المقصود: إذ جاء هذان الفعلان، مِنْ غير نظرٍ إلى متعلَّقَيْهما كقوله: {أَمَاتَ وَأَحْيَا} [النجم: ٤٤].
+= Or what is meant is: when these two acts come, without regard to what they relate to, as in His words {He causes death and gives life} [al-Najm: 44].
 > وأل في الفتح عِوَضٌ مِنْ الإِضافة، أي: وفَتْحُه، عند الكوفيين، والعائدُ محذوفٌ عند البصريين، أي: والفتحُ مِنْه، للدلالةِ على ذلك.
+= The al in al-fatḥ substitutes for an iḍāfa, that is, "and His opening", according to the Kufans; according to the Basrans the referring pronoun is omitted, that is, "and the opening from Him", since [the context] indicates that.
 > والعاملُ في «إذا» : إمَّا «جاء» وهو قولُ مكي، وإليه نحا الشيخ ونَضَرَه في مواضعَ وقد تقدَّم ذلك كما نَقَلْتُه عن مكيّ وعنه.
+= What governs idhā is either jāʾa, which is Makkī's view, and the Shaykh [Abū Ḥayyān] inclined to it and supported it in several places, as mentioned before when I quoted it from Makkī and from him;
 > والثاني: أنه «فَسَبِّحْ» وإليه نحا الزمخشريُّ والحوفيُّ.
-
+= the second is that it is fa-sabbiḥ, to which al-Zamakhsharī and al-Ḥawfī inclined.
 > وقد رَدَّ الشيخُ عليهما: بأنَّ ما بعد فاءِ الجواب لا يعملُ فيما قبلَها. وفيه بحثٌ تقدَّم بعضُه في سورةِ «والضُّحى».
+= The Shaykh rejected them both on the grounds that what comes after the fāʾ of the answer does not govern what precedes it. This needs discussion, some of which was given in Sūrat al-Ḍuḥā.
+~ {Naṣru llāh} is "Allah's help" (to the Prophet and the believers), with the object understood; {al-fatḥ} is "the opening" (conquest), or "His opening". What governs idhā ("when") is disputed: "comes" (Makkī, Abū Ḥayyān) or "then glorify" (al-Zamakhsharī, al-Ḥawfī), which Abū Ḥayyān rejects since a word after the answer's fāʾ cannot govern back.
 
 ### 2
 > قوله: {يَدْخُلُونَ} إمَّا حالٌ إنْ كان «رَأَيْتَ» بَصَريةً وفي عبارة الزمخشري: «إنْ كانَتْ بمعنى أبَصَرْتَ أو عَرَفْتَ» وناقشه الشيخُ: بأنَّ رَأَيْتَ لا يُعْرَفُ كونُها بمعنى عَرَفْتَ. قال: «فيَحْتاج في ذلك إلى استثباتٍ.
+= His words {yadkhulūna} are either a circumstantial, if raʾayta is visual. In al-Zamakhsharī's wording: "if it means 'you saw' or 'you knew'". The Shaykh disputed this, saying that raʾayta is not known to mean ʿarafta. He said: "So this needs confirmation."
 > وإمَّا مفعولٌ ثانٍ إن كانت بمعنى عَلِمْتَ المتعدية لاثنين.
+= Or it is the second object, if raʾayta means ʿalimta, taking two objects.
 > وهذه قراءةُ العامَّةِ أعني: يَدْخُلون مبنياً للفاعل.
+= This is the majority reading, that is, yadkhulūna in the active voice.
 > وابن كثير في روايةٍ» يُدْخَلون «مبنياً للمفعول و» في دين «ظرفٌ مجازيٌّ، وهو مجازٌ فصيحٌ بليغٌ هنا.
-
+= Ibn Kathīr, in one transmission, read "yudkhalūna" in the passive. Fī dīn is a figurative adverb [of place], and it is an eloquent, striking figure here.
 > قوله: {أَفْوَاجاً} حالٌ مِنْ فاعل» يَدْخُلون «قال مكي:» وقياسُه أفْوُج.
+= His words {afwājā}: a circumstantial of the subject of yadkhulūna. Makkī said: "Its regular plural is afwuj,
 > إلاَّ أنَّ الضمةَ تُسْتثقلُ في الواوِ، فشَبَّهوا فَعْلاً يعني بالسكون بفَعَل يعني بالفتح، فجمعوه جَمْعَه «انتهى.
+= but ḍamma is heavy on the wāw, so they likened faʿl (meaning with sukūn) to faʿal (meaning with fatḥa) and pluralised it the same way." End of quotation.
 > أي: إنَّ فَعْلاً بالسكون قياسُه أَفْعُل كفَلْس وأَفْلُس، إلاَّ أنه اسْتُثْقِلت الضمةُ على الواو فجمعوه جَمْعَ فَعَل بالتحريكِ نحو: جَمَل وأَجْمال؛ لأنَّ فَعْلاً بالسُّكون على أَفْعال ليس بقياسٍ إذا كان فَعْلٌ صحيحاً نحو: فَرْخ وأفراخ، وزَنْد وأزناد، ووردَتْ منه ألفاظٌ كثيرةٌ، ومع ذلك فلم يَقيسوه، وقد قال الحوفيُّ شيئاً مِنْ هذا.
-
+= That is, faʿl with sukūn regularly takes the plural afʿul, like fals and aflus; but ḍamma on the wāw was felt heavy, so they gave it the plural of faʿal with a vowel, as in jamal and ajmāl. For faʿl with sukūn taking afʿāl is not regular when the faʿl is sound, as in farkh and afrākh, zand and aznād; many words of this kind are found, yet they did not make it a rule. Al-Ḥawfī said something of this.
 > قوله: {بِحَمْدِ رَبِّكَ} حالٌ، أي: مُلْتبساً بحمده، وتقدَّم تحقيقُ هذا في البقرة عند قوله: {وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ} [البقرة: ٣٠].
+= His words {bi-ḥamdi rabbika}: a circumstantial, that is, accompanied by His praise. This was established in al-Baqara at His words {while we glorify [You] with Your praise} [al-Baqara: 30].
+~ {Yadkhulūna} ("entering") is a circumstantial if "you see" is with the eyes, or a second object if it means "you know"; a rare reading is the passive "being brought in". "Into the religion of Allah" is a vivid figure. {Afwājan} ("in crowds") is a circumstantial; the plural afwāj (rather than afwuj) avoids a heavy ḍamma on the wāw. {Bi-ḥamdi rabbika}: "glorify, joined with the praise of your Lord".
 
 ### 3
 > قوله :{بِحَمْدِ رَبِّكَ} حالٌ، أي : مُلْتبساً بحمده، وتقدَّم تحقيقُ هذا في البقرة عند قوله :{وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ} [البقرة: ٣٠].
+= His words {bi-ḥamdi rabbika}: a circumstantial, that is, accompanied by His praise. This was established in al-Baqara at His words {while we glorify [You] with Your praise} [al-Baqara: 30].
+~ (The note on "with the praise of your Lord", repeated at the source for ayah 3.)
 

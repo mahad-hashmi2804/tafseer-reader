@@ -10,6 +10,8 @@ stops on errors; warnings (e.g. a passage with Arabic but no English yet)
 are allowed, and those passages show their Arabic with an "in progress" note.
 """
 import json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from search_index import build_index
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, 'config')
@@ -366,6 +368,7 @@ def build(write=True):
     tcfg = {k: v for k, v in SH.cfg.items() if not k.startswith('_')}
     catalog = {'site': site, 'tafsirs': enabled, 'external': external, 'surahs': catalog_surahs, 'translations': tcfg}
     out_files['data/refs.json'] = SH.ref_file()
+    out_files.update(build_index([(v['surah'], v['key'], v['secs']) for k, v in out_files.items() if re.match(r'data/\d{3}/(?!meta)', k)]))
     out_files['data/catalog.json'] = catalog
 
     if errors or not write:

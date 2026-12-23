@@ -1,49 +1,83 @@
 ### 1
 > وقال الزمخشريُّ :" فإنْ قلتَ لِمَ قيل :{برَبِّ الناسِ} مضافاً إليهم خاصةً ؟
+= Al-Zamakhsharī said: "If you say: why was it said {bi-rabbi l-nās}, in iḍāfa with them specifically?
 > قلت : لأنَّ الاستعاذةَ وقعَتْ مِنْ شرِّ المُوَسُوِسِ في صدورِ الناسِ، فكأنه قيل : أعوذُ مِنْ شَرِّ المُوَسْوِسِ إلى الناس بربِّهم الذي يملكُ أمْرَهم "، ثم قال :" فإنْ قلتَ : فهلاَّ اكتُفِي بإظهارِ المضافِ إليه مرةً واحدة.
+= I say: because refuge is sought from the evil of the whisperer in the breasts of people, so it is as if it were said: I seek refuge from the evil of the one who whispers to people, in their Lord who owns their affairs." Then he said: "If you say: then why was it not enough to state the second term [al-nās] once?
 > قلت : لأنَّ عطفَ البيانِ فكان مَظِنَّةً للإِظهار ".
+= I say: because it is an explanatory apposition, so it was a place for stating [the noun] explicitly."
+~ Why "Lord of mankind" in particular? Because refuge is sought from the one who whispers into people's breasts, so one seeks refuge with their own Lord. "Mankind" is repeated because each title explains the one before.
 
 ### 2,3
 > قوله: {مَلِكِ الناس إله الناس} : يجوزُ أَنْ يكونا وصفَيْنِ ل «ربِّ الناسِ» وأَنْ يكونا بَدَلَيْنِ، وأَ‍نْ يكونا عطفَ بيانٍ.
+= His words {maliki l-nāsi ilāhi l-nās}: they may be two adjectives of rabbi l-nās, or two substitutes, or two explanatory appositions.
 > قال الزمخشري: «فإنْ قلَتَ: مَلِكِ الناسِ، إلهِ الناس، ما هما مَنْ ربُّ الناسِ؟
+= Al-Zamakhsharī said: "If you say: maliki l-nās, ilāhi l-nās — what are they to rabbi l-nās?
 > قلت: عطفُ بيانٍ كقولك: سيرةُ أبي حفصٍ عمرَ الفاروقِ، بُيِّنَ بمَلِكِ الناس، ثم زِيْدَ بياناً؛ لأنه قد يُقال لغيره» رَبُّ الناسِ «كقوله: {اتخذوا أَحْبَارَهُمْ وَرُهْبَانَهُمْ أَرْبَاباً مِّن دُونِ الله} [التوبة: ٣١].
+= I say: explanatory apposition, as in your saying 'the life of Abū Ḥafṣ ʿUmar al-Fārūq'. It was explained by 'King of mankind', then further explained, because 'lord of people' may be said of another, as in His words {They took their rabbis and monks as lords besides Allah} [al-Tawba: 31],
 > وقد يُقال: مَلِكُ الناس، وأمَّا إلهُ الناس فخاصٌّ لا شِرْكَةَ فيه، فَجُعِل غايةَ البيان» واعترض الشيخُ بأنَّ البيانَ بالجوامدِ. ويُجابُ عنه: بأنَّ هذا جارٍ مجرى الجوامِدِ.
+= and 'king of people' may be said [of another]; but 'God of mankind' is exclusive, with no sharing in it, so it was made the final explanation." The Shaykh objected that explanation [apposition] is by fixed nouns; it may be answered that these behave like fixed nouns.
 > وقد تقدَّم في «الرحمن الرحيم» أولَ الفاتحةِ تقريرُه.
-
+= This was established at "al-Raḥmān al-Raḥīm" at the beginning of al-Fātiḥa.
 > وقال الزمخشريُّ: «فإنْ قلتَ لِمَ قيل:» برَبِّ الناسِ «مضافاً إليهم خاصةً؟
+= Al-Zamakhsharī said: "If you say: why was it said 'bi-rabbi l-nās', in iḍāfa with them specifically?
 > قلت: لأنَّ الاستعاذةَ وقعَتْ مِنْ شرِّ المُوَسُوِسِ في صدورِ الناسِ فكأنه قيل: أعوذُ مِنْ شَرِّ المُوَسْوِسِ إلى الناس بربِّهم الذي يملكُ أمْرَهم» ثم قال: «فإنْ قلتَ: فهلاَّ اكتُفِي بإظهارِ المضافِ إليه مرةً واحدة.
+= I say: because refuge is sought from the evil of the whisperer in the breasts of people, so it is as if it were said: I seek refuge from the evil of the one who whispers to people, in their Lord who owns their affairs." Then he said: "If you say: then why was it not enough to state the second term once?
 > قلت: لأنَّ عطفَ البيانِ فكان مَظِنَّةً للإِظهار» .
+= I say: because it is an explanatory apposition, so it was a place for stating [the noun] explicitly."
+~ {Maliki l-nās, ilāhi l-nās}: "King of mankind, God of mankind" explain "Lord of mankind" step by step: others may be called lord or king, but "God" belongs to Him alone, so it comes last as the final clarification. (The note on "Lord of mankind" is repeated at the source.)
 
 ### 4
 > قوله: {الوسواس} : قال الزمخشري: «اسمٌ بمعنى الوَسْوَسَةِ كالزَّلْزال بمعنى الزَّلْزَلة، وأمَّا المصدرُ فوِسْواسٌ بالكسرِ، كالزِّلْزال، والمرادُ به الشيطانُ سُمِّي بالمصدرِ كأنه وَسْوَسَةٌ في نفسِه، لأنها صَنْعَتُه وشُغْلُه. أو أُريد ذو الوَسْواس» انتهى.
+= His words {al-waswās}: al-Zamakhsharī said: "A noun meaning whispering (waswasa), like al-zalzāl meaning al-zalzala; the verbal noun is wiswās, with kasra, like al-zilzāl. What is meant is the devil, named by the verbal noun as if he were whispering itself, since it is his craft and occupation; or 'the one with the whispering' is meant." End of quotation.
 > وقد مَضَى الكلامُ معه في أنَّ المكسورَ مصدرٌ، والمفتوحَ اسمٌ في الزلزلة فليُراجَعْ.
-
+= The discussion with him about the kasra form being the verbal noun and the fatḥa form the noun was given at al-Zalzala, so let it be consulted.
 > قوله {الخناس}، أي: الرَّجَّاع، لأنه إذا ذُكِرَ اللَّهُ تعالى خَنَسَ وهو مثالُ مبالغةٍ من الخُنُوس. وقد تقدَّم اشتقاقُ هذه المادةِ في سورةِ التكوير.
+= His words {al-khannās}: that is, the one who keeps drawing back, because when Allah, exalted is He, is remembered he slinks back (khanasa). It is an intensive form from al-khunūs. The derivation of this root was given in Sūrat al-Takwīr.
+~ {Al-waswās}: "the whisperer", the devil, named after his whispering as if he were whispering itself. {Al-khannās}: "the one who slinks away", for he withdraws whenever Allah is remembered.
 
 ### 5
 > قوله: {الذى يُوَسْوِسُ} : يجوز جَرُّه نعتاً وبدلاً وبياناً لجَريانه مَجْرى الجوامِد، ونصبُه ورفعُه على القطع.
+= His words {alladhī yuwaswisu}: it may be genitive as an adjective, a substitute or an explanation, since it behaves like a fixed noun; or accusative or nominative by "cutting off" [as a separate description].
+~ {Alladhī yuwaswisu}, "who whispers into the breasts of mankind", describes the whisperer.
 
 ### 6
 > قوله: {مِنَ الجنة} : فيه أوجهٌ، أحدُها: أنه بدلٌ من «شَرِّ» بإعادة العاملِ، أي: مِنْ شَرِّ الجِنة.
+= His words {mina l-jinnati}: several views. First, it is a substitute for sharr, with the governing [preposition] repeated, that is, from the evil of the jinn.
 > الثاني: أنه بدلٌ مِنْ ذي الوَسواس؛ لأنَّ المُوَسْوِسَ من الجنِّ والإِنس.
+= Second, it is a substitute for "the one with the whispering", because the whisperer is from jinn and humans.
 > الثالث: أنَّه حالٌ من الضمير في «يُوَسْوِسُ» أي: يُوَسْوِس حالَ كونِه مِنْ هذين الجنسَيْنِ.
+= Third, it is a circumstantial of the pronoun in yuwaswisu, that is, he whispers while being from these two kinds.
 > الرابع: أنه بدلٌ من «الناس» وجَعَلَ «مِنْ» تَبْييناً.
+= Fourth, it is a substitute for al-nās [in "the breasts of mankind"], with min explanatory,
 > وأَطْلَقَ على الجِنِّ اسمَ الناس؛ لأنهم يتحرَّكون في مُراداتهم، قاله أبو البقاء.
-
+= the name "people (al-nās)" being applied to the jinn because they move about in their aims [as if from nāsa, "to stir"]; Abū l-Baqāʾ said this.
 > إلاَّ أنَّ الزمخشري أبطلَ فقال بعد أَنْ حكاه: «واسْتَدَلُّوا ب {نَفَرٌ} [الجن: ١] و {رِجَالٌ} [الجن: ٦] ما أحقَّه؛ لأن الجنَّ سُمُّوا جِنَّاً لاجتنانِهم والناسَ ناساً لظهورِهم، من الإِيناس وهو الإِبصار، كما سُمُّوا بَشَراً.
+= But al-Zamakhsharī refuted it, saying after reporting it: "They cited {a group (nafar)} [al-Jinn: 1] and {men (rijāl)} [al-Jinn: 6] [as used of jinn]. How unfitting! For the jinn were called jinn because they are hidden (ijtinān), and people were called nās because they are visible, from al-īnās, which is seeing, as they were called bashar.
 > ولو كان يقع الناسُ على القبيلَيْنِ وصَحَّ وثَبَتَ لم يكن مناسِباً لفصاحةِ القرآن وبعده مِنَ التَصَنُّع، وأَجْوَدَ من أن يرادَ بالناس الناسي كقولِه: {يَوْمَ يَدْعُ الداع} القمر: ٦] وكما قرئ {مِنْ حيث أفاضَ الناسي} ثم بُيِّنَ بالجِنة والناس؛ لأنَّ الثَّقَلَيْن هما النوعان الموصوفانِ بنِسْيان حَقِّ اللَّهِ تعالى» قلت: يعني أنه اجتُزِئ بالكسرةِ عن الياء، والمرادُ اسمُ الفاعلِ، وقد تقدَّم تحقيق هذا في البقرة، وأَنْشَدْتُ عليه هناك شيئاً من الشواهد.
+= Even if al-nās applied to both kinds and that were sound and established, it would not suit the eloquence of the Qurʾān and its distance from artifice. Better than that is to take al-nās as al-nāsī ('the one who forgets'), as in His words {on the day the caller (al-dāʿ) calls} [al-Qamar: 6], and as it was read {from where al-nāsī poured forth}; then it is explained by the jinn and mankind, because the two weighty kinds are the two kinds described as forgetting the right of Allah, exalted is He." I say: he means that the kasra suffices instead of the yāʾ, and the active participle is meant. This was established in al-Baqara, where I recited some evidence for it.
 > الخامس: أنه بيانٌ للذي يوسوِسُ، على أن الشيطان ضربان: إنسِيُّ وجنيُّ، كما قال {شَيَاطِينَ الإنس والجن} [الأنعام: ١١٢].
+= Fifth, it explains "the one who whispers", on the view that devils are of two kinds, human and jinn, as He said {devils of mankind and jinn} [al-Anʿām: 112].
 > وعن أبي ذر: أنه قال لرجل: هل اسْتَعَذْتَ من شياطينِ الإِنس؟
+= It is narrated that Abū Dharr said to a man: have you sought refuge from the devils of mankind?
 > السادس: أنَّه يتعلَّق ب «يُوَسْوِس» و «مِنْ» لابتداءِ الغاية، أي: يُوَسْوِسُ في صدورِهم من جهة الجنِّ ومِنْ جهة الإِنس.
-
+= Sixth, it is attached to yuwaswisu, with min for the starting point, that is, he whispers into their breasts from the direction of the jinn and from the direction of humans.
 > السابع: أنَّ «والناس» عطفٌ على «الوَسْواس» أي: مِنْ شَرِّ الوَسْواس والناس.
+= Seventh, wa-l-nās is joined to al-waswās, that is, from the evil of the whisperer and of people.
 > ولا يجوزُ عطفُه على الجِنَّةِ؛ لأنَّ الناسَ لا يُوَسْوِسُوْنَ في صدورِ الناس إنما يُوَسْوِس الجنُّ، فلمَّا استحالَ المعنى حُمِل على العطف على الوَسْواس، قاله مكي وفيه بُعْدٌ كبيرٌ لِلَّبْسِ الحاصلِ.
+= It may not be joined to al-jinna, because people do not whisper in people's breasts; only the jinn whisper. Since that meaning is impossible, it was taken as joined to al-waswās. Makkī said this, and it is very far-fetched because of the confusion it causes.
 > وقد تقدَّم أنَّ الناسَ يُوَسْوِسون أيضاً بمعنىً يليقُ بهم.
+= It was mentioned before that people also whisper, in a sense that befits them.
 > الثامن: أنَّ {مِنَ الجنة} حالٌ من «الناس»، أي: كائنين من القبيلين، قاله أبو البقاء، ولم يُبَيِّنْ: أيُّ الناسِ المتقدمُ أنه صاحبُ الحالِ؟
+= Eighth, {mina l-jinna} is a circumstantial of al-nās, that is, being of the two kinds. Abū l-Baqāʾ said this, but did not make clear which al-nās mentioned before is the owner of the circumstantial.
 > وعلى كلِّ تقديرٍ فلا يَصِحُّ معنى الحاليةِ [في شيءٍ منها]، لا الأولُ ولا ما بعدَه.
-
+= Whatever is supposed, the circumstantial meaning is not sound [for any of them], neither the first nor what comes after it.
 > ثم قال: «وقيل: هو معطوف على الجِنَّة» يريد «والناسِ» الأخيرَ معطوفٌ على «الجِنة» وهذا الكلامُ يَسْتدعي تقدُّمَ شيءٍ قبلَه: وهو أَنْ يكونَ «الناس» عطفاً على غير الجِنة كما قال به مكي ثم يقول: «وقيل هو معطوفٌ على» الجِنة «وفي الجملة فهو كلامٌ متسامَحٌ فيه [سامَحَنا الله] وإياه وجميعَ خلقِه بمنِّة وكَرَمِه وخَتَمَ لنا منه بخيرٍ، وخَتَم لنا رِضاه عنَّا وعن جميع المسلمين.
+= Then he said: "It has also been said that it is joined to al-jinna", meaning the last wa-l-nās is joined to al-jinna. This statement requires something before it: that al-nās be joined to something other than al-jinna, as Makkī said, and then one says "it has also been said that it is joined to al-jinna". In short, it is a loosely worded statement. [May Allah] forgive us and him and all His creation, by His favour and generosity, and seal for us from Him with good, and seal for us with His being pleased with us and with all the Muslims.
 > وهذا آخِرُ ما تَيَسَّر لي من إملاءِ هذا الموضوعِ وحَصْرِ ما في هذا المجموعِ متوسِّلاً إليه بكلامِه متشفِّعاً لديه برسولِه محمدٍ صلَّى الله عليه وسلَّم في أن يجعلَه خالصاً لوجهِه مُوْجِباً للفوز لديه، فإنه حسبي ونِعْمَ الوكيلُ.
+= This is the end of what it was granted to me to dictate on this subject and to gather in this collection, seeking means to Him through His speech and seeking intercession with Him through His Messenger Muḥammad ﷺ, that He make it purely for His sake and a cause of success with Him; for He is sufficient for me, and how excellent a Guardian.
 > ووافق الفراغُ منه تصنيفاً وكتابة في العُشْرِ الأوسط من شهر رجبٍ الفردِ من شهورِ سنةِ أربعٍ وثلاثين وسبعمئة أحسنَ الله تقضِّيَها بمَنِّه وكَرَمِه.
+= Its completion, in composition and writing, fell in the middle ten days of the month of Rajab the Unique, of the year seven hundred and thirty-four [AH, March 1334 CE]; may Allah make its passing good, by His favour and generosity.
 > قاله وكتبه افقرُ عبيدِه إليه أحمدُ بنُ يوسفَ بنِ محمدِ مسعودٍ الشافعيُّ الحلبيُّ حامداً لله ربِّ العالمين ومُصَلِّياً على رسولِه الأمين وآلهِ وصحبِه أجمعين وسلَّم.
+= Said and written by the neediest of His servants, Aḥmad ibn Yūsuf ibn Muḥammad [ibn] Masʿūd al-Shāfiʿī al-Ḥalabī, praising Allah, Lord of the worlds, and invoking blessings on His trustworthy Messenger and on all his family and companions, and peace.
+~ {Mina l-jinnati wa-l-nās}: "from among jinn and mankind" — eight analyses: it may explain "the evil", "the whisperer" (devils are of both kinds; Abū Dharr asked a man if he sought refuge from human devils), or "mankind" (al-Zamakhsharī rejects calling jinn "people", suggesting al-nās here means "the forgetful"); Makkī's view joining "mankind" to "the whisperer" is far-fetched. Al-Samīn then closes his book, dated Rajab 734 AH (1334 CE), signed Aḥmad ibn Yūsuf al-Ḥalabī al-Shāfiʿī.
 

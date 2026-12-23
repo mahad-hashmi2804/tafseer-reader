@@ -1,63 +1,109 @@
 ### 1
 > قوله: {قُلْ هُوَ الله أَحَدٌ} : في «هو» وجهان، أحدهما: أنه ضميرٌ عائدٌ على ما يفْهَمُ من السياقِ، فإنه يُرْوى في الأسباب: أنَّهم قالوا لرسولِ الله صلَّى الله عليه وسلم: صِفْ لنا ربَّك وانْسُبْه. وقيل: قالوا له: أمِنْ نُحاس هو أم مِنْ حديدٍ؟ فنَزَلَتْ.
+= His words {qul huwa llāhu aḥad}: there are two views on huwa. First, it is a pronoun referring to what is understood from the context, for it is narrated in the occasions [of revelation] that they said to the Messenger of Allah ﷺ: describe your Lord to us and give us His lineage. It has also been said that they said to him: is He of copper or of iron? So it was revealed.
 > وحينئذٍ يجوزُ أَنْ يكونَ «الله» مبتدأً، و «أَحَدٌ» خبرُه. والجملةُ خبرُ الأولُ.
+= In that case Allāh may be a subject and aḥad its predicate, the sentence being the predicate of the first [huwa].
 > ويجوزُ أَنْ يكونَ «اللَّهُ» بدلاً، و «أحدٌ» الخبرَ.
+= Or Allāh may be a substitute, with aḥad the predicate.
 > ويجوزُ أَنْ يكونَ «اللَّهُ» خبراً أوَّلَ، و «أحدٌ» خبراً ثانياً.
+= Or Allāh may be a first predicate and aḥad a second predicate.
 > ويجوزُ أَنْ يكونَ «أحدٌ» خبرَ مبتدأ محذوفٍ، أي: هو أحدٌ.
-
+= Or aḥad may be the predicate of an omitted subject, that is, "He is One".
 > والثاني: أنَّه ضميرُ الشأنِ لأنه موضعُ تعظيمٍ، والجلمةُ بعدَه خبرُه مفسِّرِةٌ.
+= Second, it is the pronoun of the matter (ḍamīr al-shaʾn), because it is a place of glorification, and the sentence after it is its explanatory predicate.
 > وهمزةُ «أحد» بدلٌ من واوٍ، لأنَّه من الوَحْدة، وإبدالُ الهمزةِ من الواوِ المفتوحةِ. وقيل: منه «امرأةٌ أناة» من الونى وهو الفُتورُ.
+= The hamza of aḥad replaces a wāw, because it is from al-waḥda (oneness); [here] a hamza replaces a wāw with fatḥa. It has been said that from this is "imraʾa anāh" [a deliberate woman], from al-wanā, which is slackness.
 > وتقدَّم الفرقُ بين «أحد» هذا و «أحد» المرادِ به العمومُ، فإنَّ همزةُ ذاك أصلٌ بنفسِها.
+= The difference between this aḥad and aḥad meaning "anyone" in general was mentioned before: the hamza of that one is original in itself.
 > ونَقَل أبو البقاءِ أنَّ همزةَ «أحد» هذا غيرُ مقلوبةٍ، بل أصلٌ بنفسِها كالمرادِ به العمومُ، والمعروفُ الأولُ.
+= Abū l-Baqāʾ reported that the hamza of this aḥad is not changed but original in itself, like the one meaning "anyone"; but the well-known view is the first.
 > وفَرَّق ثعلب بين «واحد» وبين «أحد» بأنَّ الواحدَ يدخُلُه العَدُّ والجمعُ والاثنان، و «أحَد» لا يَدْخُلُه ذلك.
-
+= Thaʿlab distinguished wāḥid from aḥad: wāḥid admits counting, plural and dual, while aḥad does not.
 > ويقال: اللَّهُ أحدٌ، ولا يقال: زيدٌ أحدٌ؛ لأنَّ للَّهِ تعالى هذه الخصوصيةَ، وزَيْدٌ له حالاتٌ شتى.
+= One says "Allah is aḥad", but not "Zayd is aḥad", because Allah, exalted is He, has this particular quality, while Zayd has various states.
 > ورَدَّ عليه الشيخُ: بأنَّه يُقال: أحد وعشرونَ ونحوه فقد دخلَه العددُ «أنتهى.
+= The Shaykh answered him: "One says aḥad wa-ʿishrūn ('twenty-one') and the like, so counting does enter it." End of quotation.
 > وقال مكي:» إنَّ أَحَدَاً أصلُه وَأَحَد، فأُبْدِلَتِ الواوُ همزةً فاجتمع ألفان، لأنَّ الهمزةَ تُشْبه الألفَ، فحُذِفَتْ إحداهما تخفيفاً «.
+= Makkī said: "Aḥad is originally waḥad; the wāw was changed to a hamza, so two alifs came together, because the hamza resembles the alif; so one of them was dropped for lightness."
 > وقرأ عبد الله وأُبَيُّ {اللَّهُ أحدٌ} دونَ» قُلْ «وقرأ النبي صلَّى الله عليه وسلَّم» أحدٌ «بغيرِ» قل هو «وقرأ الأعمش:» قل هو اللَّهُ الواحد «. وقرأ العامَّةُ بتنوين» أحدٌ «وهو الأصلُ.
+= ʿAbdallāh and Ubayy read {Allāhu aḥad} without qul; the Prophet ﷺ read "aḥad" without "qul huwa"; and al-Aʿmash read "qul huwa llāhu l-wāḥid". The majority read aḥadun with tanwīn, which is the original.
 > وزيد بن علي وأبان ابن عثمان وابن أبي إسحاق والحسن وأبو السَّمَّال وأبو عمروٍ في روايةٍ في عددٍ كثيرٍ بحذف التنوين لالتقاء الساكنين كقولِه: ٤٦٧٥ - عمرُو الذي هَشَمَ الثَّريدَ لقومِه … ورجالُ مكةَ مُسْنِتُون عِجافُ وقال آخر: ٤٦٧٦ - فأَلْفَيْتُه غيرَ مُسْتَعْتِبٍ … ولا ذاكرَ اللَّهَ إلاَّ قليلا
+= Zayd ibn ʿAlī, Abān ibn ʿUthmān, Ibn Abī Isḥāq, al-Ḥasan, Abū l-Sammāl and Abū ʿAmr, in one transmission, among many others, read it dropping the tanwīn because of the meeting of two quiescent letters [aḥadu llāh], as in his words: (4675) ʿAmr, who crumbled bread into broth for his people … while the men of Mecca were in famine, lean. Another said: (4676) I found him not seeking to make amends … nor remembering Allah except a little.
+~ {Qul huwa llāhu aḥad}: huwa refers to the One they asked about ("describe your Lord, give His lineage"), or is the pronoun of majesty ("it is this: Allah is One"); the clause can be analysed several ways. {Aḥad} comes from waḥad (oneness), and unlike wāḥid it is not used of ordinary beings in this sense (Thaʿlab). Some read it without tanwīn, "aḥadu llāh".
 
 ### 2
 > قوله: {الصمد} : فَعَل بمعنى مَفْعُول كالقَبَضِ والنَّقَضِ.
+= His words {al-ṣamad}: faʿal in the sense of mafʿūl, like al-qabaḍ and al-naqaḍ.
 > وهو السَّيِّدُ الذي يُصْمَدُ إليه في الحوائجِ، أي: يُقْصَدُ ولا يَقْدِرُ على قضائِها إلاَّ هو.
+= He is the Master to whom one turns (yuṣmadu) in needs, that is, who is sought, and none can fulfil them but He.
 > وأنشد: ٤٦٧٧ - ألا بَكَّرَ النَّاعي بخَيْرِ بني أسدْ … بعَمْرِو بن مسعودٍ وبالسَّيِّد الصَّمَدْ وقال الآخر: ٤٦٧٨ - عَلَوْتُه بحُسامٍ ثم قُلْتُ له … خُذْها حُذَيْفُ فأنتَ السَّيِّدُ الصَّمَدُ وقيل: الصَّمَدُ: هو الذي لا جَوْفَ له، ومنه قوله: ٤٦٧٩ - شِهابُ حُروبٍ لا تَزال جيادُه … عوابِسَ يَعْلُكْنَ الشَّكِيْمَ المُصَمَّدا وقال ابن كعب: تفسيرُه ما بعده مِنْ قولِه: «لم يَلِدْ ولم يُوْلَدُ» وهذا يُشْبِهُ ما قالوه في تفسير الهَلوع.
+= [The poet] recited: (4677) Ah, the herald of death came early with the best of Banū Asad … with ʿAmr ibn Masʿūd, and with the master, the ṣamad. And another said: (4678) I came down on him with a sharp sword, then said to him … take it, Ḥudhayf, for you are the master, the ṣamad. It has also been said that al-ṣamad is the one who has no hollow, and from this are his words: (4679) A flame of wars, whose steeds never cease … frowning, champing the solid (al-muṣammad) bits. Ibn Kaʿb said: its explanation is what follows it, His words "He neither begets nor is begotten"; this resembles what they said in explaining al-halūʿ.
 > والأحسنُ في هذه الجملة أَنْ تكون مستقلةً بفائدةِ هذا الخبرِ. ويجوز أنْ يكونَ «الصَّمَدُ» صفةً.
+= It is best for this sentence to stand on its own with the benefit of its statement. Al-ṣamad may also be an adjective,
 > والخبرُ في الجملةِ بعده، كذا قيل: وهو ضعيفٌ، من حيث السِّياقُ، فإنَّ السِّياقَ يَقْتضي الاستقلالَ بأخبارِ كلِّ جملةٍ.
+= with the predicate in the sentence after it, as has been said; but that is weak in view of the context, since the context requires each sentence to stand on its own as a statement.
+~ {Al-ṣamad}: the Master to whom all turn in their needs (as Arab poets called a chief "the master, the ṣamad"); also "the One without hollowness", or, according to Ubayy ibn Kaʿb, explained by what follows: "He neither begets nor is begotten". It is best read as its own sentence: "Allah is the Ṣamad".
 
 ### 4
 > قوله: {كُفُواً أَحَدٌ} : في نصبِه وجهان، أحدُهما: أنه خبرُ «يكنْ» و «أحدٌ» اسمُها و «له» متعلِّقٌ بالخبر، اي: ولم يكُنْ أحدٌ كُفُواً له.
+= His words {kufuwan aḥad}: two views on its accusative. First, it is the predicate of yakun, with aḥad its noun, and lahu attached to the predicate, that is, "and no one is equal to Him".
 > وقد رَدَّ المبردُ على سيبويهِ بهذه الآيةِ، من حيث إنه يزعمُ أنه إذا تَقَدَّم الظرفُ كان هو الخبرَ، وهنا لم يَجْعَلْه خبراً مع تقدُّمِه.
+= Al-Mubarrad objected to Sībawayh with this ayah, since [Sībawayh] claims that when the adverbial phrase comes first, it is the predicate, while here it was not made the predicate although it comes first.
 > وقد رُدَّ على المبردِ بوجهَيْن، أحدُهما: أنَّ سيبويهِ لم يُحَتِّمْ ذلك بل جَوَّزه.
+= Al-Mubarrad was answered in two ways. First: Sībawayh did not make that necessary; he only allowed it.
 > والثاني: أنَّا لا نُسَلِّم أن الظرفَ هنا ليس بخبرٍ بل هو خبرٌ، ونصبُ «كُفُواً» على الحال على ما سيأتي بيانُه.
+= Second: we do not grant that the adverbial phrase here is not the predicate; rather it is the predicate, and kufuwan is accusative as a circumstantial, as will be explained.
 > وقال الزمخشري: «الكلامُ العربيُّ الفصيحُ أَنْ يؤخَّرَ الظرفُ الذي هو لَغْوٌ غيرُ مستقِرِّ ولا يُقَدَّمَ.
-
+= Al-Zamakhsharī said: "Eloquent Arabic speech puts last an adverbial phrase that is 'idle' (laghw) [not the predicate], not settled, and does not put it first.
 > وقد نَصَّ سيبويه في» كتابِه «على ذلك، فما بالُه مُقَدَّماً في أَفْصَحِ كلامٍ وأَعْرَبِه؟
+= Sībawayh stated this in his Book. So why is it put first in the most eloquent and correct speech?
 > قلت: هذا الكلامُ إنما سِيْقَ لنَفْيِ المكافأةِ عن ذاتِ الباري تعالى، وهذا المعنى مَصَبُّه ومَرْكَزُه هو هذا الظرفُ، فكان لذلك أهمَّ شيءٍ وأَعْناه وأحقَّه بالتقديمِ وأَحْراه».
+= I say: this speech was brought to deny that the Creator, exalted is He, has any equal, and the focus and centre of this meaning is this phrase [lahu], so it was the most important, the most deserving of care, and the most fitting to come first."
 > والثاني: أَنْ يُنْصَبَ على الحال مِنْ «أحد» لأنَّه كان صفتَه فلمَّا تقدَّم عليه نُصِب حالاً، و «له» هو الخبر. قاله مكي وأبو البقاء وغيرُهما.
+= Second: kufuwan is accusative as a circumstantial of aḥad, because it was its adjective, and when it came before it, it was made accusative as a circumstantial; and lahu is the predicate. Makkī, Abū l-Baqāʾ and others said this.
 > ويجوز أَنْ يكونَ حالاً من الضمير المستكِنِّ في الجارِّ لوقوعِه خبراً.
+= It may also be a circumstantial of the pronoun hidden in the preposition, since [the preposition phrase] is the predicate.
 > قال الشيخ بعد أَنْ حكى كلامَ الزمخشري ومكي: «وهذه الجملةُ ليسَتْ من هذا البابِ وذلك أنَّ قولَه: {وَلَمْ يَكُنْ لَّهُ كُفُواً أَحَدٌ} ليس الجارُّ والمجرورُ فيه تامَّاً، إنما ناقصٌ لا يَصْلُحُ أَنْ يكونَ خبراً ل» كان «بل هو متعلِّقٌ ب» كُفُواً «وقُدِّمَ عليه.
-
+= The Shaykh said, after reporting the words of al-Zamakhsharī and Makkī: "This sentence is not of this type. In His words {wa-lam yakun lahu kufuwan aḥad} the preposition and its noun are not complete; they are incomplete and not fit to be the predicate of kāna; rather they are attached to kufuwan and placed before it.
 > التقدير: ولم يكنْ أحدٌ مكافِئاً له، فهو في معنى المفعولِ متعلِّقٌ ب» كُفُواً «وتَقَدَّم على» كُفُواً «للاهتمامِ به، إذ فيه ضميرُ الباري تعالى، وتوسَّطَ الخبرُ وإنْ كان الأصلُ التأخيرَ؛ لأنَّ تأخيرَ الاسمِ هو فاصلةٌ فحَسُنَ ذلك.
+= The understood text is: and no one is equal to Him. So it is like an object, attached to kufuwan, and placed before kufuwan for importance, since it contains the pronoun of the Creator, exalted is He. The predicate came in the middle, though basically it comes last, because the noun [aḥad] put last is the verse ending, so it was good.
 > وعلى هذا الذي قَرَّرْناه يَبْطُل إعرابُ مكي وغيرِه أنَّ» له «الخبرُ، و» كُفُواً «حالٌ مِنْ» أحد «لأنه ظرفٌ ناقصٌ لا يَصْلُح أَنْ يكونَ خبراً. وبذلك يَبْطُل سؤالُ الزمخشريِّ وجوابُه.
+= On what we have established, Makkī's and others' analysis that lahu is the predicate and kufuwan a circumstantial of aḥad is void, because it is an incomplete phrase not fit to be a predicate. And with that al-Zamakhsharī's question and answer are void too.
 > وسيبويه إنما تكلَّم في الظرفِ الذي يَصْلُحُ أَنْ يكونَ خبراً وأنْ لا يكون.
+= Sībawayh only spoke about the adverbial phrase that is fit to be a predicate and not to be.
 > قال سيبويه:» وتقول: ما كان فيها أحدٌ خيرٌ منك، وما كان [أحدٌ] مثلُك فيها، وليس أحدٌ فيها خيرٌ منك، إذا جعلت «فيها» : مستقراً، ولم تجعَلْه على قولك: فيها زيدٌ قائمٌ أَجْرَيْتَ الصفةَ على الاسم.
+= Sībawayh said: 'You say: there was not in it anyone better than you, and there was not [anyone] like you in it, and there is not anyone in it better than you, when you make fīhā the settled [predicate], and you do not take it as in "in it Zayd is standing"; you make the adjective follow the noun.
 > فإن جَعَلْتَه على «فيها زيدٌ قائمٌ» نَصَبْتَ فتقول: ما كان فيها أحدٌ خيراً منك، وما كان أحدٌ خيراً منك فيها، إلاَّ أنَّكَ إذا أرَدْتَ الإِلْغاءَ فلكما أَخَّرْتَ المُلْغَى فهو أَحْسَنُ، وإذا أرَدْتَ أَنْ يكونَ مستقرَّاً فكلما قَدَّمْته كان أحسنَ، والتقديمُ والتأخيرُ والإِلغاءُ والاستقرارُ عربيٌُّ جيدٌ كثيرٌ قال تعالى: {وَلَمْ يَكُنْ لَّهُ كُفُواً أَحَدٌ} وقال الشاعر: ٤٦٨٠ - ما دامَ فيهِنَّ فَصِيْلٌ حَيَّاً... انتهى كلامُ سيبويه.
-
+= If you take it as in "in it Zayd is standing", you make it accusative and say: there was not in it anyone better (khayran) than you, and there was not anyone better than you in it. However, if you intend it as idle, the later you put the idle [phrase], the better; and if you intend it as settled, the earlier you put it, the better. Putting first and last, idle and settled, are all good, common Arabic. He, exalted is He, said {wa-lam yakun lahu kufuwan aḥad}, and the poet said: (4680) As long as there is among them a young camel alive (ḥayyan) …' End of Sībawayh's words.
 > قال الشيخ: «فأنت ترى كلامَه وتمثيلَه بالظرف الذي يَصْلُح أَنْ يكونَ خبراً.
+= The Shaykh said: "So you see his words and his illustrating with the adverbial phrase that is fit to be a predicate.
 > ومعنى قولِه» مستقرَّاً «أي: خبراً للمبتدأ أو لكان. فإن قلتَ: فقد مَثَّل بالآية.
+= The meaning of his 'settled' is: a predicate of a subject or of kāna. If you say: but he illustrated with the ayah,
 > قلت: هذا أوقَع مكيَّاً والزمخشريَّ وغيرَهما فيما وقعوا فيه، وإنما أراد سيبويه أنَّ الظرفَ التامَّ وهو في قولِه: ما دامَ فيهِنَّ فَصِيلٌ حَيَّاً...
+= I say: this is what led Makkī, al-Zamakhsharī and others into what they fell into. Sībawayh only meant that the complete phrase in his words 'as long as there is among them a young camel alive' …
 > أُجْري فَضْلةً لا خبراً كما أنَّ» له «في الآية أُجْرِي فَضْلَةً فجعلَ الظرفَ القابلَ أن يكونَ خبراً كالظرفِ الناقصِ في كونِه لم يُستعمل خبراً.
+= was treated as a non-essential element, not a predicate, just as lahu in the ayah was treated as non-essential; so he made the phrase that can be a predicate like the incomplete phrase in not being used as a predicate.
 > ولا يَشُكُّ مَنْ له ذِهْنٌ صحيحٌ أنه لا ينعقدُ كلامٌ مِنْ» له أحد «بل لو تأخَّرَ» كُفُو «وارتفع على الصفةِ وقد جَعَل» له «خبراً لم ينعقِدْ منه كلامٌ.
-
+= No one with a sound mind doubts that no statement is formed from 'lahu aḥad'; indeed, if kufuw were put last and made nominative as an adjective, with lahu made the predicate, no statement would be formed.
 > بل أنت ترى أنَّ النفيَ لم يتسلَّطْ إلاَّ على الخبرِ الذي هو» كُفُواً «والمعنى: لم يكنْ أحدٌ مكافِئَه» انتهى ما قاله الشيخ.
+= Rather you see that the negation falls only on the predicate, kufuwan, and the meaning is: no one is His equal." End of what the Shaykh said.
 > وقوله: «ولا يَشُكُّ أحدٌ» إلى آخره تَهْوِيلٌ على الناظرِ.
+= His words "no one doubts …" etc. are an attempt to intimidate the reader.
 > وإلاَّ فقولُه: «هذا الظرفُ ناقصٌ» ممنوعٌ؛ لأنَّ الظرفَ الناقصَ عبارةٌ عَمَّا لم يكُنْ في الإِخبارِ به فائدةٌ، كالمقطوعِ عن الإِضافة، ونحوِ «في دارٍ رجلٌ» وقد نَقَلَ عن سيبويه الأمثلَةَ المتقدمةَ نحو: «ما كان فيها أحدٌ خيراً منك»، وما الفرق بين هذا وبين الآيةِ الكريمة؟
+= Otherwise his saying "this phrase is incomplete" is not granted, because an incomplete phrase means one in which there is no benefit in using it as a predicate, like one cut off from iḍāfa, or as in "fī dārin rajulun". He himself quoted from Sībawayh the examples given, such as "there was not in it anyone better than you"; what is the difference between that and the noble ayah?
 > وكيف يقول هذا وقد قال سيبويهِ في آخرِ كلامهِ: «والتقديمُ والتأخيرُ والإِلغاء والاستقرارُ عربيٌّ جيدٌ كثيرٌ» ؟ وقرأ العامَّةُ بضمِّ الكافِ والفاء. وسَهَّل الهمزةَ الأعرجُ وشيبةُ ونافعٌ في روايةٍ.
+= How can he say this when Sībawayh said at the end of his words: "putting first and last, idle and settled, are all good, common Arabic"? The majority read with ḍamma on the kāf and the fāʾ [kufuwan]. Al-Aʿraj, Shayba and Nāfiʿ, in one transmission, eased the hamza.
 > وأسكنَ الفاءَ حمزةُ، وأبدل الهمزةَ واواً وقفاً خاصة. وأبدلها حفصٌ واواً مطلقاً. والباقون بالهمزِ مطلقاً.
-
+= Ḥamza made the fāʾ quiescent [kufʾan] and changed the hamza to wāw when pausing only; Ḥafṣ changed it to wāw always; and the rest read it with hamza always.
 > وقد تقدَّم الكلامُ على هذا في أوائِل البقرةِ في قوله: {هُزُواً} [البقرة: ٦٧].
+= This was discussed at the beginning of al-Baqara at His words {huzuwan} [al-Baqara: 67].
 > وقرأ سليمان بن علي بن عبد الله بن عباس «كِفاءٌ» بالكسر والمدِّ، أي: لا مِثْلَ له.
+= Sulaymān ibn ʿAlī ibn ʿAbdallāh ibn ʿAbbās read "kifāʾun", with kasra and a long vowel, that is, He has no like.
 > وأُنْشِدَ للنابغة: ٤٦٨١ - لا تَقْذِفَنِّي برُكْنٍ لا كِفاءَ له … .................
+= A line of al-Nābigha was recited: (4681) Do not hurl at me a pillar that has no equal (kifāʾ) …
 > ونافعٌ في رواية «كِفا» بالكسر وفتح الفاء مِنْ غير مَدّ، كأنه نَقَلَ حركةَ الهمزةِ وحَذَفَها. والكُفْءُ: النظيرُ.
+= Nāfiʿ, in one transmission, read "kifan", with kasra and fatḥa on the fāʾ, without a long vowel, as if he moved the vowel of the hamza and dropped it. Al-kufʾ is the counterpart.
 > وهذا كفْءٌ لك، أي: نظيرُكَ والاسم الكَفاءة بالفتح.
+= "This is a kufʾ for you", that is, your counterpart; the noun is al-kafāʾa, with fatḥa.
+~ {Wa-lam yakun lahu kufuwan aḥad}: "and there is none equal to Him". Is kufuwan the predicate (with lahu attached to it) or a circumstantial (with lahu the predicate)? Al-Mubarrad used the ayah against Sībawayh; al-Zamakhsharī explains that lahu ("to Him") comes first because denying any equal to Allah is the point; Abū Ḥayyān argues at length that lahu cannot be the predicate; al-Samīn replies that Sībawayh himself cited this ayah as good Arabic of either kind. Readings: kufuwan, kufʾan, kufwan, kifāʾan, kifan; kufʾ means an equal.
 

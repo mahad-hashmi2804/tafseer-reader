@@ -1,19 +1,32 @@
 ### 1
 > قوله: {والعصر} : العامَّةُ على سكونِ الصادِ. وسلام «والعَصِرْ» والصَّبِرْ «بكسرِ الصادِ والباء.
+= His words {wa-l-ʿaṣr}: the majority read with sukūn on the ṣād. Sallām read "wa-l-ʿaṣir" and "wa-l-ṣabir", with kasra on the ṣād and the bāʾ.
 > قال ابنُ عطية: ولا يجوزُ إلاَّ في الوقفِ على نَقْلِ الحركةِ.
+= Ibn ʿAṭiyya said: this is allowed only in pausing, by transferring the vowel [of the last letter to the one before it].
 > ورُوِيَ عن أبي عمروٍ» بالصَّبِر «بكسرِ الباء إشماماً. وهذا أيضاً لا يجوزُ إلاَّ في الوقفِ» انتهى.
+= "It is also narrated from Abū ʿAmr 'bi-l-ṣabir', with kasra on the bāʾ, as a slight trace of a vowel (ishmām). This too is allowed only in pausing." End of quotation.
 > ونَقَل هذه القراءةَ جماعةٌ كالهُذَليِّ وأبي الفضل الرازيِّ وابنِ خالويه.
+= A group transmitted this reading, such as al-Hudhalī, Abū l-Faḍl al-Rāzī and Ibn Khālawayh.
 > قال الهُذَليُّ: «والعَصِرْ والصَّبِرْ، والفَجِرْ، والوَتِرْ، بكسرِ ما قبل الساكنِ في هذه كلِّها هارونُ وابنُ موسى عن أبي عمروٍ والباقون بالإِسكانِ كالجماعةِ» انتهى.
-
+= Al-Hudhalī said: "'Wa-l-ʿaṣir, wa-l-ṣabir, wa-l-fajir, wa-l-watir', with kasra on the letter before the sukūn in all of these: Hārūn and Ibn Mūsā from Abū ʿAmr; the rest with sukūn, like the majority." End of quotation.
 > فهذا إطْلاقٌ منه لهذه القراءةِ في حالتي الوقفِ والوصلِ.
+= So he states this reading without restriction, in both pausing and continuing.
 > وقال ابن خالويه: «والصَّبِرْ» بنَقْل الحركةِ عن أبي عمرو «فأطْلَقَ ايضاً.
+= Ibn Khālawayh said: "'Wa-l-ṣabir', transferring the vowel, from Abū ʿAmr." So he too stated it without restriction.
 > وقال أبو الفضل:» عيسى البصرة بالصَّبِرْ «بنَقْلِ حركةِ الراءِ إلى الباءِ يُحتاجَ إلى أَنْ يأتيَ ببعضِ الحركةِ في الوقفِ، ولا إلى أَنْ يُسَكَّنَ فيُجْمَعَ بين ساكنَيْن، وذلك لغةٌ شائعةٌ وليسَتْ بشاذةٍ، بل مُسْتفيضةٌ، وذلك دَلالةٌ على الإِعرابِ، وانفصالٌ من التقاءِ الساكنَيْن، وتأديةُ حقِّ الموقوفِ عليه من السكونِ» انتهى.
+= Abū l-Faḍl said: "ʿĪsā of Basra [read] 'bi-l-ṣabir', transferring the vowel of the rāʾ to the bāʾ, [so that] one need not bring part of the vowel in pausing, nor make it quiescent and so combine two quiescent letters. This is a widespread dialect, not an irregular one; rather it is common. It indicates the case-ending, avoids the meeting of two quiescent letters, and gives the paused word its due of sukūn." End of quotation.
 > فهذا يُؤْذِنُ بما ذَكَرَ ابنُ عطيةَ أنه كان ينبغي. وأنشدوا على ذلك: ٤٦٣٦ -...... واصْطِفاقاً بالرِّجِلْ... يريد بالرِّجْلِ.
+= This indicates what Ibn ʿAṭiyya mentioned as what ought to be. They recited as evidence for it: (4636) … and clapping with the feet (bi-l-rijil) …, meaning bi-l-rijl.
 > وقال آخر: ٤٦٣٧ - أنا جريرٌ كُنْيتي أبو عَمِرْ … أَضْرِبُ بالسَّيْفِ وسَعْدٌ في القَصِرْ والنقلُ جائزٌ في الضمة أيضاً كقوله: ٤٦٣٨ -............. إذْ جَدَّ النُّقُرْ...
-
+= Another said: (4637) I am Jarīr, my kunya is Abū ʿAmir … I strike with the sword, while Saʿd is in the palace (al-qaṣir). Transfer is also allowed with ḍamma, as in his words: (4638) … when the clicking [to the horses] (al-nuqur) grew serious …
 > والعَصْرُ: الليلةُ واليومُ قال: ٤٦٣٩ - ولن يَلْبَثَ العَصْرانِ يَوْمٌ وليلةٌ … إذا طلبا أن يُدْرِكا ما تَيَمَّما
+= Al-ʿaṣr is the night and the day. [The poet] said: (4639) The two ʿaṣrs, a day and a night, will not delay … when they seek to overtake what they aim for.
+~ Readings of {wa-l-ʿaṣr}: almost everyone reads ʿaṣr with a quiescent ṣād. A few reported "ʿaṣir" (and "ṣabir" in ayah 3), moving the vowel of the last letter back; Ibn ʿAṭiyya allows this only when pausing, but al-Hudhalī, Ibn Khālawayh and Abū l-Faḍl report it without that limit, and poets use it. Al-ʿaṣr can also mean day and night together ("the two ʿaṣrs").
 
 ### 2
 > قوله: {إِنَّ الإنسان} : المرادُ به العمومُ بدليلِ الاستثناءِ منه، وهو مِنْ جملةِ أدلة العمومِ. وقرأ العامَّةُ «لَفي خُسْرٍ» بسكونِ السينِ.
+= His words {inna l-insān}: what is meant is all humans, as shown by the exception made from it; [exception] is one of the indications of generality. The majority read "la-fī khusrin" with sukūn on the sīn.
 > وزيد بن علي وابنُ هرمز وعاصم في روايةٍ بضمِّها، وهي كالعُسْرِ واليُسْرٍِ، وقد تقدَّما أولَ هذا التصنيفِ في البقرة.
+= Zayd ibn ʿAlī, Ibn Hurmuz and ʿĀṣim in one transmission read it with ḍamma [khusur], like al-ʿusr and al-yusr, which were discussed at the beginning of this work, in al-Baqara.
+~ {Al-insān} means every human, since "except those who believe" is excepted from it. "Loss" is read khusr, or khusur by a few.
 
