@@ -1,0 +1,42 @@
+### 1
+> {لإيلاف}: جار ومجرور متعلقان بـ{فليعبدوا}.
+= {Li-īlāfi}: a preposition and its noun, attached to {fa-l-yaʿbudū}.
+> {قريش}: مضاف إليه مجرور بالكسرة.
+= {Quraysh}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ {Li-īlāfi} ("for the accustoming") is a prepositional phrase. In this analysis it attaches to the verb that comes in ayah 3, {fa-l-yaʿbudū} ("let them worship"). {Quraysh} is joined to it in an iḍāfa, so it is genitive.
+
+### 2
+> {إيلافهم}: بدل من إيلاف الأول مجرور بالكسرة، وهو مضاف، والهاء ضمير مبني على الكسر في محل جر مضاف إليه، والميم علامة الجمع.
+= {Īlāfihim}: a substitute (badal) for the first īlāf, genitive, marked by a kasra, and it is the first term of an iḍāfa; the hāʾ is a pronoun built on a kasra, in the position of the genitive as the second term, and the mīm is the sign of the plural.
+> {رحلة}: مفعول به للمصدر إيلافهم منصوب بالفتحة.
+= {Riḥlata}: the object of the verbal noun īlāfihim, accusative, marked by a fatḥa.
+> {الشتاء}: مضاف إليه مجرور بالكسرة.
+= {Al-shitāʾ}: the second term of an iḍāfa, genitive, marked by a kasra.
+> {والصيف}: الواو حرف عطف، والصيف معطوف على الشتاء مجرور بالكسرة.
+= {Wa-l-ṣayf}: the wāw is a conjunction; al-ṣayf is joined to al-shitāʾ, genitive, marked by a kasra.
+~ {Īlāfihim} ("their accustoming") repeats the first īlāf as a substitute that explains it, so it is genitive like it. Because īlāf is a verbal noun, it can take an object: {riḥlata} ("the journey"), which is accusative. {Al-shitāʾ} ("winter") is joined to "journey" in an iḍāfa, and {wa-l-ṣayf} ("and summer") is joined to winter.
+
+### 3
+> {فليعبدوا}: الفاء الفصيحة، لأنها وقعت في جواب شرط مقدر، أي: إن لم يعبدوه لسائر نعمه فليعبدوه لإيلافهم فإنه أظهر نعمه عليهم، واللام لام الأمر، ويعبدوا فعل مضارع مجزوم باللام وعلامة جزمه حذف النون، لأنه من الأفعال الخمسة، وواو الجماعة ضمير في محل رفع فاعل.
+= {Fa-l-yaʿbudū}: the fāʾ of "explanation" (al-fāʾ al-faṣīḥa), because it comes in the answer to an understood condition, that is: if they will not worship Him for all His other favours, let them worship Him for their accustoming, for it is the most evident of His favours to them. The lām is the lām of command; yaʿbudū is an imperfect verb, jussive because of the lām, its jussive shown by the dropping of the nūn, because it is one of the "five verbs"; the wāw of the plural is a pronoun in the position of the nominative as the subject.
+> {رب}: مفعول به منصوب بالفتحة، وهو مضاف.
+= {Rabba}: the object, accusative, marked by a fatḥa, and it is the first term of an iḍāfa.
+> {هذا}: ها للتنبيه، وذا اسم إشارة مبني على السكون في محل جر مضاف إليه.
+= {Hādhā}: hā is for drawing attention; dhā is a demonstrative noun built on sukūn, in the position of the genitive as the second term of the iḍāfa.
+> {البيت}: بدل من اسم الإشارة مجرور بالكسرة، وجملة {يعبدوا} في محل جزم جواب الشرط المقدر.
+= {Al-bayt}: a substitute for the demonstrative, genitive, marked by a kasra. The clause {yaʿbudū} is in the position of the jussive as the answer to the understood condition.
+~ The fāʾ of {fa-l-yaʿbudū} ("so let them worship") points to an unspoken condition: "if they will not worship Him for His other favours, then let them worship Him for this one, the clearest of all". The lām is a lām of command, so the verb is jussive and loses its nūn. {Rabba} ("the Lord") is the object, joined in an iḍāfa to {hādhā} ("this"), and {al-bayt} ("House") stands in apposition to "this".
+
+### 4
+> {الذي}: اسم موصول مبني على السكون في محل نصب نعت لرب أو بدل منه.
+= {Alladhī}: a relative noun built on sukūn, in the position of the accusative as an adjective describing rabb, or as a substitute for it.
+> {أطعمهم}: فعل ماض مبني على الفتح، وفاعله مستتر تقديره هو، والهاء ضمير مبني على الضم في محل نصب مفعول به، والميم علامة الجمع، وجملة {أطعمهم} صلة الاسم الموصول لا محل لها من الإعراب.
+= {Aṭʿamahum}: a past-tense verb built on a fatḥa, its subject hidden, understood as "He"; the hāʾ is a pronoun built on a ḍamma, in the position of the accusative as the object, and the mīm is the sign of the plural. The clause {aṭʿamahum} is the relative clause and has no grammatical position.
+> {من جوع}: جار ومجرور متعلقان بـ{أطعمهم}.
+= {Min jūʿ}: a preposition and its noun, attached to {aṭʿamahum}.
+> {وآمنهم}: الواو حرف عطف، وآمنهم فعل ماض مبني على الفتح، وفاعله مستتر تقديره هو، والهاء ضمير مبني على الضم في محل نصب مفعول به، والميم علامة الجمع، وجملة {آمنهم} معطوفة على جملة {أطعمهم} لا محل لها من الإعراب.
+= {Wa-āmanahum}: the wāw is a conjunction; āmana is a past-tense verb built on a fatḥa, its subject hidden, understood as "He"; the hāʾ is a pronoun built on a ḍamma, in the position of the accusative as the object, and the mīm is the sign of the plural. The clause {āmanahum} is joined to {aṭʿamahum} and has no grammatical position.
+> {من خوف}: جار ومجرور متعلقان بـ{آمنهم}.
+= {Min khawf}: a preposition and its noun, attached to {āmanahum}.
+~ {Alladhī} ("who") describes "the Lord", or stands in apposition to Him, so it shares His accusative position. {Aṭʿamahum} ("fed them") is the relative clause, with {min jūʿ} ("against hunger") attached; {wa-āmanahum} ("and made them safe") is joined to it, with {min khawf} ("from fear") attached.
+

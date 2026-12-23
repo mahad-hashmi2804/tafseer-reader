@@ -1,0 +1,113 @@
+### 1
+> {والضحى}: الواو حرف قسم وجر، والضحى مجرور بواو القسم، والجار والمجرور متعلقان بمحذوف، تقديره: أقسم.
+= {Wa-l-ḍuḥā}: the wāw is the particle of oath and of the genitive; al-ḍuḥā is genitive after the wāw of oath. The preposition and its noun are attached to an omitted verb, understood as "I swear".
+~ {Wa-l-ḍuḥā} ("By the morning brightness") is an oath: the wāw of oath works like a preposition, so al-ḍuḥā is genitive, and the phrase attaches to an unspoken "I swear".
+
+### 2
+> {والليل}: الواو حرف عطف، والليل معطوف على {الضحى} مجرور.
+= {Wa-l-layli}: the wāw is a conjunction, and al-layl is joined to {al-ḍuḥā}, genitive.
+> {إذا}: ظرف لما يستقبل من الزمان مبني على السكون متعلق بـ بفعل القسم.
+= {Idhā}: an adverb of future time, built on sukūn, attached to the verb of swearing.
+> {سجى}: فعل ماض مبني على الفتح المقدر، والفاعل مستتر تقديره: هو، وجملة {سجى} في محل جر بإضافة الظرف إليها.
+= {Sajā}: a past-tense verb built on an understood fatḥa; the subject is hidden, understood as "it". The clause {sajā} is in the position of the genitive, because the adverb is joined to it in an iḍāfa.
+~ {Wa-l-layli} ("and by the night") is joined to the first oath. {Idhā sajā} ("when it grows still") is a time adverb with its clause, attached to the unspoken verb of swearing.
+
+### 3
+> {ما}: حرف نفي.
+= {Mā}: a particle of negation.
+> {ودعك}: فعل ماضٍ، ومفعول به.
+= {Waddaʿaka}: a past-tense verb and its object.
+> {ربك}: فاعل، والكاف في محل جر مضاف إليه، والجملة جواب القسم لا محل لها من الإعراب.
+= {Rabbuka}: the subject; the kāf is in the position of the genitive as the second term of an iḍāfa. The sentence is the answer to the oath and has no grammatical position.
+> {وما}: الواو حرف عطف، و{ما} حرف نفي.
+= {Wa-mā}: the wāw is a conjunction, and {mā} is a particle of negation.
+> {قلى}: فعل ماضٍ، والفاعل مستتر تقديره: هو، وجملة {وما قلى} عطف على {ما ودعك}.
+= {Qalā}: a past-tense verb, its subject hidden, understood as "He". The clause {wa-mā qalā} is joined to {mā waddaʿaka}.
+~ This is what the oath swears to. {Mā waddaʿaka rabbuka} ("your Lord has not forsaken you") is a negated verb, with "you" as its object placed before its subject, "your Lord". {Wa-mā qalā} ("nor does He hate") is joined to it, with "He" understood and the object "you" left unsaid.
+
+### 4
+> {وللآخرة}: الواو عاطفة، واللام لام الابتداء مؤكدة لمضمون الجملة، والآخرة مبتدأ.
+= {Wa-la-l-ākhiratu}: the wāw is a conjunction; the lām is the lām of commencement (lām al-ibtidāʾ), which stresses the content of the sentence; al-ākhira is a subject.
+> {خير}: خبر مرفوع.
+= {Khayrun}: the predicate, nominative.
+> {لك}: جار ومجرور متعلقان بـ{خير}.
+= {Laka}: a preposition and its noun, attached to {khayr}.
+> {من}: حرف جر.
+= {Min}: a preposition.
+> {الأولى}: اسم مجرور والجار والمجرور متعلقان بـ{خير} أيضًا.
+= {Al-ūlā}: a noun in the genitive; the preposition and its noun are also attached to {khayr}.
+~ The lām of commencement in {wa-la-l-ākhiratu} ("and surely the Hereafter") adds emphasis. "The Hereafter" is the subject and {khayrun} ("better") its predicate. Both {laka} ("for you") and {mina l-ūlā} ("than the first") attach to "better", since it is a comparative.
+
+### 5
+> {ولسوف}: الواو عاطفة، واللام للابتداء وهي مؤكدة لمضمون الجملة، وقيل: اللام للقسم، وسوف حرف للاستقبال.
+= {Wa-la-sawfa}: the wāw is a conjunction; the lām is of commencement and stresses the content of the sentence (it has also been said that the lām is that of an oath); sawfa is a particle of the future.
+> {يعطيك}: فعل مضارع مرفوع بضمة مقدرة على الياء، والكاف مفعول مقدّم.
+= {Yuʿṭīka}: an imperfect verb, nominative, with a ḍamma understood on the yāʾ; the kāf is the object, placed before the subject.
+> {ربك}: لفظ {رب} فاعل مؤخر، والكاف في محل جر مضاف إليه، وجملة {سوف يعطيك} خبر لمبتدأ محذوف، تقديره: أنت، والجملة الاسمية عطف على {ما ودعك}.
+= {Rabbuka}: rabb is the subject, placed after the object; the kāf is in the position of the genitive as the second term of an iḍāfa. The clause {sawfa yuʿṭīka} is the predicate of an omitted subject, understood as "you", and this nominal sentence is joined to {mā waddaʿaka}.
+> {فترضى}: الفاء عاطفة، وترضى فعل مضارع مرفوع بضمة مقدرة، والفاعل مستتر تقديره: أنت، و{ترضى} معطوف على {يعطيك}.
+= {Fa-tarḍā}: the fāʾ is a conjunction; tarḍā is an imperfect verb, nominative, with an understood ḍamma, and the subject is hidden, understood as "you". {Tarḍā} is joined to {yuʿṭīka}.
+~ {Wa-la-sawfa} ("and surely … will") combines a lām of emphasis (or of an oath) with the future particle sawfa. Since a lām of commencement must head a nominal sentence, the analysis supplies a subject, "you": "you, your Lord will give you". {Yuʿṭīka rabbuka} ("your Lord will give you") puts the object "you" before the subject "your Lord". {Fa-tarḍā} ("and you will be content") follows on from it.
+
+### 6
+> {ألم}: الهمزة للاستفهام التقريري، ولم حرف نفي وقلب وجزم، والكلام مستأنف لا محل له من الإعراب.
+= {A-lam}: the hamza is for a question that seeks confirmation; lam is a particle of negation that turns the verb to the past and makes it jussive. The speech is a fresh start, with no grammatical position.
+> {يجدك}: فعل مضارع مجزوم بـ{لم}، وفاعله مستتر، تقديره: هو، والكاف ضمير متصل في محل نصب مفعول به أول.
+= {Yajidka}: an imperfect verb, jussive because of {lam}, its subject hidden, understood as "He"; the kāf is an attached pronoun, in the position of the accusative as the first object.
+> {يتيمًا}: مفعول به ثانٍ.
+= {Yatīman}: the second object.
+> {فآوى}: الفاء حرف عطف، وآوى فعل ماض، والفاعل ضمير مستتر، تقديره: هو، و{آوى} عطف على قوله: {ألم يجد}، أي: وجدك، أو وجد بمعنى صادف لا بمعنى العلم، والكاف في {يجدك} مفعول به، و{يتيمًا} حال من المفعول به.
+= {Fa-āwā}: the fāʾ is a conjunction; āwā is a past-tense verb, its subject a hidden pronoun, understood as "He". {Āwā} is joined to {a-lam yajid}, meaning "He found you". Or wajada means "came upon", not "knew"; then the kāf in {yajidka} is the object and {yatīman} is a circumstantial describing the object.
+~ {A-lam yajidka} ("Did He not find you?") is a question that expects "yes", so it means "He found you". If "find" here means "know you to be", it takes two objects, "you" and {yatīman} ("an orphan"). If it means "came upon you", it takes one object, and "an orphan" describes your state. {Fa-āwā} ("and give refuge") is joined to the positive sense, "He found you… and gave refuge".
+
+### 7
+> {ووجدك}: الواو حرف عطف ووجد فعل ماض معطوف على {ألم يجد}، والكاف في محل نصب مفعول به.
+= {Wa-wajadaka}: the wāw is a conjunction; wajada is a past-tense verb joined to {a-lam yajid}, and the kāf is in the position of the accusative as the object.
+> {ضالًّا}: مفعول به ثانٍ، أو حال.
+= {Ḍāllan}: the second object, or a circumstantial.
+> {فهدى}: الفاء عاطفة، وهدى فعل ماض معطوف على {وجد}، والفاعل مستتر تقديره: هو.
+= {Fa-hadā}: the fāʾ is a conjunction; hadā is a past-tense verb joined to {wajada}, its subject hidden, understood as "He".
+~ {Wa-wajadaka ḍāllan} ("and He found you unaware of the way") follows the same pattern: "you" is the object, and {ḍāllan} is either a second object or describes your state. {Fa-hadā} ("and guided") follows from it.
+
+### 8
+> {ووجدك}: الواو حرف عطف، ووجد فعل ماض معطوف على {ألم يجد}، والكاف في محل نصب مفعول به.
+= {Wa-wajadaka}: the wāw is a conjunction; wajada is a past-tense verb joined to {a-lam yajid}, and the kāf is in the position of the accusative as the object.
+> {عائلا}: مفعول به ثانٍ، أو حال.
+= {ʿĀʾilan}: the second object, or a circumstantial.
+> {فأغنى}: الفاء عاطفة، وأغنى فعل ماض معطوف على {وجد}، والفاعل مستتر تقديره: هو.
+= {Fa-aghnā}: the fāʾ is a conjunction; aghnā is a past-tense verb joined to {wajada}, its subject hidden, understood as "He".
+~ {Wa-wajadaka ʿāʾilan} ("and He found you in need") repeats the pattern, with {ʿāʾilan} ("in need") as second object or circumstantial, and {fa-aghnā} ("and made you free of need") follows.
+
+### 9
+> {فأما}: الفاء الفصيحة، وأما حرف شرط وتفصيل.
+= {Fa-ammā}: the fāʾ of "explanation" (al-fāʾ al-faṣīḥa); ammā is a particle of condition and of detailing.
+> {اليتيم}: مفعول به مقدم لـ{تقهر}.
+= {Al-yatīma}: an object placed before {taqhar}.
+> {فلا}: الفاء رابطة لجواب الشرط، ولا ناهية.
+= {Fa-lā}: the fāʾ links the answer to the condition, and lā is the lā of prohibition.
+> {تقهر}: فعل مضارع مجزوم بـ{لا}، وفاعله مستتر، تقديره: أنت، أي: لا تقهره على ماله.
+= {Taqhar}: an imperfect verb, jussive because of {lā}, its subject hidden, understood as "you", that is, "do not overpower him over his property".
+~ {Fa-ammā} ("So as for") sets out the consequences point by point. {Al-yatīma} ("the orphan") is accusative because it is the object of {taqhar}, brought to the front for emphasis. {Fa-lā taqhar} ("do not oppress") is the answer: the fāʾ links it to ammā, and the lā of prohibition makes the verb jussive.
+
+### 10
+> {وأما}: الواو عاطفة، وأما حرف شرط وتفصيل.
+= {Wa-ammā}: the wāw is a conjunction, and ammā is a particle of condition and of detailing.
+> {السائل}: مفعول به مقدم لـ{تنهر}.
+= {Al-sāʾila}: an object placed before {tanhar}.
+> {فلا}: الفاء رابطة لجواب الشرط، ولا ناهية.
+= {Fa-lā}: the fāʾ links the answer to the condition, and lā is the lā of prohibition.
+> {تنهر}: فعل مضارع مجزوم بـ{لا}، وفاعله مستتر، تقديره: أنت.
+= {Tanhar}: an imperfect verb, jussive because of {lā}, its subject hidden, understood as "you".
+~ The same pattern: {al-sāʾila} ("the one who asks") is the object placed first, and {fa-lā tanhar} ("do not repel") is the prohibition answering ammā.
+
+### 11
+> {وأما}: الواو عاطفة، وأما حرف شرط وتفصيل.
+= {Wa-ammā}: the wāw is a conjunction, and ammā is a particle of condition and of detailing.
+> {بنعمة}: جار ومجرور متعلقان بـ{حدّث}.
+= {Bi-niʿmati}: a preposition and its noun, attached to {ḥaddith}.
+> {ربك}: مضاف إليه مجرور، والكاف في محل جر مضاف إليه.
+= {Rabbika}: the second term of an iḍāfa, genitive; the kāf is in the position of the genitive as the second term.
+> {فحدث}: الفاء رابطة لجواب {أما}، وحدث فعل أمر مبني على السكون، والفاعل مستتر تقديره: أنت، وجملة {فحدث} جواب شرط غير جازم لا محل لها من الإعراب، وجملة {أما بنعمة ربك} عطف على {أما اليتيم}.
+= {Fa-ḥaddith}: the fāʾ links the answer to {ammā}; ḥaddith is an imperative verb built on sukūn, its subject hidden, understood as "you". The clause {fa-ḥaddith} is the answer to a non-jussive condition, with no grammatical position, and the sentence {ammā bi-niʿmati rabbika} is joined to {ammā l-yatīm}.
+~ In the last ayah, the phrase brought forward is {bi-niʿmati rabbika} ("of the favour of your Lord"), attached to the command {fa-ḥaddith} ("proclaim"). The whole "as for…" sentence is joined to the first one about the orphan.
+

@@ -1,0 +1,80 @@
+### 1
+> {قل}: فعل أمر مبني على السكون وفاعله مستتر فيه وجوبا تقديره أنت، وجملة {قل} ابتدائية لا محل لها من الإعراب.
+= {Qul}: an imperative verb built on sukūn; its subject is necessarily hidden in it, understood as "you". The sentence {qul} is an opening sentence with no grammatical position.
+> {يا}: حرف نداء.
+= {Yā}: a vocative particle.
+> {أيها}: أي منادى مبني على الضم في محل نصب، و{ها} للتنبيه.
+= {Ayyuhā}: ayy is the one addressed (munādā), built on a ḍamma, in the position of the accusative; {hā} is for drawing attention.
+> {الكافرون}: صفة لـ{أي}، وجملة {يا أيها الكافرون} مقول القول في محل نصب.
+= {Al-kāfirūn}: an adjective describing {ayy}. The sentence {yā ayyuhā l-kāfirūn} is what is said (maqūl al-qawl), in the position of the accusative.
+~ {Qul} ("Say") is a command whose subject, "you", must stay unspoken. What follows is what is to be said, so it stands as its object. {Yā ayyuhā} is the call: ayy is the one called, hā draws attention, and {al-kāfirūn} ("disbelievers") describes ayy.
+
+### 2
+> {لا}: نافية.
+= {Lā}: a negative particle.
+> {أعبد}: فعل مضارع مرفوع بالضمة، وفاعله مستتر تقديره أنا.
+= {Aʿbudu}: an imperfect verb, nominative, marked by a ḍamma; its subject is hidden, understood as "I".
+> {ما}: اسم موصول مبني على السكون في محل نصب مفعول به، والعائد محذوف، أي: لا أعبد الذي تعبدونه.
+= {Mā}: a relative noun built on sukūn, in the position of the accusative as the object; the pronoun referring back to it is omitted, that is, "I do not worship that which you worship [it]".
+> أو أن {ما} مصدرية تؤول وما بعدها بمصدر في محل نصب مفعول مطلق، أي: لا أعبد عبادتكم.
+= Or {mā} is a "verbal-noun" mā (maṣdariyya): it and what follows are taken together as a verbal noun, in the position of the accusative as an absolute object, that is, "I do not worship as you worship".
+> {تعبدون}: فعل مضارع مرفوع وعلامة رفعه ثبوت النون، لأنه من الأفعال الخمسة، و{واو الجماعة} ضمير مبني على السكون في محل رفع فاعل، وجملة {تعبدون} صلة {ما} لا محل لها من الإعراب، وجملة {لا أعبد...} جواب النداء مستأنفة لا محل لها من الإعراب.
+= {Taʿbudūna}: an imperfect verb, nominative, its nominative shown by the presence of the nūn, because it is one of the "five verbs"; {the wāw of the plural} is a pronoun built on sukūn, in the position of the nominative as the subject. The clause {taʿbudūna} is the ṣila of {mā} with no grammatical position, and the sentence {lā aʿbudu…} is the response to the call, a fresh sentence with no grammatical position.
+~ {Lā aʿbudu} ("I do not worship") is a negated verb with "I" as its subject. {Mā} can be read two ways. As a relative noun ("that which") it is the object, and a pronoun pointing back to it ("…you worship it") is understood. As a verbal-noun particle, {mā taʿbudūna} means "your worshipping", so the sense is "I do not worship as you worship". This sentence is what the call announces.
+
+### 3
+> {ولا}: الواو عاطفة، ولا نافية.
+= {Wa-lā}: the wāw is a conjunction, and lā is a negative particle.
+> {أنتم}: ضمير مبني في محل رفع مبتدأ.
+= {Antum}: a built pronoun, in the position of the nominative as a subject.
+> {عابدون}: خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.
+= {ʿĀbidūna}: the predicate, nominative, its nominative shown by the wāw because it is a sound masculine plural.
+> {ما}: اسم موصول مبني على السكون في محل نصب مفعول به لاسم الفاعل {عابدون}، والعائد محذوف، أي: ولا أنتم عابدون الذي أعبده.
+= {Mā}: a relative noun built on sukūn, in the position of the accusative as the object of the active participle {ʿābidūna}; the pronoun referring back to it is omitted, that is, "nor are you worshippers of that which I worship".
+> أو أن {ما} مصدرية تؤول وما بعدها بمصدر في محل نصب مفعول مطلق، أي: ولا أنتم عابدون عبادتي.
+= Or {mā} is a verbal-noun mā: it and what follows are taken together as a verbal noun, in the position of the accusative as an absolute object, that is, "nor are you worshippers with my worship".
+> {أعبد}: فعل مضارع مرفوع بالضمة، والفاعل مستتر تقديره أنا، وجملة {أعبد} صلة {ما} لا محل لها من الإعراب، وجملة {ولا أنتم عابدون} لا محل لها من الإعراب معطوفة على جواب النداء.
+= {Aʿbudu}: an imperfect verb, nominative, marked by a ḍamma; the subject is hidden, understood as "I". The clause {aʿbudu} is the ṣila of {mā} with no grammatical position, and the sentence {wa-lā antum ʿābidūna} has no grammatical position, being joined to the response to the call.
+~ {Wa-lā antum ʿābidūna} ("nor are you worshippers") is a nominal sentence: {antum} ("you") is the subject and {ʿābidūna} the predicate, which as an active participle can take an object. {Mā aʿbudu} is that object, read either as "what I worship" or as "my worship". The sentence is joined to the previous one.
+
+### 4
+> {ولا}: الواو عاطفة، ولا نافية.
+= {Wa-lā}: the wāw is a conjunction, and lā is a negative particle.
+> {أنا}: ضمير مبني في محل رفع مبتدأ.
+= {Anā}: a built pronoun, in the position of the nominative as a subject.
+> {عابد}: خبر مرفوع بالضمة.
+= {ʿĀbidun}: the predicate, nominative, marked by a ḍamma.
+> {ما}: اسم موصول مبني على السكون في محل نصب مفعول به لاسم الفاعل {عابد}، والعائد محذوف، أي: ولا أنا عابد الذي عبدتموه.
+= {Mā}: a relative noun built on sukūn, in the position of the accusative as the object of the active participle {ʿābid}; the pronoun referring back to it is omitted, that is, "nor am I a worshipper of that which you have worshipped".
+> أو أن {ما} مصدرية تؤول وما بعدها بمصدر في محل نصب مفعول مطلق، أي: ولا أنا عابد عبادتكم.
+= Or {mā} is a verbal-noun mā: it and what follows are taken together as a verbal noun, in the position of the accusative as an absolute object, that is, "nor am I a worshipper with your worship".
+> {عبدتم}: فعل ماض مبني على السكون، والتاء ضمير مبني في محل رفع فاعل، والميم علامة الجمع، وجملة {عبدتم} صلة {ما} لا محل لها من الإعراب، وجملة {ولا أنا عابد} لا محل لها من الإعراب معطوفة على جواب النداء.
+= {ʿAbadtum}: a past-tense verb built on sukūn; the tāʾ is a built pronoun in the position of the nominative as the subject, and the mīm is the sign of the plural. The clause {ʿabadtum} is the ṣila of {mā} with no grammatical position, and the sentence {wa-lā anā ʿābidun} has no grammatical position, being joined to the response to the call.
+~ The same pattern, now with "I": {anā} ("I") is the subject and {ʿābidun} ("a worshipper") the predicate. {Mā ʿabadtum}, with the verb now in the past, is its object, read as "what you have worshipped" or as "your worship".
+
+### 5
+> {ولا}: الواو عاطفة، ولا نافية.
+= {Wa-lā}: the wāw is a conjunction, and lā is a negative particle.
+> {أنتم}: ضمير مبني في محل رفع مبتدأ.
+= {Antum}: a built pronoun, in the position of the nominative as a subject.
+> {عابدون}: خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.
+= {ʿĀbidūna}: the predicate, nominative, its nominative shown by the wāw because it is a sound masculine plural.
+> {ما}: اسم موصول مبني على السكون في محل نصب مفعول به لاسم الفاعل {عابدون}، والعائد محذوف، أي: ولا أنتم عابدون الذي أعبده.
+= {Mā}: a relative noun built on sukūn, in the position of the accusative as the object of the active participle {ʿābidūna}; the pronoun referring back to it is omitted, that is, "nor are you worshippers of that which I worship".
+> أو أن {ما} مصدرية تؤول وما بعدها بمصدر في محل نصب مفعول مطلق، أي: ولا أنتم عابدون عبادتي.
+= Or {mā} is a verbal-noun mā: it and what follows are taken together as a verbal noun, in the position of the accusative as an absolute object, that is, "nor are you worshippers with my worship".
+> {أعبد}: فعل مضارع مرفوع بالضمة، والفاعل مستتر تقديره أنا، وجملة {أعبد} صلة {ما} لا محل لها من الإعراب، وجملة {ولا أنتم عابدون} لا محل لها من الإعراب معطوفة على جواب النداء.
+= {Aʿbudu}: an imperfect verb, nominative, marked by a ḍamma; the subject is hidden, understood as "I". The clause {aʿbudu} is the ṣila of {mā} with no grammatical position, and the sentence {wa-lā antum ʿābidūna} has no grammatical position, being joined to the response to the call.
+~ Ayah 5 repeats ayah 3 word for word, and the analysis is the same: "you" is the subject, "worshippers" the predicate, and {mā aʿbudu} its object, read as "what I worship" or as "my worship".
+
+### 6
+> {لكم}: اللام حرف جر والضمير المتصل بها في محل جر، والجار والمجرور متعلقان بمحذوف خبر مقدم لـ{دينكم}.
+= {Lakum}: the lām is a preposition, and the pronoun attached to it is in the position of the genitive. The preposition and its noun are attached to an omitted word that is the predicate placed before {dīnukum}.
+> {دينكم}: مبتدأ مؤخر مرفوع بالضمة وهو مضاف، والكاف ضمير مبني في محل جر مضاف إليه، والميم علامة الجمع، وجملة {لكم دينكم} تعليلية لا محل لها من الإعراب.
+= {Dīnukum}: a subject placed after its predicate, nominative, marked by a ḍamma, and it is the first term of an iḍāfa; the kāf is a built pronoun in the position of the genitive as the second term, and the mīm is the sign of the plural. The sentence {lakum dīnukum} gives the reason, and has no grammatical position.
+> {ولي}: الواو حرف عطف، ولي: اللام حرف جر والضمير المتصل بها في محل جر، والجار والمجرور متعلقان بمحذوف خبر مقدم لـ{دين}.
+= {Wa-liya}: the wāw is a conjunction; in liya the lām is a preposition and the pronoun attached to it is in the position of the genitive. The preposition and its noun are attached to an omitted word that is the predicate placed before {dīn}.
+> {دين}: مبتدأ مؤخر مرفوع بضمة مقدرة على ما قبل ياء المتكلم المحذوفة، والياء المحذوفة في محل جر مضاف إليه، وجملة {ولي دين} لا محل لها من الإعراب معطوفة على جملة {لكم دينكم}.
+= {Dīn}: a subject placed after its predicate, nominative, with a ḍamma understood on the letter before the omitted yāʾ of the speaker; the omitted yāʾ is in the position of the genitive as the second term of the iḍāfa. The sentence {wa-liya dīn} has no grammatical position, being joined to the sentence {lakum dīnukum}.
+~ Both halves put the predicate first: {lakum} ("for you") and {liya} ("for me") are prepositional phrases standing for predicates, and {dīnukum} ("your religion") and {dīn} ("my religion") are their subjects, placed after them. Putting the predicate first gives the sense "for you alone… for me alone". In {dīn} the yāʾ meaning "my" has been dropped, so its ḍamma falls on the letter before it only in understanding.
+

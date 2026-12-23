@@ -1,0 +1,71 @@
+### 1
+> {بسم}: جار ومجرور متعلقان بمحذوف، تقديره: أبتدئ، فالجار والمجرور في محل نصب مفعول به مقدم، أو: ابتدائي، فالجار والمجرور متعلقان بمحذوف خبر لمبتدأ محذوف.
+= {Bismi}: a preposition and its noun, attached to an omitted word understood as "I begin", so that the preposition and its noun are in the position of the accusative as an object placed first; or understood as "my beginning", so that they are attached to an omitted word that is the predicate of an omitted subject.
+> {الله}: لفظ الجلالة مضاف إليه.
+= {Allāh}: the Name of Majesty, the second term of an iḍāfa.
+> {الرحمن الرحيم}: صفتان لله تعالى، وجملة البسملة ابتدائية لا محل لها من الإعراب.
+= {Al-raḥmān al-raḥīm}: two adjectives describing Allah, exalted is He. The sentence of the basmala is an opening sentence with no grammatical position.
+~ {Bismi} ("In the name of") is a prepositional phrase that must attach to something unspoken. Either a verb is understood, "I begin [in the name of Allah]", or a nominal sentence, "My beginning is in the name of Allah". {Allāh} is joined to "name" in an iḍāfa, and {al-raḥmān al-raḥīm} ("the Most Merciful, the Bestower of mercy") are two adjectives describing Allah.
+
+### 2
+> {الحمد}: مبتدأ.
+= {Al-ḥamdu}: a subject.
+> {لله}: جار ومجرور متعلقان بمحذوف خبر.
+= {Li-llāhi}: a preposition and its noun, attached to an omitted predicate.
+> {رب}: صفة لله أو بدل منه.
+= {Rabbi}: an adjective describing Allāh, or a substitute for it.
+> {العالمين}: مضاف إليه مجرور وعلامة جره الياء نيابة عن الكسرة، لأنه ملحق بجمع المذكَّر السالم.
+= {Al-ʿālamīn}: the second term of an iḍāfa, genitive, its genitive shown by the yāʾ in place of the kasra, because it is treated like a sound masculine plural.
+~ {Al-ḥamdu} ("Praise") is the subject, and {li-llāhi} ("belongs to Allah") stands for its predicate. {Rabbi} ("Lord") describes Allah or stands in for Him, so it is genitive like Him. {Al-ʿālamīn} ("of the worlds") is joined to it in an iḍāfa; it is not strictly a sound masculine plural, but it is treated as one, so its genitive is shown by a yāʾ.
+
+### 3
+> {الرحمن الرحيم}: صفتان لله تعالى أيضا.
+= {Al-raḥmān al-raḥīm}: two further adjectives describing Allah, exalted is He.
+~ {Al-raḥmān al-raḥīm} again describe Allah, so they too are genitive.
+
+### 4
+> {مالك}: صفة رابعة لله.
+= {Māliki}: a fourth adjective describing Allah.
+> {يوم الدين}: مضاف إليه.
+= {Yawmi l-dīn}: the second term of an iḍāfa.
+~ {Māliki} ("Master") is a fourth adjective describing Allah, and {yawmi l-dīn} ("of the Day of Judgement") is joined to it in an iḍāfa.
+
+### 5
+> {إياك}: ضمير منفصل في محل نصب مفعول به مقدم للاختصاص.
+= {Iyyāka}: a separate pronoun, in the position of the accusative as an object placed first to express exclusiveness (ikhtiṣāṣ).
+> {نعبد}: فعل مضارع مرفوع، وفاعله ضمير مستتر فيه وجوبًا تقديره نحن.
+= {Naʿbudu}: an imperfect verb, nominative; its subject is a pronoun necessarily hidden in it, understood as "we".
+> {وإياك نستعين}: عطف على إياك نعبد، ونستعين: فعل مضارع مرفوع، وفاعله ضمير مستتر فيه وجوبًا تقديره نحن.
+= {Wa-iyyāka nastaʿīn}: joined to iyyāka naʿbudu; nastaʿīn is an imperfect verb, nominative, and its subject is a pronoun necessarily hidden in it, understood as "we".
+~ {Iyyāka} ("You alone") is the object, placed before its verb {naʿbudu} ("we worship") to restrict the worship to Allah: "You and no other". The second half, {wa-iyyāka nastaʿīn} ("and You alone we ask for help"), is built the same way and joined to the first. In both verbs the subject "we" cannot be spoken.
+
+### 6
+> {اهدنا}: فعل دعاء مبني على حذف العلة، و{نا} ضمير متصل في محل نصب مفعول به، وفاعله ضمير مستتر فيه وجوبًا تقديره: أنت.
+= {Ihdinā}: a verb of supplication, built on the dropping of the weak letter; {nā} is an attached pronoun in the position of the accusative as the object, and its subject is a pronoun necessarily hidden in it, understood as "You".
+> {الصراط}: مفعول به ثان، أو منصوب بنزع الخافض، لأن هدى لا تتعدى إلا إلى مفعول واحد. وتتعدى إلى الثاني باللام، أو بإلى .
+= {Al-ṣirāṭa}: a second object, or accusative by the removal of a preposition (manṣūb bi-nazʿ al-khāfiḍ), because hadā takes only one object directly and reaches a second through lām or ilā.
+> {المستقيم}: صفة للصراط.
+= {Al-mustaqīm}: an adjective describing al-ṣirāṭ.
+~ {Ihdinā} ("Guide us") is in the form of a command, but addressed to Allah it is called a verb of supplication. "Us" is its object, and "You" its unspoken subject. {Al-ṣirāṭa} ("the path") is accusative: either the verb takes it as a second object, or a preposition such as ilā ("to") has been dropped, leaving the noun accusative. {Al-mustaqīm} ("straight") describes the path.
+
+### 7
+> {صراط}: بدل مطابق من الصراط.
+= {Ṣirāṭa}: a substitute (badal) for al-ṣirāṭ, matching it fully.
+> {الذين}: اسم موصول مضاف إليه في محل جر.
+= {Alladhīna}: a relative noun, the second term of an iḍāfa, in the position of the genitive.
+> {أنعمت}: فعل ماض مبني على السكون، لاتصاله بضمير رفع متحرك، والتاء ضمير متصل في محل رفع فاعل، وجملة أنعمت لا محل لها من الإعراب، لأنها صلة الموصول.
+= {Anʿamta}: a past-tense verb built on sukūn because it is attached to a nominative pronoun with a vowel; the tāʾ is an attached pronoun in the position of the nominative as the subject. The clause anʿamta has no grammatical position, because it is the relative clause.
+> {عليهم}: جار ومجرور متعلقان بأنعمت.
+= {ʿAlayhim}: a preposition and its noun, attached to anʿamta.
+> {غير}: بدل من الضمير في عليهم، أو من الذين، أو نعت للذين.
+= {Ghayri}: a substitute for the pronoun in ʿalayhim, or for alladhīna, or an adjective describing alladhīna.
+> {المغضوب}: مضاف إليه.
+= {Al-maghḍūbi}: the second term of an iḍāfa.
+> {عليهم}: جار ومجرور في محل رفع نائب فاعل للمغضوب، لأنه اسم مفعول.
+= {ʿAlayhim}: a preposition and its noun, in the position of the nominative as the deputy subject of al-maghḍūb, because it is a passive participle.
+> {ولا}: الواو حرف عطف، و{لا} صلة لتأكيد معنى النفي، وهو ما في {غير} من معنى النفي.
+= {Wa-lā}: the wāw is a conjunction, and {lā} is "connective" (ṣila), stressing the negative sense, namely the sense of negation that is in {ghayr}.
+> {الضالين}: معطوفة على المغضوب عليهم مجرور، وعلامة جره الياء، لأنه جمع مذكر سالم.
+= {Al-ḍāllīn}: joined to al-maghḍūbi ʿalayhim, genitive, its genitive shown by the yāʾ because it is a sound masculine plural.
+~ {Ṣirāṭa} ("the path") repeats and explains "the straight path" as a full substitute. {Alladhīna} ("those whom") is joined to it in an iḍāfa, and {anʿamta ʿalayhim} ("You have blessed") is its relative clause. {Ghayri} ("not") is genitive, either standing in for "them" or "those", or describing "those". {Al-maghḍūbi ʿalayhim} ("those who have earned anger") is joined to it; since al-maghḍūb is a passive participle, {ʿalayhim} serves as its deputy subject. In {wa-lā l-ḍāllīn} ("nor those astray"), lā adds no new meaning: it reinforces the negation already in ghayr, and al-ḍāllīn is joined to "those who have earned anger".
+

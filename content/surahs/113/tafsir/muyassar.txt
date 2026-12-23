@@ -1,0 +1,53 @@
+### 1
+> {قل}: فعل أمر مبني على السكون، وفاعله مستتر تقديره: أنت، وجملة {قل} ابتدائية لا محل لها من الإعراب.
+= {Qul}: an imperative verb built on sukūn; its subject is hidden, understood as "you". The sentence {qul} is an opening sentence with no grammatical position.
+> {أعوذ}: فعل مضارع مرفوع، وفاعله ضمير مستتر تقديره أنا، وجملة {أعوذ} في محل نصب مقول القول.
+= {Aʿūdhu}: an imperfect verb, nominative; its subject is a hidden pronoun, understood as "I". The clause {aʿūdhu} is in the position of the accusative as what is said.
+> {برب}: جار ومجرور متعلقان بـ{أعوذ}، ورب مضاف.
+= {Bi-rabbi}: a preposition and its noun, attached to {aʿūdhu}; rabb is the first term of an iḍāfa.
+> {الفلق}: مضاف إليه مجرور بالكسرة.
+= {Al-falaq}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ {Qul} ("Say") introduces the words to be said, beginning with {aʿūdhu} ("I seek refuge"), whose subject is "I". {Bi-rabbi l-falaq} ("in the Lord of daybreak") attaches to the verb, with al-falaq joined to rabb in an iḍāfa.
+
+### 2
+> {من شر}: جار ومجرور متعلقان بـ{أعوذ}، وشر مضاف.
+= {Min sharri}: a preposition and its noun, attached to {aʿūdhu}; sharr is the first term of an iḍāfa.
+> {ما}: اسم موصول مبني على السكون في محل جر مضاف إليه، والعائد محذوف، أي: من شر الذي خَلَقَهُ.
+= {Mā}: a relative noun built on sukūn, in the position of the genitive as the second term of the iḍāfa; the pronoun referring back to it is omitted, that is, "from the evil of that which He created".
+> أو أن {ما} مصدرية تؤول وما بعدها بمصدر في محل جر مضاف إليه، أي: من شر خَلْقِه.
+= Or {mā} is a verbal-noun mā: it and what follows are taken together as a verbal noun, in the position of the genitive as the second term, that is, "from the evil of His creation".
+> {خلق}: فعل ماض مبني على الفتح، وفاعله ضمير مستتر تقديره هو عائد على {رب الناس}. وجملة {خلق} صلة {ما} لا محل لها من الإعراب.
+= {Khalaqa}: a past-tense verb built on a fatḥa; its subject is a hidden pronoun, understood as "He", referring to {the Lord of mankind}. The clause {khalaqa} is the ṣila of {mā}, with no grammatical position.
+~ {Min sharri} ("from the evil") attaches to "I seek refuge". {Mā khalaqa} is joined to "evil" in an iḍāfa, and is read either as "of what He created", with "it" understood, or as "of His creating". The source names the referent of "He" as "the Lord of mankind", which is the phrase of the next surah; the Lord meant here is "the Lord of daybreak".
+
+### 3
+> {ومن شر}: الواو حرف عطف على ما تقدم، ومن شر جار ومجرور متعلقان بـ{أعوذ}، وشر مضاف.
+= {Wa-min sharri}: the wāw joins this to what came before; min sharri is a preposition and its noun, attached to {aʿūdhu}, and sharr is the first term of an iḍāfa.
+> {غاسق}: مضاف إليه مجرور بالكسرة.
+= {Ghāsiqin}: the second term of an iḍāfa, genitive, marked by a kasra.
+> {إذا}: ظرف مبني على السكون.
+= {Idhā}: an adverb built on sukūn.
+> {وقب}: فعل ماض مبني على الفتح، وفاعله ضمير مستتر تقديره هو يعود على {غاسق}، وجملة {وقب} في محل جر بإضافة إذا إليها.
+= {Waqaba}: a past-tense verb built on a fatḥa; its subject is a hidden pronoun, understood as "it", referring to {ghāsiq}. The clause {waqaba} is in the position of the genitive, because idhā is joined to it in an iḍāfa.
+~ Each later ayah adds another "and from the evil of…", attached to the same "I seek refuge". Here the evil is of {ghāsiqin} ("darkness"), and {idhā waqaba} ("when it settles") is a time adverb with its clause.
+
+### 4
+> {ومن شر النفاثات}: الواو حرف عطف على ما تقدم، ومن شر جار ومجرور متعلقان بـ{أعوذ}، وشر مضاف.
+= {Wa-min sharri l-naffāthāti}: the wāw joins this to what came before; min sharri is a preposition and its noun, attached to {aʿūdhu}, and sharr is the first term of an iḍāfa.
+> {النفاثات}: مضاف إليه مجرور بالكسرة.
+= {Al-naffāthāti}: the second term of an iḍāfa, genitive, marked by a kasra.
+> {في العقد}: جار ومجرور متعلقان بـ{النفاثات}.
+= {Fī l-ʿuqad}: a preposition and its noun, attached to {al-naffāthāt}.
+~ {Wa-min sharri l-naffāthāti} ("and from the evil of the blowers") again attaches to "I seek refuge". {Fī l-ʿuqad} ("on knots") attaches to "the blowers", because as an active participle it works like a verb.
+
+### 5
+> {ومن شر}: الواو حرف عطف على ما تقدم، ومن شر جار ومجرور متعلقان بـ{أعوذ}، وشر مضاف.
+= {Wa-min sharri}: the wāw joins this to what came before; min sharri is a preposition and its noun, attached to {aʿūdhu}, and sharr is the first term of an iḍāfa.
+> {حاسد}: مضاف إليه مجرور بالكسرة.
+= {Ḥāsidin}: the second term of an iḍāfa, genitive, marked by a kasra.
+> {إذا}: ظرف مبني على السكون.
+= {Idhā}: an adverb built on sukūn.
+> {حسد}: فعل ماض مبني على الفتح، وفاعله ضمير مستتر يعود على {حاسد}، وجملة {حسد} في محل جر مضاف إليه بإضافة {إذا} إليها.
+= {Ḥasada}: a past-tense verb built on a fatḥa; its subject is a hidden pronoun referring to {ḥāsid}. The clause {ḥasada} is in the position of the genitive as the second term, because {idhā} is joined to it.
+~ The last "and from the evil" is of {ḥāsidin} ("an envier"), and {idhā ḥasada} ("when he envies") is a time adverb with its clause, the envier being the unspoken subject.
+

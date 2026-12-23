@@ -6,17 +6,18 @@
       "name": "Comparative Tafseer (AI-assisted)",
       "lang": "en",
       "builtin": true,
-      "default": true,
-      "licence": "Site's own draft · unverified"
+      "licence": "Site's own draft · unverified",
+      "short": "Our AI English"
     },
     {
       "key": "sahih",
       "name": "Saheeh International",
       "lang": "en",
       "file": "en-sahih-international-simple.json",
-      "default": true,
       "licence": "QuranEnc terms (unaltered, with credit)",
-      "source": "https://qul.tarteel.ai/resources/translation/saheeh-international"
+      "source": "https://qul.tarteel.ai/resources/translation/saheeh-international",
+      "short": "Saheeh Intl.",
+      "default": true
     },
     {
       "key": "yusufali",
@@ -24,7 +25,8 @@
       "lang": "en",
       "file": "quran-en-yusufali-simple.json",
       "licence": "Public domain",
-      "source": "https://qul.tarteel.ai/resources/translation/abdullah-yusuf-ali"
+      "source": "https://qul.tarteel.ai/resources/translation/abdullah-yusuf-ali",
+      "short": "Yusuf Ali"
     },
     {
       "key": "pickthall",
@@ -32,7 +34,8 @@
       "lang": "en",
       "file": "quran-en-pickthall-simple.json",
       "licence": "Public domain",
-      "source": "https://qul.tarteel.ai/resources/translation/english-translation-pickthall"
+      "source": "https://qul.tarteel.ai/resources/translation/english-translation-pickthall",
+      "short": "Pickthall"
     },
     {
       "key": "arberry",
@@ -40,7 +43,8 @@
       "lang": "en",
       "file": "en-arberry-simple.json",
       "licence": "Tanzil, non-commercial, with credit",
-      "source": "https://qul.tarteel.ai/resources/translation/a-j-arberry"
+      "source": "https://qul.tarteel.ai/resources/translation/a-j-arberry",
+      "short": "Arberry"
     },
     {
       "key": "daryabadi",
@@ -48,7 +52,8 @@
       "lang": "en",
       "file": "en-daryabadi-simple.json",
       "licence": "Tanzil, non-commercial, with credit",
-      "source": "https://qul.tarteel.ai/resources/translation/abdul-majid-daryabadi"
+      "source": "https://qul.tarteel.ai/resources/translation/abdul-majid-daryabadi",
+      "short": "Daryabadi"
     },
     {
       "key": "wahiduddin_en",
@@ -56,7 +61,8 @@
       "lang": "en",
       "file": "en-maulana-wahiduddin-khan-simple.json",
       "licence": "Copyright free",
-      "source": "https://qul.tarteel.ai/resources/translation/maulana-wahiduddin-khan-english"
+      "source": "https://qul.tarteel.ai/resources/translation/maulana-wahiduddin-khan-english",
+      "short": "Wahiduddin Khan"
     },
     {
       "key": "tafheem_en",
@@ -64,7 +70,8 @@
       "lang": "en",
       "file": "en-al-maududi-simple.json",
       "licence": "Tanzil, non-commercial, with credit",
-      "source": "https://qul.tarteel.ai/resources/translation/tafheem-ul-quran-abul-ala-maududi"
+      "source": "https://qul.tarteel.ai/resources/translation/tafheem-ul-quran-abul-ala-maududi",
+      "short": "Tafhim (Maududi)"
     },
     {
       "key": "hilali",
@@ -72,7 +79,8 @@
       "lang": "en",
       "file": "en-hilali-simple.json",
       "licence": "QuranEnc terms (unaltered, with credit)",
-      "source": "https://qul.tarteel.ai/resources/translation/muhammad-taqi-ud-din-al-hilali-muhammad-muhsin-khan"
+      "source": "https://qul.tarteel.ai/resources/translation/muhammad-taqi-ud-din-al-hilali-muhammad-muhsin-khan",
+      "short": "Hilali–Khan"
     },
     {
       "key": "haleem",
@@ -80,7 +88,8 @@
       "lang": "en",
       "file": "en-haleem-simple.json",
       "licence": "Used with permission",
-      "source": "https://qul.tarteel.ai/resources/translation/abdul-haleem"
+      "source": "https://qul.tarteel.ai/resources/translation/abdul-haleem",
+      "short": "Abdel Haleem"
     },
     {
       "key": "taqiusmani",
@@ -88,16 +97,17 @@
       "lang": "en",
       "file": "en-taqi-usmani-simple.json",
       "licence": "Used with permission",
-      "source": "https://qul.tarteel.ai/resources/translation/mufti-taqi-usmani"
+      "source": "https://qul.tarteel.ai/resources/translation/mufti-taqi-usmani",
+      "short": "Taqi Usmani"
     },
     {
       "key": "jalandhari",
       "name": "فتح محمد جالندھری · Fateh Muhammad Jalandhari",
       "lang": "ur",
       "file": "ur-fatah-muhammad-jalandhari-simple.json",
-      "default": true,
       "licence": "Public domain",
-      "source": "https://qul.tarteel.ai/resources/translation/fatah-muhammad-jalandhari"
+      "source": "https://qul.tarteel.ai/resources/translation/fatah-muhammad-jalandhari",
+      "short": "جالندھری"
     },
     {
       "key": "junagarhi",
@@ -105,7 +115,8 @@
       "lang": "ur",
       "file": "ur-junagarri-simple.json",
       "licence": "QuranEnc terms (unaltered, with credit)",
-      "source": "https://qul.tarteel.ai/resources/translation/maulana-muhammad-junagarhi"
+      "source": "https://qul.tarteel.ai/resources/translation/maulana-muhammad-junagarhi",
+      "short": "جوناگڑھی"
     },
     {
       "key": "tafheem_ur",
@@ -113,7 +124,8 @@
       "lang": "ur",
       "file": "ur-al-maududi-simple.json",
       "licence": "Tanzil, non-commercial, with credit",
-      "source": "https://qul.tarteel.ai/resources/translation/tafheem-e-qur-an-syed-abu-ali-maududi"
+      "source": "https://qul.tarteel.ai/resources/translation/tafheem-e-qur-an-syed-abu-ali-maududi",
+      "short": "تفہیم القرآن"
     },
     {
       "key": "mahmudhasan",
@@ -121,7 +133,8 @@
       "lang": "ur",
       "file": "tafsir-e-usmani-simple.json",
       "licence": "Public domain",
-      "source": "https://qul.tarteel.ai/resources/translation/shaykh-al-hind-mahmud-al-hasan-with-tafsir-e-usmani"
+      "source": "https://qul.tarteel.ai/resources/translation/shaykh-al-hind-mahmud-al-hasan-with-tafsir-e-usmani",
+      "short": "محمود الحسن"
     },
     {
       "key": "wahiduddin_ur",
@@ -129,7 +142,8 @@
       "lang": "ur",
       "file": "maulana-wahid-uddin-khan-urdu-simple.json",
       "licence": "Copyright free",
-      "source": "https://qul.tarteel.ai/resources/translation/maulana-wahiduddin-khan-urdu"
+      "source": "https://qul.tarteel.ai/resources/translation/maulana-wahiduddin-khan-urdu",
+      "short": "وحید الدین خان"
     }
   ],
   "wordByWord": {
@@ -193,5 +207,12 @@
       "licence": "Used with permission",
       "source": "https://qul.tarteel.ai/resources/surah-info/surah-info-urdu"
     }
+  },
+  "asbab": {
+    "file": "../asbab/wahidi.json",
+    "name": "Asbāb al-Nuzūl, al-Wāḥidī (d. 468 AH)",
+    "en": "English: Mokrane Guezzou, Asbāb al-Nuzūl (Royal Aal al-Bayt Institute for Islamic Thought / Fons Vitae, 2008)",
+    "licence": "Arabic: classical text, via Quranpedia.net (dump 2026-12-22). English: © 2008 Royal Aal al-Bayt Institute for Islamic Thought; used with permission",
+    "source": "https://quranpedia.net/dumps"
   }
 }

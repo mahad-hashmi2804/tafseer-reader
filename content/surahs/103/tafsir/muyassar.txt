@@ -1,0 +1,37 @@
+### 1
+> {والعصر}: الواو حرف قسم وجر، والعصر اسم مجرور بواو القسم وعلامة جره الكسرة، والجار والمجرور متعلقان بفعل القسم المحذوف، وجملة القسم ابتدائية لا محل لها من الإعراب.
+= {Wa-l-ʿaṣr}: the wāw is the particle of oath and of the genitive; al-ʿaṣr is a noun in the genitive after the wāw of oath, marked by a kasra. The preposition and its noun are attached to the omitted verb of swearing, and the oath sentence is an opening sentence with no grammatical position.
+~ {Wa-l-ʿaṣr} ("By time") is an oath. The wāw of oath works like a preposition, so al-ʿaṣr is genitive, and the phrase attaches to an unspoken verb, "I swear". As the surah's opening sentence it has no position in a larger one.
+
+### 2
+> {إن}: حرف ناسخ مبني على الفتح لا محل له من الإعراب.
+= {Inna}: an "abrogating" particle built on a fatḥa, with no grammatical position.
+> {الإنسان}: اسم إن منصوب بالفتحة.
+= {Al-insān}: the noun of inna, accusative, marked by a fatḥa.
+> {لفي}: اللام المزحلقة، وفي حرف جر.
+= {La-fī}: the lām is the "displaced" lām of emphasis (al-lām al-muzaḥlaqa); fī is a preposition.
+> {خسر}: اسم مجرور بـ{في} وعلامة جره الكسرة، والجار والمجرور متعلقان بمحذوف خبر إن، وجملة {إن الإنسان لفي خسر} جواب القسم لا محل لها من الإعراب.
+= {Khusr}: a noun in the genitive after {fī}, marked by a kasra. The preposition and its noun are attached to the omitted predicate of inna, and the sentence {inna l-insāna la-fī khusr} is the answer to the oath, with no grammatical position.
+~ {Inna} makes {al-insān} ("mankind") accusative as its noun. The lām of {la-fī} is an emphatic lām that has been "moved along" from the start of the sentence to the predicate, since it cannot stand directly after inna. {Fī khusr} ("in loss") stands for the omitted predicate. The whole sentence is what the oath swears to, and so has no position of its own.
+
+### 3
+> {إلا}: أداة استثناء.
+= {Illā}: a particle of exception.
+> {الذين}: اسم موصول مبني على الفتح في محل نصب مستثنى.
+= {Alladhīna}: a relative noun built on a fatḥa, in the position of the accusative as the thing excepted (mustathnā).
+> {آمنوا}: فعل ماض مبني على الضم، وواو الجماعة ضمير مبني على السكون في محل رفع فاعل، وجملة {آمنوا} صلة الاسم الموصول لا محل لها من الإعراب.
+= {Āmanū}: a past-tense verb built on a ḍamma; the wāw of the plural is a pronoun built on sukūn, in the position of the nominative as the subject. The clause {āmanū} is the relative clause (ṣila) and has no grammatical position.
+> {وعملوا}: الواو حرف عطف، وعملوا فعل ماض مبني على الضم، وواو الجماعة ضمير مبني على السكون في محل رفع فاعل، وجملة {عملوا} معطوفة على جملة {آمنوا} لا محل لها من الإعراب.
+= {Wa-ʿamilū}: the wāw is a conjunction; ʿamilū is a past-tense verb built on a ḍamma, and the wāw of the plural is a pronoun built on sukūn, in the position of the nominative as the subject. The clause {ʿamilū} is joined to {āmanū} and has no grammatical position.
+> {الصالحات}: مفعول به لـ{عملوا} منصوب بالكسرة، لأنه جمع مؤنث سالم.
+= {Al-ṣāliḥāt}: the object of {ʿamilū}, accusative, marked by a kasra, because it is a sound feminine plural.
+> {وتواصوا}: فعل ماض مبني على الضم المقدر على الألف المحذوفة لالتقاء الساكنين، وواو الجماعة ضمير مبني على السكون في محل رفع فاعل، وجملة {تواصوا} معطوفة على جملة {آمنوا} لا محل لها من الإعراب.
+= {Wa-tawāṣaw}: a past-tense verb built on a ḍamma understood on the alif, which dropped because two consonants without vowels met; the wāw of the plural is a pronoun built on sukūn, in the position of the nominative as the subject. The clause {tawāṣaw} is joined to {āmanū} and has no grammatical position.
+> {بالحق}: الباء حرف جر، والحق اسم مجرور بالباء وعلامة جره الكسرة، والجار والمجرور متعلقان بـ{تواصوا}.
+= {Bi-l-ḥaqq}: the bāʾ is a preposition; al-ḥaqq is a noun in the genitive after the bāʾ, marked by a kasra. The preposition and its noun are attached to {tawāṣaw}.
+> {وتواصوا}: فعل ماض مبني على الضم المقدر على الألف المحذوفة لالتقاء الساكنين، وواو الجماعة ضمير مبني على السكون في محل رفع فاعل، وجملة {تواصوا} معطوفة على جملة {آمنوا} لا محل لها من الإعراب.
+= {Wa-tawāṣaw}: a past-tense verb built on a ḍamma understood on the alif, which dropped because two consonants without vowels met; the wāw of the plural is a pronoun built on sukūn, in the position of the nominative as the subject. The clause {tawāṣaw} is joined to {āmanū} and has no grammatical position.
+> {بالصبر}: الباء حرف جر، والصبر اسم مجرور بالباء وعلامة جره الكسرة، والجار والمجرور متعلقان بـ{تواصوا}.
+= {Bi-l-ṣabr}: the bāʾ is a preposition; al-ṣabr is a noun in the genitive after the bāʾ, marked by a kasra. The preposition and its noun are attached to {tawāṣaw}.
+~ {Illā} ("except") marks an exception, and {alladhīna} ("those who") is the excepted group, so it is accusative in position. Four past-tense verbs follow, each with the plural wāw as its subject: {āmanū} ("believed") is the relative clause describing them, and {ʿamilū} ("did"), and both occurrences of {tawāṣaw} ("urged one another") are joined to it. {Al-ṣāliḥāt} ("righteous deeds") is the object of "did"; as a sound feminine plural its accusative is shown by a kasra. {Bi-l-ḥaqq} ("to the truth") and {bi-l-ṣabr} ("to patience") are attached to "urged one another".
+

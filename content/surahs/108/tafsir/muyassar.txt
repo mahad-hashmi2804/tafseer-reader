@@ -1,0 +1,29 @@
+### 1
+> {إنا}: إن حرف ناسخ مبني على الفتح لا محل له من الإعراب، ونا ضمير مبني على السكون في محل نصب اسم إن.
+= {Innā}: inna is an "abrogating" particle (one that changes the case of the sentence it enters), built on a fatḥa, with no grammatical position; nā is a pronoun built on sukūn, in the position of the accusative as the noun (ism) of inna.
+> {أعطيناك}: فعل ماض مبني على السكون، ونا ضمير مبني على السكون في محل رفع فاعل، والكاف ضمير مبني على الفتح في محل نصب مفعول به أول، وجملة {أعطيناك} في محل رفع خبر إن.
+= {Aʿṭaynāka}: a past-tense verb built on sukūn; nā is a pronoun built on sukūn in the position of the nominative as the subject (fāʿil); the kāf is a pronoun built on a fatḥa in the position of the accusative as the first object. The clause {aʿṭaynāka} is in the position of the nominative as the predicate (khabar) of inna.
+> {الكوثر}: مفعول به ثان لـ{أعطيناك} منصوب بالفتحة، وجملة {إنا أعطيناك الكوثر} ابتدائية لا محل لها من الإعراب.
+= {Al-kawthar}: the second object of {aʿṭaynāka}, accusative, marked by a fatḥa. The sentence {innā aʿṭaynāka l-kawthar} is an opening sentence, with no grammatical position.
+~ {Innā} is inna, the particle that makes its noun accusative, joined to nā ("We"), which is its noun. {Aʿṭaynāka} is a past-tense verb: nā ("We") is its subject and ka ("you") its first object, and the whole clause is the predicate of inna. {Al-kawthar} is the verb's second object, so it is accusative. The sentence opens the surah and so has no position in a larger sentence.
+
+### 2
+> {فصل}: الفاء حرف عطف للتعقيب، وصل: فعل أمر مبني على حذف حرف العلة، وفاعله مستتر تقديره أنت.
+= {Fa-ṣalli}: the fāʾ is a conjunction of immediate sequence (taʿqīb); ṣalli is an imperative verb built on the dropping of its final weak letter, and its subject is hidden, understood as "you" (anta).
+> {لربك}: اللام حرف جر، ورب اسم مجرور باللام وعلامة جره الكسرة، ورب مضاف، والكاف ضمير مبني على الفتح في محل جر مضاف إليه، والجار والمجرور متعلقان بـ{صل}.
+= {Li-rabbika}: the lām is a preposition; rabb is a noun in the genitive after the lām, marked by a kasra, and it is the first term of an iḍāfa (possessive construction); the kāf is a pronoun built on a fatḥa, in the position of the genitive as the second term. The preposition and its noun are attached to {ṣalli}.
+> {وانحر}: الواو حرف عطف، وانحر فعل أمر مبني على السكون، وفاعله مستتر تقديره أنت، وجملة {صل...} لا محل لها من الإعراب معطوفة على سابقتها عند من يجيز عطف الإنشاء على الخبر، أو معطوفة على جملة مستأنفة لا محل لها من الإعراب، أي: انتبه فصل، وجملة {انحر} معطوفة على جملة {صل} لا محل لها من الإعراب.
+= {Wa-nḥar}: the wāw is a conjunction; inḥar is an imperative verb built on sukūn, and its subject is hidden, understood as "you". The clause {ṣalli…} has no grammatical position: it is joined to what precedes it, for those who allow a command to be joined to a statement, or it is joined to an understood fresh sentence with no position, meaning "Take heed, and pray". The clause {inḥar} is joined to {ṣalli} and has no grammatical position.
+~ The fāʾ of {fa-ṣalli} means "so, straight away", and {ṣalli} ("pray") is a command whose final weak letter has dropped; its subject is the unspoken "you". {Li-rabbika} ("to your Lord") is a prepositional phrase attached to "pray". {Wa-nḥar} ("and sacrifice") is a second command joined to the first. Grammarians differ on how the command attaches to the statement before it: either directly, for those who permit joining a command to a statement, or to an understood sentence such as "Take heed, and pray".
+
+### 3
+> {إن}: حرف ناسخ مبني على الفتح لا محل له من الإعراب.
+= {Inna}: an "abrogating" particle built on a fatḥa, with no grammatical position.
+> {شانئك}: شانئ اسم إن منصوب بالفتحة وهو مضاف، والكاف ضمير مبني على الفتح في محل جر مضاف إليه.
+= {Shāniʾaka}: shāniʾ is the noun of inna, accusative, marked by a fatḥa, and it is the first term of an iḍāfa; the kāf is a pronoun built on a fatḥa, in the position of the genitive as the second term.
+> {هو}: ضمير مبني على الفتح في محل رفع مبتدأ.
+= {Huwa}: a pronoun built on a fatḥa, in the position of the nominative as a subject (mubtadaʾ).
+> {الأبتر}: خبر هو مرفوع بالضمة، وجملة {هو الأبتر} في محل رفع خبر إن، أو: هو ضمير فصل، والأبتر خبر إن مرفوع بالضمة، وجملة {إن شانئك هو الأبتر} مستأنفة لا محل لها من الإعراب.
+= {Al-abtar}: the predicate of huwa, nominative, marked by a ḍamma, and the clause {huwa l-abtar} is in the position of the nominative as the predicate of inna. Alternatively, huwa is a "separating pronoun" (ḍamīr faṣl), and al-abtar is the predicate of inna, nominative, marked by a ḍamma. The sentence {inna shāniʾaka huwa l-abtar} is a fresh sentence (mustaʾnafa) with no grammatical position.
+~ {Inna} again makes its noun accusative: {shāniʾaka} ("the one who hates you") is that noun, joined to "you". Two analyses are given for what follows. Either {huwa} ("he") begins a small nominal clause whose predicate is {al-abtar} ("the one cut off"), and that clause is the predicate of inna; or {huwa} is only a separating pronoun that adds emphasis, and {al-abtar} is itself the predicate of inna. Either way, the sentence starts afresh and has no position in a larger one.
+

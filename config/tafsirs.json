@@ -202,6 +202,73 @@
       "translationStatus": "unverified"
     },
     {
+      "key": "muyassar",
+      "name": "al-Iʿrāb al-Muyassar",
+      "ar": "الإعراب الميسر",
+      "author": "Modern compilation",
+      "died": "modern",
+      "group": "Iʿrab (grammar)",
+      "source": "Quranic Universal Library (qul.tarteel.ai)",
+      "url": "https://qul.tarteel.ai/resources/tafsir/iraab-al-muyassar",
+      "kind": "text",
+      "enabled": true,
+      "countsInTopics": false,
+      "about": {
+        "title": "Al-Iʿrāb al-Muyassar",
+        "author": "A modern work; the source does not name its author or edition",
+        "period": "Modern",
+        "affiliation": "Arabic grammar (naḥw), not a school of tafsir",
+        "method": "Short, word-by-word grammatical analysis (iʿrāb) of each ayah: what each word is, its case or mood, and how each clause fits the sentence. Meant for students.",
+        "caution": "Grammatical analysis explains how the Arabic is built. Where grammarians allow more than one reading, the choice can change the meaning, so check the tafaseer before drawing conclusions.",
+        "source": "Arabic text from the Quranic Universal Library (Tarteel). Used with permission."
+      },
+      "translationStatus": "unverified"
+    },
+    {
+      "key": "darwish",
+      "name": "Iʿrāb al-Qurʾān wa-Bayānuh",
+      "ar": "إعراب القرآن وبيانه",
+      "author": "Muḥyī al-Dīn al-Darwīsh",
+      "died": "1403 AH",
+      "group": "Iʿrab (grammar)",
+      "source": "Quranpedia.net",
+      "url": "https://quranpedia.net/ayah/{s}/{a}/book/64",
+      "kind": "text",
+      "enabled": true,
+      "countsInTopics": false,
+      "about": {
+        "title": "Iʿrāb al-Qurʾān al-Karīm wa-Bayānuh",
+        "author": "Muḥyī al-Dīn ibn Aḥmad Muṣṭafā al-Darwīsh",
+        "period": "d. 1403 AH / 1982 CE · Syria",
+        "affiliation": "Arabic grammar and rhetoric (balāgha)",
+        "method": "For each passage: vocabulary (al-lugha), full grammatical analysis (al-iʿrāb), rhetoric (al-balāgha) and further notes (al-fawāʾid). Popular with students for its rhetorical notes.",
+        "source": "Arabic text from Quranpedia.net (dump 2026-12-22), from the 4th edition (Dār al-Irshād, Ḥimṣ; Dār al-Yamāma and Dār Ibn Kathīr, 1412/1992). Modern work under copyright; used with permission."
+      },
+      "translationStatus": "unverified"
+    },
+    {
+      "key": "durr",
+      "name": "al-Durr al-Maṣūn",
+      "ar": "الدر المصون",
+      "author": "al-Samīn al-Ḥalabī",
+      "died": "756 AH",
+      "group": "Iʿrab (grammar)",
+      "source": "Quranpedia.net",
+      "url": "https://quranpedia.net/ayah/{s}/{a}/book/162",
+      "kind": "text",
+      "enabled": true,
+      "countsInTopics": false,
+      "about": {
+        "title": "Al-Durr al-Maṣūn fī ʿUlūm al-Kitāb al-Maknūn",
+        "author": "Abū l-ʿAbbās Shihāb al-Dīn Aḥmad ibn Yūsuf, known as al-Samīn al-Ḥalabī",
+        "period": "d. 756 AH / 1355 CE · Cairo",
+        "affiliation": "Sunni; Shāfiʿī. Student of Abū Ḥayyān al-Andalusī.",
+        "method": "A detailed classical iʿrab that weighs the views of earlier grammarians, often building on and correcting his teacher's al-Baḥr al-Muḥīṭ. Covers variant readings (qirāʾāt), morphology and word meanings; cites poetry as evidence.",
+        "source": "Arabic text from Quranpedia.net (dump 2026-12-22), edition of Aḥmad Muḥammad al-Kharrāṭ (Dār al-Qalam, Damascus)."
+      },
+      "translationStatus": "unverified"
+    },
+    {
       "key": "tadabbur",
       "name": "Tadabbur-i-Qurʾan",
       "ar": "تدبر قرآن",

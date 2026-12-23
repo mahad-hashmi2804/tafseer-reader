@@ -183,6 +183,16 @@ class Shared:
             if os.path.exists(f):
                 for k, v in load_json(f).items(): self.info.setdefault(int(k), {})[l] = clean_html(v['text'])
         self.lemma, self.root = {}, {}
+        self.gram = {}
+        self.asbab = {}
+        ab = self.cfg.get('asbab')
+        if ab and os.path.exists(os.path.join(SHARED, ab['file'])):
+            for k, v in load_json(os.path.join(SHARED, ab['file'])).items():
+                s_, r = k.split(':'); a_, b_ = r.split('-')
+                self.asbab.setdefault(int(s_), []).append([int(a_), int(b_), v['en'], v['ar']])
+        gp = os.path.join(ROOT, 'content', 'shared', 'qac', 'quran-morphology.txt')
+        if os.path.exists(gp):
+            sys.path.insert(0, os.path.dirname(__file__)); import qac_grammar; self.gram = qac_grammar.load(gp)
         mo = self.cfg.get('morphology')
         if mo:
             import sqlite3
@@ -223,7 +233,7 @@ class Shared:
                     loc = f'{k}:{i}'
                     own = w[2]
                     if self.wen.get(loc): w[2] = self.wen[loc]
-                    w += [self.wur.get(loc, ''), self.lemma.get(loc) or '', self.root.get(loc) or '', own]
+                    w += [self.wur.get(loc, ''), self.lemma.get(loc) or '', self.root.get(loc) or '', own, self.gram.get(loc, '')]
             rel = {}
             sim = [[m['matched_ayah_key'], m['score']] for m in self.sim.get(k, [])]
             if sim: rel['sim'] = sim[:12]
@@ -348,7 +358,7 @@ def build(write=True):
         tp = os.path.join(d, 'topics.txt')
         if os.path.exists(tp):
             topics = parse_topics(tp, seccount, set(keys), set(keys) - set(present))
-        out_files[f'data/{n:03d}/meta.json'] = {'n': n, 'ruku': ruku, 'ayat': ayat, 'topics': topics, 'index': index, 'info': SH.info.get(n, {}),
+        out_files[f'data/{n:03d}/meta.json'] = {'n': n, 'ruku': ruku, 'ayat': ayat, 'topics': topics, 'index': index, 'info': SH.info.get(n, {}), 'asbab': sorted(SH.asbab.get(n, [])),
                                                'ownCopy': sm.get('ownCopy', {}), 'notes': sm.get('notes', '')}
         entry.update(available=True, tafsirs=present, topics=len(topics),
                      complete=bool(present) and len(ayat) == s['ayat'] and all(index[k]['translated'] == index[k]['total'] for k in present))

@@ -1,0 +1,43 @@
+### 1
+> {إذا}: ظرف لما يستقبل من الزمن متضمن معنى الشرط متعلق بـ{سبح}.
+= {Idhā}: an adverb of future time that carries the meaning of a condition, attached to {sabbiḥ}.
+> {جاء}: فعل ماض مبني على الفتح، وجملة جاء في محل جر بإضافة الظرف إليها.
+= {Jāʾa}: a past-tense verb built on a fatḥa; the clause jāʾa is in the position of the genitive, because the adverb is joined to it in an iḍāfa.
+> {نصر الله}: نصر: فاعل مرفوع بالضمة وهو مضاف، ولفظ الجلالة مضاف إليه مجرور بالكسرة، والمصدر {نصر} مضاف إلى فاعله، ومفعوله محذوف، أي: نصر الله إياك والمؤمنين.
+= {Naṣru llāh}: naṣr is the subject, nominative, marked by a ḍamma, and it is the first term of an iḍāfa; the Name of Majesty is the second term, genitive, marked by a kasra. The verbal noun {naṣr} is joined to its doer, and its object is omitted, that is, "Allah's helping you and the believers".
+> {والفتح}: الواو حرف عطف، والفتح معطوف على {نصر} مرفوع بالضمة.
+= {Wa-l-fatḥ}: the wāw is a conjunction; al-fatḥ is joined to {naṣr}, nominative, marked by a ḍamma.
+~ {Idhā} ("when") is a time adverb looking to the future that also works like "if"; it attaches to the command in ayah 3, "glorify". The clause after it, {jāʾa naṣru llāh} ("Allah's help comes"), is joined to idhā as its second term. {Naṣr} is the verb's subject; since it is a verbal noun, "Allah" is its doer and its object, "you and the believers", is understood. {Wa-l-fatḥ} ("and the victory") is joined to "help".
+
+### 2
+> {ورأيت}: الواو حرف عطف، ورأيت: فعل ماض مبني على السكون، والتاء ضمير مبني على الفتح في محل رفع فاعل، وجملة {رأيت} معطوفة على جملة {جاء} في محل جر، والرؤية بصرية أو علمية.
+= {Wa-raʾayta}: the wāw is a conjunction; raʾayta is a past-tense verb built on sukūn, and the tāʾ is a pronoun built on a fatḥa, in the position of the nominative as the subject. The clause {raʾayta} is joined to the clause {jāʾa}, in the position of the genitive. The seeing is either with the eyes or of the mind.
+> {الناس}: مفعول به منصوب بالفتحة، وهو المفعول الأول إذا كانت الرؤية علمية.
+= {Al-nās}: the object, accusative, marked by a fatḥa; it is the first object if the seeing is of the mind.
+> {يدخلون}: فعل مضارع مرفوع وعلامة رفعه ثبوت النون، لأنه من الأفعال الخمسة، وواو الجماعة ضمير في محل رفع فاعل، وجملة {يدخلون} في محل نصب حال من الناس إن كانت {رأيت} بصرية، وإن كانت الرؤية علمية فالجملة في محل نصب مفعول ثان لـ{رأيت}.
+= {Yadkhulūna}: an imperfect verb, nominative, its nominative shown by the presence of the nūn, because it is one of the "five verbs"; the wāw of the plural is a pronoun in the position of the nominative as the subject. The clause {yadkhulūna} is in the position of the accusative as a circumstantial (ḥāl) of al-nās if {raʾayta} is seeing with the eyes; if the seeing is of the mind, the clause is in the position of the accusative as the second object of {raʾayta}.
+> {في دين}: جار ومجرور متعلقان بـ{يدخلون}.
+= {Fī dīni}: a preposition and its noun, attached to {yadkhulūna}.
+> {الله}: لفظ الجلالة مضاف إليه مجرور بالكسرة.
+= {Allāh}: the Name of Majesty, the second term of an iḍāfa, genitive, marked by a kasra.
+> {أفواجا}: حال منصوبة بالفتحة من فاعل يدخلون وهو واو الجماعة.
+= {Afwājan}: a circumstantial, accusative, marked by a fatḥa, describing the subject of yadkhulūna, which is the wāw of the plural.
+~ {Wa-raʾayta} ("and you see") is joined to "comes", so it is also part of the "when" clause. If the seeing is with the eyes, {al-nās} ("the people") is its one object and {yadkhulūna} ("entering") describes their state as you see them. If it is seeing in the sense of knowing, "the people" is its first object and "entering" its second. {Fī dīni llāh} ("into the religion of Allah") attaches to "entering", and {afwājan} ("in crowds") describes how they enter.
+
+### 3
+> {فسبح}: الفاء رابطة لجواب الشرط، وسبح فعل أمر مبني على السكون وفاعله مستتر فيه وجوبا تقديره: أنت، والجملة لا محل لها من الإعراب، لأنها جواب {إذا}.
+= {Fa-sabbiḥ}: the fāʾ links the answer to the condition; sabbiḥ is an imperative verb built on sukūn, and its subject is necessarily hidden in it, understood as "you". The sentence has no grammatical position, because it is the answer to {idhā}.
+> {بحمد}: جار ومجرور متعلقان بمحذوف حال من فاعل سبح، أي: متلبسا بحمد ربك، وحمد مضاف.
+= {Bi-ḥamdi}: a preposition and its noun, attached to an omitted circumstantial describing the subject of sabbiḥ, that is, "joined with the praise of your Lord"; ḥamd is the first term of an iḍāfa.
+> {ربك}: رب مضاف إليه مجرور بالكسرة وهو مضاف، وكاف الخطاب ضمير في محل جر مضاف إليه.
+= {Rabbika}: rabb is the second term of an iḍāfa, genitive, marked by a kasra, and it is itself the first term of another iḍāfa; the kāf of address is a pronoun in the position of the genitive as the second term.
+> {واستغفره}: الواو حرف عطف، واستغفره فعل أمر مبني على السكون، وفاعله مستتر فيه وجوبا تقديره أنت، والهاء ضمير في محل نصب مفعول به، وجملة {استغفره} لا محل لها من الإعراب، لأنها معطوفة على جملة جواب الشرط غير الجازم {سبح}.
+= {Wa-staghfirhu}: the wāw is a conjunction; istaghfirhu is an imperative verb built on sukūn, and its subject is necessarily hidden in it, understood as "you"; the hāʾ is a pronoun in the position of the accusative as the object. The clause {istaghfirhu} has no grammatical position, because it is joined to the clause {sabbiḥ}, the answer to the non-jussive condition.
+> {إنه}: إن حرف ناسخ مبني على الفتح لا محل له من الإعراب، والهاء ضمير مبني على الضم في محل نصب اسم إن.
+= {Innahu}: inna is an "abrogating" particle built on a fatḥa with no grammatical position; the hāʾ is a pronoun built on a ḍamma, in the position of the accusative as the noun of inna.
+> {كان}: فعل ماض ناقص مبني على الفتح، واسم كان مستتر تقديره هو.
+= {Kāna}: a past-tense "incomplete" verb (fiʿl nāqiṣ) built on a fatḥa; the noun of kāna is hidden, understood as "He".
+> {توابا}: خبر كان منصوب بالفتحة، وجملة {كان توابا} في محل رفع خبر إن، وجملة {إنه كان توابا} تعليلية لا محل لها من الإعراب.
+= {Tawwāban}: the predicate of kāna, accusative, marked by a fatḥa. The clause {kāna tawwāban} is in the position of the nominative as the predicate of inna, and the sentence {innahu kāna tawwāban} gives the reason, with no grammatical position.
+~ {Fa-sabbiḥ} ("then glorify") is the answer to "when", and the fāʾ links it to the condition. {Bi-ḥamdi rabbika} ("with the praise of your Lord") describes the state of the one glorifying: "glorify, joining it with praise". {Wa-staghfirhu} ("and ask His forgiveness") is a second command joined to the first, with "Him" as its object. {Innahu kāna tawwāban} ("He is ever accepting of repentance") gives the reason: "He" is the noun of inna, and inside it the incomplete verb kāna has a hidden "He" as its noun and {tawwāban} as its predicate.
+

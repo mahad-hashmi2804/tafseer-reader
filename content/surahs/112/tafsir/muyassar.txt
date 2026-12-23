@@ -1,0 +1,42 @@
+### 1
+> {قل}: فعل أمر مبني على السكون، وفاعله مستتر تقديره: أنت، عائد على النبي صلى الله عليه وسلم، وجملة {قل} ابتدائية لا محل لها من الإعراب.
+= {Qul}: an imperative verb built on sukūn; its subject is hidden, understood as "you", referring to the Prophet, Allah bless him and give him peace. The sentence {qul} is an opening sentence with no grammatical position.
+> {هو}: ضمير مبني في محل رفع مبتدأ.
+= {Huwa}: a built pronoun, in the position of the nominative as a subject.
+> {الله}: خبر المبتدأ، أو مبتدأ ثان مرفوع بالضمة.
+= {Allāhu}: the predicate of the subject, or a second subject, nominative, marked by a ḍamma.
+> {أحد}: نعت لله، أو خبر المبتدأ الثاني، وتكون جملة {الله أحد} في محل رفع خبر المبتدأ الأول. وجملة {هو الله} في محل نصب مقول القول.
+= {Aḥad}: an adjective describing Allāh, or the predicate of the second subject, in which case the sentence {Allāhu aḥad} is in the position of the nominative as the predicate of the first subject. The sentence {huwa llāh} is in the position of the accusative as what is said.
+~ After {qul} ("Say"), the rest is what is to be said. {Huwa} ("He") is the subject, and two analyses follow. Either {Allāhu} is its predicate ("He is Allah") and {aḥad} ("One") describes or follows it; or {huwa} is the pronoun of the matter (ḍamīr al-shaʾn), meaning "the truth is this", and {Allāhu aḥad} ("Allah is One") is a full sentence serving as its predicate.
+
+### 2
+> {الله}: مبتدأ مرفوع بالضمة.
+= {Allāhu}: a subject, nominative, marked by a ḍamma.
+> {الصمد}: خبر مرفوع، وجملة {الله الصمد} في محل رفع خبر ثان لضمير الشأن هو.
+= {Al-ṣamad}: the predicate, nominative. The sentence {Allāhu l-ṣamad} is in the position of the nominative as a second predicate of the pronoun of the matter, huwa.
+~ {Allāhu l-ṣamad} ("Allah, the Eternal Refuge") is a complete nominal sentence: Allah is the subject and al-ṣamad the predicate. On the second reading of ayah 1, it is a second predicate of "He", the pronoun of the matter.
+
+### 3
+> {لم}: حرف نفي وقلب وجزم مبني على السكون.
+= {Lam}: a particle of negation that turns the verb to the past and makes it jussive, built on sukūn.
+> {يلد}: فعل مضارع مجزوم بلم وعلامة جزمه السكون، وفاعله مستتر تقديره هو يعود على الله تعالى، والجملة في محل رفع خبر ثالث لضمير الشأن هو.
+= {Yalid}: an imperfect verb, jussive because of lam, marked by sukūn; its subject is hidden, understood as "He", referring to Allah, exalted is He. The clause is in the position of the nominative as a third predicate of the pronoun of the matter, huwa.
+> {ولم}: الواو عاطفة ولم حرف نفي وقلب وجزم مبني على السكون.
+= {Wa-lam}: the wāw is a conjunction, and lam is a particle of negation that turns the verb to the past and makes it jussive, built on sukūn.
+> {يولد}: فعل مضارع مبني لغير الفاعل مجزوم بلم وعلامة جزمه السكون، ونائب الفاعل مستتر تقديره هو يعود على الله تعالى، والجملة في محل رفع بالعطف على جملة لم يلد.
+= {Yūlad}: an imperfect verb in the passive, jussive because of lam, marked by sukūn; its deputy subject (nāʾib al-fāʿil) is hidden, understood as "He", referring to Allah, exalted is He. The clause is in the position of the nominative, joined to the clause lam yalid.
+~ {Lam yalid} ("He has not begotten") negates the verb in the past; Allah is its unspoken subject, and the clause is a further predicate of "He". {Wa-lam yūlad} ("nor been begotten") is passive: Allah is its deputy subject, and it is joined to the clause before.
+
+### 4
+> {ولم}: الواو: حرف عطف، ولم: حرف نفي وقلب وجزم مبني على السكون.
+= {Wa-lam}: the wāw is a conjunction; lam is a particle of negation that turns the verb to the past and makes it jussive, built on sukūn.
+> {يكن}: فعل مضارع ناقص مجزوم بلم وعلامة جزمه السكون.
+= {Yakun}: an "incomplete" imperfect verb, jussive because of lam, marked by sukūn.
+> {له}: جار ومجرور متعلقان بـ{كفوا}.
+= {Lahu}: a preposition and its noun, attached to {kufuwan}.
+> {كفوا}: خبر يكن مقدم منصوب بالفتحة.
+= {Kufuwan}: the predicate of yakun placed first, accusative, marked by a fatḥa.
+> {أحد}: اسم يكن مؤخر مرفوع بالضمة، والجملة في محل رفع بالعطف على جملة {لم يلد}.
+= {Aḥad}: the noun of yakun placed after, nominative, marked by a ḍamma. The clause is in the position of the nominative, joined to the clause {lam yalid}.
+~ {Wa-lam yakun} ("and there is not") uses kāna, which takes a noun and a predicate. Here the order is reversed: the predicate {kufuwan} ("equivalent") comes first, with {lahu} ("to Him") attached to it, and the noun {aḥad} ("anyone") comes last. The clause is joined to "He has not begotten".
+

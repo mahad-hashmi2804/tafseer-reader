@@ -1,0 +1,69 @@
+### 1
+> {أرأيت}: الهمزة للاستفهام، ورأيت فعل ماض مبني على السكون، والتاء ضمير مبني على الفتح في محل رفع فاعل، والمراد بـ{أرأيت} أخبرني، وحينئذ تكون متعدية لمفعولين أولهما {الذي}، وثانيهما محذوف تقديره: من هو، أو: أليس مستحقا للعذاب، أو الرؤية بصرية، فيتعدى الفعل لمفعول واحد، وجملة {أرأيت} ابتدائية لا محل لها من الإعراب.
+= {A-raʾayta}: the hamza is for a question; raʾayta is a past-tense verb built on sukūn, and the tāʾ is a pronoun built on a fatḥa, in the position of the nominative as the subject. {A-raʾayta} here means "tell me", and so it takes two objects: the first is {alladhī}, and the second is omitted, understood as "who is he?" or "does he not deserve punishment?". Or the seeing is with the eyes, and the verb takes one object. The sentence {a-raʾayta} is an opening sentence with no grammatical position.
+> {الذي}: اسم موصول مبني على السكون في محل نصب مفعول به.
+= {Alladhī}: a relative noun built on sukūn, in the position of the accusative as the object.
+> {يكذب}: فعل مضارع مرفوع بالضمة، وفاعله مستتر تقديره هو، وجملة {يكذب} صلة الاسم الموصول لا محل لها من الإعراب.
+= {Yukadhdhibu}: an imperfect verb, nominative, marked by a ḍamma; its subject is hidden, understood as "he". The clause {yukadhdhibu} is the relative clause and has no grammatical position.
+> {بالدين}: جار ومجرور متعلقان بـ{يكذب}.
+= {Bi-l-dīn}: a preposition and its noun, attached to {yukadhdhibu}.
+~ {A-raʾayta} ("Have you seen?") is a question. If it means "tell me", it needs two objects: {alladhī} ("the one who") is the first, and the second is left unsaid, something like "who he is" or "whether he does not deserve punishment". If it means seeing with the eyes, {alladhī} is its only object. {Yukadhdhibu bi-l-dīn} ("denies the Judgement") is the relative clause describing him.
+
+### 2
+> {فذلك}: الفاء الفصيحة، لأنها جواب شرط مقدر، والتقدير: إن لم تعرفه فذلك، أو: إن طلبت علمه فذلك، أو: إن تأملته فذلك.
+= {Fa-dhālika}: the fāʾ of "explanation" (al-fāʾ al-faṣīḥa), because it answers an understood condition, meaning "if you do not know him, then that is…", or "if you seek to know him, then that is…", or "if you consider him, then that is…".
+> وذلك: ذا اسم إشارة مبني على السكون في محل رفع مبتدأ، واللام للبعد، والكاف حرف خطاب.
+= Dhālika: dhā is a demonstrative noun built on sukūn, in the position of the nominative as a subject (mubtadaʾ); the lām marks distance, and the kāf is a particle of address.
+> {الذي}: اسم موصول مبني على السكون في محل رفع خبر ذلك.
+= {Alladhī}: a relative noun built on sukūn, in the position of the nominative as the predicate of dhālika.
+> {يدع}: فعل مضارع مرفوع بالضمة، وفاعله مستتر تقديره هو، وجملة {يدع} صلة الموصول لا محل لها من الإعراب.
+= {Yaduʿʿu}: an imperfect verb, nominative, marked by a ḍamma; its subject is hidden, understood as "he". The clause {yaduʿʿu} is the relative clause and has no grammatical position.
+> {اليتيم}: مفعول به منصوب بالفتحة. وجملة {فذلك...} في محل جزم جواب الشرط المقدر.
+= {Al-yatīm}: the object, accusative, marked by a fatḥa. The sentence {fa-dhālika…} is in the position of the jussive as the answer to the understood condition.
+~ The fāʾ of {fa-dhālika} ("for that is") answers an unspoken condition, such as "if you want to know who he is". {Dhālika} ("that") is the subject: dhā points, the lām shows distance, and the kāf addresses the listener. {Alladhī} ("the one who") is its predicate, and {yaduʿʿu l-yatīm} ("repels the orphan") is the relative clause, with "the orphan" as its object.
+
+### 3
+> {ولا}: الواو حرف عطف، ولا نافية.
+= {Wa-lā}: the wāw is a conjunction, and lā is a negative particle.
+> {يحض}: فعل مضارع مرفوع بالضمة، وفاعله مستتر تقديره هو.
+= {Yaḥuḍḍu}: an imperfect verb, nominative, marked by a ḍamma; its subject is hidden, understood as "he".
+> {على طعام}: جار ومجرور متعلقان بـ{يحض}.
+= {ʿAlā ṭaʿāmi}: a preposition and its noun, attached to {yaḥuḍḍu}.
+> {المسكين}: مضاف إليه مجرور بالكسرة، وجملة {لا يحض} لا محل لها من الإعراب معطوفة على جملة {يدع}.
+= {Al-miskīn}: the second term of an iḍāfa, genitive, marked by a kasra. The clause {lā yaḥuḍḍu} has no grammatical position, being joined to the clause {yaduʿʿu}.
+~ {Wa-lā yaḥuḍḍu} ("and does not urge") is a negated imperfect verb joined to "repels the orphan", so it too belongs to the relative clause. {ʿAlā ṭaʿāmi l-miskīn} ("the feeding of the poor") attaches to the verb, with "the poor" joined in an iḍāfa.
+
+### 4
+> {فويل}: الفاء الفصيحة، أي: إذا علمت أنه متصف بهذه الصفات فويل، أو: إذا كان الأمر كذلك فويل، أو الفاء استئنافية، وويل مبتدأ مرفوع بالضمة.
+= {Fa-waylun}: the fāʾ of "explanation", meaning "when you know that he has these qualities, then woe…", or "since the matter is so, then woe…"; or the fāʾ is resumptive. Wayl is a subject (mubtadaʾ), nominative, marked by a ḍamma.
+> {للمصلين}: اللام حرف جر، والمصلين اسم مجرور باللام وعلامة جره الياء لأنه جمع مذكر سالم، والجار والمجرور متعلقان بمحذوف هو خبر المبتدأ، وجملة {ويل للمصلين} جواب الشرط غير الجازم المقدر، أو استئنافية، وهي على كلا الوجهين لا محل لها من الإعراب.
+= {Li-l-muṣallīn}: the lām is a preposition; al-muṣallīn is a noun in the genitive after the lām, its genitive shown by the yāʾ because it is a sound masculine plural. The preposition and its noun are attached to an omitted word that is the predicate. The sentence {waylun li-l-muṣallīn} is the answer to an understood non-jussive condition, or it is resumptive; on either view it has no grammatical position.
+~ {Fa-waylun} ("So woe") either answers an unspoken condition ("now that you know his qualities, woe…") or simply resumes the speech. {Wayl} is the subject of a nominal sentence, even though it is indefinite, because it expresses a curse. {Li-l-muṣallīn} ("to those who pray") stands for its predicate; as a sound masculine plural, its genitive is shown by the yāʾ.
+
+### 5
+> {الذين}: اسم موصول مبني على الفتح في محل جر نعت لـ{المصلين}.
+= {Alladhīna}: a relative noun built on a fatḥa, in the position of the genitive as an adjective describing {al-muṣallīn}.
+> {هم}: ضمير مبني على السكون في محل رفع مبتدأ.
+= {Hum}: a pronoun built on sukūn, in the position of the nominative as a subject.
+> {عن صلاتهم}: عن حرف جر، وصلاة اسم مجرور بعن وعلامة جره الكسرة، وهو مضاف، والضمير في محل جر مضاف إليه، والجار والمجرور متعلقان بـ{ساهون}.
+= {ʿAn ṣalātihim}: ʿan is a preposition; ṣalāt is a noun in the genitive after ʿan, marked by a kasra, and it is the first term of an iḍāfa; the pronoun is in the position of the genitive as the second term. The preposition and its noun are attached to {sāhūn}.
+> {ساهون}: خبر المبتدأ مرفوع بالضمة، وجملة {هم عن صلاتهم ساهون} لا محل لها من الإعراب، لأنها صلة الذين.
+= {Sāhūn}: the predicate, nominative, marked by a ḍamma. The sentence {hum ʿan ṣalātihim sāhūn} has no grammatical position, because it is the relative clause of alladhīna.
+~ {Alladhīna} ("who") describes "those who pray". The relative clause is a nominal sentence: {hum} ("they") is the subject and {sāhūn} ("heedless") the predicate, with {ʿan ṣalātihim} ("of their prayer") attached to "heedless".
+
+### 6
+> {الذين}: اسم موصول مبني على الفتح في محل جر نعت ثان للمصلين.
+= {Alladhīna}: a relative noun built on a fatḥa, in the position of the genitive as a second adjective describing al-muṣallīn.
+> {هم}: ضمير مبني على السكون في محل رفع مبتدأ.
+= {Hum}: a pronoun built on sukūn, in the position of the nominative as a subject.
+> {يراءون}: فعل مضارع مرفوع وعلامة رفعه ثبوت النون لأنه من الأفعال الخمسة، وواو الجماعة ضمير مبني على السكون في محل رفع فاعل، وجملة {يراءون} في محل رفع خبر المبتدأ هم، وجملة {هم يراءون} صلة الذين لا محل لها من الإعراب.
+= {Yurāʾūna}: an imperfect verb, nominative, its nominative shown by the presence of the nūn, because it is one of the "five verbs"; the wāw of the plural is a pronoun built on sukūn, in the position of the nominative as the subject. The clause {yurāʾūna} is in the position of the nominative as the predicate of hum, and the clause {hum yurāʾūna} is the relative clause of alladhīna, with no grammatical position.
+~ A second {alladhīna} again describes "those who pray". Its relative clause is {hum yurāʾūna} ("they make a show"): "they" is the subject, and the verb clause is its predicate. The verb keeps its final nūn, which is how the nominative shows in this group of verbs.
+
+### 7
+> {ويمنعون}: الواو حرف عطف، ويمنعون فعل مضارع مرفوع وعلامة رفعه ثبوت النون، لأنه من الأفعال الخمسة، وواو الجماعة ضمير مبني على السكون في محل رفع فاعل.
+= {Wa-yamnaʿūna}: the wāw is a conjunction; yamnaʿūna is an imperfect verb, nominative, its nominative shown by the presence of the nūn, because it is one of the "five verbs"; the wāw of the plural is a pronoun built on sukūn, in the position of the nominative as the subject.
+> {الماعون}: مفعول به ثان لـ{يمنعون} منصوب بالفتحة، ومفعول يمنعون الأول محذوف، أي: يمنعون الناس الماعون، أو: يمنعون الطالبين الماعون، وجملة {يمنعون} في محل رفع معطوفة على جملة {يراءون}.
+= {Al-māʿūn}: the second object of {yamnaʿūna}, accusative, marked by a fatḥa. The first object of yamnaʿūna is omitted, that is, "they withhold from people the small kindnesses", or "they withhold from those who ask the small kindnesses". The clause {yamnaʿūna} is in the position of the nominative, joined to the clause {yurāʾūna}.
+~ {Wa-yamnaʿūna} ("and withhold") is joined to "they make a show", so it is also a predicate of "they". The verb takes two objects: the first, "people" or "those who ask", is left unsaid, and {al-māʿūn} ("small kindnesses") is the second.
+

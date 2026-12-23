@@ -1,0 +1,61 @@
+### 1
+> {تبت}: فعل ماض مبني على الفتح، والتاء للتأنيث.
+= {Tabbat}: a past-tense verb built on a fatḥa, and the tāʾ marks the feminine.
+> {يدا}: فاعل مرفوع بالألف لأنه مثنى، وحذفت النون للإضافة وهو مضاف.
+= {Yadā}: the subject, nominative, marked by the alif because it is a dual; the nūn has dropped because of the iḍāfa, and it is the first term of an iḍāfa.
+> {أبي لهب}: أبي مضاف إليه مجرور بالياء، لأنه من الأسماء الستة وهو مضاف، ولهب مضاف إليه مجرور بالكسرة، وجملة {تبت} دعائية لا محل لها من الإعراب.
+= {Abī lahab}: abī is the second term of the iḍāfa, genitive, marked by the yāʾ because it is one of the "six nouns", and it is itself the first term of another iḍāfa; lahab is the second term, genitive, marked by a kasra. The sentence {tabbat} is a sentence of imprecation (duʿāʾiyya), with no grammatical position.
+> {وتب}: الواو عاطفة، وتب فعل ماض مبني على الفتح، وفاعله ضمير مستتر تقديره هو يعود على {أبي لهب}، وجملة {تب} معطوفة على جملة {تبت}، لا محل لها من الإعراب.
+= {Wa-tabba}: the wāw is a conjunction; tabba is a past-tense verb built on a fatḥa, and its subject is a hidden pronoun, understood as "he", referring to {Abū Lahab}. The clause {tabba} is joined to the clause {tabbat} and has no grammatical position.
+~ {Tabbat} ("may they perish") is feminine because its subject, {yadā} ("the two hands"), is a dual of a feminine noun; the dual shows the nominative with an alif, and its nūn is dropped because it is joined to what follows. {Abī lahab} is a chain of two iḍāfas: abū is one of the "six nouns" that show case with a long vowel, so its genitive is abī. The sentence is a curse, not a statement. {Wa-tabba} ("and he has perished") repeats the verb with Abū Lahab himself as its unspoken subject.
+
+### 2
+> {ما}: استفهامية مبنية على السكون في محل نصب مفعول به مقدم لـ{أغنى}، أي: أيّ شيء أغنى عنه المال؟ أو أن {ما}: نافية لا محل لها من الإعراب.
+= {Mā}: interrogative, built on sukūn, in the position of the accusative as an object placed before {aghnā}, that is, "What did his wealth avail him?" Or {mā} is negative, with no grammatical position.
+> {أغنى}: فعل ماض مبني على الفتح المقدر.
+= {Aghnā}: a past-tense verb built on an understood fatḥa.
+> {عنه}: جار ومجرور متعلقان بـ{أغنى}.
+= {ʿAnhu}: a preposition and its noun, attached to {aghnā}.
+> {ماله}: مال: فاعل أغنى مرفوع بالضمة وهو مضاف، والضمير في محل جر مضاف إليه، وجملة {ما أغنى عنه ماله} استئنافية لا محل لها من الإعراب.
+= {Māluhu}: māl is the subject of aghnā, nominative, marked by a ḍamma, and it is the first term of an iḍāfa; the pronoun is in the position of the genitive as the second term. The sentence {mā aghnā ʿanhu māluhu} is resumptive, with no grammatical position.
+> {وما}: الواو عاطفة، و{ما} اسم موصول في محل رفع بالعطف على {ماله}، والعائد محذوف، أي: والذي كسبه.
+= {Wa-mā}: the wāw is a conjunction, and {mā} is a relative noun in the position of the nominative, joined to {māluhu}; the pronoun referring back to it is omitted, that is, "and that which he earned".
+> أو أن {ما}: مصدرية تؤول وما بعدها بمصدر في محل رفع عطفا على {ماله}، أي: وكسبه.
+= Or {mā} is a verbal-noun mā: it and what follows are taken together as a verbal noun, in the position of the nominative, joined to {māluhu}, that is, "and his earning".
+> أو أن {ما}: استفهامية في محل نصب مفعول به مقدم لـ{كسب}، أي: وأيّ شيءٍ كسب؟
+= Or {mā} is interrogative, in the position of the accusative as an object placed before {kasaba}, that is, "and what did he earn?"
+> أو أن {ما}: نافية لا محل لها من الإعراب، أي: لم يكسب.
+= Or {mā} is negative, with no grammatical position, that is, "he did not earn".
+> {كسب}: فعل ماض مبني على الفتح، وفاعله ضمير مستتر تقديره هو، وجملة {كسب} صلة {ما} لا محل لها من الإعراب، وعلى اعتبار {ما} استفهامية أو نافية، فإن جملة {ما كسب} معطوفة على سابقتها لا محل لها من الإعراب.
+= {Kasaba}: a past-tense verb built on a fatḥa, its subject a hidden pronoun, understood as "he". The clause {kasaba} is the ṣila of {mā}, with no grammatical position; if {mā} is taken as interrogative or negative, the clause {mā kasaba} is joined to the one before it, with no grammatical position.
+~ The first {mā} is either a question ("What did his wealth avail him?"), making it the object placed first, or a plain negation ("His wealth did not avail him"). {Aghnā} ("availed") has {māluhu} ("his wealth") as its subject. The second {mā} allows four readings: "and what he earned" (a relative noun joined to "his wealth"); "and his earning" (a verbal-noun mā); "and what did he earn?" (a question); or "he earned nothing" (a negation). {Kasaba} ("he earned") is its verb in each case.
+
+### 3
+> {سيصلى}: السين حرف استقبال، ويصلى فعل مضارع مرفوع بضمة مقدرة، وفاعله مستتر تقديره هو يعود على {أبي لهب}.
+= {Sa-yaṣlā}: the sīn is a particle of the future; yaṣlā is an imperfect verb, nominative, with an understood ḍamma, and its subject is hidden, understood as "he", referring to {Abū Lahab}.
+> {نارا}: مفعول به منصوب بالفتحة.
+= {Nāran}: the object, accusative, marked by a fatḥa.
+> {ذات}: نعت لـ{نارا} منصوب بالفتحة، وهو مضاف.
+= {Dhāta}: an adjective describing {nāran}, accusative, marked by a fatḥa, and it is the first term of an iḍāfa.
+> {لهب}: مضاف إليه مجرور بالكسرة.
+= {Lahab}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ The sīn of {sa-yaṣlā} ("he will burn") points to the future, and Abū Lahab is the verb's unspoken subject. {Nāran} ("a fire") is its object, and {dhāta lahab} ("of blazing flame") describes the fire, with lahab joined to dhāt in an iḍāfa.
+
+### 4
+> {وامرأته}: الواو حرف عطف، وامرأته معطوف على فاعل {يصلى} مرفوع بالضمة، والهاء ضمير مبني على الضم في محل جر مضاف إليه.
+= {Wa-mraʾatuhu}: the wāw is a conjunction; imraʾatuhu is joined to the subject of {yaṣlā}, nominative, marked by a ḍamma, and the hāʾ is a pronoun built on a ḍamma, in the position of the genitive as the second term of an iḍāfa.
+> {حمالة}: منصوبة على الذم بفعل محذوف، أي: أذم حمالة الحطب، وحمالة مضاف.
+= {Ḥammālata}: accusative as an expression of blame (ʿalā l-dhamm), by an omitted verb, that is, "I blame the carrier of firewood"; ḥammāla is the first term of an iḍāfa.
+> {الحطب}: مضاف إليه مجرور بالكسرة.
+= {Al-ḥaṭab}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ {Wa-mraʾatuhu} ("and his wife") is joined to the hidden subject of "will burn", so it is nominative: she too will burn. {Ḥammālata l-ḥaṭab} ("the carrier of firewood") is accusative, though it describes her, because it is said in blame: an unspoken verb such as "I condemn" governs it.
+
+### 5
+> {في جيدها}: جار ومجرور، وجيد مضاف، والضمير في محل جر مضاف إليه، وشبه الجملة في محل رفع خبر مقدم.
+= {Fī jīdihā}: a preposition and its noun; jīd is the first term of an iḍāfa, and the pronoun is in the position of the genitive as the second term. The phrase is in the position of the nominative as a predicate placed first.
+> {حبل}: مبتدأ مؤخر مرفوع بالضمة.
+= {Ḥablun}: a subject placed after its predicate, nominative, marked by a ḍamma.
+> {من مسد}: جار ومجرور متعلقان بنعت لـ{حبل}.
+= {Min masad}: a preposition and its noun, attached to an adjective describing {ḥabl}.
+~ The predicate comes first: {fī jīdihā} ("around her neck"), and the subject follows: {ḥablun} ("a rope"). The order is natural because the subject is indefinite. {Min masad} ("of palm fibre") describes the rope.
+

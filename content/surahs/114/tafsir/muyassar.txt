@@ -1,0 +1,52 @@
+### 1
+> {قل}: فعل أمر مبني على السكون، وفاعله مستتر، تقديره: أنت، وجملة {قل} ابتدائية لا محل لها من الإعراب.
+= {Qul}: an imperative verb built on sukūn; its subject is hidden, understood as "you". The sentence {qul} is an opening sentence with no grammatical position.
+> {أعوذ}: فعل مضارع مرفوع، وفاعله ضمير مستتر تقديره أنا، وجملة {أعوذ} في محل نصب مقول القول.
+= {Aʿūdhu}: an imperfect verb, nominative; its subject is a hidden pronoun, understood as "I". The clause {aʿūdhu} is in the position of the accusative as what is said.
+> {برب}: جار ومجرور متعلقان بـ{أعوذ}، ورب مضاف.
+= {Bi-rabbi}: a preposition and its noun, attached to {aʿūdhu}; rabb is the first term of an iḍāfa.
+> {الناس}: مضاف إليه مجرور بالكسرة.
+= {Al-nās}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ As in the previous surah, {qul} ("Say") introduces {aʿūdhu} ("I seek refuge"), and {bi-rabbi l-nās} ("in the Lord of mankind") attaches to it.
+
+### 2
+> {ملك}: بدل من رب أو عطف بيان أو نعت، وهو مضاف.
+= {Maliki}: a substitute (badal) for rabb, or an explanatory apposition (ʿaṭf bayān), or an adjective; it is the first term of an iḍāfa.
+> {الناس}: مضاف إليه مجرور بالكسرة.
+= {Al-nās}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ {Maliki l-nās} ("the King of mankind") follows "the Lord" in the genitive, as a substitute for it, an apposition explaining it, or an adjective describing it.
+
+### 3
+> {إله}: بدل من رب أو عطف بيان أو نعت له، وهو مضاف.
+= {Ilāhi}: a substitute for rabb, or an explanatory apposition, or an adjective describing it; it is the first term of an iḍāfa.
+> {الناس}: مضاف إليه مجرور بالكسرة.
+= {Al-nās}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ {Ilāhi l-nās} ("the God of mankind") is analysed in the same three ways and so is also genitive.
+
+### 4
+> {من شر}: جار ومجرور متعلقان بـ{أعوذ}، وشر مضاف.
+= {Min sharri}: a preposition and its noun, attached to {aʿūdhu}; sharr is the first term of an iḍāfa.
+> {الوسواس}: مضاف إليه مجرور بالكسرة.
+= {Al-waswāsi}: the second term of an iḍāfa, genitive, marked by a kasra.
+> {الخناس}: نعت مجرور بالكسرة.
+= {Al-khannās}: an adjective, genitive, marked by a kasra.
+~ {Min sharri l-waswāsi} ("from the evil of the whisperer") attaches to "I seek refuge", and {al-khannās} ("who withdraws") describes the whisperer.
+
+### 5
+> {الذي}: مجرور على أنه نعت للوسواس، أو: بدل منه، أو: عطف بيان لجريانه مجرى الجوامد، أو: في محل رفع خبر لمبتدأ محذوف، أي: هو الذي يوسوس في صدور الناس، أو: في محل نصب على الذم بفعل محذوف، أي: أذم الذي يوسوس في صدور الناس.
+= {Alladhī}: genitive as an adjective describing al-waswās, or as a substitute for it, or as an explanatory apposition, since it behaves like a non-derived noun; or in the position of the nominative as the predicate of an omitted subject, that is, "he is the one who whispers in the breasts of people"; or in the position of the accusative as an expression of blame by an omitted verb, that is, "I blame the one who whispers in the breasts of people".
+> {يوسوس}: فعل مضارع مرفوع، وفاعله ضمير مستتر تقديره هو يعود على الاسم الموصول، وجملة {يوسوس} لا محل لها من الإعراب لأنها صلة الموصول.
+= {Yuwaswisu}: an imperfect verb, nominative; its subject is a hidden pronoun, understood as "he", referring to the relative noun. The clause {yuwaswisu} has no grammatical position, because it is the ṣila of the relative noun.
+> {في صدور}: جار ومجرور متعلقان بـ{يوسوس}، وصدور مضاف.
+= {Fī ṣudūri}: a preposition and its noun, attached to {yuwaswisu}; ṣudūr is the first term of an iḍāfa.
+> {الناس}: مضاف إليه مجرور بالكسرة.
+= {Al-nās}: the second term of an iḍāfa, genitive, marked by a kasra.
+~ {Alladhī} ("who") allows several analyses: genitive, describing or standing in for "the whisperer"; nominative, as the predicate of an unspoken "he is"; or accusative, in blame. {Yuwaswisu} ("whispers") is its relative clause, and {fī ṣudūri l-nās} ("in the breasts of people") attaches to it.
+
+### 6
+> {من الجنة}: جار ومجرور متعلقان بحال محذوفة من {يوسوس}.
+= {Mina l-jinnati}: a preposition and its noun, attached to an omitted circumstantial describing {yuwaswisu}.
+> {والناس}: معطوف على {الوسواس}، أو على {الجنة}.
+= {Wa-l-nās}: joined to {al-waswās}, or to {al-jinna}.
+~ {Mina l-jinnati} ("from among the jinn") stands for a circumstantial phrase. {Wa-l-nās} ("and mankind") is joined either to "the whisperer", making it a second thing sought refuge from, or to "the jinn", making the whisperer come from both jinn and men.
+

@@ -1,0 +1,55 @@
+### 1
+> {ألم}: الهمزة للاستفهام التقريري، ولم حرف نفي وقلب وجزم.
+= {A-lam}: the hamza is for a question that seeks confirmation (istifhām taqrīrī); lam is a particle of negation that turns the verb to the past and makes it jussive.
+> {تر}: فعل مضارع مجزوم بـ{لم} وعلامة جزمه حذف حرف العلة، والفاعل ضمير مستتر تقديره أنت، وجملة {ألم تر} ابتدائية لا محل لها من الإعراب.
+= {Tara}: an imperfect verb, jussive because of {lam}, its jussive shown by the dropping of the weak letter; the subject is a hidden pronoun, understood as "you". The sentence {a-lam tara} is an opening sentence with no grammatical position.
+> {كيف}: اسم استفهام مبني على الفتح في موضع نصب حال من {أصحاب الفيل}، أو: في محل نصب نائب مفعول مطلق، والمعنى: أيّ فعل فعل ربك؟ {فعل}: فعل ماض مبني على الفتح.
+= {Kayfa}: an interrogative noun built on a fatḥa, in the position of the accusative as a circumstantial (ḥāl) of {aṣḥāb al-fīl}; or, in the position of the accusative standing in for an absolute object, the meaning being "What act did your Lord do?" {Faʿala}: a past-tense verb built on a fatḥa.
+> {ربك}: رب فاعل مرفوع بالضمة وهو مضاف، والكاف ضمير المخاطب مبني على الفتح في محل جر مضاف إليه.
+= {Rabbuka}: rabb is the subject, nominative, marked by a ḍamma, and it is the first term of an iḍāfa; the kāf, the pronoun of the one addressed, is built on a fatḥa, in the position of the genitive as the second term.
+> {بأصحاب}: الباء حرف جر، وأصحاب اسم مجرور بالباء وعلامة جره الكسرة وهو مضاف، والجار والمجرور متعلقان بـ{فعل}.
+= {Bi-aṣḥābi}: the bāʾ is a preposition; aṣḥāb is a noun in the genitive after the bāʾ, marked by a kasra, and it is the first term of an iḍāfa. The preposition and its noun are attached to {faʿala}.
+> {الفيل}: مضاف إليه مجرور بالكسرة، وجملة {كيف فعل ربك} سدت مسد مفعولي {ترَ}، لأن الرؤية قلبية.
+= {Al-fīl}: the second term of the iḍāfa, genitive, marked by a kasra. The clause {kayfa faʿala rabbuka} fills the place of both objects of {tara}, because the "seeing" here is of the mind.
+~ {A-lam tara} ("Have you not seen?") is a question that expects "yes": the hamza asks, and lam negates the verb, sets it in the past and makes it jussive, so tara loses its final weak letter. {Kayfa} ("how") is either a circumstantial describing the people of the Elephant or stands in for an absolute object ("what manner of act"). {Faʿala rabbuka} ("your Lord dealt") is a verb and its subject, and {bi-aṣḥābi l-fīl} ("with the people of the Elephant") attaches to the verb. Since "seeing" here means knowing, the whole clause "how your Lord dealt…" takes the place of the two objects that a verb of knowing needs.
+
+### 2
+> {ألم}: الهمزة للاستفهام التقريري، ولم حرف نفي وقلب وجزم.
+= {A-lam}: the hamza is for a question that seeks confirmation; lam is a particle of negation that turns the verb to the past and makes it jussive.
+> {يجعل}: فعل مضارع مجزوم بـ{لم} وعلامة جزمه السكون، والفاعل مستتر تقديره هو يعود على الله تعالى.
+= {Yajʿal}: an imperfect verb, jussive because of {lam}, its jussive shown by sukūn; the subject is hidden, understood as "He", referring to Allah, exalted is He.
+> {كيدهم}: مفعول به أول لـ{يجعل} منصوب بالفتحة، والهاء ضمير مبني على الضم في محل جر مضاف إليه، والميم علامة الجمع.
+= {Kaydahum}: the first object of {yajʿal}, accusative, marked by a fatḥa; the hāʾ is a pronoun built on a ḍamma, in the position of the genitive as the second term of an iḍāfa, and the mīm is the sign of the plural.
+> {في تضليل}: جار ومجرور متعلقان بمحذوف مفعول ثان لـ{يجعل}، والجملة مستأنفة لا محل لها من الإعراب.
+= {Fī taḍlīl}: a preposition and its noun, attached to the omitted second object of {yajʿal}. The sentence is a fresh sentence with no grammatical position.
+~ The same confirming question, {a-lam} ("did He not"), opens the ayah. {Yajʿal} ("make") is jussive after lam, and its unspoken subject is Allah. The verb takes two objects: {kaydahum} ("their plot") is the first, and the phrase {fī taḍlīl} ("go astray", literally "in misguidance") stands for the second. The sentence begins afresh.
+
+### 3
+> {وأرسل}: الواو حرف عطف، وأرسل فعل ماض مبني على الفتح، والفاعل مستتر تقديره هو.
+= {Wa-arsala}: the wāw is a conjunction; arsala is a past-tense verb built on a fatḥa, and the subject is hidden, understood as "He".
+> {عليهم}: على حرف جر، والهاء ضمير مبني على الكسر في محل جر، والميم علامة الجمع، والجار والمجرور متعلقان بـ{أرسل}.
+= {ʿAlayhim}: ʿalā is a preposition; the hāʾ is a pronoun built on a kasra, in the position of the genitive, and the mīm is the sign of the plural. The preposition and its noun are attached to {arsala}.
+> {طيرا}: مفعول به منصوب بالفتحة.
+= {Ṭayran}: the object, accusative, marked by a fatḥa.
+> {أبابيل}: نعت لـ{طيرا} منصوب بالفتحة، وجملة {أرسل...} معطوفة على جملة {ألم يجعل...} لا محل لها من الإعراب.
+= {Abābīl}: an adjective (naʿt) qualifying {ṭayran}, accusative, marked by a fatḥa. The clause {arsala…} is joined to the sentence {a-lam yajʿal…} and has no grammatical position.
+~ {Wa-arsala} ("and He sent") is a past-tense verb whose subject is again the unspoken "He". {ʿAlayhim} ("against them") attaches to it, {ṭayran} ("birds") is its object, and {abābīl} ("in flocks") describes the birds. The clause is joined to the question before it.
+
+### 4
+> {ترميهم}: فعل مضارع مرفوع بضمة مقدرة على الياء للثقل، والفاعل مستتر تقديره هي يعود على الطير، والهاء ضمير مبني على الكسر في محل نصب مفعول به.
+= {Tarmīhim}: an imperfect verb, nominative, with a ḍamma understood on the yāʾ because it would be heavy to pronounce; the subject is hidden, understood as "they" (feminine), referring to the birds; the hāʾ is a pronoun built on a kasra, in the position of the accusative as the object.
+> {بحجارة}: جار ومجرور متعلقان بـ{ترميهم}.
+= {Bi-ḥijāratin}: a preposition and its noun, attached to {tarmīhim}.
+> {من سجيل}: جار ومجرور متعلقان بمحذوف نعت لحجارة، وجملة {ترميهم} في محل نصب نعت ثان لـ{طيرا}.
+= {Min sijjīl}: a preposition and its noun, attached to an omitted adjective describing ḥijāra. The clause {tarmīhim} is in the position of the accusative as a second adjective describing {ṭayran}.
+~ {Tarmīhim} ("pelting them") is an imperfect verb; its ḍamma is only understood, because a ḍamma on the yāʾ would be heavy. Its unspoken subject is the birds, and "them" is its object. {Bi-ḥijāratin} ("with stones") attaches to the verb, and {min sijjīl} ("of baked clay") describes the stones. The whole clause is a second description of the birds.
+
+### 5
+> {فجعلهم}: الفاء حرف عطف، وجعلهم فعل ماض مبني على الفتح، والفاعل مستتر تقديره هو، والهاء ضمير مبني على الضم في محل نصب مفعول به أول، والميم علامة الجمع.
+= {Fa-jaʿalahum}: the fāʾ is a conjunction; jaʿala is a past-tense verb built on a fatḥa, and the subject is hidden, understood as "He"; the hāʾ is a pronoun built on a ḍamma, in the position of the accusative as the first object, and the mīm is the sign of the plural.
+> {كعصف}: الكاف اسم بمعنى مثل مبني على الفتح في محل نصب مفعول به ثان، و{عصف} مضاف إليه.
+= {Ka-ʿaṣfin}: the kāf is a noun meaning "like", built on a fatḥa, in the position of the accusative as the second object, and {ʿaṣf} is the second term of the iḍāfa.
+> {مأكول}: نعت لـ{عصف} مجرور بالكسرة، وجملة {جعلهم} معطوفة على جملة {أرسل} لا محل لها من الإعراب.
+= {Maʾkūl}: an adjective describing {ʿaṣf}, genitive, marked by a kasra. The clause {jaʿalahum} is joined to the clause {arsala} and has no grammatical position.
+~ {Fa-jaʿalahum} ("so He made them") again takes two objects: "them" is the first, and the second is {ka-}, treated here as a noun meaning "like", so the phrase means "the likeness of". {ʿAṣf} ("straw") is joined to it in an iḍāfa, and {maʾkūl} ("eaten") describes the straw. The clause is joined to "He sent".
+
