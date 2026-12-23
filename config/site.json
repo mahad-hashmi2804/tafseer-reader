@@ -68,5 +68,7 @@
     "unverified": "English · AI-assisted translation · Unverified",
     "reviewed": "English · AI-assisted translation · Reviewed",
     "notes": "English study notes · AI-written summary · Unverified"
-  }
+  },
+  "qfRelay": "https://comparative-tafseer.mahad-python.workers.dev",
+  "_qfRelayHelp": "URL of the Cloudflare Worker in relay/worker.js (e.g. https://comparative-tafseer.yourname.workers.dev). Leave empty to hide hadith, lessons and Quran.com related verses."
 }

@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Figtree:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Noto+Nastaliq+Urdu&family=Figtree:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -24,11 +24,11 @@
       <select class="surahSel" id="surahSel" aria-label="Choose surah" hidden></select>
     </div>
     <div id="surahHead" hidden>
-      <h1 class="stitle" id="stitle"></h1>
+      <h1 class="stitle" id="stitle"></h1><details class="sinfo" id="sinfo" hidden><summary>About this surah</summary><div class="sinfo-tabs"><button class="wtog" data-si="en">English</button> · <button class="wtog" data-si="ur">اردو</button></div><div class="sinfo-body" id="sinfoBody"></div><p class="srcnote" id="sinfoSrc"></p></details>
       <div class="navrow"><div class="pick"><label for="ayahSel">Ayah</label><select id="ayahSel" aria-label="Choose ayah"></select></div><form class="goto" id="goto"><label for="gotoIn">Go to ayah</label><input id="gotoIn" type="number" min="1" inputmode="numeric"></form></div>
       <div class="hero">
         <button class="arrow" id="next" aria-label="Next ayah" title="Next ayah">←</button>
-        <div><p class="ayah-ar" id="ayahAr"></p><div class="wbw" id="wbw"></div><p class="ayah-en" id="ayahEn"></p><p class="ayah-tl">Translation: AI-assisted · Unverified</p><div class="ayah-ref"><span id="ayahRef"></span><span id="wsep"> · </span><button class="wtog" id="wtog"></button></div></div>
+        <div><p class="ayah-ar" id="ayahAr"></p><div class="wbw" id="wbw"></div><div id="ayahTr"></div><div class="ayah-ref"><span id="ayahRef"></span><span id="wsep"> · </span><button class="wtog" id="wtog"></button><button class="wtog" id="wlang" title="Word-by-word language"></button> · <button class="wtog" id="trBtn" aria-expanded="false">Translations</button> · <button class="wtog" id="relBtn" aria-expanded="false">Related ayaat</button><span class="qfb"> · <button class="wtog" id="hadBtn" aria-expanded="false">Ahadith</button> · <button class="wtog" id="refBtn" aria-expanded="false">Lessons &amp; reflections</button></span></div><div class="trpick" id="trPick" hidden></div><div class="rel" id="rel" hidden></div><div class="rel" id="qfPanel" hidden></div></div>
         <button class="arrow" id="prev" aria-label="Previous ayah" title="Previous ayah">→</button>
       </div>
     </div>
@@ -45,6 +45,7 @@
 <div class="pop" id="pop" hidden></div>
 <footer><div class="wrap" id="foot"></div></footer>
 <div class="strip" id="strip" role="note"></div>
+<dialog class="firstv srcdlg" id="srcDlg"><div class="body"></div><form method="dialog"><button>Close</button></form></dialog>
 <script src="assets/owncopy.js"></script>
 <script src="assets/app.js"></script>
 </body>

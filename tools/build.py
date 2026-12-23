@@ -151,6 +151,107 @@ def parse_wbw(path, ayat):
             err(f'{rel(path)}:{ln}', 'each word needs "transliteration:meaning"'); continue
         a['w'] = [[w, t, e] for w, (t, e) in zip(words, gl)]
 
+
+SHARED = os.path.join(ROOT, 'content', 'shared', 'qul')
+
+def clean_html(h):
+    """Keep only simple tags from surah introductions; point internal links at quran.com."""
+    h = re.sub(r'\r', '', h)
+    h = re.sub(r'<a [^>]*href="(/[^"]*)"[^>]*>', lambda m: f'<a href="https://quran.com{m.group(1)}" target="_blank" rel="noopener">', h)
+    h = re.sub(r'<(?!/?(?:h2|h3|p|strong|em|b|i|ul|ol|li|br|a)\b)[^>]+>', '', h)
+    h = re.sub(r'<(h2|h3|p|strong|em|b|i|ul|ol|li|br)\b[^>]*>', r'<\1>', h)
+    return h.strip()
+
+class Shared:
+    """Published translations, word-by-word, morphology and related-ayah data (config/translations.json)."""
+    def __init__(self):
+        cp = os.path.join(CONFIG, 'translations.json')
+        self.cfg = load_json(cp) if os.path.exists(cp) else {'translations': []}
+        self.tr = {}
+        for t in self.cfg['translations']:
+            if t.get('builtin'): continue
+            f = os.path.join(SHARED, t['file'])
+            if not os.path.exists(f): err('config/translations.json', f'missing {t["file"]}'); continue
+            d = load_json(f); self.tr[t['key']] = {k: (v['t'] if isinstance(v, dict) else v) for k, v in d.items()}
+        def wbw(l):
+            wb = self.cfg.get('wordByWord', {}).get(l)
+            return load_json(os.path.join(SHARED, wb['file'])) if wb and os.path.exists(os.path.join(SHARED, wb['file'])) else {}
+        self.wur, self.wen = wbw('ur'), wbw('en')
+        self.info = {}
+        for l, si in self.cfg.get('surahInfo', {}).items():
+            f = os.path.join(SHARED, si['file'])
+            if os.path.exists(f):
+                for k, v in load_json(f).items(): self.info.setdefault(int(k), {})[l] = clean_html(v['text'])
+        self.lemma, self.root = {}, {}
+        mo = self.cfg.get('morphology')
+        if mo:
+            import sqlite3
+            try:
+                c = sqlite3.connect(os.path.join(SHARED, mo['lemma']))
+                L = dict(c.execute('select id, text from lemmas'))
+                for lid, loc in c.execute('select lemma_id, word_location from lemma_words'): self.lemma[loc] = L.get(lid)
+                c = sqlite3.connect(os.path.join(SHARED, mo['root']))
+                R = {i: re.sub(r'\s+', '', a) for i, a in c.execute('select id, arabic_trilateral from roots')}
+                for rid, loc in c.execute('select root_id, word_location from root_words'): self.root[loc] = R.get(rid)
+            except Exception as e: err('morphology', str(e))
+        rc = self.cfg.get('related', {})
+        g = lambda k: load_json(os.path.join(SHARED, rc[k]['file'])) if k in rc and os.path.exists(os.path.join(SHARED, rc[k]['file'])) else {}
+        self.sim = g('similar'); self.phr = g('phrases')
+        self.phv = load_json(os.path.join(SHARED, rc['phrases']['verses'])) if 'phrases' in rc else {}
+        self.script = {k: v['text'] for k, v in g('script').items()} if 'script' in rc else {}
+        self.topics = {}
+        if 'topics' in rc:
+            import sqlite3
+            c = sqlite3.connect(os.path.join(SHARED, rc['topics']['file']))
+            for tid, name, ayahs in c.execute('select topic_id, name, ayahs from topics'):
+                keys = [x.strip() for x in (ayahs or '').split(',') if x.strip()]
+                for k in keys: self.topics.setdefault(k, []).append((tid, name, keys))
+        self.refs = set()
+
+    def phrase_text(self, pid):
+        ph = self.phr.get(str(pid)); src = ph and ph.get('source')
+        if not src: return None
+        w = self.script.get(src['key'], '').split(' ')
+        return ' '.join(w[src['from'] - 1:src['to']])
+
+    def enrich(self, n, ayat):
+        for a in ayat:
+            k = f'{n}:{a["n"]}'
+            a['tr'] = {key: d[k] for key, d in self.tr.items() if k in d}
+            if a.get('w'):
+                for i, w in enumerate(a['w'], 1):
+                    loc = f'{k}:{i}'
+                    own = w[2]
+                    if self.wen.get(loc): w[2] = self.wen[loc]
+                    w += [self.wur.get(loc, ''), self.lemma.get(loc) or '', self.root.get(loc) or '', own]
+            rel = {}
+            sim = [[m['matched_ayah_key'], m['score']] for m in self.sim.get(k, [])]
+            if sim: rel['sim'] = sim[:12]
+            ph = []
+            for pid in self.phv.get(k, []):
+                p = self.phr.get(str(pid)); t = self.phrase_text(pid)
+                if not p or not t: continue
+                others = [x for x in p['ayah'] if x != k]
+                ph.append([t, others[:40], len(others)])
+            if ph: rel['phr'] = ph[:8]
+            tp = sorted(self.topics.get(k, []), key=lambda x: len(x[2]))
+            seen_t, tops = set(), []
+            for _, name, keys in tp:
+                others = [x for x in keys if x != k]
+                if not others or name.lower() in seen_t: continue
+                seen_t.add(name.lower()); tops.append([name, others[:30], len(others)])
+            if tops: rel['top'] = tops[:10]
+            if rel:
+                a['rel'] = rel
+                for kk in [x[0] for x in rel.get('sim', [])] + [y for p in rel.get('phr', []) for y in p[1]] + [y for t in rel.get('top', []) for y in t[1]]:
+                    self.refs.add(kk)
+
+    def ref_file(self):
+        rt = self.cfg.get('related', {}).get('refTranslation', 'sahih')
+        d = self.tr.get(rt, {})
+        key = lambda x: tuple(int(i) for i in x.split(':'))
+        return {k: [self.script.get(k, ''), d.get(k, '')] for k in sorted(self.refs, key=key)}
+
 def parse_topics(path, seccount, known, off=()):
     # refs to tafaseer in `off` (switched off, or no file for this surah) are skipped;
     # a position left with no refs is dropped, and a topic left with no positions too
@@ -206,6 +307,7 @@ def build(write=True):
 
     out_files = {}
     catalog_surahs = []
+    SH = Shared()
     for s in surahs:
         n = s['n']; d = os.path.join(CONTENT, f'{n:03d}')
         entry = dict(s, available=False)
@@ -217,6 +319,7 @@ def build(write=True):
             warn(rel(d), 'no ayat.txt yet, surah not published'); continue
         ayat = parse_ayat(os.path.join(d, 'ayat.txt'), s['ayat'])
         parse_wbw(os.path.join(d, 'wbw.txt'), ayat)
+        SH.enrich(n, ayat)
         ruku = sm.get('ruku')
         if ruku and (ruku[-1] != s['ayat'] or ruku != sorted(ruku)):
             err(rel(meta_path), f'ruku must be increasing and end at {s["ayat"]}')
@@ -245,12 +348,14 @@ def build(write=True):
         tp = os.path.join(d, 'topics.txt')
         if os.path.exists(tp):
             topics = parse_topics(tp, seccount, set(keys), set(keys) - set(present))
-        out_files[f'data/{n:03d}/meta.json'] = {'n': n, 'ruku': ruku, 'ayat': ayat, 'topics': topics, 'index': index,
+        out_files[f'data/{n:03d}/meta.json'] = {'n': n, 'ruku': ruku, 'ayat': ayat, 'topics': topics, 'index': index, 'info': SH.info.get(n, {}),
                                                'ownCopy': sm.get('ownCopy', {}), 'notes': sm.get('notes', '')}
         entry.update(available=True, tafsirs=present, topics=len(topics),
                      complete=bool(present) and len(ayat) == s['ayat'] and all(index[k]['translated'] == index[k]['total'] for k in present))
 
-    catalog = {'site': site, 'tafsirs': enabled, 'external': external, 'surahs': catalog_surahs}
+    tcfg = {k: v for k, v in SH.cfg.items() if not k.startswith('_')}
+    catalog = {'site': site, 'tafsirs': enabled, 'external': external, 'surahs': catalog_surahs, 'translations': tcfg}
+    out_files['data/refs.json'] = SH.ref_file()
     out_files['data/catalog.json'] = catalog
 
     if errors or not write:

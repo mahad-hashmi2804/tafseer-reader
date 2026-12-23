@@ -9,7 +9,7 @@ const pad3 = n => String(n).padStart(3, '0');
 let CAT = null;                 // catalog: site, tafsirs, external, surahs
 const META = {}, TAF = {};      // caches: META[n], TAF[`${n}/${key}`]
 let M = null;                   // current surah meta
-const S = {surah: null, ayah: 1, wbw: true, topic: null, mode: 'read', style: 'close', show: 'both', fs: 1,
+const S = {surah: null, ayah: 1, wbw: true, wl: 'en', tr: null, relOpen: false, topic: null, mode: 'read', style: 'close', show: 'both', fs: 1,
            taf: 'ibnkathir', cmp: ['ibnkathir', 'qurtubi', 'kashshaf', 'ibnashur'], last: {}};
 try {
   const old = localStorage.getItem('kahf-reader');
@@ -231,9 +231,21 @@ function header() {
   }
   asel.value = S.ayah;
   $('#ayahAr').textContent = A.ar + ' ﴿' + A.n.toLocaleString('ar-EG') + '﴾';
-  $('#ayahEn').textContent = A.en;
+  const si = M.info || {}, sl = si[S.si] ? S.si : (si.en ? 'en' : 'ur'), SI = (CAT.translations.surahInfo || {})[sl];
+  $('#sinfo').hidden = !si.en && !si.ur;
+  if ($('#sinfoBody').dataset.k !== M.n + sl) { $('#sinfoBody').innerHTML = si[sl] || ''; $('#sinfoBody').dataset.k = M.n + sl; $('#sinfoBody').dir = sl === 'ur' ? 'rtl' : 'ltr'; $('#sinfoBody').lang = sl;
+    $('#sinfoSrc').innerHTML = SI ? `${esc(SI.name)} · ${esc(SI.licence)} · <a href="${esc(SI.source)}" target="_blank" rel="noopener">source</a>` : ''; }
+  document.querySelectorAll('[data-si]').forEach(b => b.setAttribute('aria-pressed', b.dataset.si === sl));
+  $('#ayahTr').innerHTML = trBlock(A);
   $('#wbw').hidden = !S.wbw || !A.w; $('#wtog').hidden = $('#wsep').hidden = !A.w; $('#wtog').textContent = S.wbw ? 'Hide word by word' : 'Show word by word';
-  $('#wbw').innerHTML = S.wbw && A.w ? A.w.map(x => `<div><span class="wa">${esc(x[0])}</span><span class="wt">${esc(x[1])}</span><span class="we">${esc(x[2])}</span></div>`).join('') : '';
+  $('#wlang').hidden = !S.wbw || !A.w || !A.w.some(x => x[3]); $('#wlang').textContent = {en: 'English', ur: 'اردو', both: 'English + اردو', own: 'Our AI glosses'}[S.wl] || 'English';
+  $('#wbw').innerHTML = S.wbw && A.w ? A.w.map(x => `<div title="${esc([x[4] && 'Lemma: ' + x[4], x[5] && 'Root: ' + [...x[5]].join(' ')].filter(Boolean).join(' · '))}"><span class="wa">${esc(x[0])}</span><span class="wt">${esc(x[1])}</span>${S.wl === 'own' ? `<span class="we">${esc(x[6] || x[2])}</span>` : S.wl !== 'ur' ? `<span class="we">${esc(x[2])}</span>` : ''}${(S.wl === 'ur' || S.wl === 'both') && x[3] ? `<span class="wu" lang="ur" dir="rtl">${esc(x[3])}</span>` : ''}${x[5] ? `<span class="wr" lang="ar">${esc([...x[5]].join(' '))}</span>` : ''}</div>`).join('') : '';
+  $('#trPick').hidden = !S.trOpen; $('#trBtn').setAttribute('aria-expanded', !!S.trOpen); if (S.trOpen) $('#trPick').innerHTML = trPicker();
+  const relay = CAT.site.qfRelay; document.querySelectorAll('.qfb').forEach(e => e.hidden = !relay);
+  $('#hadBtn').setAttribute('aria-expanded', S.qf === 'had'); $('#refBtn').setAttribute('aria-expanded', S.qf === 'ref');
+  $('#qfPanel').hidden = !relay || !S.qf; if (relay && S.qf) $('#qfPanel').innerHTML = S.qf === 'had' ? hadBlock(M.n + ':' + A.n) : refBlock(M.n + ':' + A.n);
+  $('#relBtn').hidden = !A.rel && !relay;
+  $('#rel').hidden = !S.relOpen || (!A.rel && !relay); $('#relBtn').setAttribute('aria-expanded', !!S.relOpen); if (S.relOpen && (A.rel || relay)) $('#rel').innerHTML = relBlock(A);
   $('#ayahRef').textContent = `${info.name} ${M.n}:${A.n}`;
   $('#prev').disabled = S.ayah <= 1; $('#next').disabled = S.ayah >= M.ayat.length;
   for (const [id, k] of [['#mode', 'mode'], ['#style', 'style'], ['#show', 'show']])
@@ -246,6 +258,98 @@ function render() {
   header();
   $('#view').innerHTML = S.surah == null ? homeView() : S.mode === 'read' ? readView() : S.mode === 'compare' ? cmpView() : topicView();
   save();
+}
+
+
+/* ---------- published translations, related ayaat ---------- */
+const TRC = () => (CAT.translations && CAT.translations.translations) || [];
+function trSel() { if (!Array.isArray(S.tr)) S.tr = TRC().filter(t => t.default).map(t => t.key); return S.tr; }
+function trBlock(A) {
+  const sel = trSel(), out = [];
+  for (const t of TRC()) {
+    if (!sel.includes(t.key)) continue;
+    if (t.builtin) { out.push(`<div class="tr"><p class="ayah-en">${esc(A.en)}</p><p class="ayah-tl">${esc(t.name)} · Unverified</p></div>`); continue; }
+    const tx = A.tr && A.tr[t.key]; if (!tx) continue;
+    out.push(`<div class="tr"><p class="ayah-en${t.lang === 'ur' ? ' ur' : ''}"${t.lang === 'ur' ? ' lang="ur" dir="rtl"' : ''}>${esc(tx)}</p><p class="ayah-tl">${esc(t.name)}</p></div>`);
+  }
+  return out.join('') || `<p class="ayah-tl">No translation selected. Choose one under “Translations”.</p>`;
+}
+function trPicker() {
+  const sel = trSel(), g = l => TRC().filter(t => t.lang === l).map(t => `<label><input type="checkbox" data-tr="${esc(t.key)}"${sel.includes(t.key) ? ' checked' : ''}> ${esc(t.name)} <small>${esc(t.licence || '')}</small></label>`).join('');
+  return `<div><h4>English</h4>${g('en')}</div><div><h4>Urdu · اردو</h4>${g('ur')}</div><p class="srcnote">Published translations come from the Quranic Universal Library (Tarteel), used under each translator’s licence. See “Sources and licences” at the bottom of the page.</p>`;
+}
+let REFS = null, refsP = null;
+function refs() { if (REFS) return REFS; refsP ||= getJSON('data/refs.json').then(d => { REFS = d; render(); }).catch(() => { REFS = {}; render(); }); return null; }
+function refLink(k) {
+  const [s, a] = k.split(':').map(Number), on = CAT.surahs.find(x => x.n === s && x.available);
+  const href = on ? `#/${s}/${a}` : `https://quran.com/${s}/${a}`;
+  return `<a href="${href}"${on ? '' : ' target="_blank" rel="noopener"'}>${esc(k)}</a>`;
+}
+function refItem(k) {
+  const R = refs(), r = R && R[k];
+  return `<li>${refLink(k)}${r ? ` <span class="rar" lang="ar" dir="rtl">${esc(r[0])}</span> <span class="ren">${esc(r[1])}</span>` : ''}</li>`;
+}
+function relBlock(A) {
+  const R = A.rel || {}, parts = [], C = CAT.translations.related || {};
+  if (CAT.site.qfRelay) parts.push(qfRelated(M.n + ':' + A.n));
+  if (A.rel && !refs()) parts.push('<p class="loading">Loading related ayaat…</p>');
+  if (R.sim) parts.push(`<h4>${esc((C.similar || {}).name || 'Similar wording')}</h4><ul class="rlist">${R.sim.map(x => refItem(x[0])).join('')}</ul>`);
+  if (R.phr) parts.push(`<h4>${esc((C.phrases || {}).name || 'Repeated phrases')}</h4>` + R.phr.map(p => `<details class="rph"><summary><span lang="ar" dir="rtl">${esc(p[0])}</span> <small>also in ${p[2]} other ayat</small></summary><ul class="rlist">${p[1].map(refItem).join('')}</ul>${p[2] > p[1].length ? `<p class="srcnote">Showing ${p[1].length} of ${p[2]}.</p>` : ''}</details>`).join(''));
+  if (R.top) parts.push(`<h4>${esc((C.topics || {}).name || 'Topics')}</h4>` + R.top.map(t => `<details class="rph"><summary>${esc(t[0])} <small>${t[2]} other ayat</small></summary><ul class="rlist">${t[1].map(refItem).join('')}</ul>${t[2] > t[1].length ? `<p class="srcnote">Showing ${t[1].length} of ${t[2]}.</p>` : ''}</details>`).join(''));
+  parts.push(`<p class="srcnote">Matches are computed from the Arabic wording and a topic index (QUL, CC BY 4.0). Related wording is not the same as related meaning. English of other ayat: ${esc((TRC().find(t => t.key === C.refTranslation) || {}).name || '')}.</p>`);
+  return parts.join('');
+}
+function sources() {
+  const C = CAT.translations || {}, li = (n, l, u) => `<li>${esc(n)} — ${esc(l || '')}${u ? ` · <a href="${esc(u)}" target="_blank" rel="noopener">source</a>` : ''}</li>`;
+  const r = C.related || {}, m = C.morphology, w = (C.wordByWord || {}).ur;
+  return `<h3>Sources and licences</h3><h4>Ayah translations</h4><ul>${(C.translations || []).map(t => li(t.name, t.licence, t.source)).join('')}</ul>` +
+    `<h4>Word by word</h4><ul>${(C.wordByWord || {}).en ? li(C.wordByWord.en.name, C.wordByWord.en.licence, C.wordByWord.en.source) : ''}<li>Alternative English: the site’s own AI-assisted glosses (unverified)</li>${w ? li(w.name, w.licence, w.source) : ''}${m ? li('Lemmas and roots: ' + m.credit, m.licence, m.source) : ''}</ul>` +
+    (C.surahInfo ? `<h4>Surah introductions</h4><ul>${Object.values(C.surahInfo).map(x => li(x.name, x.licence, x.source)).join('')}</ul>` : '') + `<h4>Related ayaat</h4><ul>${['similar', 'phrases', 'topics', 'script'].filter(k => r[k]).map(k => li(r[k].name || 'Quran text (Uthmani)', r[k].licence, r[k].source)).join('')}</ul>` +
+    (CAT.site.qfRelay ? `<h4>Loaded live (not stored in the site)</h4><ul><li>Ahadith linked to ayat: Sunnah.com, via the Quran Foundation API</li><li>Lessons &amp; reflections: QuranReflect (reviewed feed), via the Quran Foundation API</li><li>Curated related verses: Quran.com, via the Quran Foundation API</li></ul>` : '') +
+    `<p>Data downloaded from the Quranic Universal Library (qul.tarteel.ai). Tafsir texts: see each tafsir’s “About” panel.</p>`;
+}
+
+
+/* ---------- live Quran Foundation content (through the site's relay; never saved into the site) ---------- */
+const QF = {}, qfP = {};
+function qf(path) {
+  if (path in QF) return QF[path];
+  if (!qfP[path]) qfP[path] = fetch(CAT.site.qfRelay.replace(/\/$/, '') + path).then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(d => { QF[path] = d; render(); }).catch(() => { QF[path] = {error: true}; render(); });
+  return null;
+}
+const qfFail = what => `<p class="srcnote">Couldn’t load ${what} right now. This needs an internet connection and the site’s Quran Foundation relay; it doesn’t work in the offline preview.</p>`;
+function hadBlock(key) {
+  const out = [], first = qf(`/hadith?key=${key}&page=1`);
+  if (!first) return '<p class="loading">Loading ahadith…</p>';
+  if (first.error) return qfFail('ahadith');
+  const pages = [first]; for (let p = 2; p <= (S.hadPages || 1); p++) { const d = qf(`/hadith?key=${key}&page=${p}`); if (!d) { out.push('<p class="loading">Loading…</p>'); break; } if (!d.error) pages.push(d); }
+  const items = pages.flatMap(d => d.items || []);
+  out.unshift(`<h4>Ahadith linked to this ayah</h4>` + (items.length ? items.map(h => `<div class="hd"><p class="hd-h"><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.collection)} ${esc(h.number)}</a>${h.grade ? ` <span class="grade">${esc(h.grade)}</span>` : ''}${h.chapter ? ` · <span class="hd-c">${esc(h.chapter)}</span>` : ''}</p>${h.ar ? `<p class="hd-ar" lang="ar" dir="rtl">${esc(h.ar)}</p>` : ''}<p class="hd-en">${esc(h.en)}</p></div>`).join('') : '<p>No ahadith are linked to this ayah yet.</p>'));
+  const last = pages[pages.length - 1];
+  if (last.more) out.push(`<button class="wtog" id="hadMore">Show more</button>`);
+  out.push(`<p class="srcnote">Hadith texts and grades from Sunnah.com, matched to ayat by Quran.com (Quran Foundation API), loaded live. Grades are as Sunnah.com gives them; a link to an ayah is not a claim about its tafsir.</p>`);
+  return out.join('');
+}
+function refBlock(key) {
+  const p = S.refPage || 1, d = qf(`/reflect?key=${key}&page=${p}`);
+  if (!d) return '<p class="loading">Loading lessons and reflections…</p>';
+  if (d.error) return qfFail('lessons and reflections');
+  const items = d.items || [];
+  return `<h4>Lessons &amp; reflections (QuranReflect)</h4>` + (items.length ? items.map(x => `<div class="hd"><p class="hd-h"><span class="grade">${esc(x.type)}</span> ${esc(x.author)}${x.verified ? ' <span title="Verified author">✓</span>' : ''} · ${esc(x.date)} · <a href="${esc(x.url)}" target="_blank" rel="noopener">open</a></p><p class="hd-en"${x.lang === 'Urdu' ? ' lang="ur" dir="rtl"' : ''}>${esc(x.body.length > 900 ? x.body.slice(0, 900) + '…' : x.body)}</p></div>`).join('') : '<p>No reviewed posts on this ayah yet.</p>') +
+    `<p class="refnav">${p > 1 ? '<button class="wtog" data-rp="-1">Newer</button> ' : ''}${d.pages > p ? '<button class="wtog" data-rp="1">More</button>' : ''} <small>${d.total || 0} posts</small></p>` +
+    `<p class="srcnote">Posts by QuranReflect users, chosen from Quran.com’s reviewed (“QDC”) feed and loaded live. They are personal reflections, not tafsir or rulings.</p>`;
+}
+function qfRelated(key) {
+  const d = qf(`/related?key=${key}`);
+  if (!d) return '<p class="loading">Loading Quran.com related verses…</p>';
+  if (d.error || !(d.groups || []).length) return '';
+  return `<h4>Related verses (Quran.com, curated)</h4>` + d.groups.map((g, i) => {
+    const open = S.qfg === key + '#' + i, ks = g.ranges.map(r => r[0]);
+    let body = '';
+    if (open) { const v = qf(`/verses?keys=${ks.slice(0, 12).join(',')}`) || {}; body = `<ul class="rlist">${g.ranges.map(([a, b], j) => `<li>${refLink(a)}${b !== a ? '–' + esc(b.split(':')[1]) : ''}${v[a] ? ` <span class="rar" lang="ar" dir="rtl">${esc(v[a][0])}</span> <span class="ren">${esc(v[a][1])}</span>` : ''}</li>`).join('')}</ul>`; }
+    return `<details class="rph"${open ? ' open' : ''} data-qfg="${esc(key + '#' + i)}"><summary>${esc(g.name)} <small>${g.count} verses</small></summary>${body}</details>`;
+  }).join('');
 }
 
 /* ---------- routing ---------- */
@@ -279,6 +383,15 @@ const go = n => { if (!M || n < 1 || n > M.ayat.length) return; location.hash = 
 document.addEventListener('click', e => {
   const b = e.target.closest('button,.row'); if (!b) { $('#pop').hidden = true; return; }
   if (b.id === 'wtog') { S.wbw = !S.wbw; return render(); }
+  if (b.id === 'wlang') { S.wl = {en: 'ur', ur: 'both', both: 'own', own: 'en'}[S.wl] || 'ur'; return render(); }
+  if (b.dataset.si) { S.si = b.dataset.si; return render(); }
+  if (b.id === 'hadBtn') { S.qf = S.qf === 'had' ? null : 'had'; S.hadPages = 1; return render(); }
+  if (b.id === 'refBtn') { S.qf = S.qf === 'ref' ? null : 'ref'; S.refPage = 1; return render(); }
+  if (b.id === 'hadMore') { S.hadPages = (S.hadPages || 1) + 1; return render(); }
+  if (b.dataset.rp) { S.refPage = Math.max(1, (S.refPage || 1) + +b.dataset.rp); return render(); }
+  if (b.id === 'trBtn') { S.trOpen = !S.trOpen; return render(); }
+  if (b.id === 'relBtn') { S.relOpen = !S.relOpen; return render(); }
+  if (b.id === 'srcBtn') { const d = $('#srcDlg'); d.querySelector('.body').innerHTML = sources(); d.showModal(); return; }
   if (b.dataset.topic !== undefined) { S.topic = +b.dataset.topic; S.mode = 'topics'; render(); window.scrollTo({top: $('main').offsetTop - 60}); return; }
   if (b.id === 'prev') return go(S.ayah - 1);
   if (b.id === 'next') return go(S.ayah + 1);
@@ -331,10 +444,19 @@ function notice(force) {
   document.body.appendChild(d); d.showModal();
 }
 document.addEventListener('click', e => { if (e.target.closest("[data-notice]")) notice(true); });
+document.addEventListener('toggle', e => {
+  const d = e.target.closest && e.target.closest('[data-qfg]'); if (!d) return;
+  if (d.open && S.qfg !== d.dataset.qfg) { S.qfg = d.dataset.qfg; render(); } else if (!d.open && S.qfg === d.dataset.qfg) { S.qfg = null; }
+}, true);
+document.addEventListener('change', e => {
+  const c = e.target.closest('[data-tr]'); if (!c) return;
+  const sel = trSel().filter(k => k !== c.dataset.tr); if (c.checked) sel.push(c.dataset.tr);
+  S.tr = TRC().map(t => t.key).filter(k => sel.includes(k)); render();
+});
 getJSON('data/catalog.json').then(c => {
   CAT = c;
-  $('#foot').innerHTML = (c.site.notice ? `<p class="fnotice">${esc(c.site.notice)}</p>` : '') + (c.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('') + `<p><button class="lnk" data-notice="1">Scope and limitations</button></p>`;
-  $('#strip').innerHTML = `<span>Academic research aid · English is AI-assisted and unverified · Not a source of religious rulings</span><button class="lnk" data-notice="1">Details</button>`;
+  $('#foot').innerHTML = (c.site.notice ? `<p class="fnotice">${esc(c.site.notice)}</p>` : '') + (c.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('') + `<p><button class="lnk" data-notice="1">Scope and limitations</button> · <button class="lnk" id="srcBtn">Sources and licences</button></p>`;
+  $('#strip').innerHTML = `<span>Academic research aid · Tafsir English is AI-assisted and unverified · Not a source of religious rulings</span><button class="lnk" data-notice="1">Details</button>`;
   notice();
   if (!location.hash) {                          // open straight into the only surah, or the last one read
     const av = c.surahs.filter(s => s.available);

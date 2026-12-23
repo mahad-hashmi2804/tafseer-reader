@@ -1,0 +1,197 @@
+{
+  "_help": "Published ayah translations shown under each ayah. 'file' is in content/shared/qul/. Only add translations whose licence allows it. 'default' ones are switched on for first-time readers.",
+  "translations": [
+    {
+      "key": "ai",
+      "name": "Comparative Tafseer (AI-assisted)",
+      "lang": "en",
+      "builtin": true,
+      "default": true,
+      "licence": "Site's own draft · unverified"
+    },
+    {
+      "key": "sahih",
+      "name": "Saheeh International",
+      "lang": "en",
+      "file": "en-sahih-international-simple.json",
+      "default": true,
+      "licence": "QuranEnc terms (unaltered, with credit)",
+      "source": "https://qul.tarteel.ai/resources/translation/saheeh-international"
+    },
+    {
+      "key": "yusufali",
+      "name": "Abdullah Yusuf Ali",
+      "lang": "en",
+      "file": "quran-en-yusufali-simple.json",
+      "licence": "Public domain",
+      "source": "https://qul.tarteel.ai/resources/translation/abdullah-yusuf-ali"
+    },
+    {
+      "key": "pickthall",
+      "name": "Marmaduke Pickthall",
+      "lang": "en",
+      "file": "quran-en-pickthall-simple.json",
+      "licence": "Public domain",
+      "source": "https://qul.tarteel.ai/resources/translation/english-translation-pickthall"
+    },
+    {
+      "key": "arberry",
+      "name": "A. J. Arberry",
+      "lang": "en",
+      "file": "en-arberry-simple.json",
+      "licence": "Tanzil, non-commercial, with credit",
+      "source": "https://qul.tarteel.ai/resources/translation/a-j-arberry"
+    },
+    {
+      "key": "daryabadi",
+      "name": "Abdul Majid Daryabadi",
+      "lang": "en",
+      "file": "en-daryabadi-simple.json",
+      "licence": "Tanzil, non-commercial, with credit",
+      "source": "https://qul.tarteel.ai/resources/translation/abdul-majid-daryabadi"
+    },
+    {
+      "key": "wahiduddin_en",
+      "name": "Maulana Wahiduddin Khan",
+      "lang": "en",
+      "file": "en-maulana-wahiduddin-khan-simple.json",
+      "licence": "Copyright free",
+      "source": "https://qul.tarteel.ai/resources/translation/maulana-wahiduddin-khan-english"
+    },
+    {
+      "key": "tafheem_en",
+      "name": "Tafhim-ul-Quran (Abul Aʿla Maududi)",
+      "lang": "en",
+      "file": "en-al-maududi-simple.json",
+      "licence": "Tanzil, non-commercial, with credit",
+      "source": "https://qul.tarteel.ai/resources/translation/tafheem-ul-quran-abul-ala-maududi"
+    },
+    {
+      "key": "hilali",
+      "name": "Hilali & Muhsin Khan",
+      "lang": "en",
+      "file": "en-hilali-simple.json",
+      "licence": "QuranEnc terms (unaltered, with credit)",
+      "source": "https://qul.tarteel.ai/resources/translation/muhammad-taqi-ud-din-al-hilali-muhammad-muhsin-khan"
+    },
+    {
+      "key": "haleem",
+      "name": "M. A. S. Abdel Haleem",
+      "lang": "en",
+      "file": "en-haleem-simple.json",
+      "licence": "Used with permission",
+      "source": "https://qul.tarteel.ai/resources/translation/abdul-haleem"
+    },
+    {
+      "key": "taqiusmani",
+      "name": "Mufti Taqi Usmani",
+      "lang": "en",
+      "file": "en-taqi-usmani-simple.json",
+      "licence": "Used with permission",
+      "source": "https://qul.tarteel.ai/resources/translation/mufti-taqi-usmani"
+    },
+    {
+      "key": "jalandhari",
+      "name": "فتح محمد جالندھری · Fateh Muhammad Jalandhari",
+      "lang": "ur",
+      "file": "ur-fatah-muhammad-jalandhari-simple.json",
+      "default": true,
+      "licence": "Public domain",
+      "source": "https://qul.tarteel.ai/resources/translation/fatah-muhammad-jalandhari"
+    },
+    {
+      "key": "junagarhi",
+      "name": "محمد جوناگڑھی · Muhammad Junagarhi",
+      "lang": "ur",
+      "file": "ur-junagarri-simple.json",
+      "licence": "QuranEnc terms (unaltered, with credit)",
+      "source": "https://qul.tarteel.ai/resources/translation/maulana-muhammad-junagarhi"
+    },
+    {
+      "key": "tafheem_ur",
+      "name": "تفہیم القرآن · Abul Aʿla Maududi",
+      "lang": "ur",
+      "file": "ur-al-maududi-simple.json",
+      "licence": "Tanzil, non-commercial, with credit",
+      "source": "https://qul.tarteel.ai/resources/translation/tafheem-e-qur-an-syed-abu-ali-maududi"
+    },
+    {
+      "key": "mahmudhasan",
+      "name": "شیخ الہند محمود الحسن · Mahmud al-Hasan",
+      "lang": "ur",
+      "file": "tafsir-e-usmani-simple.json",
+      "licence": "Public domain",
+      "source": "https://qul.tarteel.ai/resources/translation/shaykh-al-hind-mahmud-al-hasan-with-tafsir-e-usmani"
+    },
+    {
+      "key": "wahiduddin_ur",
+      "name": "وحید الدین خان · Wahiduddin Khan",
+      "lang": "ur",
+      "file": "maulana-wahid-uddin-khan-urdu-simple.json",
+      "licence": "Copyright free",
+      "source": "https://qul.tarteel.ai/resources/translation/maulana-wahiduddin-khan-urdu"
+    }
+  ],
+  "wordByWord": {
+    "ur": {
+      "name": "Urdu word by word (QUL)",
+      "file": "urud-wbw.json",
+      "licence": "QUL Licence",
+      "source": "https://qul.tarteel.ai/resources/translation/urdu-wbw-translation"
+    },
+    "en": {
+      "name": "English word by word (Quran.com / QUL)",
+      "file": "english-wbw-translation.json",
+      "licence": "Used with permission",
+      "source": "https://qul.tarteel.ai/resources/translation/english-word-by-word-translation"
+    }
+  },
+  "morphology": {
+    "lemma": "word-lemma.db",
+    "root": "word-root.db",
+    "licence": "GNU GPL + Quranic Arabic Corpus terms",
+    "credit": "Quranic Arabic Corpus (Kais Dukes), via QUL",
+    "source": "https://corpus.quran.com"
+  },
+  "related": {
+    "similar": {
+      "file": "matching-ayah.json",
+      "name": "Similar wording",
+      "licence": "CC BY 4.0",
+      "source": "https://qul.tarteel.ai/resources/similar-ayah/similar-ayah"
+    },
+    "phrases": {
+      "file": "phrases.json",
+      "verses": "phrase_verses.json",
+      "name": "Repeated phrases (mutashābihāt)",
+      "licence": "CC BY 4.0",
+      "source": "https://qul.tarteel.ai/resources/mutashabihat/mutashabihat-ul-quran"
+    },
+    "topics": {
+      "file": "topics.db",
+      "name": "Topics",
+      "licence": "CC BY 4.0",
+      "source": "https://qul.tarteel.ai/resources/ayah-topics/topics"
+    },
+    "script": {
+      "file": "uthmani.json",
+      "licence": "CC BY 3.0 + Tanzil terms",
+      "source": "https://qul.tarteel.ai/resources/quran-script/uthmani-ayah-by-ayah"
+    },
+    "refTranslation": "sahih"
+  },
+  "surahInfo": {
+    "en": {
+      "file": "surah-info-en.json",
+      "name": "Introduction (Tafhim-ul-Quran, via Quran.com)",
+      "licence": "Used with permission",
+      "source": "https://qul.tarteel.ai/resources/surah-info/surah-info-english"
+    },
+    "ur": {
+      "file": "surah-info-ur.json",
+      "name": "تعارف (تفہیم القرآن)",
+      "licence": "Used with permission",
+      "source": "https://qul.tarteel.ai/resources/surah-info/surah-info-urdu"
+    }
+  }
+}
