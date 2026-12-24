@@ -1,209 +1,348 @@
 ### 2
 > قوله: {لِيَبْلُوَكُمْ} : متعلِّقٌ ب «خَلَقَ» وقوله: «أيُّكم أحسنُ» قد تقدَّم مثلُه في أول هود.
+= His saying {li-yabluwakum} [{that He may test you}] is attached to {khalaqa} [{He created}]; and the like of His saying {ayyukum aḥsan} [{which of you is best}] has already been discussed at the beginning of Hūd.
 > وقال الزمخشري هنا: «فإنْ قلتَ: مِن أين تعلَّقَ قولُه: {أَيُّكُمْ أَحْسَنُ عَمَلاً} بفعلِ البَلْوى؟
+= Al-Zamakhsharī said here: "If you say: How is His saying {which of you is best in deed} connected to the verb of testing?
 > قلت: من حيث إنَّه تضمَّن معنى العلمِ، فكأنه قيل: ليُعْلمَكم أيُّكم أحسنُ عملاً. وإذا قلتَ: عَلِمْتُه: أزيدٌ أحسن عملاً أم هو؟
+= I say: In that it implies the meaning of knowing, as though it were said: that He may inform you which of you is best in deed. And if you say: I came to know him: is Zayd better in deed, or is he?
 > كانت هذه الجملةُ واقعةً موقعَ الثاني مِنْ مفعولَيْه، كما تقول: عَلِمْتُه هو أحسن عملاً. فإنْ قلتَ: أتُسَمِّي هذا تعليقاً؟
+= then this sentence occupies the position of the second of its two objects, as you say: I knew him to be better in deed. If you say: Do you call this suspension (taʿlīq) [of the verb's government]?
 > قلت: لا، إنما/ التعليقُ، أَنْ يقعَ بعده ما يَسُدُّ مَسَدَّ المفعولَيْن جميعاً، كقولك: عَلِمْتُ أيُّهما عمروٌ، وعلِمْتُ أزيدٌ منطلق؟.
-
+= I say: No; suspension is only when what comes after the verb fills the place of both objects together, as when you say: I came to know which of the two is ʿAmr, and: I came to know whether Zayd is departing.
 > ألا ترى أنه لا فَصْلَ بعد سَبْقِ أحدِ المفعولَيْن بين أَنْ يقَع ما بعده مُصَدَّراً بحرف الاستفهامِ وغيرَ مصدَّرٍ به.
+= Do you not see that, once one of the two objects has preceded, there is no difference between what follows being introduced by the interrogative particle and its not being introduced by it?
 > ولو كان تعليقاً لافترقَتِ الحالتان كما افترقتا في قولِك: عَلِمْتُ أزيد منطلِقٌ، وعلمْتُ زيداً منطلقاً».
+= Had it been suspension, the two cases would have differed, as they differ when you say: 'I came to know whether Zayd is departing' and 'I knew Zayd to be departing'."
 > قلت: وهذا الذي مَنَعَ تسميتَه تعليقاً سَمَّاه به غيرُه، ويجعلون تلك الجملةَ في محلِّ ذلك الاسمِ الذي يتعدَّى إليه ذلك الفعلُ، فيقولون في «عَرَفْت أيُّهم منطلقٌ» : إنَّ الجملةَ الاستفهاميةَ في محلِّ نصبٍ لسَدِّها مَسَدَّ مفعولِ «عَرَفْتُ» وفي «نَظَرْتُ أيُّهم منطلقٌ» : إن الجملةَ في محلِّ نصبٍ على إسقاطِ الخافض؛ لأنَّ «نظر» يتعدَّى به.
+= I say: This, which he refused to call suspension, others have called so. They place that sentence in the position of the noun to which that verb would pass, so they say about "I recognised which of them is departing" that the interrogative sentence is in the position of an accusative because it fills the place of the object of "I recognised"; and about "I looked which of them is departing" that the sentence is in the position of an accusative through the dropping of the preposition, because "looked" is made transitive by means of it.
+~ Al-Samīn explains that "that He may test you" is linked to "He created", and discusses how the question "which of you is best in deed" can depend on a verb of testing: testing implies knowing. He quotes al-Zamakhsharī's view that this is not technically "suspension" of the verb's government, because one object has already been mentioned, and notes that other grammarians do call it suspension and treat the whole question as standing in the place of an accusative.
 
 ### 3
 > قوله: {الذي خَلَقَ} : يجوزُ أَنْ يكونَ تابعاً للعزيز الغفور نعتاً أو بياناً أو بدلاً، وأَنْ يكونَ منقطِعاً عنه خبرَ مبتدأ، أو مفعولَ فعلٍ مقدرٍ.
-
+= His saying {alladhī khalaqa} [{who created}]: it may follow on from {al-ʿAzīz al-Ghafūr} as an adjective, an explanatory apposition or a substitute; or it may be cut off from it, as the predicate of a subject, or the object of an implied verb.
 > قوله: {طِبَاقاً} صفةٌ ل «سبعَ» وفيه ثلاثةُ أوجهٍ، أحدُها: أنه جمعُ طَبَق نحو: جَبَل وجِبال. والثاني: أنه جمعُ طَبَقة نحو: رَقَبة ورِقاب.
+= His saying {ṭibāqan} [{in layers}] is an adjective of {sabʿ} [{seven}], and there are three views about it. The first is that it is the plural of ṭabaq, like jabal and jibāl [mountain, mountains]. The second is that it is the plural of ṭabaqa, like raqaba and riqāb [neck, necks].
 > والثالث: أنه مصدرُ طابَقَ يقال: طابقَ مُطابقة وطِباقاً.
+= The third is that it is the verbal noun of ṭābaqa; one says: ṭābaqa, muṭābaqatan and ṭibāqan.
 > ثم: إمَّا أَنْ يجعلَ نفسَ المصدرِ مبالغةً، وإمَّا على حَذْفِ مضافٍ أي: ذاتَ طباق، وإمَّا أَنْ ينتصِبَ على المصدرِ بفعلٍ مقدرٍ أي: طُوْبِقَتْ طباقاً مِنْ قولِهم: طابَقَ النعلَ أي: جعله طبقةً فوق أخرى.
-
+= Then either the verbal noun itself is used [as the description] for emphasis, or a first term of a construct has been omitted, that is: possessing layering; or it is accusative as a verbal noun governed by an implied verb, that is: they were layered in layers, from their saying ṭābaqa al-naʿl, meaning: he put one layer of the sandal on top of another.
 > قوله: {مِن تَفَاوُتٍ} هو مفعولُ «تَرَى» و «مِنْ» مزيدةٌ فيه.
+= His saying {min tafāwut} [{any inconsistency}] is the object of {tarā} [{you see}], and {min} is extra in it.
 > وقرأ الأخَوان «تَفَوُّتٍ» بتشديدِ الواوِ دون ألفٍ.
+= The two brothers [Ḥamza and al-Kisāʾī] read "tafawwut", with a doubled wāw and without an alif.
 > والباقون بتخفيفها بعد ألفٍ، وهما لغتان بمعنىً واحدٍ كالتعهُّد والتعاهد، والتظهُّر والتظاهُر.
+= The rest read it with a single wāw after an alif. They are two dialect forms with one meaning, like taʿahhud and taʿāhud, and taẓahhur and taẓāhur.
 > وحكى أبو زيد «تفاوَتَ الشيءُ تفاوُتاً بضم الواو وفتْحِها وكسرِها، والقياسُ الضمّ كالتقابُل، والفتحُ والكسرُ شاذان.
+= Abū Zayd reported "tafāwata al-shayʾu tafāwutan" with ḍamma on the wāw, and also with fatḥa and kasra. The regular form is with ḍamma, like taqābul; fatḥa and kasra are anomalous.
 > والتفاوُت: عدمُ التناسُبِ؛ لأنَّ بعض الأجزاءِ يَفُوت الآخَرَ.
-
+= Tafāwut is lack of proportion, because some of the parts miss (yafūt) others.
 > وهذه الجملةُ المنفيةُ صفةٌ مُشايعةٌ لقولِه:» طباقاً «وأصلُها: ما ترى فيهنَّ، فوضَع مكانَ الضميرِ قوله: {خَلْقِ الرحمن} تعظيماً لخلقِهنَّ وتنبيهاً على سببِ سلامَتهن، وهو أنه خَلْقُ الرحمن، قاله الزمخشريُّ، وظاهر هذا: أنه صفةٌ ل» طباقاً «، وقام الظاهرُ فيها مَقامَ المضمرِ، وهذا إنما نعرِفُه في خبرِ المبتدأ، وفي الصلةِ، على خلافٍ فيهما وتفصيلٍ.
+= This negated sentence is an adjective following up His saying {ṭibāqan}. Its underlying form is: you do not see in them; then in place of the pronoun He put His saying {the creation of the Most Merciful}, to magnify their creation and to point to the reason for their soundness, namely that it is the creation of the Most Merciful. Al-Zamakhsharī said this. The apparent sense of it is that it is an adjective of {ṭibāqan}, in which the explicit noun stands in place of the pronoun; but we only know this in the predicate of a subject and in the relative clause, with disagreement and detail concerning both.
 > وقال الشيخ:» الظاهرُ أنه مستأنَفٌ «وليس بظاهرٍ لانفلاتِ الكلامِ بعضِه من بعض.
+= The Shaykh [Abū Ḥayyān] said: "The apparent view is that it is a new sentence." But it is not apparent, because the parts of the speech would then come loose from one another.
 > و» خَلْق «مصدرٌ مضافٌ لفاعِله، والمفعولُ محذوفٌ أي: في خَلْقِ الرحمنِ السماواتِ، أو كلَّ مخلوقٍ، وهو أَوْلى ليعُمَّ، وإن كان السياقُ مُرْشِداً للأول.
-
+= {Khalq} [{creation}] is a verbal noun annexed to its doer, and the object is omitted, that is: in the Most Merciful's creating of the heavens, or of every created thing. The latter is preferable so that it is general, even though the context points to the former.
 > قوله: {فارجع} مُتَسَبِّبٌ عن قولِه:» ما تَرَى «و» كرَّتَيْن «نصبٌ على المصدرِ كمرَّتَيْن، وهو مثنى لا يُراد به حقيقتُه، بل التكثيرُ، بدليلِ قولِه: {يَنْقَلِبْ إِلَيْكَ البَصَرُ خَاسِئاً وَهُوَ حَسِيرٌ} أي: مُزْدجراً وهو كليلٌ، وهذان الوصفان لا يأتيان بنظرتَيْن ولا ثلاثٍ، وإنما المعنى كرَّات، وهذا كقولهم:» لَبَّيْك وسَعْديك وحنانَيْك ودَواليك وهذاذَيْك لا يُريدون بهذه التثنيةِ شَفْعَ الواحدِ، إنما يريدون التكثيرَ أي: إجابةً لك بعد أخرى،
+= His saying {farjiʿ} [{so return}] results from His saying {mā tarā} [{you do not see}]. {Karratayn} [{twice}] is accusative as a verbal noun, like marratayn [twice]. It is a dual by which the literal two is not intended but rather repetition, on the evidence of His saying {your sight will return to you humbled while it is fatigued}, that is: repelled and weary. These two descriptions do not come about from two looks, nor from three; the meaning is rather time after time. This is like their saying: labbayk, saʿdayk, ḥanānayk, dawālayk and hadhādhayk, where by this dual they do not intend making one into a pair, but intend repetition, that is: a response to you one after another;
 > وإلاَّ تناقَضَ الغرضُ، والتثنيةُ تفيدُ التكثيرَ لقرينةٍ كما يُفيده أصلُها، وهو العطفُ لقرينةٍ كقولِه: ٤٢٨٢ - لو عُدَّ قبرٌ كنتَ أكرَمَهم … ...................... أي: قبول كثيرة ليتِمَّ المَدْحُ.
+= otherwise the purpose would be contradicted. The dual conveys multiplicity on account of a contextual indicator, just as its origin, namely conjunction, conveys it on account of an indicator, as in the poet's saying: 4282 - "If one grave were counted after another, you would be the noblest of them ... ......" that is: many graves, so that the praise may be complete.
 > وقال ابن عطية: «كَرَّتَيْن معناه مَرَّتَيِن، ونصبُها على المصدرِ» .
+= Ibn ʿAṭiyya said: "{Karratayn} means marratayn [twice], and it is accusative as a verbal noun."
 > وقيل: الأُوْلى ليُرى حُسْنُها واستواؤُها، والثانية لتُبْصَرَ كواكبُها في سَيْرها وانتهائِها، وهذا تظاهُرٌ يُفْهِمُ التثنية فقط.
-
+= It has been said: the first [look] is so that its beauty and evenness may be seen, and the second so that its stars may be observed in their courses and where they end. This is a mutual support that conveys only duality.
 > قوله: {هَلْ ترى مِن فُطُورٍ} هذه الجملةُ يجوز أن تكونَ مُعَلِّقَةً لفعلٍ محذوفٍ يَدُلُّ عليه «فارْجِعِ البصر» أي: فارْجِعِ البصرَ فانظر: هل ترى، وأَنْ يكونَ «فارجعِ البصر» مضمَّناً معنى انظر؛ لأنه بمعناه، فيكونُ هو المعلَّق.
+= His saying {do you see any rifts?}: this sentence may be one that suspends an omitted verb indicated by "return your sight", that is: return your sight and look: do you see; or "return your sight" may imply the meaning of "look", because it has its meaning, so that it is itself the suspended verb.
 > وأدغَم أبو عمرو لامَ «هل» في التاء هنا، وفي الحاقة وأَظْهرها الباقون، وهو المشهورُ في اللغة.
+= Abū ʿAmr assimilated the lām of {hal} into the tāʾ here and in al-Ḥāqqa, while the rest pronounced it distinctly, which is the well-known usage in the language.
 > والفُطور: الصُّدوع والشُّقوق قال: ٤٢٨٣ - شَقَقْتُ القلب ثم ذَرَرْتُ فيه … هواكِ فَلِيْطَ فالتأَمَ الفُطورُ
+= Fuṭūr are splits and cracks. The poet said: 4283 - "I split open the heart, then scattered in it ... your love; then it was plastered over and the cracks closed up."
+~ Al-Samīn parses "who created" as either following the two divine names or standing independently, and gives three views on the word "layers" (two plurals or a verbal noun). He notes the two readings tafāwut and tafawwut, explains that "the creation of the Most Merciful" replaces a pronoun to magnify it, and disputes Abū Ḥayyān's view that the clause is a new sentence. The dual "twice" means again and again, since sight would not return exhausted after only two looks. He ends with the grammar of "do you see any rifts", Abū ʿAmr's assimilation, and the meaning of fuṭūr as cracks, supported by poetry.
 
 ### 4
 > قوله: {يَنْقَلِبْ} : العامَّةُ بجزمِه على جوابِ الأمر، والكسائي/ في روايةٍ برفعِه، وفيه وجهان، أحدهما: أَنْ تكونَ حالاً مقدرة. والثاني: أنه على حذفِ الفاءِ أي: فينقلِبْ. وخاسِئاً.
+= His saying {yanqalib} [{it will return}]: the generality of readers put it in the jussive as the answer to the command, while al-Kisāʾī, in one transmission, put it in the nominative. There are two views on the latter: one is that it is a circumstantial clause of expected state; the second is that the fāʾ has been omitted, that is: fa-yanqalib [then it will return]. And {khāsiʾan} [{humbled}]
 > حال وقوله: «وهو حسيرٌ» حال: إمَّا مِنْ صاحبِ الأولى، وإمَّا من الضمير المستتر في الحالِ قبلَها، فتكونُ متداخلةٌ.
+= is a circumstantial accusative; and His saying {wa-huwa ḥasīr} [{while it is fatigued}] is a circumstantial clause, either from the possessor of the first state or from the pronoun hidden in the state before it, so that they are nested.
 > وقد تقدَّم مادتا «خاسئاً» و «حسيراً» في المؤمنين والأنبياء.
+= The root meanings of {khāsiʾ} and {ḥasīr} have already been discussed in al-Muʾminūn and al-Anbiyāʾ.
+~ The verb "it will return" is jussive as the answer to the command, with a variant nominative reading from al-Kisāʾī. "Humbled" and "while it is fatigued" are both descriptions of the state of the returning sight.
 
 ### 5
 > قوله: {الدنيا} :[يعني] منكم؛ لأنَّها فُعْلَى تأنيثُ أَفْعَلِ التفضيلِ.
+= His saying {al-dunyā} [{nearest}]: [meaning] the one nearer to you, because it is of the pattern fuʿlā, the feminine of the afʿal of comparison.
 > و «جَعَلْناها» يجوزُ في الضميرِ وجهان، أحدُهما: أنه عائدٌ على «مَصابيحَ» وهو الظاهر.
+= In {jaʿalnāhā} [{We have made them}] the pronoun may be taken in two ways. The first is that it refers to "lamps", and this is the apparent one.
 > قيل: وكيفيةُ الرَّجْم: أَنْ يُؤْخَذَ نارٌ من ضوءِ الكوكبِ، يُرْمى به الشيطانُ والكوكبُ في مكانِه لا يُرْجَمُ به.
+= It has been said: the manner of the pelting is that a fire is taken from the light of the star and thrown at the devil, while the star remains in its place and is not itself thrown at him.
 > والثاني: أنَّ الضميرَ يعودُ على السماء والمعنى: منها، لأنَّ السماءَ ذاتَها ليست للرُّجوم، قاله الشيخ. وفيه نظرٌ لعدمِ ظهورِ عَوْدِ الضميرِ على السماءِ.
+= The second is that the pronoun refers to the sky, and the meaning is: from it, because the sky itself is not for pelting. The Shaykh said this. But it is open to question, since the referring of the pronoun to the sky is not apparent.
 > والرُّجوم: جمعُ رَجْم وهو مصدرٌ في الأصل، أُطْلِقَ على المَرْجوم به كضَرْبِ الأميرِ، ويجوزُ أَنْ يكونَ باقياً على مصدريتِه، ويُقَدَّرُ مُضافٌ أي: ذاتُ رُجوم.
-
+= Rujūm is the plural of rajm, which is originally a verbal noun applied to that which is pelted with, like "the striking of the amīr" [meaning what he has struck]. It may also remain a verbal noun, with a first term of a construct implied, that is: possessing peltings.
 > وجَمْعُ المصدرِ باعتبارِ أنواعِه، فعلى الأولِ يتعلَّقُ قولُه: «للشياطين» بمحذوفٍ على أنه صفةٌ ل رُجوماً، وعلى الثاني لا تعلُّقَ له لأنَّ اللامَ مزيدةٌ في المفعول به، وفيه دلالةٌ حينئذٍ على إعمالِ المصدرِ منوناً مجموعاً.
+= The verbal noun is pluralised with regard to its kinds. On the first view, His saying "for the devils" is attached to an omitted element as an adjective of {rujūman}; on the second it has no attachment, because the lām is extra before the direct object. In that case it is evidence for the government of an object by a verbal noun that has tanwīn and is plural.
 > ويجوزُ أَنْ يكونَ صفةً له أيضاً كالأولِ فيتعلَّقُ بمحذوفٍ.
+= It may also be an adjective of it, as in the first view, and so be attached to an omitted element.
 > وقيل: الرُّجومُ هنا: الظنونُ والشياطينُ شياطينُ الإِنْسِ، كما قال: ٤٢٨٣ -........................... وما هو عنها بالحديثِ المُرَجَّمِ
+= It has been said: rujūm here means conjectures, and the devils are the devils among humankind, as the poet said: 4283 - "......................... and what is said of it is not guesswork (al-murajjam) talk."
+~ "Nearest" is a feminine comparative, meaning nearest to you. The pronoun in "We have made them" most naturally refers to the lamps (stars), though Abū Ḥayyān allows it to refer to the sky. Al-Samīn explains rujūm as the plural of a verbal noun meaning missiles or peltings, with the effect on how "for the devils" is parsed, and mentions a view that it means guesswork by human devils.
 
 ### 6
 > قوله: {وَلِلَّذِينَ كَفَرُواْ} : خبرٌ مقدَّمٌ في قراءةِ العامَّةِ، و «عذابُ جهنَم» مبتدَؤُه.
+= His saying {and for those who disbelieved}: it is a fronted predicate in the reading of the generality, and {ʿadhābu jahannam} [{the punishment of Hell}] is its subject.
 > وفي قراءةِ الحسن والضحاك والأعرج بنصبهِ متعلِّقٌ ب «أَعْتَدْنا» عطفاً على «لهم»، و «عذابَ جهنمَ» عطفٌ على «عذابَ السعير» فعطَفَ منصوباً على منصوب، ومجروراً على مجرورٍ، وأعاد الخافضَ؛ لأنَّ المعطوفَ عليه ضميرٌ.
+= In the reading of al-Ḥasan, al-Ḍaḥḥāk and al-Aʿraj it is in the accusative: [the phrase] is attached to {aʿtadnā} [{We have prepared}] as a conjunction to {lahum} [{for them}], and {ʿadhāba jahannam} is conjoined to {ʿadhāba al-saʿīr} [{the punishment of the Blaze}]. So he conjoined an accusative to an accusative and a genitive phrase to a genitive phrase, and repeated the preposition because what it is conjoined to is a pronoun.
 > والمخصوصُ بالذمِّ محذوفٌ أي: وبئسَ المصيرُ مَصيرُهم، أو عذابُ جهنم، أو عذابُ السعير.
+= The thing singled out for blame is omitted, that is: and wretched is the destination, their destination, or the punishment of Hell, or the punishment of the Blaze.
+~ In the common reading this is a normal nominal sentence with a fronted predicate. In a variant accusative reading, "the punishment of Hell" is a further object of "We have prepared". The thing blamed by "wretched is the destination" is understood.
 
 ### 7
 > قوله: {لَهَا} : متعلِّقٌ بمحذوفٍ على أنه حالٌ مِنْ «شهيقاً» لأنه في الأصلِ صفتُه.
+= His saying {lahā} [{from it}] is attached to an omitted element as a circumstantial description of {shahīqan} [{an inhaling roar}], because it was originally its adjective.
 > ويجوزُ أَنْ يكونَ على حَذْفِ مضافٍ أي: سمعوا لأهلها. و «وهي تفور» جملةٌ حاليةٌ.
+= It may also be with the omission of a first term of a construct, that is: they heard from its inhabitants. And {while it boils up} is a circumstantial clause.
+~ "From it" describes the roar the disbelievers hear, or possibly refers to the roar of Hell's inhabitants; "while it boils up" describes its state.
 
 ### 8
 > قوله: {تَمَيَّزُ} : هذه قراءةُ العامَّةِ بتاءٍ واحدةٍ مخففةٍ.
+= His saying {tamayyazu} [{it bursts apart}]: this is the reading of the generality, with a single light tāʾ.
 > والأصلُ: تتميَّزُ بتاءَيْن وبها قرأ طلحةُ والبزيُّ عن ابنِ كثير بتشديدها، أدغم إحدى التاءَيْن في الأخرى، وهي قراءةٌ حسنةٌ لعدمِ التقاء ساكنين، بخلافِ قراءتِه {إِذْ تَلَقَّوْنَهُ} [النور: ١٥] و {نَاراً تلظى} [الليل: ١٤] وبابِه.
+= Its origin is tatamayyazu with two tāʾs. Ṭalḥa, and al-Bazzī from Ibn Kathīr, read it with the tāʾ doubled, assimilating one of the two tāʾs into the other. It is a good reading, because two vowelless letters do not meet, unlike his reading of {idh talaqqawnahu} [al-Nūr 24:15], {nāran talaẓẓā} [al-Layl 92:14] and the like.
 > وأبو عمرو يُدْغِمُ الدالَ في التاءِ على أصلِه في المتقارَبيْنِ.
+= Abū ʿAmr assimilates the dāl into the tāʾ, according to his principle with letters that are close in articulation.
 > وقرأ الضحاك «تمايَزُ» والأصل: تتمايَزُ بتاءَيْن فَحَذَفَ إحداهما.
+= Al-Ḍaḥḥāk read "tamāyazu", originally tatamāyazu with two tāʾs, one of which he dropped.
 > وزيد بن علي «تَمِيْزُ» مِنْ ماز، وهذا كلُّهُ استعارةٌ مِنْ قولِهم: تميَّز فلان من الغيظِ أي: انفصلَ بعضُه من بعض من الغيظ ف «مِنْ» سببيَّةٌ أي: بسببِ الغَيْظِ.
-
+= Zayd ibn ʿAlī read "tamīzu", from māza [to separate]. All of this is a metaphor from their saying: So-and-so split apart from rage, that is: parts of him separated from one another out of rage. So {min} is causal, that is: because of rage.
 > ومثلُه [قولُ الراجزِ] في وصف كَلْبٍ اشتدَّ عَدْوُه: ٤٢٨٥ - يكادُ أَنْ يخرجَ مِنْ إهابِهْ...
+= Like it is [the saying of the rajaz poet] describing a dog that was running hard: 4285 - "It almost comes out of its skin ..."
 > قوله: {كُلَّمَا أُلْقِيَ} قد تقدَّم الكلامُ على «كلما» وهذه الجملةُ يجوزُ أَنْ تكونَ حالاً مِنْ ضميرِ جهنَّم.
+= His saying {every time [a company] is thrown}: the discussion of {kullamā} has preceded. This sentence may be a circumstantial clause from the pronoun referring to Hell.
+~ Al-Samīn surveys the readings of "it bursts apart" and explains it as a metaphor for extreme rage, as though its parts were separating, with "from" meaning "because of". The following "every time" clause may describe Hell's state.
 
 ### 9
 > قوله: {بلى قَدْ جَآءَنَا نَذِيرٌ} : فيه دليلٌ على جوازِ الجمعِ بين حرفِ الجوابِ ونفسِ الجملةِ المجابِ بها، إذ لو قالوا: بلى لَفُهِمَ المعنى، ولكنهم أظهروه تَحَسُّراً وزيادةً في تَغَمُّمِهم على تفريطهِم في قبولِ قولِ النذيرِ ولِيَعْطِفوا عليه قولهم: «فكذَّبْنا» إلى آخره.
+= His saying {Yes, a warner had come to us}: in it is evidence that it is permissible to combine the answering particle with the very sentence by which the answer is given. Had they said "Yes", the meaning would have been understood, but they stated it out of regret and to add to their grief at their negligence in accepting the warner's word, and so that they might join to it their saying "but we denied" to the end.
 > وقوله: {إِنْ أَنتُمْ إِلاَّ فِي ضَلاَلٍ} ظاهرُه أنه مِنْ مقولِ الكفارِ للنذير.
+= His saying {you are in nothing but error}: its apparent sense is that it is part of what the disbelievers said to the warner.
 > وجوَّزَ الزمخشريُّ أَنْ يكونَ مِنْ كلامِ الرسلِ للكفرةِ، وحكاه الكفرةُ للخَزَنَةِ أي: قالوا لنا هذا فلم نَقْبَلْه.
+= Al-Zamakhsharī allowed that it may be the speech of the messengers to the disbelievers, which the disbelievers then related to the keepers [of Hell], that is: they said this to us, and we did not accept it.
+~ Saying "yes" and then repeating the full answer expresses the disbelievers' regret. "You are only in great error" is apparently what they told the warner, though al-Zamakhsharī allows it may be the messengers' words to them, which they now report.
 
 ### 11
 > وقوله: {بِذَنبِهِمْ} : وحدَه لأنه مصدرٌ في الأصلِ، ولم يَقْصِدِ التنويعَ بخلافِ «بذنوبهم» في مواضعَ.
-
+= His saying {bi-dhanbihim} [{of their sin}]: He made it singular because it is originally a verbal noun and variety was not intended, unlike {bi-dhunūbihim} [{of their sins}] in other places.
 > قوله: {فَسُحْقاً} فيه وجهان أحدُهما: أنَّه منصوبٌ على المفعولِ به أي: ألزَمَهم اللَّهُ سُحْقاً.
+= His saying {fa-suḥqan} [{so away with}]: there are two views on it. The first is that it is accusative as a direct object, that is: Allah made remoteness (suḥq) cling to them.
 > والثاني: أنَّه منصوبٌ على المصدرِ تقديرُه: سَحَقَهم اللَّهُ سُحْقاً، فناب المصدرُ عن عامِله في الدُّعاءِ نحو: جَدْعاً له وعَقْراً، فلا يجوزُ إظهارُ عامِلِه.
+= The second is that it is accusative as a verbal noun, its implication being: may Allah remove them far (saḥaqahum) utterly. The verbal noun stands in for its governing verb in supplication, like jadʿan lahu wa-ʿaqran [may he be maimed and hamstrung], so its governing verb may not be expressed.
 > / واختلف النحاة: هل هو مصدرٌ لفعلٍ ثلاثيّ أم لفعلٍ رباعي فجاء على حَذْفِ الزوائدِ؟
+= The grammarians differed: is it the verbal noun of a three-letter verb, or of a four-letter verb that has come with the extra letters dropped?
 > فذهب الفارسيُّ والزجَّاجُ إلى أنه مصدرُ أسْحَقَه اللَّهُ أي: أبعَدَه.
+= Al-Fārisī and al-Zajjāj held that it is the verbal noun of asḥaqahu Allāh, that is: may He remove him far.
 > قال الفارسي: «فكان القياسُ إسْحاقاً، فجاء المصدرُ على الحَذْفِ كقوله: ٤٢٨٦ - فإن أَهْلِكْ فذلك كان قَدْري … ......................... أي تقديري.
-
+= Al-Fārisī said: "The regular form would have been isḥāq, but the verbal noun came with the omission, as in the poet's saying: 4286 - 'And if I perish, that was my measure (qadrī) ... .........', that is: taqdīrī [my determined lot]."
 > والظاهرُ أنه لا يُحتاج لذلك؛ لأنه سُمع: سَحَقه اللَّهُ ثلاثياً.
+= The apparent view is that there is no need for this, because saḥaqahu Allāh has been heard as a three-letter verb.
 > وفيه قولُ الشاعر: ٤٢٨٧ - يجولُ بأطرافِ البلادِ مُغَرِّباً … وتَسْحَقُه ريحُ الصَّبا كلَّ مَسْحَقِ والذي يظهرُ أنَّ الزجَّاج والفارسيَّ إنما قالا ذلك فيَمْن يقولُ مِن العربِ أَسْحقه الله سُحْقاً.
+= Of it is the poet's saying: 4287 - "He roams the ends of the lands, going westward ... and the east wind drives him to every far place (masḥaq)." What appears is that al-Zajjāj and al-Fārisī said this only about those Arabs who say: asḥaqahu Allāhu suḥqan.
 > وقرأ العامَّةُ بضمةٍ وسكونٍ، والكسائيُّ في آخرَين بضمتين، وهما لغتان. والأحسنُ أَنْ يكونَ المثقَّلُ أصلاً للخفيفِ.
+= The generality read it with a ḍamma and then a sukūn, while al-Kisāʾī, among others, read it with two ḍammas. They are two dialect forms. It is best that the heavier form be the origin of the light one.
 > و [قوله] » لأصحاب «بيانٌ ك {هَيْتَ لَكَ} [يوسف: ٢٣] وسَقْياً لك.
+= And [His saying] "for the companions" is an explanation, like {hayta laka} [Yūsuf 12:23] and saqyan laka [may you be given to drink].
 > وقال مكي:» والرفعُ يجوز في الكلامِ على الابتداء «أي: لو قيل:» فَسُحْقٌ «جاز لا على أنه تلاوةٌ بل من حيث الصناعةُ، إلاَّ أنَّ ابنَ عطيةَ قد قال ما يُضَعِّفُه، فإنه قال:» فسُحْقاً نصباً على جهةِ الدعاءِ عليهم، وجازَ ذلك فيه وهو مِنْ قِبل اللَّهِ تعالى من حيثُ هذا القولُ، فيهم مستقرٌ أَوَّلاً، ووجودُه لم يَقَعْ، ولا يَقَعُ إلاَّ في الآخِرة، فكأنه لذلك في حَيِّز المتوقَّع الذي يُدَّعَى فيه كما تقول: «سُحْقاً لزيدٍ،
-
+= Makkī said: "The nominative is permissible in speech as an inchoative sentence", that is: if one said "fa-suḥqun" it would be allowed, not as a recitation but in terms of grammatical craft. However, Ibn ʿAṭiyya has said something that weakens it, for he said: "{Fa-suḥqan} is accusative by way of supplication against them. That is permissible in it, though it is from Allah Most High, inasmuch as this saying is established about them beforehand, while its coming to be has not yet occurred and will not occur except in the Hereafter. So for that reason it is as though it were in the sphere of what is expected, concerning which supplication is made, as you say: 'Away with Zayd,
 > وبُعْداً له» والنصبُ في هذا كلِّه بإضمار فعلٍ، وأما ما وَقَعَ وثَبَتَ فالوجهُ فيه الرفعُ، كما قال تعالى: {وَيْلٌ لِّلْمُطَفِّفِينَ} [المطففين: ١] {سَلاَمٌ عَلَيْكُم} [الرعد: ٢٤] وغيرُ هذا مِن الأمثلة «انتهى.
+= and may he be far.' The accusative in all this is by the implying of a verb. As for what has occurred and become established, the proper form for it is the nominative, as He Most High said: {Woe to the defrauders} [al-Muṭaffifīn 83:1], {Peace be upon you} [al-Raʿd 13:24], and other examples." End quote.
 > فضعَّفَ الرفعَ كما ترى لأنه لم يَقَعْ بل هو متوقَّعٌ في الآخرةِ.
+= So, as you see, he weakened the nominative, because the thing has not occurred but is rather expected in the Hereafter.
+~ "Sin" is singular because it is a verbal noun. Al-Samīn parses "away with them" (suḥqan) as either a direct object or a verbal noun used in supplication, and discusses whether it comes from a three-letter or four-letter verb. He notes the two readings suḥqan and suḥuqan, and reports why the accusative suits something still to come in the Hereafter, whereas the nominative suits an established fact.
 
 ### 12
 > قوله: {لَهُم مَّغْفِرَةٌ} : الأحسنُ أَنْ يكونَ الخبر «لهم» و «مغفرةٌ» فاعلٌ به؛ لأن الخبرَ المفرد أصلٌ، والجارُّ من قبيل المفرداتِ أو أقربُ إليها.
+= His saying {for them is forgiveness}: the best view is that the predicate is {lahum} [{for them}] and {maghfiratun} is the doer of it, because the basic form of a predicate is a single word, and the prepositional phrase belongs to the class of single words or is closer to them.
+~ Al-Samīn prefers to treat "for them" as the predicate with "forgiveness" as its doer, since a prepositional phrase behaves like a single word.
 
 ### 14
 > قوله: {مَنْ خَلَقَ} : فيه وجهان، أحدُهما: أنه فاعلُ «يَعْلَمُ» والمفعول محذوفٌ تقديرُه: ألا يعلم الخالقُ خَلْقَه، وهذا هو الذي عليه جمهورُ الناسِ وبه بدأ الزمخشريُّ.
+= His saying {man khalaqa} [{He who created}]: there are two views on it. The first is that it is the doer of {yaʿlamu} [{know}], with an omitted object, implying: does not the Creator know His creation? This is what the majority of people hold, and al-Zamakhsharī began with it.
 > والثاني: أنَّ الفاعلَ مضمرٌ يعود على الباري سبحانه وتعالى، و «مَنْ» مفعولٌ به أي: ألا يعلمُ اللَّهُ مَنْ خَلَقَه.
+= The second is that the doer is a hidden pronoun referring to the Creator, glorified and exalted, and {man} is the direct object, that is: does not Allah know those whom He created?
 > قال الشيخ: «والظاهر أن» مَنْ «مفعولٌ، والمعنى: أينتفي علمُه بمَنْ خَلَقَه، وهو الذي لَطَفَ عِلْمُه ودَقَّ» ثم قال: «وأجاز بعضُ النَّحْويين أَنْ يكون» مَنْ «فاعلاً والمفعولُ محذوفٌ، كأنه قال: ألا يعلَم الخالقُ سِرَّكم وجهرَكم، وهو استفهامٌ، معناه الإِنكار» .
+= The Shaykh said: "The apparent view is that {man} is an object, and the meaning is: is His knowledge of those whom He created absent, when He is the One whose knowledge is subtle and fine?" Then he said: "Some grammarians allowed that {man} be a doer and the object omitted, as though He said: does not the Creator know your secret and your open speech? It is a question whose meaning is denial."
 > قلت: وهذا الوجهُ الذي جَعَلَه هو الظاهر يَعْزِيه الناسُ لأهلِ الزَّيْعِ والبِدَعِ الدافِعين لعمومِ الخَلْق لله تعالى.
+= I say: This view, which he made the apparent one, is attributed by people to the followers of deviation and innovation who reject the generality of Allah Most High's creating.
 > وقد أَطْنَبَ مكي في ذلك، وأنكر على القائلِ به ونسبه إلى ما ذكرتُ فقال: «وقد قال بعضُ أهلِ الزَّيْغِ: إن» مَنْ «في موضع نصبٍ اسمٌ للمُسِرِّين والجاهرين لَيُخْرَجَ الكلامُ عن عمومِه ويُدْفَعَ عمومُ الخَلْقِ عن الله تعالى،
-
+= Makkī spoke at length about that, condemned whoever holds it and ascribed him to what I have mentioned. He said: "Some of the people of deviation have said that {man} is in the position of an accusative, a noun for those who speak secretly and those who speak openly, so that the speech may be taken out of its generality and the generality of creation be denied to Allah Most High.
 > ولو كان كما زعم لقال: ألا يعلمُ ما خلق لأنه إنما تقدَّم ذِكْرُ ما تُكِنُّ الصدورُ فهو في موضعِ» ما «ولو أَتَتْ» ما «في موضعِ» مَنْ «لكان فيه أيضاً بيانُ العموم: أنَّ اللَّهَ خالقُ كلِّ شيءٍ مِنْ أقوال الخلقِ أَسَرُّوها أو أظهرُها خيراً كانَتْ أو شرّاً، ويُقَوِّي ذلك {إِنَّهُ عَلِيمٌ بِذَاتِ الصدور}، ولم يقلْ: عليمٌ بالمُسِرِّين والمجاهرين وتكون» ما «في موضع نصب،
+= Had it been as he claimed, He would have said: does He not know what He created (mā khalaqa), because what was mentioned before is only what the breasts conceal, so it is the place for {mā}. And if {mā} came in the place of {man}, there would also be in it a clear statement of generality: that Allah is the Creator of everything among the sayings of creatures, whether they conceal them or make them public, good or evil. That is strengthened by {indeed, He is Knowing of that within the breasts}; He did not say: Knowing of those who speak secretly and openly. And {mā} would be in the position of an accusative.
 > وإنما يُخْرِجُ الآيةَ مِنْ هذا العموم إذا جَعَلْتَ» مَنْ «في موضعِ نصبٍ اسماً للأُناسِ المخاطبين قَبْلَ هذه الآيةِ، وقوله:» بذات الصدورِ «يمنعُ مِنْ ذلك» انتهى.
+= The verse is only taken out of this generality if you make {man} in the position of an accusative, a noun for the people addressed before this verse; but His saying 'of that within the breasts' prevents that." End quote.
 > ولا أَدْري كيف يَلْزَمُ ما قاله مكيٌّ بالإِعرابِ الذي ذكره والمعنى الذي أبداه؟
+= I do not know how what Makkī said follows necessarily from the parsing he mentioned and the meaning he put forward.
 > وقد قال بهذا القولِ أعني الإِعرابَ الثاني جماعةٌ من المحققين ولم يُبالوا بما ذكرَه لعَدَمِ إفهامِ الآية إياه.
+= A group of exacting scholars have held this view, I mean the second parsing, and paid no heed to what he mentioned, since the verse does not convey it.
 > وقال الزمخشري بعد كلامٍ ذكرَه: «ثم أنكر ألاَّ يُحيط علماً بالمُضْمَر والمُسَرِّ والمُجْهَرِ مَنْ خلق الأشياء، وحالُه أنه/ اللطيفُ الخبيرُ المتوصِّلُ عِلْمُه إلى ما ظَهَر وما بَطَن.
-
+= Al-Zamakhsharī said, after some words: "Then He rejected the idea that He who created things should not encompass in knowledge what is concealed, what is spoken secretly and what is spoken aloud, when His state is that He is the Subtle, the Aware, whose knowledge reaches what is outward and what is inward.
 > ويجوز أَنْ يكون» مَنْ خَلَقَ «منصوباً بمعنى: ألا يعلَمُ مَخْلوقَه، وهذه حالُه» ثم قال: «فإنْ قلتَ: قَدَّرْتَ في» ألا يَعْلَمُ «مفعولاً على معنى: ألا يعلمُ ذلك المذكورَ مِمَّا أُضْمِر في القلب وأُظْهِر باللسان مَنْ خلق؟
+= It may also be that {man khalaqa} is accusative, with the meaning: does He not know His creature, when this is His state?" Then he said: "If you say: You have implied for {does He not know} an object, with the meaning: does not He who created know that which was mentioned, of what is hidden in the heart and shown by the tongue?
 > فهلا جَعَلْتَه مثلَ قولِهم:» هو يُعْطي ويمنع «، وهلا كان المعنى: ألا يكونُ عالماً مَنْ هو خالقٌ لأن الخالقَ لا يَصِحُّ إلاَّ مع العِلْم؟
+= Why did you not make it like their saying 'he gives and withholds' [with no object intended], and why was the meaning not: is He who is Creator not knowing, since a creator is not possible except with knowledge?
 > قلت: أبَتْ ذلك الحالُ التي هي قولُه: {وَهُوَ اللطيف الخبير} لأنَّك لو قلتَ: ألا يكون عالماً مَنْ هو خالقٌ وهو اللطيفُ الخبيرُ لم يكن معنى صحيحاً؛ لأنَّ» ألا يَعْلَمُ «معتمِدٌ على الحالِ والشيءُ لا يُوَقَّتُ بنفسِهِ، فلا يقال:» ألا يعلَمُ وهو عالمٌ، ولكن ألا يعلم كذا، وهو عالمٌ بكلِّ شيءٍ «.
+= I say: The circumstantial clause, which is His saying {while He is the Subtle, the Aware}, refuses that. For if you said: Is He who is Creator not knowing, while He is the Subtle, the Aware?, it would not be a sound meaning, because {does He not know} depends on the circumstantial clause, and a thing is not time-bound by itself. So one does not say: 'Does he not know, while he is knowing?', but rather: 'Does he not know such-and-such, while he is knowing of everything?'"
+~ The question is whether "He who created" is the subject (does not the Creator know?) or the object (does He not know those He created?). The majority take it as subject. Some, such as Makkī, associate the object reading with those who deny that Allah creates human deeds, but al-Samīn rejects that this follows, noting that careful scholars have accepted that parsing. He closes with al-Zamakhsharī's argument that "know" needs an implied object here because of the clause "while He is the Subtle, the Aware".
 
 ### 15
 > قوله: {ذَلُولاً} : مفعولٌ ثانٍ، أو حالٌ. وذَلول فَعُول للمبالغةِ مِنْ ذَلَّ يَذِلُّ فهو ذالٌّ كقوله: دابَّةٌ ذَلولٌ بَيِّنَةُ الذَّلِّ بالكسرِ، ورجلٌ ذَلُولٌ بَيِّنُ الذُّلِّ بالضم.
+= His saying {dhalūlan} [{tame, subservient}] is a second object, or a circumstantial accusative. Dhalūl is of the pattern faʿūl for intensiveness, from dhalla, yadhillu, fa-huwa dhāll, as in the saying: a tractable (dhalūl) riding animal, clearly showing dhill, with a kasra, and a lowly (dhalūl) man, clearly showing dhull, with a ḍamma.
 > وقال ابن عطية: «ذلول فَعُول بمعنى مَفْعول أي: مَذْلولة، فهي ك رَكوب وحَلوب» .
+= Ibn ʿAṭiyya said: "Dhalūl is faʿūl in the sense of the passive participle, that is: madhlūla [subjugated], so it is like rakūb [what is ridden] and ḥalūb [what is milked]."
 > قال الشيخ: «وليس بمعنى مَفْعول لأنَّ فِعْلَه قاصِرٌ، وإنما يُعَدَّى بالهمزةِ كقوله تعالى: {وَتُذِلُّ مَن تَشَآءُ} [آل عمران: ٢٦] أو بالتضعيفِ كقولِه: {وَذَلَّلْنَاهَا لَهُمْ} [يس: ٧٢]، وقولُه:» أي مَذْلولة «يظهر أنَّه خطأٌ».
+= The Shaykh said: "It is not in the sense of the passive participle, because its verb is intransitive. It is only made transitive by the hamza, as in His saying Most High: {and You humble (tudhillu) whom You will} [Āl ʿImrān 3:26], or by doubling, as in His saying: {and We have subjected (dhallalnāhā) them to them} [Yā Sīn 36:72]. And his saying 'that is, madhlūla' appears to be a mistake."
 > انتهى يعني: حيث استعمل اسمَ المفعولِ تامَّاً مِنْ فِعْلٍ قاصرٍ، وهي مناقشةٌ لفظيةٌ.
-
+= End quote. He means: inasmuch as he used a complete passive participle from an intransitive verb. It is a dispute over wording.
 > قوله: {مَنَاكِبِهَا} استعارةٌ حسنة جداً. وقال الزمخشري: «مَثَلٌ لِفَرْطِ التذليل ومجاوَزَتِهِ الغايةَ؛ لأن المَنْكِبَيْن وملتقاهما من الغارِبِ أرقُّ شيءٍ مِن البعير وأَنْبأه عن أَنْ يطأَه الراكبُ بقدمِه ويَعْتمد عليه، فإذا جعلها في الذُّلِّ بحيث يُمشَى في مناكبها لم يَتْرُكْ» .
+= His saying {manākibihā} [{its slopes, literally its shoulders}] is a very fine metaphor. Al-Zamakhsharī said: "It is an illustration of the extreme degree of subservience and its passing beyond the limit, because the two shoulders and where they meet at the withers are the most delicate part of the camel and the least willing to let the rider tread on it with his foot and rest his weight on it. So when He made it so subservient that one can walk on its shoulders, He left nothing [of subservience] out."
+~ "Subservient" is a second object or a description of state, in an intensive pattern. Al-Samīn reports a dispute between Ibn ʿAṭiyya and Abū Ḥayyān over whether it has a passive sense, which he regards as merely verbal. "Its shoulders" is a fine metaphor showing how completely the earth has been made easy to use.
 
 ### 16
 > قوله: {أَأَمِنتُمْ} : قد تقدَّم اختلافُ القراءِ في الهمزَتَيْن المفتوحتين نحو {أَأَنذَرْتَهُمْ} [البقرة: ٦] تحقيقاً وتخفيفاً وإدخالِ ألفٍ بينهما وعَدَمِه في البقرة، وأن قُنْبلاً يَقرأ هنا بإبدالِ الهمزة الأولى واواً في الوصل.
+= His saying {a-amintum} [{do you feel secure}]: the difference among the reciters over two hamzas with fatḥa, as in {a-andhartahum} [al-Baqara 2:6], in pronouncing them fully or lightening them, and in inserting an alif between them or not, has already been discussed in al-Baqara; and that Qunbul here reads by changing the first hamza into a wāw when continuing.
 > فيقول: {وَإِلَيْهِ النشور} و {أَمِنْتُمْ} وهو على صلِه مِنْ تسهيلِ الثانيةِ بينَ بينَ وعَدَمِ ألفٍ بينهما، وأمَّا إذا ابتدأ فيُحقِّق الأولى ويُسَهِّلُ الثانيةَ بينَ بينَ على ما تقدَّم، ولم يُبْدل الأولى واواً لزوالِ مُوجِبه وهو انضمامُ ما قبلها وهي مفتوحةٌ نحو: مُوَجَّل ويُواخِذُكم، وهذا قد مضى في سورة الأعراف عند قولِه: {قَالَ فِرْعَوْنُ آمَنتُمْ} [الأعراف: ١٢٣] وإنما أَعَدْتُه بياناً وتذكيراً.
-
+= So he says: {wa-ilayhi n-nushūru wa-mintum} [joining {to Him is the resurrection} with {do you feel secure}]. He keeps to his principle of softening the second hamza to an intermediate sound, with no alif between them. But when he begins with it, he pronounces the first fully and softens the second to an intermediate sound, as explained before; and he does not change the first into a wāw, because what required it has gone, namely the ḍamma before it while it has a fatḥa, as in muwajjal and yuwākhidhukum. This has passed in Sūrat al-Aʿrāf at His saying: {Pharaoh said: You believed} [al-Aʿrāf 7:123]; I have only repeated it for clarification and as a reminder.
 > قوله: {مَّن فِي السمآء}، مفعولُ «أَمِنْتُم»، وفي الكلامِ حَذْفُ مضافٍ أي: أمِنْتُمْ خالقَ مَنْ في السماوات.
+= His saying {man fī l-samāʾ} [{He who is in the heaven}] is the object of {amintum}, and there is an omitted first term of a construct in the speech, that is: do you feel secure from the Creator of those who are in the heavens?
 > وقيل: «في» بمعنى على أي: على السماء، وإنما احتاج القائلُ بهذَيْن إلى ذلك لأنه اعتقد أن «مَنْ» واقعةٌ على الباري تعالى وهو الظاهرُ، وثَبَتَ بالدليل القطعيِّ أنه ليس بمتحيِّزٍ لئلا يلزَمَ التجسيمُ.
+= It has been said: {fī} [in] means ʿalā [above], that is: above the heaven. The holder of these two views needed them only because he believed that {man} applies to the Creator Most High, which is the apparent sense, while it is established by decisive proof that He is not contained in space, lest corporealism (tajsīm) follow.
 > ولا حاجةَ إلى ذلك فإن «مَنْ» هنا المرادُ بها الملائكةُ سكانُ السماء، وهم الذين يَتَوَلَّوْن الرحمة والنِّقْمة.
+= But there is no need for that, for what is meant by {man} here is the angels who dwell in the heaven, and they are the ones who are in charge of mercy and retribution.
 > وقيل: خُوطبوا بذلك على اعتقادِهم، فإنَّ القومَ كانوا مُجَسِّمة مشبِّهَةً، والذي تقدَّم أحسنُ.
+= It has been said: they were addressed in this way according to their own belief, for those people were corporealists and likened [Allah to His creation]. What preceded is better.
 > وقوله: {أَن يَخْسِفَ} و «أَنْ يرسلَ» فيه وجهان، أحدُهما: أنهما بدلان مِنْ «مَنْ في السماء» بَدلُ اشتمال، أي: أَمِنْتُمْ خَسْفَه وإرسالَه، كذا قاله أبو البقاء.
-
+= His saying {that He would cause [the earth] to swallow} and "that He would send": there are two views on them. The first is that they are substitutes for {man fī l-samāʾ}, a substitution of inclusion, that is: do you feel secure from His causing the earth to swallow and His sending? So said Abū al-Baqāʾ.
 > والثاني: أَنْ يكونَ على حَذْفِ «مِنْ» أي: أَمِنْتُم مِنَ الخَسْفِ والإِرسالِ، والأولُ أظهرُ.
+= The second is that it is with the omission of {min} [from], that is: do you feel secure from the swallowing and the sending? The first is more apparent.
 > وقد تقدَّم أنَّ «نذير» «ونكير» مصدران بمعنى الإِنكار والإِنذار.
+= It has preceded that {nadhīr} and {nakīr} are two verbal nouns meaning warning and disapproval.
 > وأثبت ورش يا «نَذيري» وَقْفاً وحذَفَها وَصْلاً، وحَذَفَها الباقون في الحالَيْن.
+= Warsh retained the yāʾ of {nadhīrī} [{My warning}] when pausing and dropped it when continuing, while the rest dropped it in both cases.
+~ Al-Samīn recalls the readings of the double hamza, especially Qunbul's. He then discusses "He who is in the heaven": some imply an omitted word or take "in" as "above" in order to avoid placing Allah in space, while al-Samīn says there is no need, since the reference is to the angels of the heaven who carry out mercy and punishment. The two "that" clauses are substitutes for that phrase, and he notes the readings of "My warning".
 
 ### 17,18
 > نص مكرر لاشتراكه مع الآية ١٦:قوله :{أَأَمِنتُمْ} : قد تقدَّم اختلافُ القراءِ في الهمزَتَيْن المفتوحتين نحو {أَأَنذَرْتَهُمْ} [البقرة: ٦] تحقيقاً وتخفيفاً وإدخالِ ألفٍ بينهما وعَدَمِه في البقرة، وأن قُنْبلاً يَقرأ هنا بإبدالِ الهمزة الأولى واواً في الوصل.
+= A repeated text, since it is shared with verse 16: His saying {a-amintum} [{do you feel secure}]: the difference among the reciters over two hamzas with fatḥa, as in {a-andhartahum} [al-Baqara 2:6], in pronouncing them fully or lightening them, and in inserting an alif between them or not, has already been discussed in al-Baqara; and that Qunbul here reads by changing the first hamza into a wāw when continuing.
 > فيقول :{وَإِلَيْهِ النُّشُورُ} و {أَمِنْتُمْ} وهو على أصلِه مِنْ تسهيلِ الثانيةِ بينَ بينَ وعَدَمِ ألفٍ بينهما، وأمَّا إذا ابتدأ فيُحقِّق الأولى ويُسَهِّلُ الثانيةَ بينَ بينَ على ما تقدَّم، ولم يُبْدل الأولى واواً لزوالِ مُوجِبه، وهو انضمامُ ما قبلها وهي مفتوحةٌ نحو : مُوَجَّل ويُواخِذُكم، وهذا قد مضى في سورة الأعراف عند قولِه :{قَالَ فِرْعَوْنُ آمَنتُمْ} [الأعراف: ١٢٣] وإنما أَعَدْتُه بياناً وتذكيراً.
-
+= So he says: {wa-ilayhi n-nushūru wa-mintum} [joining {to Him is the resurrection} with {do you feel secure}]. He keeps to his principle of softening the second hamza to an intermediate sound, with no alif between them. But when he begins with it, he pronounces the first fully and softens the second to an intermediate sound, as explained before; and he does not change the first into a wāw, because what required it has gone, namely the ḍamma before it while it has a fatḥa, as in muwajjal and yuwākhidhukum. This has passed in Sūrat al-Aʿrāf at His saying: {Pharaoh said: You believed} [al-Aʿrāf 7:123]; I have only repeated it for clarification and as a reminder.
 > قوله :{مَّن فِي السَّمَآءِ}، مفعولُ " أَمِنْتُم "، وفي الكلامِ حَذْفُ مضافٍ أي : أمِنْتُمْ خالقَ مَنْ في السماوات.
+= His saying {man fī l-samāʾ} [{He who is in the heaven}] is the object of "amintum", and there is an omitted first term of a construct in the speech, that is: do you feel secure from the Creator of those who are in the heavens?
 > وقيل :" في " بمعنى على أي : على السماء، وإنما احتاج القائلُ بهذَيْن إلى ذلك، لأنه اعتقد أن " مَنْ " واقعةٌ على الباري تعالى وهو الظاهرُ، وثَبَتَ بالدليل القطعيِّ أنه ليس بمتحيِّزٍ لئلا يلزَمَ التجسيمُ.
+= It has been said: "fī" [in] means ʿalā [above], that is: above the heaven. The holder of these two views needed them only because he believed that "man" applies to the Creator Most High, which is the apparent sense, while it is established by decisive proof that He is not contained in space, lest corporealism (tajsīm) follow.
 > ولا حاجةَ إلى ذلك فإن " مَنْ " هنا المرادُ بها الملائكةُ سكانُ السماء، وهم الذين يَتَوَلَّوْن الرحمة والنِّقْمة.
+= But there is no need for that, for what is meant by "man" here is the angels who dwell in the heaven, and they are the ones who are in charge of mercy and retribution.
 > وقيل : خُوطبوا بذلك على اعتقادِهم، فإنَّ القومَ كانوا مُجَسِّمة مشبِّهَةً، والذي تقدَّم أحسنُ.
+= It has been said: they were addressed in this way according to their own belief, for those people were corporealists and likened [Allah to His creation]. What preceded is better.
 > وقوله :{أَن يَخْسِفَ} و " أَنْ يرسلَ " فيه وجهان، أحدُهما : أنهما بدلان مِنْ " مَنْ في السماء " بَدلُ اشتمال، أي : أَمِنْتُمْ خَسْفَه وإرسالَه، كذا قاله أبو البقاء.
-
+= His saying {that He would cause [the earth] to swallow} and "that He would send": there are two views on them. The first is that they are substitutes for "man fī l-samāʾ", a substitution of inclusion, that is: do you feel secure from His causing the earth to swallow and His sending? So said Abū al-Baqāʾ.
 > والثاني : أَنْ يكونَ على حَذْفِ " مِنْ " أي : أَمِنْتُم مِنَ الخَسْفِ والإِرسالِ، والأولُ أظهرُ.
+= The second is that it is with the omission of "min" [from], that is: do you feel secure from the swallowing and the sending? The first is more apparent.
 > وقد تقدَّم أنَّ " نذير " " ونكير " مصدران بمعنى الإِنكار والإِنذار.
+= It has preceded that "nadhīr" and "nakīr" are two verbal nouns meaning warning and disapproval.
 > وأثبت ورش يا " نَذيري " وَقْفاً، وحذَفَها وَصْلاً، وحَذَفَها الباقون في الحالَيْن.
+= Warsh retained the yāʾ of "nadhīrī" [My warning] when pausing and dropped it when continuing, while the rest dropped it in both cases.
+~ This repeats the note on verse 16: the readings of the double hamza, the meaning of "He who is in the heaven" (which al-Samīn takes to refer to the angels), the parsing of the two "that" clauses, and the readings of "My warning".
 
 ### 19
 > قوله: {صَافَّاتٍ} : يجوز أَنْ يكونَ حالاً مِن «الطير» وأَنْ يكونَ حالاً مِن ضمير «فوقَهم» إذا جَعَلْناه حالاً فتكونُ متداخِلةً.
+= His saying {ṣāffātin} [{spreading their wings}]: it may be a circumstantial accusative from "the birds", or from the pronoun in "above them" if we make that a circumstantial phrase, in which case they are nested.
 > و «فوقَهم» ظرفٌ لصافَّات على الأولى أو ل «يَرَوْا».
-
+= "Above them" is an adverb of place belonging to {ṣāffāt} on the first view, or to {yaraw} [{have they seen}].
 > قوله: {وَيَقْبِضْنَ} عَطَفَ الفعلَ على الاسمِ لأنَّه بمعناه أي: وقابضاتٍ، فالفعلُ هنا مؤولٌ بالاسمِ عكسَ قولِه: {إِنَّ المصدقين والمصدقات وَأَقْرَضُواْ} [الحديد: ١٨] فإن الاسمَ هناك مؤولٌ بالفعلِ. وقد تقدَّم الاعتراضُ على ذلك.
+= His saying {wa-yaqbiḍna} [{and folding them in}]: He conjoined the verb to the noun because it has its meaning, that is: and folding. So the verb here is interpreted as a noun, the reverse of His saying: {indeed, the men who give charity and the women who give charity and who have lent} [al-Ḥadīd 57:18], where the noun is interpreted as a verb. The objection to that has been mentioned before.
 > وقولُ أبي البقاء: «معطوفٌ على اسم الفاعل، حَمْلاً على المعنى أي: يَصْفِفْنَ ويَقْبِضْنَ أي: صافَّاتٍ وقابِضاتٍ» لا حاجةَ إلى تقديره: يَصْفِفْنَ ويَقْبَضْنَ؛ لأن الموضعَ للاسمِ فلا نُؤَوِّلُه بالفعل.
+= And Abū al-Baqāʾ's saying: "It is conjoined to the active participle according to the meaning, that is: they spread and fold, that is: spreading and folding" has no need of implying "they spread and fold", because the position belongs to the noun, so we do not interpret it as a verb.
 > وقال الشيخ: «وعَطَفَ الفعلَ على الاسم/ لمَّا كان في معناه، ومثلُه قولُه تعالى: {فالمغيرات صُبْحاً فَأَثَرْنَ} [العاديات: ٣-٤] عطفَ الفعلَ على الاسم لمَّا كان المعنى: فاللاتي أغَرْنَ فأَثَرْنَ، ومثلُ هذا العطفِ فصيحٌ وكذا عكسُه، إلاَّ عند السهيليِّ فإنه قبيحٌ نحو قوله: ٤٢٨٨ - بات يُغَشِّيها بعَضْبٍ باترٍ … يَقْصِدُ في أسْوُقِها وجائِرُ أي: قاصدٌ في أَسْوُقِها وجائر» انتهى، هو مثلُه في عطفِ الفعلِ على اسمٍ، إلاَّ أنَّ الاسمَ فيه مؤولٌ بالفعلِ عكسَ هذه الآيةِ.
+= The Shaykh said: "He conjoined the verb to the noun since it has its meaning. Like it is His saying Most High: {and those who raid at dawn, then stir up} [al-ʿĀdiyāt 100:3-4], where the verb is conjoined to the noun since the meaning is: those who raid and then stir up. Such conjunction is eloquent, and so is its reverse, except with al-Suhaylī, for he holds it to be ugly; as in the poet's saying: 4288 - 'He spent the night covering them with a sharp cutting sword ... aiming true (yaqṣidu) at their shanks and straying (jāʾir)', that is: aiming at their shanks and straying." End quote. It is like it in conjoining a verb to a noun, except that the noun in it is interpreted as a verb, the reverse of this verse.
 > ومفعولُ «يَقْبِضْنَ» محذوفٌ أي: ويَقْبِضْنِ أجنحتَهُنَّ، قاله أبو البقاء ولم يُقَدِّرْ ل «صافَّاتٍ» مفعولاً كأنه زَعَمَ أنَّ الاصطفافَ في أنفسِها أي: مصطفَّةً.
+= The object of {yaqbiḍna} is omitted, that is: and they fold in their wings. Abū al-Baqāʾ said this, and he did not imply an object for {ṣāffāt}, as though he claimed that the lining up is of the birds themselves, that is: ranged in rows.
 > والظاهرُ أنَّ المعنى: صافَّاتٍ أجنحتَها وقابضَتَها، فالصَّفُّ والقَبْضُ منها لأجنحتِها.
-
+= The apparent view is that the meaning is: spreading their wings and folding them; so both the spreading and the folding that they do apply to their wings.
 > وكذلك قال الزمخشريُّ: «صافَّاتٍ باسِطاتٍ أجنحتَهن» ثم قال: «فإنْ قلتَ لِمَ قال: ويقبضْنَ ولم يَقُلْ: وقابضاتٍ؟
+= Likewise al-Zamakhsharī said: "{Ṣāffāt}: stretching out their wings." Then he said: "If you say: Why did He say {and folding}, and not say: and as folders (qābiḍāt)?
 > قلت: لأنَّ الطيرانَ هو صَفُّ الأجنحةِ؛ لأنَّ الطيرانَ في الهواءِ كالسِّباحةِ في الماءِ، والأصلُ في السباحةِ مَدُّ الأطرافِ وبَسْطُها، وأمَّا القَبْضُ فطارِىءٌ على البَسْطِ للاستظهارِ به على التحرُّكِ، فجيء بما هو طارِىءٌ غيرُ أصلٍ بلفظِ الفعلِ على معنى أنَّهن صافاتٌ، ويكونُ منهنَّ القَبْضُ تارةً بعد تارةً، كما يكون من السَّابح» .
-
+= I say: Because flight is the spreading of the wings, since flying in the air is like swimming in water, and the basis in swimming is extending and stretching out the limbs. Folding is something that supervenes on stretching, to aid in movement. So what is supervening and not basic was brought in the form of a verb, with the meaning that they are spreading their wings, and folding occurs from them time after time, as it does from the swimmer."
 > قوله: {مَا يُمْسِكُهُنَّ} يجوزُ أَنْ تكونَ الجملةُ مستأنفةً، وأن تكونَ حالاً من الضمير في «يَقْبِضْنَ» قاله أبو البقاء، والأولُ هو الظاهرُ. وقرأ الزهري بتشديدِ السينِ.
+= His saying {none holds them up}: the sentence may be a new one, or a circumstantial clause from the pronoun in {yaqbiḍna}. Abū al-Baqāʾ said this, and the first is the apparent one. Al-Zuhrī read with a doubled sīn.
+~ Al-Samīn discusses why the verb "folding" is joined to the participle "spreading": the verb carries the sense of a participle. Both actions apply to the wings, and al-Zamakhsharī explains that spreading is the basic state of flight, expressed by a noun, while folding is an occasional, repeated action, expressed by a verb. "None holds them up" is most likely a new sentence.
 
 ### 20
 > قوله: {أَمَّن} : العامَّةُ بتشديد الميمِ على إدغامِ ميم «أم» في ميم «مَنْ»، و «أم» بمعنى بل؛ لأنَّ بعدها اسمَ استفهامٍ، وهو مبتدأٌ، خبرُه اسمُ الإِشارة.
+= His saying {amman} [{or who is it}]: the generality read with a doubled mīm, assimilating the mīm of {am} into the mīm of {man}. {Am} means bal [rather], because after it comes an interrogative noun, which is the subject, and its predicate is the demonstrative noun.
 > وقرأ طلحة بتخفيفِ الأولِ وتثقيل الثاني قال أبو الفضل: «معناه أهذا الذي هو جندٌ لكم أم الذي يَرْزُقكم» . و «يَنْصُرُكم» صفةٌ لجند.
+= Ṭalḥa read with the first lightened and the second doubled. Abū al-Faḍl said: "Its meaning is: is this the one who is an army for you, or the one who provides for you?" And {yanṣurukum} [{to aid you}] is an adjective of "army".
+~ "Or who is it" joins "rather" with the question "who", with a variant reading that turns it into a choice between two alternatives.
 
 ### 21
 > قوله: {إِنْ أَمْسَكَ} : شرطٌ جوابُه محذوفٌ للدلالةِ عليه أي: فَمَنْ يَرْزُقكم غيرُه؟
+= His saying {if He withheld}: a condition whose answer is omitted because it is indicated, that is: then who would provide for you other than Him?
 > وقدَّر الزمخشريُّ شرطاً بعد قولِه: «أمَّن هذا الذي هو جندٌ لكم، تقديرُه: إنْ أَرْسَلَ عليكم عذابَه. ولا حاجةَ له صناعةً.
+= Al-Zamakhsharī implied a condition after His saying "or who is it that is an army for you", its implication being: if He sent His punishment upon you. But grammatical craft has no need of it.
+~ The answer to "if He withheld His provision" is understood: who else would provide for you?
 
 ### 22
 > قوله: {مُكِبّاً} : حالِ مِنْ فاعلِ «يَمْشي». و «أَكَبَّ» مطاوعُ كَبَّه يقال: كَبَبتُه فَأَكَبَّ.
+= His saying {mukibban} [{fallen on his face}] is a circumstantial accusative from the doer of "walks". Akabba is the reflexive-resultative of kabbahu; one says: kababtuhu fa-akabba [I threw him on his face and he fell on it].
 > قال الزمخشري: «هو من الغرائبِ والشواذ ونحوُه: قَشَعَتِ الريحُ السَّحابَ فأَقْشَع، ولا شيءَ من بناءِ أَفْعلَ مطاوعاً، ولا يُتْقِنُ نحو هذا إلاَّ حَمَلَةُ كتابِ سيبويهِ، وإنما أكَبَّ، مِنْ بابِ أَنْفَضَ وأَلام، ومعناه: دَخَلَ في الكَبِّ وصار ذا كبٍّ، وكذلك أقْشَعَ السحابُ: دَخَلَ في القَشْعِ، ومطاوعُ كَبَّ وقَشَع انكبَّ وانْقَشَعَ» .
+= Al-Zamakhsharī said: "It is one of the strange and anomalous forms. Similar is: the wind cleared away (qashaʿat) the clouds, so they cleared (aqshaʿa). Nothing of the pattern afʿala is a resultative, and only those who have mastered the Book of Sībawayh get this kind of thing right. Akabba is rather of the class of anfaḍa and alāma, and its meaning is: he entered into falling on the face and became one in that state. Likewise aqshaʿa of the clouds: they entered into clearing. The resultatives of kabba and qashaʿa are inkabba and inqashaʿa."
 > قال الشيخ «:» ومُكِبّاً «حالٌ مِنْ» أكبَّ «وهو لا يتعدَّى، وكَبَّ متعدٍ قال تعالى: {فَكُبَّتْ وُجُوهُهُمْ فِي النار} [النمل: ٩٠] والهمزةُ للدخولِ في الشيءِ أو للصيرورةِ ومطاوعُ كَبَّ: انْكَبَّ. تقول: كَبَبْتُه فانكَبَّ.
+= The Shaykh said: "{Mukibban} is a circumstantial accusative from akabba, which is intransitive, whereas kabba is transitive. He Most High said: {so their faces will be overturned (kubbat) into the Fire} [al-Naml 27:90]. The hamza is for entering into the thing, or for coming to be so, and the resultative of kabba is inkabba. You say: kababtuhu fa-nkabba.
 > قال الزمخشري:» ولا شيءَ مِنْ بناءِ أَفْعَل «إلى قوله: كتاب سيبويه» انتهى، وهذا الرجلُ كثيرُ التبجُّح بكتاب سيبويهِ، وكم مِنْ نَصٍّ في كتابِ سيبويه عَمي بَصَرُه وبصيرتُه عنه، حتى إن الإِمامَ أبا الحجاج يوسفَ بن معزوزٍ صَنَّف كتاباً، يذكر فيه ما غَلِطَ الزمخشريُّ فيه وما جَهِله من كتاب سيبويه «. انتهى ما قاله الشيخُ.
+= Al-Zamakhsharī said: 'Nothing of the pattern afʿala' up to his words 'the Book of Sībawayh'." End quote. "This man boasts much about the Book of Sībawayh, yet how many a text in the Book of Sībawayh his sight and insight were blind to, so that the Imām Abū al-Ḥajjāj Yūsuf ibn Maʿzūz composed a book in which he mentions what al-Zamakhsharī got wrong in it and what he did not know of the Book of Sībawayh." Here ends what the Shaykh said.
 > وانظر إلى هذا الرجلِ: كيف أخَذَ كلامَه الذي أَسْلَفْتُه عنه، طَرَّزَ به عبارتَه حرفاً بحرف، ثم أخذ يُنْحي عليه بإساءةِ الأدب، جزاءَ ما لَقَّنه تِلك الكلماتِ الرائعةَ وجعله يقول: إن مطاوِعَ كَبَّ انْكَبَّ لا أكَبَّ وإن الهمزةَ في أكَبَّ للصيرورةِ، أو للدخولِ في الشيء، وبالله لو بَقِي دهرَه غيرَ مُلَقَّنٍ إياها لما قالها أبداً، ثم أخذ يذكُر عن إنسانٍ مع أبي القاسم كالسُّها مع القمر أنَّه غَلَّطه في نصوصِ كتابِ سيبويه، اللَّهُ أعلمُ بصحتِها.
-
+= Look at this man [Abū Ḥayyān]: how he took his [al-Zamakhsharī's] words which I quoted above and embroidered his own expression with them letter for letter, then set about attacking him with bad manners, as a reward for his having taught him those splendid words and made him say that the resultative of kabba is inkabba, not akabba, and that the hamza in akabba is for coming to be so or for entering into the thing. By Allah, had he remained all his life without being taught it, he would never have said it. Then he set about mentioning, from a person who beside Abū al-Qāsim [al-Zamakhsharī] is like the faint star al-Suhā beside the moon, that he faulted him on texts of the Book of Sībawayh, the soundness of which Allah knows best.
 > [قال الشاعر:] ٤٢٨٩ - وكم مِنْ عائبٍ قولاً صحيحاً … وآفَتُهُ من الفَهْمِ السَّقيمِ وعلى تقديرِ التسليمِ فالفاضلُ مَنْ عدَّتْ سَقَطاتُه.
+= [The poet said:] 4289 - "How many a fault-finder of a sound saying ... whose affliction is his own sick understanding." And even supposing this were granted, the man of merit is one whose slips can be counted.
 > وقوله: {أَمَّن يَمْشِي} هو المعادِلُ ل {أَفَمَن يَمْشِي مُكِبّاً}.
+= His saying {or he who walks} is the counterpart of {then is he who walks fallen on his face}.
 > وقال أبو البقاء: و» أَهْدَى «خبرُ» مَنْ يمشي «، وخبرُ» مَنْ «الثانيةِ محذوفٌ» يعني: أنَّ الأصلَ: أمَّنْ يمشي سويَّاً أَهْدى، ولا حاجة إلى ذلك، لأنَّ قولَه: «أزيدٌ قائمٌ أم عمروٌ» لا يُحتاج فيه من حيث الصناعةُ إلى حَذْفِ الخبرِ، بل تقولُ: هو معطوفٌ على «زيد» عَطْفَ المفرداتِ، ووحَّد الخبرَ لأنَّ «أم» لأحدِ الشيئين.
+= Abū al-Baqāʾ said: "{Ahdā} [{better guided}] is the predicate of 'he who walks', and the predicate of the second 'he who' is omitted", meaning that the underlying form is: or is he who walks upright better guided? But there is no need for that, because in the saying "Is Zayd standing, or ʿAmr?" grammatical craft does not require the omission of a predicate. Rather you say: it is conjoined to "Zayd" as single words are conjoined, and the predicate is singular because {am} is for one of the two things.
+~ Al-Samīn discusses the unusual form akabba, which is intransitive while kabba is transitive. He quotes al-Zamakhsharī, then Abū Ḥayyān's criticism of him, and sharply defends al-Zamakhsharī, saying Abū Ḥayyān borrowed his very words before attacking him. He also argues that no omitted predicate is needed in "or he who walks upright".
 
 ### 23
 > قوله: {قَلِيلاً} : نعتُ مصدرٍ محذوفٍ أو حالٌ من ضميرِ المصدرِ كما هو رَأْيُ سيبويه و «ما» مزيدةٌ أي: تَشْكرون قليلاً.
+= His saying {qalīlan} [{little}] is an adjective of an omitted verbal noun, or a circumstantial accusative from the pronoun of the verbal noun, as is Sībawayh's opinion; and {mā} is extra, that is: you give thanks a little.
 > والجملةُ من «تَشْكرون» : إمَّا مستأنفةٌ، وهو الظاهرُ، وإمَّا حالٌ مقدرةٌ لأنهم حالَ الجَعْلِ غيرُ شاكرين. والمرادُ بالقِلَّة/ العَدَمُ أو حقيقتُها.
+= The sentence "you give thanks" is either a new one, which is the apparent view, or a circumstantial clause of expected state, because at the time of the making they were not giving thanks. What is meant by littleness is non-existence, or its literal sense.
+~ "Little" describes the thanks given, and may mean literally little or none at all.
 
 ### 27
 > قوله: {رَأَوْهُ} : أي: الموعودَ أو العذابَ زُلْفَةً أي: قريباً، فهو حالٌ ولا بُدَّ مِن حَذْفِ مضافٍ أي: ذا زُلْفَةٍ، أو جُعِل نفسَ الزُّلْفَةِ مبالغةً.
+= His saying {raʾawhu} [{they see it}]: that is, what was promised, or the punishment. {Zulfatan} means near; it is a circumstantial accusative, and an omitted first term of a construct is necessary, that is: having nearness; or it was made nearness itself for emphasis.
 > وقيل: «زُلْفَةً» تقديرُه: مكاناً ذا زُلْفَةٍ فينتصِبُ انتصابَ المصدرِ.
-
+= It has been said: the implication of {zulfatan} is: in a place having nearness, so it takes the accusative as a verbal noun does.
 > قوله: {سِيئَتْ} الأصلُ: ساء أي: أحزنَ وجوهَهم العذابُ ورؤيتُه. ثم بُنِي للمفعول.
+= His saying {sīʾat} [{will be distressed}]: its origin is sāʾa, that is: the punishment and the sight of it grieved their faces. Then it was put into the passive.
 > و «ساء» هنا ليسَتْ المرادِفَةَ ل «بِئْسَ» كما عَرَفْتَه فميا تقدَّم غيرَ مرةٍ.
+= Sāʾa here is not the one synonymous with biʾsa [how bad], as you have learned more than once before.
 > وأَشَمَّ كسرةَ السينِ الضمَّ نافعٌ وابنُ عامرٍ والكسائيُّ، كما فعلوا ذلك في {سياء بِهِمْ} [هود: ٧٧] في هود، وقد تقدَّم، والباقون بإخلاصِ الكسرِ، وقد تقدَّم في أولِ البقرةِ تحقيقُ هذا وتصريفُه، وأنَّ فيه لغاتٍ، عند قوله: {وَإِذَا قِيلَ لَهُمْ} [البقرة: ١١].
-
+= Nāfiʿ, Ibn ʿĀmir and al-Kisāʾī gave the kasra of the sīn a tinge of ḍamma (ishmām), as they did with {sīʾa bihim} [Hūd 11:77] in Hūd, which has preceded; the rest pronounce a pure kasra. The verification of this and its morphology, and that there are dialect forms for it, has preceded at the beginning of al-Baqara, at His saying: {And when it is said to them} [al-Baqara 2:11].
 > قوله: {تَدَّعُونَ} العامَّةُ على تشديدِ الدالِ مفتوحةً.
+= His saying {taddaʿūn} [{you used to call for}]: the generality read with a doubled dāl with fatḥa.
 > فقيل: من الدَّعْوى أي: تَدَّعُون أنه لا جنةَ ولا نارَ، قاله الحسن. وقيل: من الدعاءِ أي: تَطْلبونه وتستعجلونه.
+= It has been said: it is from daʿwā [claim], that is: you used to claim that there is no Paradise and no Fire; al-Ḥasan said this. It has also been said: it is from duʿāʾ [calling], that is: you used to ask for it and seek to hasten it.
 > وقرأ الحسن وقتادة وأبو رجاء والضحاك ويعقوبُ وأبو زيدٍ وابنُ أبي عبلةَ ونافعٌ في روايةِ الأصمعيِّ بسكونِ الدالِ، وهي مؤيِّدَةٌ للقولِ: إنَّها من الدعاء في قراءةِ العامَّة.
+= Al-Ḥasan, Qatāda, Abū Rajāʾ, al-Ḍaḥḥāk, Yaʿqūb, Abū Zayd, Ibn Abī ʿAbla, and Nāfiʿ in the transmission of al-Aṣmaʿī, read with a sukūn on the dāl. This supports the view that in the reading of the generality it is from calling.
+~ When they see the promised punishment close at hand, their faces will show distress. Al-Samīn explains the grammar of "near" and of the passive verb, with its readings, and notes that "you used to call for" may mean claiming or asking to hasten it, the lightened reading supporting the latter.
 
 ### 29
 > قوله: {آمَنَّا بِهِ وَعَلَيْهِ تَوَكَّلْنَا} : تقدَّم: لِمَ أُخِّر متعلَّقُ الإِيمانِ، وقُدِّمَ مُتَعَلَّقُ التوكلِ؟ وأنَّ التقديمَ يُفيدُ الاختصاصَ.
+= His saying {we have believed in Him, and upon Him we have relied}: it has preceded why what is connected to faith was placed after it, while what is connected to reliance was placed before it, and that fronting conveys exclusivity.
 > وقرأ الكسائيُّ «فسيَعْلمون» بياءِ الغَيْبة نظراً إلى قَولِه: «الكافرين».
+= Al-Kisāʾī read "fa-sa-yaʿlamūn" [they will know] with the yāʾ of the third person, in view of His saying "the disbelievers".
 > والباقون بالخطاب: إمَّا على الوعيدِ، وإمَّا على الالتفاتِ من الغَيْبة المرادةِ في قراءةِ الكسائيِّ.
+= The rest read in the second person, either as a threat or as a shift (iltifāt) from the third person intended in al-Kisāʾī's reading.
+~ Placing "upon Him" first shows that reliance is on Him alone. "You will know" is also read "they will know".
 
 ### 30
 > قوله: {غَوْراً} : خبرُ «أصبح» وجَوَّز أبو البقاء أَنْ يكونَ حالاً على تمامِ «أصبح»، ولكنه استبعَده، وحكى أنه قُرىء «غُؤْوْراً» بضم الغينِ وهمزةٍ مضمومةٍ، ثم واوٍ ساكنةٍ على فُعُول، وجَعَلَ الهمزةَ منقبلةَ عن واوٍ مضمومةٍ.
+= His saying {ghawran} [{sunken into the earth}] is the predicate of {aṣbaḥa} [{became}]. Abū al-Baqāʾ allowed that it be a circumstantial accusative with {aṣbaḥa} as a complete verb, but he considered it unlikely. He reported that it was read "ghuʾūran", with a ḍamma on the ghayn and a hamza with ḍamma, then a vowelless wāw, on the pattern fuʿūl, and he took the hamza to be changed from a wāw with ḍamma.
+~ "Sunken" is the predicate of "became", with a rare variant reading ghuʾūran.
 

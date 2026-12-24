@@ -1,639 +1,755 @@
 ### 1
 > صفحة ٤٦
-
+= Page 46
 > (سُورَةُ المُلْكِ)
-
+= (Sūrat al-Mulk)
 > ثَلاثُونَ آيَةً مَكِّيَّةٌ
-
+= Thirty verses, Meccan.
 > بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ {تَبارَكَ الَّذِي بِيَدِهِ المُلْكُ وهو عَلى كُلِّ شَيْءٍ قَدِيرٌ} (سُورَةُ المُلْكِ) وتُسَمّى المُنْجِيَةُ؛ لِأنَّها تُنْجِي قارِئَها مِن عَذابِ القَبْرِ، وعَنِ ابْنِ عَبّاسٍ أنَّهُ كانَ يُسَمِّيها المُجادِلَةَ؛ لِأنَّها تُجادِلُ عَنْ قارِئِها في القَبْرِ، وهي ثَلاثُونَ آيَةً مَكِّيَّةٌ.
-
+= In the name of Allah, the Most Merciful, the Especially Merciful. {Blessed is He in Whose hand is the dominion, and He has power over all things} (Sūrat al-Mulk). It is also called al-Munjiya (the Rescuer), because it rescues its reciter from the punishment of the grave. It is reported from Ibn ʿAbbās that he used to call it al-Mujādila (the Pleader), because it pleads on behalf of its reciter in the grave. It consists of thirty verses and is Meccan.
 > بسم الله الرحمن الرحيم
-
+= In the name of Allah, the Most Merciful, the Especially Merciful.
 > {تَبارَكَ الَّذِي بِيَدِهِ المُلْكُ وهو عَلى كُلِّ شَيْءٍ قَدِيرٌ}
-
+= {Blessed is He in Whose hand is the dominion, and He has power over all things}
 > أمّا قَوْلُهُ: {تَبارَكَ} فَقَدْ فَسَّرْناهُ في أوَّلِ سُورَةِ الفُرْقانِ، وأمّا قَوْلُهُ: {بِيَدِهِ المُلْكُ} فاعْلَمْ أنَّ هَذِهِ اللَّفْظَةَ إنَّما تُسْتَعْمَلُ لِتَأْكِيدِ كَوْنِهِ تَعالى مَلِكًا ومالِكًا، كَما يُقالُ: بِيَدِ فُلانٍ الأمْرُ والنَّهْيُ والحَلُّ والعَقْدُ ولا مَدْخَلَ لِلْجارِحَةِ في ذَلِكَ.
+= As for His saying: {Blessed is He}, we have already explained it at the beginning of Sūrat al-Furqān. As for His saying: {in Whose hand is the dominion}, know that this expression is used only to emphasise that He, the Exalted, is King and Owner, as one says: "In the hand of so-and-so are command and prohibition, loosing and binding," and the bodily limb has no part in that.
 > قالَ صاحِبُ ”الكَشّافِ“: بِيَدِهِ المُلْكُ عَلى كُلِّ مَوْجُودٍ، وهو عَلى كُلِّ ما لَمْ يُوجَدْ مِنَ المُمْكَناتِ قَدِيرٌ، وقَوْلُهُ: {وهُوَ عَلى كُلِّ شَيْءٍ قَدِيرٌ} فِيهِ مَسائِلُ:
-
+= The author of "al-Kashshāf" said: In His hand is the dominion over everything that exists, and He has power over every possible thing that has not yet come into existence. His saying {and He has power over all things} involves several questions:
 > المَسْألَةُ الأُولى: هَذِهِ الآيَةُ احْتَجَّ بِها مَن زَعَمَ أنَّ المَعْدُومَ شَيْءٌ، فَقالَ: قَوْلُهُ {وهُوَ عَلى كُلِّ شَيْءٍ قَدِيرٌ} يَقْتَضِي كَوْنَ مَقْدُورِهِ شَيْئًا، فَذَلِكَ الشَّيْءُ الَّذِي هو مَقْدُورُ اللَّهِ تَعالى، إمّا أنْ يَكُونَ مَوْجُودًا أوْ مَعْدُومًا، لا جائِزَ أنْ يَكُونَ مَوْجُودًا، لِأنَّهُ لَوْ كانَ قادِرًا عَلى المَوْجُودِ، لَكانَ إمّا أنْ يَكُونَ قادِرًا عَلى إيجادِهِ وهو مُحالٌ؛ لِأنَّ إيجادَ المَوْجُودِ مُحالٌ،
+= The first question: This verse was used as an argument by those who claim that the non-existent is a "thing" (shayʾ). They said: His saying {and He has power over all things} requires that the object of His power be a thing. That thing which is the object of the power of Allah the Exalted is either existent or non-existent. It cannot be existent, because if He had power over the existent, then either He would have power to bring it into existence, which is impossible, since bringing the existent into existence is impossible,
 > وإمّا أنْ يَكُونَ قادِرًا عَلى إعْدامِهِ وهو مُحالٌ، لِاسْتِحالَةِ وُقُوعِ الإعْدامِ بِالفاعِلِ، وذَلِكَ لِأنَّ القُدْرَةَ صِفَةٌ مُؤَثِّرَةٌ فَلا بُدَّ لَها مِن تَأْثِيرٍ، والعَدَمُ نَفْيٌ مَحْضٌ، فَيَسْتَحِيلُ جَعْلُ العَدَمِ أثَرَ القُدْرَةِ، فَيَسْتَحِيلُ وُقُوعُ الإعْدامِ بِالفاعِلِ فَثَبَتَ أنَّ الشَّيْءَ الَّذِي هو مَقْدُورُ اللَّهِ لَيْسَ بِمَوْجُودٍ، فَوَجَبَ أنْ يَكُونَ مَعْدُومًا، فَلَزِمَ أنْ يَكُونَ ذَلِكَ المَعْدُومُ شَيْئًا،
+= or He would have power to annihilate it, which is impossible, because it is impossible for annihilation to be brought about by an agent. This is because power is an effective attribute, so it must have an effect, whereas non-existence is pure negation; so it is impossible to make non-existence the effect of power, and hence it is impossible for annihilation to be brought about by an agent. It is thus established that the thing which is the object of Allah's power is not existent, so it must be non-existent, and it follows that this non-existent is a thing.
 > واحْتَجَّ أصْحابُنا النّافُونَ لِكَوْنِ المَعْدُومِ شَيْئًا بِهَذِهِ الآيَةِ، فَقالُوا: لا شَكَّ أنَّ الجَوْهَرَ مِن حَيْثُ إنَّهُ جَوْهَرٌ شَيْءٌ، والسَّوادَ مِن حَيْثُ هو سَوادٌ شَيْءٌ، واللَّهُ قادِرٌ عَلى كُلِّ شَيْءٍ.
+= Our companions, who deny that the non-existent is a thing, also argued from this verse. They said: There is no doubt that substance (jawhar), inasmuch as it is substance, is a thing, and that blackness, inasmuch as it is blackness, is a thing, and Allah has power over all things.
 > فَبِمُقْتَضى هَذِهِ الآيَةِ يَلْزَمُ أنْ يَكُونَ قادِرًا عَلى الجَوْهَرِ مِن حَيْثُ إنَّهُ جَوْهَرٌ، وعَلى السَّوادِ مِن حَيْثُ هو سَوادٌ، وإذا كانَ
-
+= So by what this verse requires, it follows that He has power over substance inasmuch as it is substance, and over blackness inasmuch as it is blackness. And if it is
 > صفحة ٤٧
-
+= Page 47
 > كَذَلِكَ كانَ كَوْنُ الجَوْهَرِ جَوْهَرًا، والسَّوادِ سَوادًا واقِعًا بِالفاعِلِ، والفاعِلُ المُخْتارُ لا بُدَّ وأنْ يَكُونَ مُتَقَدِّمًا عَلى فِعْلِهِ، فَإذًا وُجُودُ اللَّهِ وذاتِهِ مُتَقَدِّمٌ عَلى كَوْنِ الجَوْهَرِ جَوْهَرًا، أوِ السَّوادِ سَوادًا، فَيَلْزَمُ أنْ لا يَكُونَ المَعْدُومُ شَيْئًا وهو المَطْلُوبُ، ثُمَّ أجابُوا عَنْ شُبْهَةِ الخَصْمِ بِأنّا لا نُسَلِّمُ أنَّ الإعْدامَ لا يَقَعُ بِالفاعِلِ، ولَئِنْ سَلَّمْنا ذَلِكَ،
+= so, then substance's being substance and blackness's being blackness come about through the agent, and a freely choosing agent must necessarily precede his act. Therefore the existence of Allah and His essence precede the substance's being substance, or the blackness's being blackness; so it follows that the non-existent is not a thing, which is what was to be proved. Then they answered the opponent's objection by saying: We do not concede that annihilation cannot be brought about by an agent. And even if we were to concede that,
 > لَكِنْ لِمَ يَجُوزُ أنْ يُقالَ: المَقْدُورُ الَّذِي هو مَعْدُومٌ سُمِّيَ شَيْئًا؛ لِأجْلِ أنَّهُ سَيَصِيرُ شَيْئًا ؟
+= why should it not be said: the object of power which is non-existent has been called a "thing" because it is going to become a thing?
 > وهَذا وإنْ كانَ مَجازًا إلّا أنَّهُ يَجِبُ المَصِيرُ إلَيْهِ؛ لِقِيامِ سائِرِ الدَّلائِلِ الدّالَّةِ عَلى أنَّ المَعْدُومَ لَيْسَ بِشَيْءٍ.
-
+= Although this is figurative usage, it is necessary to adopt it, because all the other proofs indicating that the non-existent is not a thing stand established.
 > المَسْألَةُ الثّانِيَةُ: زَعَمَ القاضِي أبُو بَكْرٍ في أحَدِ قَوْلَيْهِ أنَّ إعْدامَ الأجْسامِ إنَّما يَقَعُ بِالفاعِلِ، وهَذا اخْتِيارُ أبِي الحَسَنِ الخَيّاطِ مِنَ المُعْتَزِلَةِ، ومَحْمُودٍ الخَوارِزْمِيِّ، وزَعَمَ الجُمْهُورُ مِنّا ومِنَ المُعْتَزِلَةِ أنَّهُ يَسْتَحِيلُ وُقُوعُ الإعْدامِ بِالفاعِلِ، احْتَجَّ القاضِي بِأنَّ المَوْجُوداتِ أشْياءُ، واللَّهُ عَلى كُلِّ شَيْءٍ قَدِيرٌ، فَهو إذًا قادِرٌ عَلى المَوْجُوداتِ،
+= The second question: The Qāḍī Abū Bakr held, in one of his two opinions, that the annihilation of bodies is brought about by an agent. This was also the choice of Abū al-Ḥasan al-Khayyāṭ of the Muʿtazila, and of Maḥmūd al-Khwārizmī. The majority of us and of the Muʿtazila held that it is impossible for annihilation to be brought about by an agent. The Qāḍī argued that existing beings are things, and Allah has power over all things; therefore He has power over existing beings.
 > فَإمّا أنْ يَكُونَ قادِرًا عَلى إيجادِها وهو مُحالٌ؛ لِأنَّ إيجادَ المَوْجُودِ مُحالٌ، أوْ عَلى إعْدامِها، وذَلِكَ يَقْتَضِي إمْكانَ وُقُوعِ الإعْدامِ بِالفاعِلِ.
-
+= So either He has power to bring them into existence, which is impossible, since bringing the existent into existence is impossible, or to annihilate them, and that entails the possibility of annihilation being brought about by an agent.
 > المَسْألَةُ الثّالِثَةُ: زَعَمَ الكَعْبِيُّ أنَّهُ تَعالى غَيْرُ قادِرٍ عَلى مِثْلِ مَقْدُورِ العَبْدِ، وزَعَمَ أبُو عَلِيٍّ وأبُو هاشِمٍ أنَّهُ تَعالى غَيْرُ قادِرٍ عَلى مَقْدُورِ العَبْدِ، وقالَ أصْحابُنا: إنَّهُ تَعالى قادِرٌ عَلى مِثْلِ مَقْدُورِ العَبْدِ وعَلى غَيْرِ مَقْدُورِهِ، واحْتَجُّوا عَلَيْهِ بِأنَّ عَيْنَ مَقْدُورِ العَبْدِ ومِثْلَ مَقْدُورِهِ شَيْءٌ، واللَّهُ عَلى كُلِّ شَيْءٍ قَدِيرٌ، فَثَبَتَ بِهَذا صِحَّةُ وُجُودِ مَقْدُورٍ واحِدٍ بَيْنَ قادِرَيْنِ.
-
+= The third question: al-Kaʿbī claimed that the Exalted has no power over the like of what is within the servant's power. Abū ʿAlī and Abū Hāshim claimed that the Exalted has no power over what is within the servant's power. Our companions said: The Exalted has power over the like of what is within the servant's power and over what is not within his power. They argued for this that both the very thing that is within the servant's power and the like of it are things, and Allah has power over all things. By this is established the validity of there being a single object of power shared between two possessors of power.
 > المَسْألَةُ الرّابِعَةُ: زَعَمَ أصْحابُنا أنَّهُ لا مُؤَثِّرَ إلّا قُدْرَةُ اللَّهِ تَعالى، وأبْطَلُوا القَوْلَ بِالطَّبائِعِ عَلى ما يَقُولُهُ الفَلاسِفَةُ، وأبْطَلُوا القَوْلَ بِالمُتَوَلِّداتِ عَلى ما يَقُولُهُ المُعْتَزِلَةُ، وأبْطَلُوا القَوْلَ بِكَوْنِ العَبْدِ مُوجِدًا لِأفْعالِ نَفْسِهِ، واحْتَجُّوا عَلى الكُلِّ بِأنَّ الآيَةَ دالَّةٌ عَلى أنَّهُ تَعالى قادِرٌ عَلى كُلِّ شَيْءٍ،
+= The fourth question: Our companions held that nothing is effective except the power of Allah the Exalted. They refuted the doctrine of natures, as the philosophers hold it; they refuted the doctrine of generated effects (mutawallidāt), as the Muʿtazila hold it; and they refuted the doctrine that the servant is the originator of his own acts. They argued against all of these that the verse indicates that the Exalted has power over all things;
 > فَلَوْ وقَعَ شَيْءٌ مِنَ المُمْكِناتِ لا بِقُدْرَةِ اللَّهِ بَلْ بِشَيْءٍ آخَرَ، لَكانَ ذَلِكَ الآخَرُ قَدْ مَنَعَ قُدْرَةَ اللَّهِ عَنِ التَّأْثِيرِ فِيما كانَ مَقْدُورًا لَهُ وذَلِكَ مُحالٌ؛ لِأنَّ ما سِوى اللَّهِ مُمْكِنٌ مُحْدَثٌ، فَيَكُونُ أضْعَفَ قُوَّةً مِن قُدْرَةِ اللَّهِ، والأضْعَفُ لا يُمْكِنُ أنْ يَدْفَعَ الأقْوى.
-
+= so if any possible thing were to occur not by the power of Allah but by something else, then that other thing would have prevented the power of Allah from having effect on what was within His power, and that is impossible, because everything other than Allah is contingent and originated, so it is weaker in strength than the power of Allah, and the weaker cannot repel the stronger.
 > المَسْألَةُ الخامِسَةُ: هَذِهِ الآيَةُ دالَّةٌ عَلى أنَّ الإلَهَ تَعالى واحِدٌ؛ لِأنّا لَوْ قَدَّرْنا إلَهًا ثانِيًا، فَإمّا أنْ يَقْدِرَ عَلى إيجادِ شَيْءٍ أوْ لا يَقْدِرَ، فَإنْ لَمْ يَقْدِرْ ألْبَتَّةَ عَلى إيجادِ شَيْءٍ أصْلًا لَمْ يَكُنْ إلَهًا، وإنْ قَدَرَ كانَ مَقْدُورُ ذَلِكَ الإلَهِ الثّانِي شَيْئًا،
+= The fifth question: This verse indicates that the exalted Allah is one. For if we supposed a second god, then either he would be able to bring something into existence or he would not. If he were not able to bring anything at all into existence, he would not be a god; and if he were able, the object of that second god's power would be a thing,
 > فَيَلْزَمُ كَوْنُهُ مَقْدُورًا لِلْإلَهِ الأوَّلِ؛ لِقَوْلِهِ: {وهُوَ عَلى كُلِّ شَيْءٍ قَدِيرٌ} فَيَلْزَمُ وُقُوعُ مَخْلُوقٍ بَيْنَ خالِقَيْنِ وهو مُحالٌ؛ لِأنَّهُ إذا كانَ واحِدٌ مِنهُما مُسْتَقِلًّا بِالإيجادِ، يَلْزَمُ أنْ يَسْتَغْنِيَ بِكُلِّ واحِدٍ مِنهُما عَنْ كُلِّ واحِدٍ مِنهُما، فَيَكُونُ مُحْتاجًا إلَيْهِما، وغَنِيًّا عَنْهُما، وذَلِكَ مُحالٌ.
-
+= so it would follow that it is within the power of the first Allah, because of His saying: {and He has power over all things}. Then it would follow that one created being arises between two creators, which is impossible; for if each one of them is independent in bringing it into existence, it follows that because of each one of them it can do without each one of them, so that it would be both in need of the two and free of need of them, and that is impossible.
 > المَسْألَةُ السّادِسَةُ: احْتَجَّ جَهْمٌ بِهَذِهِ الآيَةِ عَلى أنَّهُ تَعالى لَيْسَ بِشَيْءٍ فَقالَ: لَوْ كانَ شَيْئًا لَكانَ قادِرًا عَلى نَفْسِهِ لِقَوْلِهِ: {وهُوَ عَلى كُلِّ شَيْءٍ قَدِيرٌ} لَكِنَّ كَوْنَهُ قادِرًا عَلى نَفْسِهِ مُحالٌ، فَيَمْتَنِعُ كَوْنُهُ شَيْئًا، وقالَ أصْحابُنا: لَمّا دَلَّ قَوْلُهُ: {قُلْ أيُّ شَيْءٍ أكْبَرُ شَهادَةً قُلِ اللَّهُ شَهِيدٌ} (الأنْعامِ: ١٩) عَلى أنَّهُ تَعالى شَيْءٌ وجَبَ تَخْصِيصُ هَذا العُمُومِ،
+= The sixth question: Jahm argued from this verse that the Exalted is not a "thing". He said: If He were a thing, He would have power over Himself, because of His saying: {and He has power over all things}. But His having power over Himself is impossible, so it cannot be that He is a thing. Our companions said: Since His saying: {Say: What thing is greatest in testimony? Say: Allah is witness} [al-Anʿām 6:19] indicates that the Exalted is a thing, this general statement must be restricted.
 > فَإذًا هَذِهِ الآيَةُ قَدْ دَلَّتْ عَلى أنَّ العامَّ المَخْصُوصَ وارِدٌ في كِتابِ اللَّهِ تَعالى، ودَلَّتْ عَلى أنَّ تَخْصِيصَ العامِّ بِدَلِيلِ العَقْلِ جائِزٌ بَلْ واقِعٌ.
-
+= So this verse indicates that the restricted general expression (al-ʿāmm al-makhṣūṣ) occurs in the Book of Allah the Exalted, and it indicates that restricting a general expression by rational proof is permissible, and indeed has actually occurred.
 > المَسْألَةُ السّابِعَةُ: زَعَمَ جُمْهُورُ المُعْتَزِلَةِ أنَّ اللَّهَ تَعالى قادِرٌ عَلى خَلْقِ الكَذِبِ والجَهْلِ والعَبَثِ والظُّلْمِ،
-
+= The seventh question: The majority of the Muʿtazila claimed that Allah the Exalted has power to create falsehood, ignorance, futility and injustice,
 > صفحة ٤٨
-
+= Page 48
 > وزَعَمَ النَّظّامُ أنَّهُ غَيْرُ قادِرٍ عَلَيْهِ، واحْتَجَّ الجُمْهُورُ بِأنَّ الجَهْلَ والكَذِبَ أشْياءُ {واللَّهُ عَلى كُلِّ شَيْءٍ قَدِيرٌ} فَوَجَبَ كَوْنُهُ تَعالى قادِرًا عَلَيْها.
-
+= while al-Naẓẓām claimed that He has no power over that. The majority argued that ignorance and falsehood are things, {and Allah has power over all things}, so the Exalted must have power over them.
 > المَسْألَةُ الثّامِنَةُ: احْتَجَّ أهْلُ التَّوْحِيدِ عَلى أنَّهُ تَعالى مُنَزَّهٌ عَنِ الحَيِّزِ والجِهَةِ، فَإنَّهُ تَعالى لَوْ حَصَلَ في حَيِّزٍ دُونَ حَيِّزٍ لَكانَ ذَلِكَ الحَيِّزُ الَّذِي حَكَمَ بِحُصُولِهِ فِيهِ مُتَمَيِّزًا عَنِ الحَيِّزِ الَّذِي حَكَمَ بِأنَّهُ غَيْرُ حاصِلٍ فِيهِ؛ إذْ لَوْ لَمْ يَتَمَيَّزْ أحَدُ الحَيِّزَيْنِ عَنِ الآخَرِ لاسْتَحالَ الحُكْمُ بِأنَّهُ تَعالى حَصَلَ فِيهِ ولَمْ يَحْصُلْ في الآخَرِ،
+= The eighth question: The people of tawḥīd argued from it that the Exalted is free of occupying space (ḥayyiz) and direction. For if the Exalted were located in one space and not in another, then the space in which He was judged to be located would be distinct from the space in which He was judged not to be located; for if one of the two spaces were not distinct from the other, it would be impossible to judge that the Exalted is located in the one and not located in the other.
 > ثُمَّ إنَّ امْتِيازَ أحَدِ الحَيِّزَيْنِ عَنِ الآخَرِ في نَفْسِهِ يَقْتَضِي كَوْنَ الحَيِّزِ أمْرًا مَوْجُودًا؛ لِأنَّ العَدَمَ المَحْضَ يَمْتَنِعُ أنْ يَكُونَ مُشارًا إلَيْهِ بِالحِسِّ، وأنْ يَكُونَ بَعْضُهُ مُتَمَيِّزًا عَنِ البَعْضِ في الحِسِّ، وأنْ يَكُونَ مَقْصِدًا لِلْمُتَحَرِّكِ، فَإذَنْ لَوْ كانَ اللَّهُ تَعالى حاصِلًا في حَيِّزٍ لَكانَ ذَلِكَ الحَيِّزُ مَوْجُودًا،
+= Then the distinctness of one of the two spaces from the other in itself requires that space be an existing thing, because pure non-existence cannot be pointed to by the senses, nor can one part of it be distinct from another to the senses, nor can it be the destination of a moving body. So if Allah the Exalted were located in a space, that space would be existent;
 > ولَوْ كانَ ذَلِكَ الحَيِّزُ مَوْجُودًا لَكانَ شَيْئًا ولَكانَ مَقْدُورًا لِلَّهِ؛ لِقَوْلِهِ تَعالى: {وهُوَ عَلى كُلِّ شَيْءٍ قَدِيرٌ} وإذا كانَ تَحَقُّقُ ذَلِكَ الحَيِّزِ بِقُدْرَةِ اللَّهِ وبِإيجادِهِ، فَيَلْزَمُ أنْ يَكُونَ اللَّهُ مُتَقَدِّمًا في الوُجُودِ عَلى تَحَقُّقِ ذَلِكَ الحَيِّزِ، ومَتى كانَ كَذَلِكَ كانَ وُجُودُ اللَّهِ في الأزَلِ مُحَقَّقًا مِن غَيْرِ حَيِّزٍ ولَهُ جِهَةٌ أصْلًا، والأزَلِيُّ لا يَزُولُ ألْبَتَّةَ،
+= and if that space were existent, it would be a thing and would be within the power of Allah, because of His saying, Exalted is He: {and He has power over all things}. And if the realisation of that space is by the power of Allah and by His bringing it into existence, it follows that Allah precedes in existence the realisation of that space. Whenever that is so, the existence of Allah in pre-eternity was realised without any space or any direction for Him at all, and that which is pre-eternal never ceases.
 > فَثَبَتَ أنَّهُ تَعالى مُنَزَّهٌ عَنِ الحَيِّزِ والمَكانِ أزَلًا وأبَدًا.
-
+= It is thus established that the Exalted is free of space and place, from pre-eternity and forever.
 > المَسْألَةُ التّاسِعَةُ: أنَّهُ تَعالى قالَ أوَّلًا: {بِيَدِهِ المُلْكُ} ثُمَّ قالَ بَعْدَهُ: {وهُوَ عَلى كُلِّ شَيْءٍ قَدِيرٌ} وهَذا مُشْعِرٌ بِأنَّهُ إنَّما يَكُونُ بِيَدِهِ المُلْكُ لَوْ ثَبَتَ أنَّهُ عَلى كُلِّ شَيْءٍ قَدِيرٌ، وهَذا هو الَّذِي يَقُولُهُ أصْحابُنا مِن أنَّهُ لَوْ وقَعَ مُرادُ العَبْدِ ولا يَقَعُ مُرادُ اللَّهِ، لَكانَ ذَلِكَ مُشْعِرًا بِالعَجْزِ والضَّعْفِ، وبِأنْ لا يَكُونَ مالِكَ المُلْكِ عَلى الإطْلاقِ،
+= The ninth question: The Exalted first said: {in Whose hand is the dominion}, and then after it said: {and He has power over all things}. This indicates that the dominion is in His hand only if it is established that He has power over all things. This is what our companions say, namely that if what the servant willed came about while what Allah willed did not, that would indicate incapacity and weakness, and that He is not the absolute Owner of the dominion.
 > فَدَلَّ ذَلِكَ عَلى أنَّهُ لَمّا كانَ مالِكَ المُلْكِ وجَبَ أنْ يَكُونَ قادِرًا عَلى جَمِيعِ الأشْياءِ.
-
+= So this indicates that since He is the Owner of the dominion, He must have power over all things.
 > المَسْألَةُ العاشِرَةُ: القَدِيرُ مُبالَغَةٌ في القادِرِ، فَلَمّا كانَ قَدِيرًا عَلى كُلِّ الأشْياءِ وجَبَ أنْ لا يَمْنَعَهُ ألْبَتَّةَ مانِعٌ عَنْ إيجادِ شَيْءٍ مِن مَقْدُوراتِهِ، وهَذا يَقْتَضِي أنْ لا يَجِبَ لِأحَدٍ عَلَيْهِ شَيْءٌ، وإلّا لَكانَ ذَلِكَ الوُجُوبُ مانِعًا لَهُ مِنَ التَّرْكِ وأنْ لا يَقْبُحَ مِنهُ شَيْءٌ وإلّا لَكانَ ذَلِكَ القُبْحُ مانِعًا لَهُ مِنَ الفِعْلِ، فَلا يَكُونُ كامِلًا في القُدْرَةِ، فَلا يَكُونُ قَدِيرًا، واللَّهُ أعْلَمُ.
+= The tenth question: "al-Qadīr" is an intensive form of "al-Qādir" (the Powerful). So since He is All-Powerful over all things, no preventer whatsoever can possibly prevent Him from bringing into existence any of the things within His power. This requires that nothing be obligatory upon Him towards anyone, otherwise that obligation would prevent Him from refraining; and that nothing be morally ugly coming from Him, otherwise that ugliness would prevent Him from acting, so that He would not be perfect in power and hence would not be All-Powerful. And Allah knows best.
+~ Al-Rāzī introduces Sūrat al-Mulk as a Meccan sura of thirty verses, also called the Rescuer and the Pleader because of its help to its reciter in the grave. He explains that "in His hand is the dominion" stresses Allah's kingship and ownership and does not imply a bodily limb. He then draws ten theological questions from "He has power over all things", covering whether the non-existent is a "thing", whether power can annihilate, Allah's power over the like of human acts, the denial of any effective cause besides Him, His oneness, and His being free of space and direction. He closes by saying that the intensive form "Qadīr" means nothing can hinder Him and nothing is obligatory upon Him.
 
 ### 2
 > قَوْلُهُ تَعالى: {الَّذِي خَلَقَ المَوْتَ والحَياةَ} فِيهِ مَسائِلُ:
-
+= His saying, Exalted is He: {Who created death and life} involves several questions:
 > لْمَسْألَةُ الأُولى: قالُوا: الحَياةُ هي الصِّفَةُ الَّتِي يَكُونُ المَوْصُوفُ بِها بِحَيْثُ يَصِحُّ أنْ يَعْلَمَ ويَقْدِرَ، واخْتَلَفُوا في المَوْتِ، فَقالَ قَوْمٌ: إنَّهُ عِبارَةٌ عَنْ عَدَمِ هَذِهِ الصِّفَةِ، وقالَ أصْحابُنا: إنَّهُ صِفَةٌ وُجُودِيَّةٌ مُضادَّةٌ لِلْحَياةِ، واحْتَجُّوا عَلى قَوْلِهِمْ بِأنَّهُ تَعالى قالَ: {الَّذِي خَلَقَ المَوْتَ} والعَدَمُ لا يَكُونُ مَخْلُوقًا، هَذا هو التَّحْقِيقُ،
+= The first question: They said: Life is the attribute by which the one possessing it is such that it is possible for him to know and to have power. They differed about death. Some said: It is an expression for the absence of this attribute. Our companions said: It is an existential attribute contrary to life. They argued for their view from the fact that the Exalted said: {Who created death}, and non-existence cannot be created. This is the verified position.
 > ورَوى الكَلْبِيُّ بِإسْنادِهِ عَنِ ابْنِ عَبّاسٍ أنَّ اللَّهَ تَعالى خَلَقَ المَوْتَ في صُورَةِ كَبْشٍ أمْلَحَ لا يَمُرُّ بِشَيْءٍ، ولا يَجِدُ رائِحَتَهُ شَيْءٌ إلّا ماتَ، وخَلَقَ الحَياةَ في صُورَةِ فارِسٍ يَلْقاهُ فَوْقَ الحِمارِ ودُونَ البَغْلِ، لا تَمُرُّ بِشَيْءٍ ولا يَجِدُ رِيحَتَها شَيْءٌ إلّا حَيِيَ.
+= Al-Kalbī narrated with his chain from Ibn ʿAbbās that Allah the Exalted created death in the form of a black-and-white ram: it does not pass by anything, and nothing perceives its smell, without dying. And He created life in the form of a piebald mare, larger than a donkey and smaller than a mule: it does not pass by anything, and nothing perceives its smell, without coming to life.
 > واعْلَمْ أنَّ هَذا لا بُدَّ وأنْ يَكُونَ مَقُولًا عَلى سَبِيلِ التَّمْثِيلِ والتَّصْوِيرِ، وإلّا فالتَّحْقِيقُ هو الَّذِي ذَكَرْناهُ.
-
+= Know that this must have been said by way of representation and depiction; otherwise the verified position is what we have mentioned.
 > المَسْألَةُ الثّانِيَةُ: إنَّما قَدَّمَ ذِكْرَ المَوْتِ عَلى ذِكْرِ الحَياةِ مَعَ أنَّ الحَياةَ مُقَدَّمَةٌ عَلى المَوْتِ لِوُجُوهٍ:
-
+= The second question: He mentioned death before life, although life comes before death, for several reasons:
 > أحَدُها: قالَ مُقاتِلٌ: يَعْنِي بِالمَوْتِ نُطْفَةً وعَلَقَةً ومُضْغَةً والحَياةُ نَفْخُ الرُّوحِ.
-
+= The first: Muqātil said: By death He means the drop of fluid, the clinging clot and the lump of flesh, and life is the breathing in of the spirit.
 > وثانِيها: رَوى عَطاءٌ عَنِ ابْنِ عَبّاسٍ قالَ: يُرِيدُ
-
+= The second: ʿAṭāʾ narrated from Ibn ʿAbbās, who said: He means
 > صفحة ٤٩
-
+= Page 49
 > المَوْتَ في الدُّنْيا، والحَياةَ في الآخِرَةِ دارِ الحَيَوانِ.
-
+= death in this world, and life in the Hereafter, the abode of true life.
 > وثالِثُها: أنَّهُ رُوِيَ عَنِ النَّبِيِّ ﷺ: ”«أنَّ مُنادِيًا يُنادِي يَوْمَ القِيامَةِ: يا أهْلَ الجَنَّةِ، فَيَعْلَمُونَ أنَّهُ مِن قِبَلِ اللَّهِ عَزَّ وجَلَّ فَيَقُولُونَ: لَبَّيْكَ رَبَّنا وسَعْدَيْكَ، فَيَقُولُ: هَلْ وجَدْتُمْ ما وعَدَ رَبُّكم حَقًّا ؟
+= The third: It is narrated from the Prophet ﷺ: "A caller will call out on the Day of Resurrection: 'O people of Paradise!' They will know that it is from Allah, Mighty and Majestic, and will say: 'At Your service, our Lord, and at Your pleasure.' He will say: 'Have you found what your Lord promised to be true?'
 > قالُوا: نَعَمْ، ثُمَّ يُؤْتى بِالمَوْتِ في صُورَةِ كَبْشٍ أمْلَحَ ويُذْبَحُ، ثُمَّ يُنادى: يا أهْلَ الجَنَّةِ خُلُودٌ بِلا مَوْتٍ، ويا أهْلَ النّارِ خُلُودٌ بِلا مَوْتٍ، فَيَزْدادُ أهْلُ الجَنَّةِ فَرَحًا إلى فَرَحٍ، ويَزْدادُ أهْلُ النّارِ حُزْنًا إلى حُزْنٍ» “ .
-
+= They will say: 'Yes.' Then death will be brought in the form of a black-and-white ram and slaughtered. Then it will be called out: 'O people of Paradise, eternity with no death! And O people of the Fire, eternity with no death!' So the people of Paradise will be increased in joy upon joy, and the people of the Fire will be increased in grief upon grief."
 > واعْلَمْ أنّا بَيَّنّا أنَّ المَوْتَ عَرَضٌ مِنَ الأعْراضِ كالسُّكُونِ والحَرَكَةِ، فَلا يَجُوزُ أنْ يَصِيرَ كَبْشًا بَلِ المُرادُ مِنهُ التَّمْثِيلُ لِيُعْلَمَ أنَّ في ذَلِكَ اليَوْمِ قَدِ انْقَضى أمْرُ المَوْتِ، فَظَهَرَ بِما ذَكَرْناهُ أنَّ أيّامَ المَوْتِ هي أيّامُ الدُّنْيا وهي مُنْقَضِيَةٌ،
+= Know that we have shown that death is one of the accidents, like rest and motion, so it cannot become a ram. Rather, what is meant by it is representation, so that it may be known that on that Day the matter of death has come to an end. So it is clear from what we have mentioned that the days of death are the days of this world, and they come to an end,
 > وأمّا أيّامُ الآخِرَةِ فَهي أيّامُ الحَياةِ وهي مُتَأخِّرَةٌ؛ فَلَمّا كانَتْ أيّامُ المَوْتِ مُتَقَدِّمَةً عَلى أيّامِ الحَياةِ لا جَرَمَ قَدَّمَ اللَّهُ ذِكْرَ المَوْتِ عَلى ذِكْرِ الحَياةِ.
-
+= while the days of the Hereafter are the days of life, and they come later. So since the days of death precede the days of life, Allah accordingly mentioned death before life.
 > ورابِعُها: إنَّما قَدَّمَ المَوْتَ عَلى الحَياةِ؛ لِأنَّ أقْوى النّاسِ داعِيًا إلى العَمَلِ مَن نَصَبَ مَوْتَهُ بَيْنَ عَيْنَيْهِ، فَقُدِّمَ لِأنَّهُ فِيما يَرْجِعُ إلى الغَرَضِ لَهُ أهَمُّ.
-
+= The fourth: He put death before life because the person with the strongest motive to act is the one who sets his death before his eyes. So it was put first because, as regards the purpose, it is the more important.
 > المَسْألَةُ الثّالِثَةُ: اعْلَمْ أنَّ الحَياةَ هي الأصْلُ في النِّعَمِ ولَوْلاها لَمْ يَتَنَعَّمْ أحَدٌ في الدُّنْيا وهي الأصْلُ أيْضًا في نِعَمِ الآخِرَةِ ولَوْلاها لَمْ يَثْبُتِ الثَّوابُ الدّائِمُ، والمَوْتُ أيْضًا نِعْمَةٌ عَلى ما شَرَحْنا الحالَ فِيهِ في مَواضِعَ مِن هَذا الكِتابِ، وكَيْفَ لا وهو الفاصِلُ بَيْنَ حالِ التَّكْلِيفِ وحالِ المُجازاةِ وهو نِعْمَةٌ مِن هَذا الوَجْهِ،
+= The third question: Know that life is the foundation of blessings; were it not for it, no one would enjoy anything in this world. It is also the foundation of the blessings of the Hereafter; were it not for it, everlasting reward would not be realised. Death too is a blessing, as we have explained in several places in this book. How could it not be, when it is what separates the state of moral obligation from the state of requital? It is a blessing in this respect.
 > قالَ عَلَيْهِ الصَّلاةُ والسَّلامُ: ”«أكْثِرُوا مِن ذِكْرِ هاذِمِ اللَّذّاتِ» “ وقالَ لِقَوْمٍ: ”«لَوْ أكْثَرْتُمْ ذِكْرَ هاذِمِ اللَّذّاتِ لَشَغَلَكم عَمّا أرى» “ «وسَألَ عَلَيْهِ الصَّلاةُ والسَّلامُ عَنْ رَجُلٍ فَأثْنَوْا عَلَيْهِ، فَقالَ: ”كَيْفَ ذِكْرُهُ المَوْتَ ؟ قالُوا: قَلِيلٌ، قالَ: فَلَيْسَ كَما تَقُولُونَ» “ .
-
+= He, upon him be blessing and peace, said: "Remember often the destroyer of pleasures." And he said to some people: "If you were to remember the destroyer of pleasures often, it would keep you too occupied for what I see." And he, upon him be blessing and peace, asked about a man, and they praised him. He said: "How is his remembrance of death?" They said: "Little." He said: "Then he is not as you say."
 > * قَوْلُهُ تَعالى: {لِيَبْلُوَكم أيُّكم أحْسَنُ عَمَلًا وهو العَزِيزُ الغَفُورُ} وفِيهِ مَسائِلُ:
-
+= * His saying, Exalted is He: {that He may test you as to which of you is best in deed, and He is the Almighty, the Most Forgiving}. It involves several questions:
 > المَسْألَةُ الأُولى: الِابْتِلاءُ هو التَّجْرِبَةُ والِامْتِحانُ حَتّى يَعْلَمَ أنَّهُ هَلْ يُطِيعُ أوْ يَعْصِي، وذَلِكَ في حَقِّ مَن وجَبَ أنْ يَكُونَ عالِمًا بِجَمِيعِ المَعْلُوماتِ أزَلًا وأبَدًا مُحالٌ، إلّا أنّا قَدْ حَقَّقْنا هَذِهِ المَسْألَةَ في تَأْوِيلِ قَوْلِهِ: {وإذِ ابْتَلى إبْراهِيمَ رَبُّهُ بِكَلِماتٍ} (البَقَرَةِ: ١٢٤) والحاصِلُ أنَّ الِابْتِلاءَ مِنَ اللَّهِ هو أنْ يُعامِلَ عَبْدَهُ مُعامَلَةً تُشْبِهُ (الِابْتِلاءَ) عَلى المُخْتَبَرِ.
-
+= The first question: Testing (ibtilāʾ) is trial and examination so that one may learn whether a person will obey or disobey. That is impossible in the case of One who must necessarily know all knowable things from pre-eternity and forever. However, we have verified this question in the interpretation of His saying: {And when his Lord tested Ibrāhīm with certain words} [al-Baqara 2:124]. The upshot is that testing from Allah means that He deals with His servant in a way that resembles (testing) of one who is being examined.
 > المَسْألَةُ الثّانِيَةُ: احْتَجَّ القائِلُونَ بِأنَّهُ تَعالى يَفْعَلُ الفِعْلَ لِغَرَضٍ بِقَوْلِهِ: (لِيَبْلُوَكم) قالُوا: هَذِهِ اللّامُ لِلْغَرَضِ، ونَظِيرُهُ قَوْلُهُ تَعالى: {إلّا لِيَعْبُدُونِ} (الذّارِياتِ: ٥٦) وجَوابُهُ أنَّ الفِعْلَ في نَفْسِهِ لَيْسَ بِابْتِلاءٍ إلّا أنَّهُ لَمّا أشْبَهَ الِابْتِلاءَ سُمِّيَ مَجازًا، فَكَذا هَهُنا، فَإنَّهُ يُشْبِهُ الغَرَضَ وإنْ لَمْ يَكُنْ في نَفْسِهِ غَرَضًا، فَذَكَرَ فِيهِ حَرْفَ الغَرَضِ.
-
+= The second question: Those who hold that the Exalted performs an act for a purpose argued from His saying: (that He may test you). They said: This lām is for purpose, and its parallel is His saying, Exalted is He: {except that they may worship Me} [al-Dhāriyāt 51:56]. The answer to it is that the act in itself is not a test, but since it resembled a test it was called so figuratively. So too here: it resembles a purpose even though it is not in itself a purpose, so the particle of purpose was used for it.
 > المَسْألَةُ الثّالِثَةُ: اعْلَمْ أنّا فَسَّرْنا المَوْتَ والحَياةَ بِالمَوْتِ حالَ كَوْنِهِ نُطْفَةً وعَلَقَةً ومُضْغَةً، والحَياةُ بَعْدَ ذَلِكَ.
+= The third question: Know that we have explained death and life as death being the state of his being a drop, a clot and a lump of flesh, and life being what comes after that.
 > فَوَجْهُ الِابْتِلاءِ عَلى هَذا الوَجْهِ أنْ يُعْلَمَ أنَّهُ تَعالى هو الَّذِي نَقَلَهُ مِنَ المَوْتِ إلى الحَياةِ، وكَما فَعَلَ ذَلِكَ فَلا بُدَّ وأنْ يَكُونَ قادِرًا عَلى أنْ يَنْقُلَهُ مِنَ الحَياةِ إلى المَوْتِ فَيَحْذَرُ مَجِيءَ المَوْتِ الَّذِي بِهِ يَنْقَطِعُ اسْتِدْراكُ ما فاتَ ويَسْتَوِي فِيهِ الفَقِيرُ والغَنِيُّ والمَوْلى والعَبْدُ،
+= The point of the test on this view is that it should be known that the Exalted is the One who moved him from death to life; and just as He did that, He must be able to move him from life to death. So he should beware of the coming of death, by which the chance to make up for what has been missed is cut off, and in which the poor and the rich, the master and the slave are equal.
 > وأمّا إنْ فَسَّرْناهُما بِالمَوْتِ في الدُّنْيا وبِالحَياةِ في القِيامَةِ فالِابْتِلاءُ فِيهِما أتَمُّ؛ لِأنَّ الخَوْفَ مِنَ المَوْتِ في الدُّنْيا حاصِلٌ، وأشَدُّ مِنهُ الخَوْفُ مِن تَبِعاتِ الحَياةِ في القِيامَةِ، والمُرادُ مِنَ الِابْتِلاءِ أنَّهُ هَلْ يَنْزَجِرُ عَنِ القَبائِحِ بِسَبَبِ هَذا الخَوْفِ أمْ لا ؟
-
+= But if we explain the two as death in this world and life at the Resurrection, then the test in them is more complete, because fear of death is present in this world, and more intense than it is fear of the consequences of life at the Resurrection. What is meant by the test is whether he will be restrained from ugly deeds because of this fear or not.
 > صفحة ٥٠
-
+= Page 50
 > المَسْألَةُ الرّابِعَةُ: في تَعَلُّقِ قَوْلِهِ: (لِيَبْلُوَكم) بِقَوْلِهِ: {أيُّكم أحْسَنُ عَمَلًا} وجْهانِ:
-
+= The fourth question: On the connection of His saying: (that He may test you) with His saying: {which of you is best in deed}, there are two views:
 > الأوَّلُ: وهو قَوْلُ الفَرّاءِ والزَّجّاجِ: إنَّ المُتَعَلِّقَ بِـ”أيُّكُمْ“ مُضْمَرٌ، والتَّقْدِيرُ: لِيَبْلُوَكم فَيَعْلَمَ أوْ فَيَنْظُرَ أيَّكم أحْسَنَ عَمَلًا.
-
+= The first, which is the view of al-Farrāʾ and al-Zajjāj: What "which of you" (ayyukum) is connected to is implied, and the implied sense is: that He may test you and then know, or then see, which of you is best in deed.
 > المَسْألَةُ الخامِسَةُ: ارْتَفَعَتْ (أيُّ) بِالِابْتِداءِ، ولا يَعْمَلُ فِيها ما قَبْلَها؛ لِأنَّها عَلى أصْلِ الِاسْتِفْهامِ فَإنَّكَ إذا قُلْتَ: لا أعْلَمُ أيُّكم أفْضَلُ كانَ المَعْنى لا أعْلَمُ أزَيْدٌ أفْضَلُ أمْ عَمْرٌو.
+= The fifth question: (Ayyu, "which") is in the nominative as a subject (ibtidāʾ), and what precedes it does not govern it, because it retains its original interrogative sense. For if you say: "I do not know which of you is better," the meaning is: "I do not know whether Zayd is better or ʿAmr."
 > واعْلَمْ أنَّ ما لا يَعْمَلُ فِيما بَعْدَ الألِفِ فَكَذَلِكَ لا يَعْمَلُ في (أيٍّ)؛ لِأنَّ المَعْنى واحِدٌ، ونَظِيرُ هَذِهِ الآيَةِ قَوْلُهُ: {سَلْهم أيُّهم بِذَلِكَ زَعِيمٌ} (القَلَمِ: ٤٠) وقَدْ تَقَدَّمَ الكَلامُ فِيهِ.
-
+= And know that whatever does not govern what comes after the interrogative alif likewise does not govern (ayy), because the meaning is one. The parallel to this verse is His saying: {Ask them which of them will stand surety for that} [al-Qalam 68:40], and discussion of it has already preceded.
 > المَسْألَةُ السّادِسَةُ: ذَكَرُوا في تَفْسِيرِ {أحْسَنُ عَمَلًا} وُجُوهًا:
-
+= The sixth question: In the interpretation of {best in deed} they mentioned several views:
 > أحَدُها: أنْ يَكُونَ أخْلَصَ الأعْمالِ وأصْوَبَها؛ لِأنَّ العَمَلَ إذا كانَ خالِصًا غَيْرَ صَوابٍ لَمْ يُقْبَلْ، وكَذَلِكَ إذا كانَ صَوابًا غَيْرَ خالِصٍ، فالخالِصُ أنْ يَكُونَ لِوَجْهِ اللَّهِ، والصَّوابُ أنْ يَكُونَ عَلى السُّنَّةِ.
-
+= The first: That it means the most sincere and most correct of deeds, because if a deed is sincere but not correct it is not accepted, and likewise if it is correct but not sincere. The sincere deed is that which is for the sake of Allah, and the correct one is that which is in accordance with the Sunna.
 > وثانِيها: قالَ قَتادَةُ: «سَألْتُ رَسُولَ اللَّهِ ﷺ فَقالَ: ”يَقُولُ أيُّكم أحْسَنُ عَقْلًا“ ثُمَّ قالَ: أتَمُّكم عَقْلًا أشَدُّكم لِلَّهِ خَوْفًا وأحْسَنُكم فِيما أمَرَ اللَّهُ بِهِ ونَهى عَنْهُ نَظَرًا»، وإنَّما جازَ أنْ يُفَسَّرَ حُسْنُ العَمَلِ بِتَمامِ العَقْلِ؛ لِأنَّهُ يَتَرَتَّبُ عَلى العَقْلِ، فَمَن كانَ أتَمَّ عَقْلًا كانَ أحْسَنَ عَمَلًا عَلى ما ذُكِرَ في حَدِيثِ قَتادَةَ.
-
+= The second: Qatāda said: "I asked the Messenger of Allah ﷺ, and he said: 'He is saying: which of you is best in intellect.' Then he said: 'The most complete of you in intellect is the one of you who fears Allah most intensely and who looks most carefully into what Allah has commanded and forbidden.'" It is permissible to explain goodness of deed by completeness of intellect only because it results from intellect: whoever is more complete in intellect is better in deed, as mentioned in the ḥadīth of Qatāda.
 > وثالِثُها: رُوِيَ عَنِ الحَسَنِ: أيُّكم أزْهَدُ في الدُّنْيا وأشَدُّ تَرْكًا لَها، واعْلَمْ أنَّهُ لَمّا ذَكَرَ حَدِيثَ الِابْتِلاءِ قالَ بَعْدَهُ: {وهُوَ العَزِيزُ الغَفُورُ} أيْ وهو العَزِيزُ الغالِبُ الَّذِي لا يُعْجِزُهُ مَن أساءَ العَمَلَ، الغَفُورُ لِمَن تابَ مِن أهْلِ الإساءَةِ.
-
+= The third: It is narrated from al-Ḥasan: which of you is the most abstemious regarding this world and the most strongly forsaking of it. Know that after He mentioned the matter of testing, He said after it: {and He is the Almighty, the Most Forgiving}, that is, He is the Almighty, the Overpowering, whom the one who does evil cannot escape, and the Most Forgiving to whoever repents among the evildoers.
 > واعْلَمْ أنَّ كَوْنَهُ عَزِيزًا غَفُورًا لا يَتِمُّ إلّا بَعْدَ كَوْنِهِ قادِرًا عَلى كُلِّ المَقْدُوراتِ عالِمًا بِكُلِّ المَعْلُوماتِ، أمّا أنَّهُ لا بُدَّ مِنَ القُدْرَةِ التّامَّةِ، فَلِأجْلِ أنْ يَتَمَكَّنَ مِن إيصالِ جَزاءِ كُلِّ أحَدٍ بِتَمامِهِ إلَيْهِ سَواءٌ كانَ عِقابًا أوْ ثَوابًا، وأمّا أنَّهُ لا بُدَّ مِنَ العِلْمِ التّامِّ فَلِأجْلِ أنْ يَعْلَمَ أنَّ المُطِيعَ مَن هو والعاصِيَ مَن هو،
+= And know that His being Almighty and Most Forgiving is complete only after His having power over all possible things and knowing all knowable things. As for why complete power is necessary, it is so that He may be able to deliver to each one his requital in full, whether punishment or reward. As for why complete knowledge is necessary, it is so that He may know who is the obedient and who is the disobedient,
 > فَلا يَقَعُ الخَطَأُ في إيصالِ الحَقِّ إلى مُسْتَحِقِّهِ، فَثَبَتَ أنَّ كَوْنَهُ عَزِيزًا غَفُورًا لا يُمْكِنُ ثُبُوتُها إلّا بَعْدَ ثُبُوتِ القُدْرَةِ التّامَّةِ والعِلْمِ التّامِّ، فَلِهَذا السَّبَبِ ذَكَرَ اللَّهُ الدَّلِيلَ عَلى ثُبُوتِ هاتَيْنِ الصِّفَتَيْنِ في هَذا المَقامِ، ولَمّا كانَ العِلْمُ بِكَوْنِهِ تَعالى قادِرًا مُتَقَدِّمًا عَلى العِلْمِ بِكَوْنِهِ عالِمًا، لا جَرَمَ ذَكَرَ أوَّلًا دَلائِلَ القُدْرَةِ، وثانِيًا دَلائِلَ العِلْمِ.
+= so that no error occurs in delivering the due to the one entitled to it. It is thus established that His being Almighty and Most Forgiving cannot be affirmed except after complete power and complete knowledge are affirmed. For this reason Allah mentioned in this place the proof for the affirmation of these two attributes. And since knowledge of the Exalted's being powerful precedes knowledge of His being knowing, He accordingly mentioned first the proofs of power, and second the proofs of knowledge.
+~ Al-Rāzī defines life as the attribute that makes knowing and acting possible, and holds with his school that death is a real, created attribute and not mere absence; reports of death as a ram and life as a mare are figurative. He gives reasons why death is mentioned first, notably that it corresponds to this world, which comes before the Hereafter, and that remembering it is the strongest motive to good deeds. Allah's "testing" is figurative, since He already knows everything, and the best in deed are those whose work is most sincere and correct, most mindful of Allah, or most detached from the world. The names "the Almighty, the Most Forgiving" presuppose complete power and knowledge, whose proofs follow.
 
 ### 3
 > أمّا دَلِيلُ القُدْرَةِ فَهو قَوْلُهُ: {الَّذِي خَلَقَ سَبْعَ سَماواتٍ طِباقًا} وفِيهِ مَسائِلُ:
-
+= As for the proof of power, it is His saying: {Who created seven heavens in layers (ṭibāqan)}. It involves several questions:
 > المَسْألَةُ الأُولى: ذَكَرَ صاحِبُ ”الكَشّافِ“ في (طِباقًا) ثَلاثَةَ أوْجُهٍ:
-
+= The first question: The author of "al-Kashshāf" mentioned three views on (ṭibāqan):
 > أوَّلُها: طِباقًا أيْ مُطابَقَةً بَعْضُها فَوْقَ بَعْضٍ مِن طابَقَ النَّعْلَ إذا خَصَفَها طَبَقًا عَلى طَبَقٍ، وهَذا وصْفٌ بِالمَصْدَرِ.
-
+= The first: ṭibāqan means matching, one above another, from "ṭābaqa al-naʿl", said when one stitches a sandal sole layer upon layer. This is description by means of the verbal noun.
 > وثانِيها: أنْ يَكُونَ التَّقْدِيرُ: ذاتَ طِباقٍ.
-
+= The second: That the implied sense is: possessing layers.
 > وثالِثُها: أنْ يَكُونَ التَّقْدِيرُ: طُوبِقَتْ طِباقًا.
-
+= The third: That the implied sense is: they were set in layers, a layering.
 > المَسْألَةُ الثّانِيَةُ: دَلالَةُ هَذِهِ السَّماواتِ عَلى القُدْرَةِ مِن وُجُوهٍ:
-
+= The second question: These heavens indicate [Allah's] power in several ways:
 > أحَدُها: مِن حَيْثُ إنَّها بَقِيَتْ في جَوِّ الهَواءِ مُعَلَّقَةً بِلا عِمادٍ ولا سِلْسِلَةٍ.
-
+= The first: In that they have remained suspended in the atmosphere of the air without any support or chain.
 > وثانِيها: مِن حَيْثُ إنَّ كُلَّ واحِدٍ مِنها اخْتُصَّ بِمِقْدارٍ مُعَيَّنٍ مَعَ جَوازِ ما هو أزْيَدُ مِنهُ وأنْقَصُ.
-
+= The second: In that each one of them has been singled out for a specific size, although what is larger or smaller than it was possible.
 > وثالِثُها: أنَّهُ اخْتَصَّ كُلَّ واحِدٍ مِنها بِحَرَكَةٍ خاصَّةٍ مُقَدَّرَةٍ بِقَدْرٍ مُعَيَّنٍ مِنَ السُّرْعَةِ والبُطْءِ إلى جِهَةٍ
-
+= The third: That He singled out each one of them with a particular motion, determined by a specific degree of speed and slowness, towards a
 > صفحة ٥١
-
+= Page 51
 > مُعَيَّنَةٍ.
-
+= specific direction.
 > ورابِعُها: كَوْنُها في ذَواتِها مُحْدَثَةً، وكُلُّ ذَلِكَ يَدُلُّ عَلى اسْتِنادِها إلى قادِرٍ تامِّ القُدْرَةِ.
-
+= The fourth: Their being originated in their very essences. All of that indicates that they depend upon One who is powerful, complete in power.
 > وأمّا دَلِيلُ العِلْمِ فَهو قَوْلُهُ: {ما تَرى في خَلْقِ الرَّحْمَنِ مِن تَفاوُتٍ فارْجِعِ البَصَرَ هَلْ تَرى مِن فُطُورٍ} وفِيهِ مَسائِلُ:
-
+= As for the proof of knowledge, it is His saying: {You will not see in the creation of the Most Merciful any disparity (tafāwut). So return your gaze: do you see any cracks?} It involves several questions:
 > المَسْألَةُ الأُولى: قَرَأ حَمْزَةُ والكِسائِيُّ (مِن تَفَوُّتٍ) والباقُونَ {مِن تَفاوُتٍ}، قالَ الفَرّاءُ: وهُما بِمَنزِلَةٍ واحِدَةٍ مِثْلُ تَظَهُّرٍ وتَظاهُرٍ، وتَعَهُّدٍ وتَعاهُدٍ، وقالَ الأخْفَشُ: {تَفاوُتٍ} أجْوَدُ لِأنَّهم يَقُولُونَ: تَفاوَتَ الأمْرُ ولا يَكادُونَ يَقُولُونَ: تَفَوَّتَ، واخْتارَ أبُو عُبَيْدَةَ: (تَفَوُّتٍ)، وقالَ: يُقالُ: تَفَوَّتَ الشَّيْءُ إذا فاتَ، واحْتَجَّ بِما رُوِيَ في الحَدِيثِ أنَّ رَجُلًا تَفَوَّتَ عَلى أبِيهِ في مالِهِ.
-
+= The first question: Ḥamza and al-Kisāʾī read (min tafawwut), and the rest {min tafāwut}. Al-Farrāʾ said: The two are of one standing, like taẓahhur and taẓāhur, and taʿahhud and taʿāhud. Al-Akhfash said: {tafāwut} is better, because they say "tafāwata al-amr" (the matter was uneven) and they hardly ever say "tafawwata". Abū ʿUbayda preferred (tafawwut) and said: One says "tafawwata al-shayʾ" when a thing has slipped away, and he argued from what is narrated in the ḥadīth that a man "tafawwata" (acted without consulting) his father regarding his property.
 > المَسْألَةُ الثّانِيَةُ: حَقِيقَةُ التَّفاوُتِ عَدَمُ التَّناسُبِ كَأنَّ بَعْضَ الشَّيْءِ يَفُوتُ بَعْضَهُ ولا يُلائِمُهُ، ومِنهُ قَوْلُهم: (تَعَلَّقَ مُتَعَلِّقٌ مُتَفاوِتٌ ونَقِيضُهُ مُتَناسِبٌ)، وأمّا ألْفاظُ المُفَسِّرِينَ فَقالَ السُّدِّيُّ: {مِن تَفاوُتٍ} أيْ مِنَ اخْتِلافِ عَيْبٍ، يَقُولُ النّاظِرُ: لَوْ كانَ كَذا كانَ أحْسَنَ،
+= The second question: The real meaning of tafāwut is lack of proportion, as though one part of a thing misses another and does not suit it. From this comes their saying: "(a mutafāwit, uneven, attachment, the opposite of which is mutanāsib, proportionate)." As for the wording of the exegetes, al-Suddī said: {any disparity} means any difference due to a defect, such that the observer would say: "Had it been such-and-such, it would have been better."
 > وقالَ آخَرُونَ: التَّفاوُتُ الفُطُورُ بِدَلِيلِ قَوْلِهِ بَعْدَ ذَلِكَ: ({فارْجِعِ البَصَرَ هَلْ تَرى مِن فُطُورٍ} نَظِيرُهُ قَوْلُهُ: {وما لَها مِن فُرُوجٍ} (ق: ٦) قالَ القَفّالُ: ويُحْتَمَلُ أنْ يَكُونَ المَعْنى: ما تَرى في خَلْقِ الرَّحْمَنِ مِن تَفاوُتٍ في الدَّلالَةِ عَلى حِكْمَةِ صانِعِها وأنَّهُ لَمْ يَخْلُقْها عَبَثًا.
-
+= Others said: Tafāwut is cracks, on the evidence of His saying after that: ({So return your gaze: do you see any cracks?}; its parallel is His saying: {and it has no rifts} [Qāf 50:6]. Al-Qaffāl said: It is possible that the meaning is: You will not see in the creation of the Most Merciful any disparity in its indicating the wisdom of its Maker and that He did not create it in vain.
 > المَسْألَةُ الثّالِثَةُ: الخِطابُ في قَوْلِهِ: {ما تَرى} إمّا لِلرَّسُولِ أوْ لِكُلِّ مُخاطَبٍ وكَذا القَوْلُ في قَوْلِهِ: {فارْجِعِ البَصَرَ هَلْ تَرى مِن فُطُورٍ} {ثُمَّ ارْجِعِ البَصَرَ كَرَّتَيْنِ يَنْقَلِبْ إلَيْكَ البَصَرُ خاسِئًا} .
-
+= The third question: The address in His saying: {You will not see} is either to the Messenger or to everyone addressed, and the same is to be said of His saying: {So return your gaze: do you see any cracks?} {Then return your gaze twice more: the gaze will come back to you humbled}.
 > المَسْألَةُ الرّابِعَةُ: قَوْلُهُ: {طِباقًا} صِفَةٌ لِلسَّمَواتِ، وقَوْلُهُ بَعْدَ ذَلِكَ: {ما تَرى في خَلْقِ الرَّحْمَنِ مِن تَفاوُتٍ} صِفَةٌ أُخْرى لِلسَّمَواتِ والتَّقْدِيرُ خَلَقَ سَبْعَ سَمَواتٍ طِباقًا ما تَرى فِيهِنَّ مِن تَفاوُتٍ إلّا أنَّهُ وضَعَ مَكانَ الضَّمِيرِ قَوْلَهُ: {خَلْقِ الرَّحْمَنِ} تَعْظِيمًا لِخَلْقِهِنَّ وتَنْبِيهًا عَلى سَبَبِ سَلامَتِهِنَّ مِنَ التَّفاوُتِ،
+= The fourth question: His saying: {in layers} is a description of the heavens, and His saying after that: {You will not see in the creation of the Most Merciful any disparity} is another description of the heavens. The implied sense is: He created seven heavens in layers in which you will not see any disparity. But in place of the pronoun He put His saying: {the creation of the Most Merciful}, to magnify their creation and to draw attention to the cause of their being free of disparity,
 > وهو أنَّهُ {خَلْقِ الرَّحْمَنِ} وأنَّهُ بِباهِرِ قُدْرَتِهِ هو الَّذِي يَخْلُقُ مِثْلَ ذَلِكَ الخَلْقِ المُتَناسِبِ.
-
+= namely that it is {the creation of the Most Merciful}, and that it is He who by His dazzling power creates such a proportionate creation.
 > المَسْألَةُ الخامِسَةُ: اعْلَمْ أنَّ وجْهَ الِاسْتِدْلالِ بِهَذا عَلى كَمالِ عِلْمِ اللَّهِ تَعالى هو أنَّ الحِسَّ دَلَّ أنَّ هَذِهِ السَّماواتِ السَّبْعَ أجْسامٌ مَخْلُوقَةٌ عَلى وجْهِ الإحْكامِ والإتْقانِ، وكُلُّ فاعِلٍ كانَ فِعْلُهُ مُحْكَمًا مُتْقَنًا فَإنَّهُ لا بُدَّ وأنْ يَكُونَ عالِمًا، فَدَلَّ هَذِهِ الدَّلالَةُ عَلى كَوْنِهِ تَعالى عالِمًا بِالمَعْلُوماتِ فَقَوْلُهُ: {ما تَرى في خَلْقِ الرَّحْمَنِ مِن تَفاوُتٍ} إشارَةٌ إلى كَوْنِها مُحْكَمَةً مُتْقَنَةً.
-
+= The fifth question: Know that the manner of inferring from this the perfection of the knowledge of Allah the Exalted is that the senses indicate that these seven heavens are bodies created with precision and perfection, and every agent whose act is precise and perfected must necessarily be knowing. So this indication shows that the Exalted knows the knowable things. So His saying: {You will not see in the creation of the Most Merciful any disparity} is a reference to their being precise and perfected.
 > المَسْألَةُ السّادِسَةُ: احْتَجَّ الكَعْبِيُّ بِهَذِهِ الآيَةِ عَلى أنَّ المَعاصِيَ لَيْسَتْ مِن خَلْقِ اللَّهِ تَعالى، قالَ: لِأنَّهُ تَعالى نَفى التَّفاوُتَ في خَلْقِهِ، ولَيْسَ المُرادُ نَفْيَ التَّفاوُتِ في الصِّغَرِ والكِبَرِ والنَّقْصِ والعَيْبِ، فَوَجَبَ حَمْلُهُ عَلى نَفْيِ التَّفاوُتِ في خَلْقِهِ مِن حَيْثُ الحِكْمَةِ،
+= The sixth question: Al-Kaʿbī argued from this verse that acts of disobedience are not of the creation of Allah the Exalted. He said: Because the Exalted denied disparity in His creation, and what is meant is not the denial of disparity in smallness and largeness, deficiency and defect; so it must be taken as a denial of disparity in His creation with respect to wisdom.
 > فَيَدُلُّ مِن هَذا الوَجْهِ عَلى أنَّ أفْعالَ العِبادِ لَيْسَتْ مِن خَلْقِهِ عَلى ما فِيها مِنَ التَّفاوُتِ الَّذِي بَعْضُهُ جَهْلٌ وبَعْضُهُ كَذِبٌ وبَعْضُهُ سَفَهٌ، الجَوابُ: بَلْ نَحْنُ نَحْمِلُهُ عَلى أنَّهُ لا تَفَوُّتَ فِيهِ بِالنِّسْبَةِ إلَيْهِ، مِن حَيْثُ إنَّ الكُلَّ يَصِحُّ مِنهُ بِحَسَبِ القُدْرَةِ والإرادَةِ والدّاعِيَةِ، وإنَّهُ لا يُقَبَّحُ مِنهُ شَيْءٌ أصْلًا،
+= So in this respect it indicates that the acts of servants are not of His creation, given the disparity they contain, some of them being ignorance, some falsehood and some foolishness. The answer: Rather, we take it to mean that there is no disparity in it in relation to Him, inasmuch as all of it is validly possible from Him according to power, will and motive, and nothing at all is to be deemed morally ugly from Him.
 > فَلِمَ كانَ حَمْلُ الآيَةِ عَلى التَّفاوُتِ مِنَ الوَجْهِ الَّذِي ذَكَرْتُمْ أوْلى مِن حَمْلِها عَلى نَفْيِ التَّفاوُتِ مِنَ الوَجْهِ الَّذِي ذَكَرْناهُ، ثُمَّ إنَّهُ تَعالى أكَّدَ بَيانَ كَوْنِها مُحْكَمَةً مُتْقَنَةً، وقالَ: {فارْجِعِ البَصَرَ هَلْ تَرى مِن فُطُورٍ} والمَعْنى أنَّهُ لَمّا قالَ: {ما تَرى في خَلْقِ الرَّحْمَنِ مِن تَفاوُتٍ} كَأنَّهُ قالَ بَعْدَهُ: ولَعَلَّكَ لا تَحْكُمُ بِمُقْتَضى ذَلِكَ بِالبَصَرِ
-
+= So why should taking the verse to refer to disparity in the respect you mentioned be more fitting than taking it to deny disparity in the respect we mentioned? Then the Exalted further emphasised the statement that they are precise and perfected, and said: {So return your gaze: do you see any cracks?} The meaning is that when He said: {You will not see in the creation of the Most Merciful any disparity}, it is as though He said after it: And perhaps you will not judge in accordance with that by a single
 > صفحة ٥٢
-
+= Page 52
 > الواحِدِ، ولا تَعْتَمِدُ عَلَيْهِ بِسَبَبِ أنَّهُ قَدْ يَقَعُ الغَلَطُ في النَّظْرَةِ الواحِدَةِ، ولَكِنِ ارْجِعِ البَصَرَ وارْدُدِ النَّظْرَةَ مَرَّةً أُخْرى، حَتّى تَتَيَقَّنَ أنَّهُ لَيْسَ في خَلْقِ الرَّحْمَنِ مِن تَفاوُتٍ ألْبَتَّةَ.
+= look, and will not rely upon it because error may occur in a single glance. So return your gaze and repeat the look once more, until you are certain that there is no disparity whatsoever in the creation of the Most Merciful.
 > والفُطُورُ جَمْعُ فَطْرٍ، وهو الشَّقُّ يُقالُ: فَطَرَهُ فانْفَطَرَ ومِنهُ فَطَرَ نابُ البَعِيرِ، كَما يُقالُ: شَقَّ ومَعْناهُ شَقَّ اللَّحْمَ فَطَلَعَ، قالَ المُفَسِّرُونَ: {هَلْ تَرى مِن فُطُورٍ} أيْ مِن فُرُوجٍ وصُدُوعٍ وشُقُوقٍ، وفُتُوقٍ، وخُرُوقٍ، كُلُّ هَذا ألْفاظُهم.
+= "Fuṭūr" is the plural of faṭr, which is a split. One says: "faṭarahu fa-nfaṭara" (he split it and it split). From it comes "faṭara nāb al-baʿīr" (the camel's tusk broke through), just as one says "shaqqa", meaning that it split the flesh and came out. The exegetes said: {do you see any cracks?} means any rifts, clefts, splits, rents and holes; all of these are their wordings.
+~ Al-Rāzī takes the seven layered heavens as the proof of Allah's power: they stand without support, each has its particular size and motion, and all are originated. Their freedom from "disparity" is the proof of His knowledge, since a precisely made work requires a knowing maker. He reports the two readings and the explanations of tafāwut and fuṭūr as lack of proportion, defect or cracks, and answers al-Kaʿbī's Muʿtazilī argument that human sins cannot be Allah's creation. The command to look again removes any doubt that a single glance might leave.
 
 ### 4
 > ثُمَّ قالَ تَعالى: {ثُمَّ ارْجِعِ البَصَرَ كَرَّتَيْنِ يَنْقَلِبْ إلَيْكَ البَصَرُ خاسِئًا وهو حَسِيرٌ}
-
+= Then the Exalted said: {Then return your gaze twice more: the gaze will come back to you humbled (khāsiʾan) while it is weary}
 > أُمِرَ بِتَكْرِيرِ البَصَرِ في خَلْقِ الرَّحْمَنِ عَلى سَبِيلِ التَّصَفُّحِ والتَّتَبُّعِ، هَلْ يَجِدُ فِيهِ عَيْبًا وخَلَلًا، يَعْنِي أنَّكَ إذا كَرَّرْتَ نَظَرَكَ لَمْ يَرْجِعْ إلَيْكَ بَصَرُكَ بِما طَلَبْتَهُ مِن وِجْدانِ الخَلَلِ والعَيْبِ، بَلْ يَرْجِعُ إلَيْكَ خاسِئًا أيْ مُبْعَدًا مِن قَوْلِكَ: خَسَأْتُ الكَلْبَ إذا باعَدْتَهُ، قالَ المُبَرِّدُ: الخاسِئُ المُبْعَدُ المُصَغَّرُ، وقالَ ابْنُ عَبّاسٍ: الخاسِئُ الَّذِي لَمْ يَرَ ما يَهْوى،
+= He was commanded to repeat the gaze at the creation of the Most Merciful by way of scrutinising and tracing it out, to see whether he would find in it any defect or flaw. That is, if you repeat your looking, your sight will not return to you with what you sought, namely the finding of flaw and defect; rather, it will return to you khāsiʾan, that is, driven away, from your saying "khasaʾtu al-kalb" when you drive the dog off. Al-Mubarrad said: al-khāsiʾ is the one driven away and belittled. Ibn ʿAbbās said: al-khāsiʾ is the one who has not seen what he desires.
 > وأمّا الحَسِيرُ فَقالَ ابْنُ عَبّاسٍ: هو الكَلِيلُ، قالَ اللَّيْثُ: الحَسْرُ والحُسُورُ الإعْياءُ، وذَكَرَ الواحِدِيُّ هَهُنا احْتِمالَيْنِ:
-
+= As for al-ḥasīr, Ibn ʿAbbās said: It is the fatigued. Al-Layth said: al-ḥasr and al-ḥusūr are exhaustion. Al-Wāḥidī mentioned two possibilities here:
 > أحَدُهُما: أنْ يَكُونَ الحَسِيرُ مَفْعُولًا مِن حَسَرَ العَيْنَ بُعْدُ المَرْئِيِّ، قالَ رُؤْبَةُ:
-
+= The first: That al-ḥasīr is in the sense of a passive, from "the remoteness of the thing seen has wearied (ḥasara) the eye". Ruʾba said:
 > يَحْسُرُ طَرْفَ عَيْنِهِ فَضاؤُهُ
-
+= "Its expanse wearies the glance of his eye."
 > الثّانِي: قَوْلُ الفَرّاءِ: أنْ يَكُونَ فاعِلًا مِنَ الحُسُورِ الَّذِي هو الإعْياءُ، والمَعْنى أنَّهُ وإنْ كَرَّرَ النَّظَرَ وأعادَهُ فَإنَّهُ لا يَجِدُ عَيْبًا ولا فُطُورًا، بَلِ البَصَرُ يَرْجِعُ خاسِئًا مِنَ الكَلالِ والإعْياءِ، وهَهُنا سُؤالانِ:
-
+= The second is the view of al-Farrāʾ: that it is in the sense of an active participle from al-ḥusūr, which is exhaustion. The meaning is that even if he repeats the look and returns to it, he will not find any defect or crack; rather, the sight returns humbled from fatigue and exhaustion. There are two queries here:
 > السُّؤالُ الأوَّلُ: كَيْفَ يَنْقَلِبُ البَصَرُ خاسِئًا حَسِيرًا بِرَجْعِهِ كَرَّتَيْنِ اثْنَتَيْنِ ؟
+= The first query: How does the gaze come back humbled and weary by returning it just two times?
 > الجَوابُ: التَّثْنِيَةُ لِلتَّكْرارِ بِكَثْرَةٍ كَقَوْلِهِمْ: لَبَّيْكَ وسَعْدَيْكَ يُرِيدُ إجاباتٍ مُتَوالِيَةً.
-
+= The answer: The dual is for abundant repetition, as in their saying "labbayka wa-saʿdayka", meaning successive responses.
 > السُّؤالُ الثّانِي: فَما مَعْنى {ثُمَّ ارْجِعِ} الجَوابُ: أمَرَهُ بِرَجْعِ البَصَرِ ثُمَّ أمَرَهُ بِأنْ لا يَقْنَعَ بِالرَّجْعَةِ الأُولى، بَلْ أنْ يَتَوَقَّفَ بَعْدَها ويَجُمَّ بَصَرَهُ ثُمَّ يُعِيدَهُ ويُعاوِدَهُ إلى أنْ يَحْسِرَ بَصَرُهُ مِن طُولِ المُعاوَدَةِ فَإنَّهُ لا يَعْثُرُ عَلى شَيْءٍ مِن فُطُورٍ.
+= The second query: What is the meaning of {Then return}? The answer: He commanded him to return the gaze, then commanded him not to be content with the first return, but to pause after it and rest his sight, then repeat it and go back to it again, until his sight grows weary from the length of repetition; for he will not come upon any crack at all.
+~ To look "twice" means to look again and again, resting and then returning to the search for a flaw in the heavens. The gaze will come back khāsiʾ, repelled without finding what it sought, and ḥasīr, worn out. Al-Rāzī reports the views of the linguists on these two words and explains that the dual stands for much repetition.
 
 ### 5
 > قَوْلُهُ تَعالى: {ولَقَدْ زَيَّنّا السَّماءَ الدُّنْيا بِمَصابِيحَ وجَعَلْناها رُجُومًا لِلشَّياطِينِ وأعْتَدْنا لَهم عَذابَ السَّعِيرِ}
-
+= His saying, Exalted is He: {And We have certainly adorned the nearest heaven with lamps, and We have made them missiles against the devils, and We have prepared for them the punishment of the Blaze}
 > اعْلَمْ أنَّ هَذا هو الدَّلِيلُ الثّانِي عَلى كَوْنِهِ تَعالى قادِرًا عالِمًا؛ وذَلِكَ لِأنَّ هَذِهِ الكَواكِبَ نَظَرًا إلى أنَّها مُحْدَثَةٌ ومُخْتَصَّةٌ بِمِقْدارٍ خاصٍّ، ومَوْضِعٍ مُعَيَّنٍ، وسَيْرٍ مُعَيَّنٍ، تَدُلُّ عَلى أنَّ صانِعَها قادِرٌ، ونَظَرًا إلى كَوْنِها مُحْكَمَةً مُتْقَنَةً مُوافِقَةً لِمَصالِحِ العِبادِ مِن كَوْنِها زِينَةً لِأهْلِ الدُّنْيا، وسَبَبًا لِانْتِفاعِهِمْ بِها، تَدُلُّ عَلى أنَّ صانِعَها عالِمٌ،
+= Know that this is the second proof that the Exalted is powerful and knowing. This is because these stars, considering that they are originated and singled out for a particular size, a specific position and a specific course, indicate that their Maker is powerful; and considering that they are precise, perfected and in accordance with the interests of servants, in being an adornment for the people of this world and a means of their benefiting from them, they indicate that their Maker is knowing.
 > ونَظِيرُ هَذِهِ الآيَةِ في سُورَةِ الصّافّاتِ {إنّا زَيَّنّا السَّماءَ الدُّنْيا بِزِينَةٍ الكَواكِبِ} {وحِفْظًا مِن كُلِّ شَيْطانٍ مارِدٍ} (الصّافّاتِ: ٧) وهَهُنا مَسائِلُ:
-
+= The parallel of this verse in Sūrat al-Ṣāffāt is {Indeed, We have adorned the nearest heaven with an adornment of stars} {and as protection against every rebellious devil} [al-Ṣāffāt 37:7]. There are several questions here:
 > صفحة ٥٣
-
+= Page 53
 > المَسْألَةُ الأُولى: {السَّماءَ الدُّنْيا} القُرْبى؛ وذَلِكَ لِأنَّها أقْرَبُ السَّماواتِ إلى النّاسِ ومَعْناها السَّماءُ الدُّنْيا مِنَ النّاسِ، والمَصابِيحُ السُّرُجُ سُمِّيَتْ بِها الكَواكِبُ، والنّاسُ يُزَيِّنُونَ مَساجِدَهم ودُورَهم بِالمَصابِيحِ، فَقِيلَ: ولَقَدْ زَيَّنّا سَقْفَ الدّارِ الَّتِي اجْتَمَعْتُمْ فِيها بِمَصابِيحَ أيْ بِمَصابِيحَ لا تُوازِيها مَصابِيحُكم إضاءَةً،
+= The first question: {The nearest heaven} (al-samāʾ al-dunyā) means the closest one, because it is the closest of the heavens to people; its meaning is the heaven nearest to people. "Maṣābīḥ" are lamps, and the stars have been called by that name. People adorn their mosques and their houses with lamps, so it was said: We have adorned the ceiling of the house in which you have gathered with lamps, that is, with lamps whose brightness your lamps cannot match.
 > أمّا قَوْلُهُ تَعالى: {وجَعَلْناها رُجُومًا لِلشَّياطِينِ} فاعْلَمْ أنَّ الرُّجُومَ جَمْعُ رَجْمٍ، وهو مَصْدَرٌ سُمِّيَ بِهِ ما يُرْجَمُ بِهِ، وذَكَرُوا في مَعْرِضِ هَذِهِ الآيَةِ وجْهَيْنِ:
-
+= As for His saying, Exalted is He: {and We have made them missiles (rujūm) against the devils}, know that rujūm is the plural of rajm, which is a verbal noun by which that which is thrown has been named. In connection with this verse they mentioned two views:
 > الوَجْهُ الأوَّلُ: أنَّ الشَّياطِينَ إذا أرادُوا اسْتِراقَ السَّمْعِ رُجِمُوا بِها، فَإنْ قِيلَ: جَعْلُ الكَواكِبِ زِينَةً لِلسَّماءِ يَقْتَضِي بَقاءَها واسْتِمْرارَها، وجَعْلُها رُجُومًا لِلشَّياطِينِ ورَمْيُهم بِها يَقْتَضِي زَوالَها والجَمْعُ بَيْنَهُما مُتَناقِضٌ، قُلْنا: لَيْسَ مَعْنى رَجْمِ الشَّياطِينِ هو أنَّهم يُرْمَوْنَ بِأجْرامِ الكَواكِبِ، بَلْ يَجُوزُ أنْ يَنْفَصِلَ مِنَ الكَواكِبِ شُعَلٌ تُرْمى الشَّياطِينُ بِها،
+= The first view: That when the devils wish to eavesdrop, they are pelted with them. If it is said: Making the stars an adornment for the heaven requires that they remain and continue, while making them missiles against the devils and throwing them at them requires that they cease to exist, and combining the two is contradictory. We say: The meaning of pelting the devils is not that the bodies of the stars are thrown at them; rather, it is possible that flames separate from the stars with which the devils are pelted,
 > وتِلْكَ الشُّعَلُ هي الشُّهُبُ، وما ذاكَ إلّا قَبَسٌ يُؤْخَذُ مِن نارٍ، والنّارُ باقِيَةٌ.
-
+= and those flames are the shooting stars (shuhub). That is only like a brand taken from a fire, while the fire remains.
 > الوَجْهُ الثّانِي: في تَفْسِيرِ كَوْنِ الكَواكِبِ رُجُومًا لِلشَّياطِينِ أنّا جَعَلْناها ظُنُونًا ورُجُومًا بِالغَيْبِ لِشَياطِينِ الإنْسِ وهُمُ الأحْكامِيُّونَ مِنَ المُنَجِّمِينَ.
-
+= The second view, in explaining the stars' being rujūm for the devils, is that We made them [a source of] conjectures and guessing at the unseen for the devils among humans, namely the astrologers who issue judgements from the stars.
 > المَسْألَةُ الثّانِيَةُ: اعْلَمْ أنَّ ظاهِرَ هَذِهِ الآيَةِ لا يَدُلُّ عَلى أنَّ هَذِهِ الكَواكِبَ مَرْكُوزَةٌ في السَّماءِ الدُّنْيا؛ وذَلِكَ لِأنَّ السَّماواتِ إذا كانَتْ شَفّافَةً فالكَواكِبُ سَواءٌ كانَتْ في السَّماءِ الدُّنْيا أوْ كانَتْ في سَمَواتٍ أُخْرى فَوْقَها، فَهي لا بُدَّ وأنْ تَظْهَرَ في السَّماءِ الدُّنْيا وتَلُوحُ مِنها، فَعَلى التَّقْدِيرَيْنِ تَكُونُ السَّماءُ الدُّنْيا مُزَيَّنَةً بِهَذِهِ المَصابِيحِ.
-
+= The second question: Know that the apparent sense of this verse does not indicate that these stars are fixed in the nearest heaven. This is because, if the heavens are transparent, then the stars, whether they are in the nearest heaven or in other heavens above it, must necessarily appear in the nearest heaven and shine from it. So on either assumption the nearest heaven is adorned with these lamps.
 > واعْلَمْ أنَّ أصْحابَ الهَيْئَةِ اتَّفَقُوا عَلى أنَّ هَذِهِ الثَّوابِتَ مَرْكُوزَةٌ في الفَلَكِ الثّامِنِ الَّذِي هو فَوْقَ كُراتِ السَّيّاراتِ، واحْتَجُّوا عَلَيْهِ بِأنَّ بَعْضَ هَذِهِ الثَّوابِتِ في الفَلَكِ الثّامِنِ، فَيَجِبُ أنْ تَكُونَ كُلُّها هُناكَ، وإنَّما قُلْنا: إنَّ بَعْضَها في الفَلَكِ الثّامِنِ؛ وذَلِكَ لِأنَّ الثَّوابِتَ الَّتِي تَكُونُ قَرِيبَةً مِنَ المِنطَقَةِ تَنْكَسِفُ بِهَذِهِ السَّيّاراتِ،
+= Know that the astronomers agreed that these fixed stars are set in the eighth sphere, which is above the spheres of the planets. They argued for this that some of these fixed stars are in the eighth sphere, so all of them must be there. We say that some of them are in the eighth sphere because the fixed stars that are near the zodiacal belt are eclipsed by these planets,
 > فَوَجَبَ أنْ تَكُونَ الثَّوابِتُ المُنْكَسِفَةُ فَوْقَ السَّيّاراتِ الكاسِفَةِ، وإنَّما قُلْنا: إنَّ هَذِهِ الثَّوابِتَ لَمّا كانَتْ في الفَلَكِ الثّامِنِ وجَبَ أنْ تَكُونَ كُلُّها هُناكَ؛ لِأنَّها بِأسْرِها مُتَحَرِّكَةٌ حَرَكَةً واحِدَةً بَطِيئَةً في كُلِّ مِائَةِ سَنَةٍ دَرَجَةً واحِدَةً، فَلا بُدَّ وأنْ تَكُونَ مَرْكُوزَةً في كُرَةٍ واحِدَةٍ.
-
+= so the eclipsed fixed stars must be above the eclipsing planets. And we say that since these fixed stars are in the eighth sphere, all of them must be there, because all of them move with a single slow motion, one degree every hundred years, so they must be set in a single sphere.
 > واعْلَمْ أنَّ هَذا الِاسْتِدْلالَ ضَعِيفٌ، فَإنَّهُ لا يَلْزَمُ مِن كَوْنِ بَعْضِ الثَّوابِتِ فَوْقَ السَّيّاراتِ كَوْنُ كُلِّها هُناكَ؛ لِأنَّهُ لا يَبْعُدُ وُجُودُ كُرَةٍ تَحْتَ القَمَرِ، وتَكُونُ في البُطْءِ مُساوِيَةً لِكُرَةِ الثَّوابِتِ، وتَكُونُ الكَواكِبُ المَرْكُوزَةُ فِيما يُقارِنُ القُطْبَيْنِ مَرْكُوزَةً في هَذِهِ الكُرَةِ السُّفْلِيَّةِ،
+= Know that this argument is weak. For from the fact that some fixed stars are above the planets it does not follow that all of them are there, because it is not far-fetched that there be a sphere below the moon which is equal in slowness to the sphere of the fixed stars, and that the stars situated near the two poles are set in this lower sphere,
 > إذْ لا يَبْعُدُ وُجُودُ كُرَتَيْنِ مُخْتَلِفَتَيْنِ بِالصِّغَرِ والكِبَرِ مَعَ كَوْنِهِما مُتَشابِهَتَيْنِ في الحَرَكَةِ، وعَلى هَذا التَّقْدِيرِ لا يَمْتَنِعُ أنْ تَكُونَ هَذِهِ المَصابِيحُ مَرْكُوزَةً في السَّماءِ الدُّنْيا، فَثَبَتَ أنَّ مَذْهَبَ الفَلاسِفَةِ في هَذا البابِ ضَعِيفٌ.
-
+= since it is not far-fetched that there be two spheres differing in smallness and largeness while being alike in motion. On this assumption it is not impossible that these lamps are fixed in the nearest heaven. It is thus established that the doctrine of the philosophers on this subject is weak.
 > المَسْألَةُ الثّالِثَةُ: اعْلَمْ أنَّ مَنافِعَ النُّجُومِ كَثِيرَةٌ، مِنها أنَّ اللَّهَ تَعالى زَيَّنَ السَّماءَ بِها، ومِنها أنَّهُ يَحْصُلُ بِسَبَبِها في اللَّيْلِ قَدْرٌ مِنَ الضَّوْءِ، ولِذَلِكَ فَإنَّهُ إذا تَكاثَفَ السَّحابُ في اللَّيْلِ عَظُمَتِ الظُّلْمَةُ، وذَلِكَ بِسَبَبِ أنَّ السَّحابَ يَحْجُبُ أنْوارَها، ومِنها أنَّهُ يَحْصُلُ بِسَبَبِها تَفاوُتٌ في أحْوالِ الفُصُولِ الأرْبَعَةِ، فَإنَّها أجْسامٌ عَظِيمَةٌ نُورانِيَّةٌ،
+= The third question: Know that the benefits of the stars are many. Among them is that Allah the Exalted adorned the heaven with them. Among them is that because of them a measure of light is obtained at night; hence, when the clouds grow thick at night, the darkness becomes great, because the clouds veil their lights. Among them is that because of them there arises a variation in the conditions of the four seasons, for they are huge luminous bodies,
 > فَإذا قارَنَتِ الشَّمْسُ كَوْكَبًا مُسَخَّنًا في الصَّيْفِ، صارَ الصَّيْفُ أقْوى حَرًّا، وهو مِثْلُ نارٍ تُضَمُّ إلى نارٍ أُخْرى، فَإنَّهُ لا شَكَّ أنْ يَكُونَ الأثَرُ الحاصِلُ مِنَ المَجْمُوعِ أقْوى، ومِنها أنَّهُ تَعالى جَعَلَها عَلاماتٍ يُهْتَدى بِها في ظُلُماتِ البَرِّ والبَحْرِ، عَلى ما قالَ تَعالى: {وعَلاماتٍ وبِالنَّجْمِ هم يَهْتَدُونَ} (النَّحْلِ: ١٦) ومِنها أنَّهُ تَعالى جَعَلَها رُجُومًا
-
+= so when the sun comes into conjunction with a heating star in summer, the summer becomes hotter, which is like a fire joined to another fire, for there is no doubt that the effect produced by the total is stronger. Among them is that the Exalted made them signs by which one is guided in the darknesses of land and sea, as the Exalted said: {And landmarks; and by the stars they are guided} [al-Naḥl 16:16]. Among them is that the Exalted made them missiles
 > صفحة ٥٤
-
+= Page 54
 > لِلشَّياطِينِ الَّذِينَ يُخْرِجُونَ النّاسَ مِن نُورِ الإيمانِ إلى ظُلُماتِ الكُفْرِ، يُرْوى أنَّ السَّبَبَ في ذَلِكَ أنَّ الجِنَّ كانَتْ تَتَسَمَّعُ لِخَبَرِ السَّماءِ، فَلَمّا بُعِثَ مُحَمَّدٌ ﷺ حُرِسَتِ السَّماءُ، ورُصِدَتِ الشَّياطِينُ، فَمَن جاءَ مِنهم مُسْتَرِقًا لِلسَّمْعِ رُمِيَ بِشِهابٍ فَأحْرَقَهُ لِئَلّا يَنْزِلَ بِهِ إلى الأرْضِ فَيُلْقِيَهُ إلى النّاسِ فَيَخْلِطَ عَلى النَّبِيِّ أمْرَهُ ويَرْتابَ النّاسُ بِخَبَرِهِ،
+= against the devils who bring people out of the light of faith into the darknesses of unbelief. It is narrated that the reason for this is that the jinn used to listen for the news of the heaven, and when Muḥammad ﷺ was sent, the heaven was guarded and watch was kept for the devils; so whoever of them came to steal a hearing was struck with a flame which burned him, lest he bring it down to the earth and cast it to people, and so confuse the affair of the Prophet and make people doubt his message.
 > فَهَذا هو السَّبَبُ في انْقِضاضِ الشُّهُبِ، وهو المُرادُ مِن قَوْلِهِ: {وجَعَلْناها رُجُومًا لِلشَّياطِينِ} ومِنَ النّاسِ مَن طَعَنَ في هَذا مِن وُجُوهِ:
-
+= This is the reason for the swooping down of the shooting stars, and it is what is meant by His saying: {and We have made them missiles against the devils}. Some people have attacked this on several grounds:
 > أحَدُها: أنَّ انْقِضاضَ الكَواكِبِ مَذْكُورٌ في كُتُبِ قُدَماءِ الفَلاسِفَةِ، قالُوا: إنَّ الأرْضَ إذا سُخِّنَتْ بِالشَّمْسِ ارْتَفَعَ مِنها بُخارٌ يابِسٌ، وإذا بَلَغَ النّارَ الَّتِي دُونَ الفَلَكِ احْتَرَقَ بِها، فَتِلْكَ الشُّعْلَةُ هي الشِّهابُ.
-
+= The first: That the swooping of the stars is mentioned in the books of the ancient philosophers. They said: When the earth is heated by the sun, a dry vapour rises from it, and when it reaches the fire that is below the sphere it is set alight by it, and that flame is the shooting star.
 > وثانِيها: أنَّ هَؤُلاءِ الجِنَّ كَيْفَ يَجُوزُ أنْ يُشاهِدُوا واحِدًا وألْفًا مِن جِنْسِهِمْ يَسْتَرِقُونَ السَّمْعَ فَيَحْتَرِقُونَ، ثُمَّ إنَّهم مَعَ ذَلِكَ يَعُودُونَ لِمِثْلِ صَنِيعِهِمْ فَإنَّ العاقِلَ إذا رَأى الهَلاكَ في شَيْءٍ مَرَّةً ومِرارًا وألْفًا امْتَنَعَ أنْ يَعُودَ إلَيْهِ مِن غَيْرِ فائِدَةٍ.
-
+= The second: How is it possible that these jinn should witness one and a thousand of their kind eavesdropping and being burned, and yet despite that return to do as those had done? For when a rational being sees destruction in a thing once, many times and a thousand times, he refrains from returning to it without any benefit.
 > وثالِثُها: أنَّهُ يُقالُ في ثِخَنِ السَّماءِ فَإنَّهُ مَسِيرَةُ خَمْسِمِائَةِ عامٍ، فَهَؤُلاءِ الجِنُّ إنْ نَفَذُوا في جِرْمِ السَّماءِ وخَرَقُوا اتِّصالَهُ، فَهَذا باطِلٌ؛ لِأنَّهُ تَعالى نَفى أنْ يَكُونَ فِيها فُطُورٌ عَلى ما قالَ: {فارْجِعِ البَصَرَ هَلْ تَرى مِن فُطُورٍ} وإنْ كانُوا لا يَنْفُذُونَ في جِرْمِ السَّماءِ، فَكَيْفَ يُمْكِنُهم أنْ يَسْمَعُوا أسْرارَ المَلائِكَةِ مِن ذَلِكَ البُعْدِ العَظِيمِ،
+= The third: That it is said, regarding the thickness of the heaven, that it is a journey of five hundred years. So if these jinn penetrate the body of the heaven and break through its continuity, that is false, because the Exalted denied that there are cracks in it, as He said: {So return your gaze: do you see any cracks?} And if they do not penetrate the body of the heaven, how can they hear the secrets of the angels from that vast distance?
 > ثُمَّ إنْ جازَ أنْ يَسْمَعُوا كَلامَهم مِن ذَلِكَ البُعْدِ العَظِيمِ، فَلا يَسْمَعُوا كَلامَ المَلائِكَةِ حالَ كَوْنِهِمْ في الأرْضِ.
-
+= Moreover, if it is possible for them to hear their speech from that vast distance, then why do they not hear the speech of the angels while they are on the earth?
 > ورابِعُها: أنَّ المَلائِكَةَ إنَّما اطَّلَعُوا عَلى الأحْوالِ المُسْتَقْبِلَةِ، إمّا لِأنَّهم طالَعُوها في اللَّوْحِ المَحْفُوظِ أوْ لِأنَّهم تَلَقَّفُوها مِن وحْيِ اللَّهِ تَعالى إلَيْهِمْ، وعَلى التَّقْدِيرَيْنِ فَلِمَ لَمْ يَسْكُتُوا عَنْ ذِكْرِها حَتّى لا يَتَمَكَّنَ الجِنُّ مِنَ الوُقُوفِ عَلَيْها.
-
+= The fourth: That the angels came to know future events only either because they read them in the Preserved Tablet or because they received them from the revelation of Allah the Exalted to them. On either assumption, why did they not keep silent about mentioning them, so that the jinn would not be able to learn of them?
 > وخامِسُها: أنَّ الشَّياطِينَ مَخْلُوقُونَ مِنَ النّارِ، والنّارُ لا تَحْرِقُ النّارَ بَلْ تُقَوِّيها، فَكَيْفَ يُعْقَلُ أنْ يُقالَ: إنَّ الشَّياطِينَ زُجِرُوا عَنِ اسْتِراقِ السَّمْعِ بِهَذِهِ الشُّهُبِ.
-
+= The fifth: That the devils are created from fire, and fire does not burn fire but rather strengthens it. So how is it conceivable to say that the devils were deterred from eavesdropping by these shooting stars?
 > وسادِسُها: أنَّهُ كانَ هَذا الحَذْفُ لِأجْلِ النُّبُوَّةِ فَلِمَ دامَ بَعْدَ وفاةِ الرَّسُولِ عَلَيْهِ الصَّلاةُ والسَّلامُ.
-
+= The sixth: If this pelting was on account of prophethood, why did it continue after the death of the Messenger, upon him be blessing and peace?
 > وسابِعُها: أنَّ هَذِهِ الرُّجُومَ إنَّما تَحْدُثُ بِالقُرْبِ مِنَ الأرْضِ، بِدَلِيلِ أنّا نُشاهِدُ حَرَكَتَها بِالعَيْنِ ولَوْ كانَتْ قَرِيبَةً مِنَ الفَلَكِ لَما شاهَدْنا حَرَكَتَها كَما لَمْ نُشاهِدْ حَرَكاتِ الكَواكِبِ، وإذا ثَبَتَ أنَّ هَذِهِ الشُّهُبَ إنَّما تَحْدُثُ بِالقُرْبِ مِنَ الأرْضِ، فَكَيْفَ يُقالُ: إنَّها تَمْنَعُ الشَّياطِينَ مِنَ الوُصُولِ إلى الفَلَكِ.
-
+= The seventh: That these missiles occur only near the earth, the proof being that we see their motion with the eye; if they were near the sphere we would not see their motion, just as we do not see the motions of the stars. Since it is established that these shooting stars occur only near the earth, how can it be said that they prevent the devils from reaching the sphere?
 > وثامِنُها: أنَّ هَؤُلاءِ الشَّياطِينَ لَوْ كانَ يُمْكِنُهم أنْ يَنْقُلُوا أخْبارَ المَلائِكَةِ مِنَ المُغَيَّباتِ إلى الكَهَنَةِ، فَلِمَ لا يَنْقُلُونَ أسْرارَ المُؤْمِنِينَ إلى الكُفّارِ، حَتّى يَتَوَصَّلَ الكُفّارُ بِواسِطَةِ وُقُوفِهِمْ عَلى أسْرارِهِمْ إلى إلْحاقِ الضَّرَرِ بِهِمْ ؟
-
+= The eighth: If it were possible for these devils to convey the angels' reports of hidden matters to the soothsayers, why do they not convey the secrets of the believers to the unbelievers, so that the unbelievers, by coming to know their secrets, might manage to inflict harm on them?
 > وتاسِعُها: لِمَ لَمْ يَمْنَعْهُمُ اللَّهُ ابْتِداءً مِنَ الصُّعُودِ إلى السَّماءِ حَتّى لا يَحْتاجَ في دَفْعِهِمْ عَنِ السَّماءِ إلى هَذِهِ الشُّهُبِ ؟
-
+= The ninth: Why did Allah not prevent them from the outset from ascending to the heaven, so that there would be no need for these shooting stars to repel them from the heaven?
 > والجَوابُ عَنِ السُّؤالِ الأوَّلِ: أنّا لا نُنْكِرُ أنَّ هَذِهِ الشُّهُبَ كانَتْ مَوْجُودَةً قَبْلَ مَبْعَثِ النَّبِيِّ ﷺ لِأسْبابٍ أُخَرَ، إلّا أنَّ ذَلِكَ لا يُنافِي أنَّها بَعْدَ مَبْعَثِ النَّبِيِّ عَلَيْهِ الصَّلاةُ والسَّلامُ قَدْ تُوجَدُ بِسَبَبٍ آخَرَ وهو دَفْعُ الجِنِّ وزَجْرُهم.
+= The answer to the first query: We do not deny that these shooting stars existed before the mission of the Prophet ﷺ due to other causes; but that does not rule out that after the mission of the Prophet, upon him be blessing and peace, they may come into being due to another cause, namely the repelling and driving off of the jinn.
 > يُرْوى أنَّهُ قِيلَ لِلزُّهْرِيِّ: أكانَ يُرْمى في الجاهِلِيَّةِ ؟
+= It is narrated that al-Zuhrī was asked: Were stars thrown in the Jāhiliyya?
 > قالَ: نَعَمْ، قِيلَ: أفَرَأيْتَ قَوْلَهُ تَعالى: {وأنّا كُنّا نَقْعُدُ مِنها مَقاعِدَ لِلسَّمْعِ فَمَن يَسْتَمِعِ الآنَ يَجِدْ لَهُ شِهابًا رَصَدًا} (الجِنِّ: ٩) قالَ: غُلِّظَتْ وشُدِّدَ أمْرُها حِينَ بُعِثَ النَّبِيُّ ﷺ .
-
+= He said: Yes. It was said: What then of His saying, Exalted is He: {And we used to sit in places there for hearing, but whoever listens now will find a flame lying in wait for him} [al-Jinn 72:9]? He said: It was made harsher and its severity was increased when the Prophet ﷺ was sent.
 > والجَوابُ عَنِ السُّؤالِ الثّانِي: أنَّهُ إذا جاءَ القَدَرُ عَمِيَ البَصَرُ، فَإذا قَضى اللَّهُ عَلى طائِفَةٍ مِنها الحَرْقَ لِطُغْيانِها وضَلالَتِها، قَيَّضَ لَها مِنَ الدَّواعِي المُطَمِّعَةِ في دَرْكِ المَقْصُودِ ما عِنْدَها تُقْدِمُ عَلى العَمَلِ المُفْضِي إلى الهَلاكِ والبَوارِ.
-
+= The answer to the second query: When the decree comes, the sight is blinded. So when Allah decrees burning for a party of them on account of their transgression and error, He assigns to them such motives, raising their hopes of attaining their aim, that they venture upon the act that leads to destruction and ruin.
 > صفحة ٥٥
-
+= Page 55
 > والجَوابُ عَنِ السُّؤالِ الثّالِثِ: أنَّ البُعْدَ بَيْنَ السَّماءِ والأرْضِ مَسِيرَةُ خَمْسِمِائَةِ عامٍ، فَأمّا ثِخَنُ الفَلَكِ فَلَعَلَّهُ لا يَكُونُ عَظِيمًا.
-
+= The answer to the third query: The distance between the heaven and the earth is a journey of five hundred years, but as for the thickness of the sphere, perhaps it is not great.
 > وأمّا الجَوابُ عَنِ السُّؤالِ الرّابِعِ: ما رَوى الزُّهْرِيُّ عَنْ عَلِيِّ بْنِ الحُسَيْنِ بْنِ عَلِيِّ بْنِ أبِي طالِبٍ عَلَيْهِ السَّلامُ عَنِ ابْنِ عَبّاسٍ قالَ: «بَيْنا النَّبِيُّ ﷺ جالِسًا في نَفَرٍ مِن أصْحابِهِ إذْ رُمِيَ بِنَجْمٍ فاسْتَنارَ، فَقالَ: ”ما كُنْتُمْ تَقُولُونَ في الجاهِلِيَّةِ إذا حَدَثَ مِثْلُ هَذا،
+= As for the answer to the fourth query: It is what al-Zuhrī narrated from ʿAlī ibn al-Ḥusayn ibn ʿAlī ibn Abī Ṭālib, peace be upon him, from Ibn ʿAbbās, who said: "While the Prophet ﷺ was sitting among a group of his Companions, a star was shot and it flashed. He said: 'What did you used to say in the Jāhiliyya when something like this happened?'
 > قالُوا: كُنّا نَقُولُ يُولَدُ عَظِيمٌ أوْ يَمُوتُ عَظِيمٌ“ قالَ عَلَيْهِ الصَّلاةُ والسَّلامُ: "فَإنَّها لا تُرْمى لِمَوْتِ أحَدٍ ولا لِحَياتِهِ، ولَكِنَّ رَبَّنا تَعالى إذا قَضى الأمْرَ في السَّماءِ سَبَّحَتْ حَمَلَةُ العَرْشِ، ثُمَّ سَبَّحَ أهْلُ السَّماءِ، وسَبَّحَ أهْلُ كُلِّ سَماءٍ حَتّى يَنْتَهِيَ التَّسْبِيحُ إلى هَذِهِ السَّماءِ، ويَسْتَخْبِرُ أهْلُ السَّماءِ حَمَلَةَ العَرْشِ: ماذا قالَ رَبُّكم ؟
+= They said: 'We used to say: A great man is born or a great man dies.' He, upon him be blessing and peace, said: 'It is not thrown for anyone's death or life. Rather, when our Lord, Exalted is He, decrees a matter in heaven, the bearers of the Throne glorify Him; then the inhabitants of the heaven glorify Him, and the inhabitants of each heaven glorify Him, until the glorification reaches this heaven. The inhabitants of the heaven ask the bearers of the Throne: What did your Lord say?
 > فَيُخْبِرُونَهم، ولا يَزالُ ذَلِكَ الخَبَرُ مِن سَماءٍ إلى سَماءٍ إلى أنْ يَنْتَهِيَ الخَبَرُ إلى هَذِهِ السَّماءِ، ويَتَخَطَّفُ الجِنُّ فَيُرْمَوْنَ، فَما جاءُوا بِهِ فَهو حَقٌّ، ولَكِنَّهم يَزِيدُونَ فِيهِ» .
-
+= So they tell them, and that news keeps passing from heaven to heaven until it reaches this heaven, and the jinn snatch at it and are pelted. What they bring back of it is true, but they add to it.'"
 > والجَوابُ عَنِ السُّؤالِ الخامِسِ: أنَّ النّارَ قَدْ تَكُونُ أقْوى مِن نارٍ أُخْرى، فالأقْوى يُبْطِلُ الأضْعَفَ.
-
+= The answer to the fifth query: One fire may be stronger than another, and the stronger nullifies the weaker.
 > والجَوابُ عَنِ السُّؤالِ السّادِسِ: أنَّهُ إنَّما دامَ لِأنَّهُ عَلَيْهِ الصَّلاةُ والسَّلامُ أخْبَرَ بِبُطْلانِ الكَهانَةِ، فَلَوْ لَمْ يَدُمْ هَذا العَذابُ لَعادَتِ الكَهانَةُ، وذَلِكَ يَقْدَحُ في خَبَرِ الرَّسُولِ عَنْ بُطْلانِ الكَهانَةِ.
-
+= The answer to the sixth query: It continued only because he, upon him be blessing and peace, announced the abolition of soothsaying. Had this punishment not continued, soothsaying would have returned, and that would impugn the Messenger's report of the abolition of soothsaying.
 > والجَوابُ عَنِ السُّؤالِ السّابِعِ: أنَّ البُعْدَ عَلى مَذْهَبِنا غَيْرُ مانِعٍ مِنَ السَّماعِ، فَلَعَلَّهُ تَعالى أجْرى عادَتَهُ بِأنَّهم إذا وقَفُوا في تِلْكَ المَوْضِعِ سَمِعُوا كَلامَ المَلائِكَةِ.
-
+= The answer to the seventh query: Distance, according to our doctrine, does not prevent hearing. So perhaps the Exalted established it as His custom that when they halted at that place they would hear the speech of the angels.
 > والجَوابُ عَنِ السُّؤالِ الثّامِنِ: لَعَلَّهُ تَعالى أقْدَرَهم عَلى اسْتِماعِ الغُيُوبِ عَنِ المَلائِكَةِ وأعْجَزَهم عَنْ إيصالِ أسْرارِ المُؤْمِنِينَ إلى الكافِرِينَ.
-
+= The answer to the eighth query: Perhaps the Exalted gave them the ability to listen to hidden matters from the angels, and rendered them unable to convey the secrets of the believers to the unbelievers.
 > والجَوابُ عَنِ السُّؤالِ التّاسِعِ: أنَّهُ تَعالى يَفْعَلُ ما يَشاءُ ويُحْكِمُ ما يُرِيدُ، فَهَذا ما يَتَعَلَّقُ بِهَذا البابِ عَلى سَبِيلِ الِاخْتِصارِ، واللَّهُ أعْلَمُ.
-
+= The answer to the ninth query: The Exalted does what He wills and ordains what He wishes. This is what pertains to this subject in brief, and Allah knows best.
 > واعْلَمْ أنَّهُ تَعالى لَمّا ذَكَرَ مَنافِعَ الكَواكِبِ وذَكَرَ أنَّ مِن جُمْلَةِ المَنافِعِ أنَّها رُجُومٌ لِلشَّياطِينِ، قالَ بَعْدَ ذَلِكَ: {وأعْتَدْنا لَهم عَذابَ السَّعِيرِ} أيْ أعْتَدْنا لِلشَّياطِينِ بَعْدَ الإحْراقِ بِالشُّهُبِ في الدُّنْيا عَذابَ السَّعِيرِ في الآخِرَةِ، قالَ المُبَرِّدُ: سُعِرَتِ النّارُ فَهي مَسْعُورَةٌ وسَعِيرٌ، كَقَوْلِكَ: مَقْبُولَةٌ وقَبِيلٌ،
+= And know that when the Exalted had mentioned the benefits of the stars, and mentioned that among those benefits is that they are missiles against the devils, He said after that: {and We have prepared for them the punishment of the Blaze (saʿīr)}, that is, We have prepared for the devils, after their burning by the shooting stars in this world, the punishment of the Blaze in the Hereafter. Al-Mubarrad said: "suʿirat al-nār" (the fire was kindled), so it is masʿūra and saʿīr (kindled), like your saying maqbūla and qabīl.
 > واحْتَجَّ أصْحابُنا عَلى أنَّ النّارَ مَخْلُوقَةٌ الآنَ بِهَذِهِ الآيَةِ؛ لِأنَّ قَوْلَهُ: {وأعْتَدْنا} إخْبارٌ عَنِ الماضِي.
+= Our companions argued from this verse that the Fire is already created now, because His saying: {and We have prepared} is a report about the past.
+~ The adornment of the nearest heaven with stars is a second proof of Allah's power and knowledge. Al-Rāzī explains that the missiles against the devils are flames coming off the stars, or alternatively that the stars are material for the guesswork of astrologers, and he finds the astronomers' argument about where the fixed stars are placed to be weak. He lists the benefits of the stars, then answers nine objections to the report that shooting stars repel eavesdropping jinn, drawing on al-Zuhrī and a ḥadīth from Ibn ʿAbbās. The punishment of the Blaze awaits the devils in the Hereafter, which his school takes as showing that the Fire already exists.
 
 ### 6
 > قَوْلُهُ تَعالى: {ولِلَّذِينَ كَفَرُوا بِرَبِّهِمْ عَذابُ جَهَنَّمَ وبِئْسَ المَصِيرُ}
-
+= His saying, Exalted is He: {And for those who disbelieve in their Lord is the punishment of Hell, and wretched is the destination}
 > اعْلَمْ أنَّهُ تَعالى بَيَّنَ في أوَّلِ السُّورَةِ أنَّهُ قادِرٌ عَلى جَمِيعِ المُمْكَناتِ، ثُمَّ ذَكَرَ بَعْدَهُ أنَّهُ وإنْ كانَ قادِرًا عَلى الكُلِّ إلّا أنَّهُ إنَّما خَلَقَ ما خَلَقَ لا لِلْعَبَثِ والباطِلِ بَلْ لِأجْلِ الِابْتِلاءِ والِامْتِحانِ، وبَيَّنَ أنَّ المَقْصُودَ مِن ذَلِكَ الِابْتِلاءِ أنْ يَكُونَ عَزِيزًا في حَقِّ المُصِرِّينَ عَلى الإساءَةِ غَفُورًا في حَقِّ التّائِبِينَ،
+= Know that the Exalted made clear at the beginning of the sura that He has power over all possible things. Then after that He mentioned that although He has power over everything, He created what He created not for futility and falsehood but for the sake of testing and examination. He made clear that the aim of that test is that He be Almighty towards those who persist in wrongdoing and Most Forgiving towards the repentant,
 > ومِن ذَلِكَ كانَ كَوْنُهُ عَزِيزًا وغَفُورًا لا يَثْبُتانِ إلّا إذا ثَبَتَ كَوْنُهُ تَعالى كامِلًا في القُدْرَةِ والعِلْمِ، بَيَّنَ ذَلِكَ بِالدَّلائِلِ المَذْكُورَةِ، وحِينَئِذٍ ثَبَتَ كَوْنُهُ قادِرًا عَلى تَعْذِيبِ العُصاةِ فَقالَ: {ولِلَّذِينَ كَفَرُوا بِرَبِّهِمْ عَذابُ جَهَنَّمَ} أيْ ولِكُلِّ مَن كَفَرَ بِاللَّهِ مِنَ
-
+= and since His being Almighty and Most Forgiving are only established once it is established that the Exalted is perfect in power and knowledge, He made that clear by the proofs mentioned. Thereupon it was established that He has power to punish the disobedient, so He said: {And for those who disbelieve in their Lord is the punishment of Hell}, that is, for everyone who disbelieves in Allah among
 > صفحة ٥٦
-
+= Page 56
 > الشَّياطِينِ وغَيْرِهِمْ عَذابُ جَهَنَّمَ، لَيْسَ الشَّياطِينُ المَرْجُومُونَ مَخْصُوصِينَ بِذَلِكَ، وقُرِئَ: (عَذابَ جَهَنَّمَ) بِالنَّصْبِ عَطْفَ بَيانٍ عَلى قَوْلِهِ: {عَذابِ السَّعِيرِ} (الحَجِّ: ٤) ثُمَّ إنَّهُ تَعالى وصَفَ ذَلِكَ العَذابَ بِصِفاتٍ كَثِيرَةٍ.
+= the devils and others is the punishment of Hell; the pelted devils are not singled out for that. It was also read (ʿadhāba jahannama) in the accusative, as an explanatory apposition (ʿaṭf bayān) to His saying: {the punishment of the Blaze} [al-Ḥajj 22:4]. Then the Exalted described that punishment with many attributes.
+~ Having shown His power and knowledge, Allah states that He can punish the disobedient: Hell awaits all who disbelieve in their Lord, whether devils or others. Al-Rāzī notes an alternative reading and says the verses that follow describe that punishment.
 
 ### 7
 > الصِّفَةُ الأُولى: قَوْلُهُ تَعالى: {إذا أُلْقُوا فِيها سَمِعُوا لَها شَهِيقًا} .
-
+= The first attribute: His saying, Exalted is He: {When they are cast into it, they hear from it a sighing (shahīq)}.
 > {أُلْقُوا} طُرِحُوا كَما يُطْرَحُ الحَطَبُ في النّارِ العَظِيمَةِ ويُرْمى بِهِ فِيها، ومِثْلُهُ قَوْلُهُ: {حَصَبُ جَهَنَّمَ} (الأنْبِياءِ: ٩٨) وفي قَوْلِهِ: {سَمِعُوا لَها شَهِيقًا} وُجُوهٌ:
-
+= {They are cast} means they are flung as firewood is flung into a great fire and thrown into it. Like it is His saying: {fuel for Hell} [al-Anbiyāʾ 21:98]. In His saying: {they hear from it a sighing} there are several views:
 > أحَدُها: قالَ مُقاتِلٌ: سَمِعُوا لِجَهَنَّمَ شَهِيقًا، ولَعَلَّ المُرادَ تَشْبِيهُ صَوْتِ لَهَبِ النّارِ بِالشَّهِيقِ، قالَ الزَّجّاجُ: سَمِعَ الكُفّارُ لِلنّارِ شَهِيقًا، وهو أقْبَحُ الأصْواتِ، وهو كَصَوْتِ الحِمارِ، وقالَ المُبَرِّدُ: هو واللَّهُ أعْلَمُ تَنَفُّسٌ كَتَنَفُّسِ المُتَغَيِّظِ.
-
+= The first: Muqātil said: They hear from Hell a sighing. Perhaps what is meant is the likening of the sound of the flames of the Fire to a sighing. Al-Zajjāj said: The unbelievers hear from the Fire a shahīq, which is the ugliest of sounds, like the sound of a donkey. Al-Mubarrad said: It is, and Allah knows best, a breathing like the breathing of one seething with rage.
 > وثانِيها: قالَ عَطاءٌ: سَمِعُوا لِأهْلِها مِمَّنْ تَقَدَّمَ طَرْحُهم فِيها شَهِيقًا.
-
+= The second: ʿAṭāʾ said: They hear a sighing from its inhabitants who were cast into it before them.
 > وثالِثُها: سَمِعُوا مِن أنْفُسِهِمْ شَهِيقًا، كَقَوْلِهِ تَعالى: {لَهم فِيها زَفِيرٌ وشَهِيقٌ} (هُودٍ: ١٠٦) والقَوْلُ هو الأوَّلُ.
-
+= The third: They hear a sighing from themselves, as in His saying, Exalted is He: {therein they will have sighing and wailing} [Hūd 11:106]. The correct view is the first.
 > الصِّفَةُ الثّانِيَةُ: قَوْلُهُ: {وهِيَ تَفُورُ} قالَ اللَّيْثُ: كُلُّ شَيْءٍ جاشَ فَقَدْ فارَ، وهو فَوْرُ القِدْرِ والدُّخانِ والغَضَبِ والماءِ مِنَ العَيْنِ، قالَ ابْنُ عَبّاسٍ: تَغْلِي بِهِمْ كَغَلْيِ المِرْجَلِ، وقالَ مُجاهِدٌ: تَفُورُ بِهِمْ كَما يَفُورُ الماءُ الكَثِيرُ بِالحَبِّ القَلِيلِ، ويَجُوزُ أنْ يَكُونَ هَذا مِن فَوْرِ الغَضَبِ، قالَ المُبَرِّدُ: يُقالُ: تَرَكْتُ فَلانًا يَفُورُ غَضَبًا، ويَتَأكَّدُ هَذا القَوْلُ بِالآيَةِ الآتِيَةِ.
-
+= The second attribute: His saying: {while it boils up (tafūr)}. Al-Layth said: Everything that surges has "fāra"; it is the boiling up of the pot, of smoke, of anger, and of water from the spring. Ibn ʿAbbās said: It boils with them like the boiling of a cauldron. Mujāhid said: It boils up with them as much water boils up with a few grains. It is possible that this is from the boiling up of anger. Al-Mubarrad said: One says: "I left so-and-so boiling with anger." This view is confirmed by the following verse.
 > الصِّفَةُ الثّالِثَةُ: قَوْلُهُ: {تَكادُ تَمَيَّزُ مِنَ الغَيْظِ} يُقالُ: فُلانٌ يَتَمَيَّزُ غَيْظًا، ويَتَعَصَّفُ غَيْظًا، وغَضِبَ فَطارَتْ مِنهُ شُعْلَةٌ في الأرْضِ وشُعْلَةٌ في السَّماءِ إذا وصَفُوهُ بِالإفْراطِ فِيهِ.
-
+= The third attribute: His saying: {It almost bursts apart from rage}. One says: "So-and-so is bursting with rage", "is storming with rage", and "he became angry, and a flame flew from him onto the earth and a flame into the sky", when they describe him as going to excess in it.
 > وأقُولُ: لَعَلَّ السَّبَبَ في هَذا المَجازِ أنَّ الغَضَبَ حالَةٌ تَحْصُلُ عِنْدَ غَلَيانِ دَمِ القَلْبِ، والدَّمُ عِنْدَ الغَلَيانِ يَصِيرُ أعْظَمَ حَجْمًا ومِقْدارًا، فَتَتَمَدَّدُ تِلْكَ الأوْعِيَةُ عِنْدَ ازْدِيادِ مَقادِيرِ الرُّطُوباتِ في البَدَنِ، فَكُلَّما كانَ الغَضَبُ أشَدَّ كانَ الغَلَيانُ أشَدَّ، فَكانَ الِازْدِيادُ أكْثَرَ، وكانَ تَمَدُّدُ الأوْعِيَةِ وانْشِقاقُها وتَمَيُّزُها أكْثَرَ،
+= And I say: Perhaps the reason for this figure of speech is that anger is a state that arises when the blood of the heart boils, and blood when boiling becomes greater in volume and quantity, so those vessels are stretched as the quantities of fluids in the body increase. So the more intense the anger, the more intense the boiling, the greater the increase, and the greater the stretching, splitting and breaking apart of the vessels.
 > فَجُعِلَ ذِكْرُ هَذِهِ المُلازَمَةِ كِنايَةً عَنْ شِدَّةِ الغَضَبِ، فَإنْ قِيلَ: النّارُ لَيْسَتْ مِنَ الأحْياءِ، فَكَيْفَ يُمْكِنُ وصْفُها بِالغَيْظِ ؟
-
+= So the mention of this concomitance was made a metonymy (kināya) for the intensity of anger. If it is said: Fire is not among living things, so how can it be described as having rage?
 > قُلْنا: الجَوابُ مِن وُجُوهٍ:
-
+= We say: The answer is from several angles:
 > أحَدُها: أنَّ البِنْيَةَ عِنْدَنا لَيْسَتْ شَرْطًا لِلْحَياةِ فَلَعَلَّ اللَّهَ يَخْلُقُ فِيها وهي نارٌ حَياةً.
-
+= The first: That bodily structure, in our view, is not a condition for life; so perhaps Allah creates life in it while it is fire.
 > وثانِيها: أنَّهُ شَبَّهَ صَوْتَ لَهَبِها وسُرْعَةِ تَبادُرِها بِصَوْتِ الغَضْبانِ وحَرَكَتِهِ.
-
+= The second: That He likened the sound of its flames and the speed of their rushing to the sound and movement of an angry person.
 > وثالِثُها: يَجُوزُ أنْ يَكُونَ المُرادُ غَيْظُ الزَّبانِيَةِ.
+= The third: It is possible that what is meant is the rage of the keepers of Hell (al-Zabāniya).
+~ Al-Rāzī gives the first three descriptions of Hell: those flung into it hear a hideous sighing from it, it boils with them like a cauldron, and it almost bursts apart with rage. He explains rage as a figure drawn from the swelling of boiling blood, and answers how fire can be angry: Allah may give it life, its sound and movement resemble an angry person's, or the anger is that of its keepers.
 
 ### 8,9,10
 > الصِّفَةُ الرّابِعَةُ: قَوْلُهُ تَعالى: {كُلَّما أُلْقِيَ فِيها فَوْجٌ سَألَهم خَزَنَتُها ألَمْ يَأْتِكم نَذِيرٌ} .
-
+= The fourth attribute: His saying, Exalted is He: {Every time a group (fawj) is cast into it, its keepers ask them: Did no warner come to you?}
 > الفَوْجُ الجَماعَةُ مِنَ النّاسِ والأفْواجُ الجَماعاتُ في تَعَرُّفِهِ، ومِنهُ قَوْلُهُ: {فَتَأْتُونَ أفْواجًا} (النَّبَأِ: ١٨) و(خَزَنَتُها) مالِكٌ وأعْوانُهُ مِنَ الزَّبانِيَةِ {ألَمْ يَأْتِكم نَذِيرٌ} وهو سُؤالُ تَوْبِيخٍ، قالَ الزَّجّاجُ: وهَذا التَّوْبِيخُ زِيادَةٌ لَهم في العَذابِ، وفي الآيَةِ مَسْألَتانِ:
-
+= Al-fawj is a body of people, and al-afwāj are bodies of people in separate groups. From it is His saying: {and you will come in crowds} [al-Nabaʾ 78:18]. (Its keepers) are Mālik and his helpers among the Zabāniya. {Did no warner come to you?} is a question of rebuke. Al-Zajjāj said: This rebuke is an addition to their punishment. The verse involves two questions:
 > صفحة ٥٧
-
+= Page 57
 > المَسْألَةُ الأُولى: احْتَجَّتِ المُرْجِئَةُ عَلى أنَّهُ لا يَدْخُلُ النّارَ أحَدٌ إلّا الكُفّارُ بِهَذِهِ الآيَةِ، قالُوا: لِأنَّهُ تَعالى حَكى عَنْ كُلِّ مَن أُلْقِيَ في النّارِ أنَّهم قالُوا: كَذَّبْنا النَّذِيرَ، وهَذا يَقْتَضِي أنَّ مَن لَمْ يُكَذِّبِ اللَّهَ ورَسُولَهُ لا يَدْخُلُ النّارَ، واعْلَمْ أنَّ ظاهِرَ هَذِهِ الآيَةِ يَقْتَضِي القَطْعَ بِأنَّ الفاسِقَ المُصِرَّ لا يَدْخُلُ النّارَ،
+= The first question: The Murjiʾa argued from this verse that no one enters the Fire except the unbelievers. They said: Because the Exalted related of everyone who is cast into the Fire that they said: "We denied the warner", and this requires that whoever did not deny Allah and His Messenger will not enter the Fire. Know that the apparent sense of this verse requires one to affirm decisively that the persistent sinner (fāsiq) will not enter the Fire.
 > وأجابَ القاضِي عَنْهُ بِأنَّ النَّذِيرَ قَدْ يُطْلَقُ عَلى ما في العُقُولِ مِنَ الأدِلَّةِ المُحَذِّرَةِ المُخَوِّفَةِ، ولا أحَدَ يَدْخُلُ النّارَ إلّا وهو مُخالِفٌ لِلدَّلِيلِ غَيْرُ مُتَمَسِّكٍ بِمُوجَبِهِ.
-
+= The Qāḍī answered this by saying that "warner" may be applied to the proofs in people's intellects which caution and frighten, and no one enters the Fire except that he is in opposition to the proof and not holding fast to what it requires.
 > المَسْألَةُ الثّانِيَةُ: احْتَجَّ القائِلُونَ بِأنَّ مَعْرِفَةَ اللَّهِ وشُكْرَهُ لا يَجِبانِ إلّا بَعْدَ وُرُودِ السَّمْعِ بِهَذِهِ الآيَةِ، وقالُوا: هَذِهِ الآيَةُ دَلَّتْ عَلى أنَّهُ تَعالى إنَّما عَذَّبَهم؛ لِأنَّهُ أتاهُمُ النَّذِيرُ، وهَذا يَدُلُّ عَلى أنَّهُ لَوْ لَمْ يَأْتِهِمُ النَّذِيرُ لَما عَذَّبَهم.
-
+= The second question: Those who hold that knowing Allah and thanking Him are not obligatory until after revelation (al-samʿ) has arrived argued from this verse. They said: This verse indicates that the Exalted punished them only because the warner came to them, and this indicates that had the warner not come to them, He would not have punished them.
 > ثُمَّ إنَّهُ تَعالى حَكى عَنِ الكُفّارِ جَوابَهم عَنْ ذَلِكَ السُّؤالِ مِن وجْهَيْنِ:
-
+= Then the Exalted related the unbelievers' answer to that question in two ways:
 > الأوَّلُ: قَوْلُهُ تَعالى: {قالُوا بَلى قَدْ جاءَنا نَذِيرٌ فَكَذَّبْنا وقُلْنا ما نَزَّلَ اللَّهُ مِن شَيْءٍ} .
-
+= The first: His saying, Exalted is He: {They will say: Yes, a warner did come to us, but we denied and said: Allah has not sent down anything}.
 > واعْلَمْ أنَّ قَوْلَهُ: {بَلى قَدْ جاءَنا نَذِيرٌ فَكَذَّبْنا} اعْتِرافٌ مِنهم بِعَدْلِ اللَّهِ، وإقْرارٌ بِأنَّ اللَّهَ أزاحَ عِلَلَهم بِبِعْثَةِ الرُّسُلِ، ولَكِنَّهم كَذَّبُوا الرُّسُلَ، وقالُوا: {ما نَزَّلَ اللَّهُ مِن شَيْءٍ} .
-
+= And know that His saying: {Yes, a warner did come to us, but we denied} is an acknowledgement by them of Allah's justice, and an admission that Allah removed their excuses by sending the messengers, but that they denied the messengers and said: {Allah has not sent down anything}.
 > أمّا قَوْلُهُ تَعالى: {إنْ أنْتُمْ إلّا في ضَلالٍ كَبِيرٍ} فَفِيهِ مَسْألَتانِ:
-
+= As for His saying, Exalted is He: {You are only in great error}, it involves two questions:
 > المَسْألَةُ الأُولى: في الآيَةِ وجْهانِ:
-
+= The first question: There are two views on the verse:
 > الوَجْهُ الأوَّلُ: وهو الأظْهَرُ أنَّهُ مِن جُمْلَةِ قَوْلِ الكُفّارِ وخِطابِهِمْ لِلْمُنْذِرِينَ.
-
+= The first view, which is the more apparent, is that it is part of the unbelievers' speech and their address to the warners.
 > الوَجْهُ الثّانِي: يَجُوزُ أنْ يَكُونَ مِن كَلامِ الخَزَنَةِ لِلْكُفّارِ، والتَّقْدِيرُ أنَّ الكُفّارَ لَمّا قالُوا ذَلِكَ الكَلامَ قالَتِ الخَزَنَةُ لَهم: {إنْ أنْتُمْ إلّا في ضَلالٍ كَبِيرٍ} .
-
+= The second view: It is possible that it is from the words of the keepers to the unbelievers, the implied sense being that when the unbelievers said those words, the keepers said to them: {You are only in great error}.
 > المَسْألَةُ الثّانِيَةُ: يُحْتَمَلُ أنْ يَكُونَ المُرادُ مِنَ الضَّلالِ الكَبِيرِ ما كانُوا عَلَيْهِ مِن ضَلالِهِمْ في الدُّنْيا، ويُحْتَمَلُ أنْ يَكُونَ المُرادُ بِالضَّلالِ الهَلاكَ، ويُحْتَمَلُ أنْ يَكُونَ سُمِّيَ عِقابُ الضَّلالِ بِاسْمِهِ.
-
+= The second question: It is possible that what is meant by the great error is the misguidance they were upon in this world; it is possible that what is meant by error is destruction; and it is possible that the punishment of error has been called by its name.
 > قَوْلُهُ تَعالى: {وقالُوا لَوْ كُنّا نَسْمَعُ أوْ نَعْقِلُ ما كُنّا في أصْحابِ السَّعِيرِ}
-
+= His saying, Exalted is He: {And they will say: Had we only been listening or reasoning, we would not have been among the companions of the Blaze}
 > هَذا هو الكَلامُ الثّانِي مِمّا حَكاهُ اللَّهُ تَعالى عَنِ الكُفّارِ جَوابًا لِلْخَزَنَةِ حِينَ قالُوا: {ألَمْ يَأْتِكم نَذِيرٌ} والمَعْنى لَوْ كُنّا نَسْمَعُ الإنْذارَ سَماعَ مَن كانَ طالِبًا لِلْحَقِّ أوْ نَعْقِلُهُ عَقْلَ مَن كانَ مُتَأمِّلًا مُتَفَكِّرًا لَما كُنّا مِن أصْحابِ السَّعِيرِ، وقِيلَ: إنَّما جَمَعَ بَيْنَ السَّمْعِ والعَقْلِ؛ لِأنَّ مَدارَ التَّكْلِيفِ عَلى أدِلَّةِ السَّمْعِ والعَقْلِ، وفي الآيَةِ مَسائِلُ:
-
+= This is the second statement that Allah the Exalted related from the unbelievers in answer to the keepers when they said: {Did no warner come to you?} The meaning is: Had we listened to the warning as one listens who is seeking the truth, or understood it as one understands who is pondering and reflecting, we would not have been among the companions of the Blaze. It is said: He joined hearing and reason only because moral obligation turns upon the proofs of revelation and reason. The verse involves several questions:
 > المَسْألَةُ الأُولى: احْتَجَّ أصْحابُنا بِهَذِهِ الآيَةِ في مَسْألَةِ الهُدى والإضْلالِ بِأنْ قالُوا: لَفْظَةُ لَوْ تُفِيدُ امْتِناعَ الشَّيْءِ لِامْتِناعِ غَيْرِهِ، فَدَلَّتِ الآيَةُ عَلى أنَّهُ ما كانَ لَهم سَمْعٌ ولا عَقْلٌ، لَكِنْ لا شَكَّ أنَّهم كانُوا ذَوِي أسْماعٍ وعُقُولٍ صَحِيحَةٍ، وأنَّهم ما كانُوا صُمَّ الأسْماعِ ولا مَجانِينَ، فَوَجَبَ أنْ يَكُونَ المُرادُ أنَّهُ ما كانَ لَهم سَمْعُ الهِدايَةِ ولا عَقْلُ الهِدايَةِ.
-
+= The first question: Our companions argued from this verse in the question of guidance and leading astray by saying: The word "law" (had) conveys the non-occurrence of one thing because of the non-occurrence of another. So the verse indicates that they had neither hearing nor reason. But there is no doubt that they had sound ears and intellects, and that they were not deaf or insane. So what is meant must be that they did not have the hearing of guidance or the reason of guidance.
 > المَسْألَةُ الثّانِيَةُ: احْتَجَّ بِهَذِهِ الآيَةِ مَن قالَ: الدِّينُ لا يَتِمُّ إلّا بِالتَّعْلِيمِ، فَقالَ: إنَّهُ قَدَّمَ السَّمْعَ عَلى العَقْلِ تَنْبِيهًا عَلى أنَّهُ لا بُدَّ أوَّلًا مِن إرْشادِ المُرْشِدِ وهِدايَةِ الهادِي، ثُمَّ إنَّهُ يَتَرَتَّبُ عَلَيْهِ فَهْمُ المُسْتَجِيبِ وتَأمُّلُهُ فِيما يُلْقِيهِ المُعَلِّمُ،
+= The second question: This verse was used as an argument by one who said that religion is not complete except through instruction (taʿlīm). He said: He put hearing before reason to draw attention to the fact that there must first be the direction of the one who directs and the guidance of the guide, and then upon that follow the understanding of the one who responds and his reflection on what the teacher imparts to him.
 > والجَوابُ: أنَّهُ إنَّما قَدَّمَ السَّمْعَ؛ لِأنَّ المَدْعُوَّ إذا لَقِيَ الرَّسُولَ فَأوَّلُ المَراتِبِ أنَّهُ يَسْمَعُ كَلامَهُ ثُمَّ إنَّهُ يَتَفَكَّرُ فِيهِ، فَلَمّا كانَ السَّمْعُ مُقَدَّمًا بِهَذا السَّبَبِ عَلى التَّعَقُّلِ والتَّفَهُّمِ لا جَرَمَ قُدِّمَ عَلَيْهِ في الذِّكْرِ.
-
+= The answer: He put hearing first only because when the one being called meets the messenger, the first stage is that he hears his words and then reflects upon them. So since hearing for this reason precedes reasoning and understanding, it was accordingly put before it in mention.
 > صفحة ٥٨
-
+= Page 58
 > المَسْألَةُ الثّالِثَةُ: قالَ صاحِبُ ”الكَشّافِ“: ومِن بِدَعِ التَّفاسِيرِ أنَّ المُرادَ لَوْ كُنّا عَلى مَذْهَبِ أصْحابِ الحَدِيثِ أوْ عَلى مَذْهَبِ أصْحابِ الرَّأْيِ، ثُمَّ قالَ: كَأنَّ هَذِهِ الآيَةَ نَزَلَتْ بَعْدَ ظُهُورِ هَذَيْنِ المَذْهَبَيْنِ، وكَأنَّ سائِرَ أصْحابِ المَذاهِبِ والمُجْتَهِدِينَ قَدْ أنْزَلَ اللَّهُ وعِيدَهم.
-
+= The third question: The author of "al-Kashshāf" said: Among the innovated interpretations is that what is meant is: "Had we been upon the school of the People of Ḥadīth or upon the school of the People of Opinion." Then he said: It is as though this verse was revealed after these two schools had appeared, and as though Allah had sent down the threat against all the other followers of schools and the mujtahids.
 > المَسْألَةُ الرّابِعَةُ: احْتَجَّ مَن فَضَّلَ السَّمْعَ عَلى البَصَرِ بِهَذِهِ الآيَةِ، وقالُوا: دَلَّتِ الآيَةُ عَلى أنَّ لِلسَّمْعِ مَدْخَلًا في الخَلاصِ عَنِ النّارِ والفَوْزِ بِالجَنَّةِ، والبَصَرُ لَيْسَ كَذَلِكَ، فَوَجَبَ أنْ يَكُونَ السَّمْعُ أفْضَلَ.
+= The fourth question: Those who rank hearing above sight argued from this verse. They said: The verse indicates that hearing has a part in deliverance from the Fire and attaining Paradise, whereas sight is not so; so hearing must be superior.
+~ Al-Rāzī presents the fourth description of Hell, the keepers' rebuke of each group cast into it for not heeding its warner. He sets out the Murjiʾī argument that only deniers enter the Fire, with the Qāḍī's reply that "warner" can include rational proofs, and the argument that no punishment comes before revelation. The unbelievers admit that a warner came and that they rejected him, and regret that they neither listened nor reasoned. He draws from this points on guidance, on why hearing is mentioned before reason, and on whether hearing is superior to sight.
 
 ### 11
 > واعْلَمْ أنَّهُ تَعالى لَمّا حَكى عَنِ الكُفّارِ هَذا القَوْلَ قالَ: {فاعْتَرَفُوا بِذَنْبِهِمْ} قالَ مُقاتِلٌ: يَعْنِي بِتَكْذِيبَهُمُ الرَّسُولَ وهو قَوْلُهم: {فَكَذَّبْنا وقُلْنا ما نَزَّلَ اللَّهُ مِن شَيْءٍ} وقَوْلُهُ: {بِذَنْبِهِمْ} فِيهِ قَوْلانِ:
-
+= And know that when the Exalted had related this statement from the unbelievers, He said: {So they will confess their sin}. Muqātil said: He means their denial of the Messenger, which is their saying: {but we denied and said: Allah has not sent down anything}. On His saying: {their sin} there are two views:
 > أحَدُهُما: أنَّ الذَّنْبَ هَهُنا في مَعْنى الجَمْعِ؛ لِأنَّ فِيهِ مَعْنى الفِعْلِ، كَما يُقالُ: خَرَجَ عَطاءُ النّاسِ، أيْ عَطِيّاتِهِمْ هَذا قَوْلُ الفَرّاءِ.
-
+= The first: That "sin" here has the sense of the plural, because it carries the meaning of the verbal action, as one says: "The people's stipend (ʿaṭāʾ) has come out," that is, their stipends. This is the view of al-Farrāʾ.
 > والثّانِي: يَجُوزُ أنْ يُرادَ بِالواحِدِ المُضافِ الشّائِعَ، كَقَوْلِهِ: {وإنْ تَعُدُّوا نِعْمَةَ اللَّهِ} (إبْراهِيمَ: ٣٤) .
-
+= The second: It is possible that what is intended by a singular in a possessive construct is the general class, as in His saying: {And if you count the favour of Allah} [Ibrāhīm 14:34].
 > * * *
-
+= * * *
 > ثُمَّ قالَ: {فَسُحْقًا لِأصْحابِ السَّعِيرِ} قالَ المُفَسِّرُونَ: فَبُعْدًا لَهُمُ اعْتَرَفُوا أوْ جَحَدُوا، فَإنَّ ذَلِكَ لا يَنْفَعُهم، والسُّحْقُ البُعْدُ، وفِيهِ لُغَتانِ: التَّخْفِيفُ والتَّثْقِيلُ، كَما تَقُولُ في العُنُقِ والطُّنُبِ، قالَ الزَّجّاجُ: سُحْقًا مَنصُوبٌ عَلى المَصْدَرِ، والمَعْنى أسْحَقَهُمُ اللَّهُ سُحْقًا، أيْ باعَدَهُمُ اللَّهُ مِن رَحْمَتِهِ مُباعَدَةً، وقالَ أبُو عَلِيٍّ الفارِسِيُّ: كانَ القِياسُ سِحاقًا،
+= Then He said: {So away with (suḥqan) the companions of the Blaze}. The exegetes said: That is, far removal be upon them, whether they confess or deny, for that will not benefit them. Al-suḥq is remoteness, and there are two dialect forms of it: the lightened and the heavy, as you say with ʿunuq and ṭunub. Al-Zajjāj said: suḥqan is in the accusative as a verbal noun, the meaning being "may Allah utterly remove them", that is, may Allah distance them far from His mercy. Abū ʿAlī al-Fārisī said: By analogy it would be isḥāqan,
 > فَجاءَ المَصْدَرُ عَلى الحَذْفِ كَقَوْلِهِمْ: عَمْرَكَ اللَّهَ.
+= but the verbal noun came with elision, as in their saying "ʿamraka Allāha".
+~ After their regret, the unbelievers confess their sin, namely denying the Messenger, though confession no longer helps them. Al-Rāzī explains why "sin" is singular and that "suḥqan" is a prayer for their complete removal from Allah's mercy, with notes on its pronunciation and grammatical form.
 
 ### 12,13,14
 > واعْلَمْ أنَّهُ تَعالى لَمّا ذَكَرَ وعِيدَ الكُفّارِ أتْبَعَهُ بِوَعْدِ المُؤْمِنِينَ فَقالَ: {إنَّ الَّذِينَ يَخْشَوْنَ رَبَّهم بِالغَيْبِ لَهم مَغْفِرَةٌ وأجْرٌ كَبِيرٌ} وفِيهِ وجْهانِ:
-
+= Know that when the Exalted mentioned the threat to the disbelievers, He followed it with the promise to the believers, and said: {Indeed, those who fear their Lord unseen will have forgiveness and a great reward}. There are two aspects to it:
 > الوَجْهُ الأوَّلُ: أنَّ المُرادَ: إنَّ الَّذِينَ يَخْشَوْنَ رَبَّهم وهم في دارِ التَّكْلِيفِ والمَعارِفِ النَّظَرِيَّةِ وبِهِمْ حاجَةٌ إلى مُجاهَدَةِ الشَّيْطانِ ودَفْعِ الشُّبَهِ بِطَرِيقِ الِاسْتِدْلالِ.
-
+= The first aspect: that what is meant is: those who fear their Lord while they are in the abode of religious obligation (taklīf) and of knowledge acquired by reflection, and while they have need to struggle against Satan and to repel doubts by way of inference from evidence.
 > الوَجْهُ الثّانِي: أنَّ هَذا إشارَةٌ إلى كَوْنِهِ مُتَّقِيًا مِن جَمِيعِ المَعاصِي؛ لِأنَّ مَن يَتَّقِي مَعاصِيَ اللَّهِ في الخَلْوَةِ اتَّقاها حَيْثُ يَراهُ النّاسُ لا مَحالَةَ، واحْتَجَّ أصْحابُنا بِهَذِهِ الآيَةِ عَلى انْقِطاعِ وعِيدِ الفُسّاقِ، فَقالُوا: دَلَّتِ الآيَةُ عَلى أنَّ مَن كانَ مَوْصُوفًا بِهَذِهِ الخَشْيَةِ فَلَهُ الأجْرُ العَظِيمُ، فَإذا جاءَ يَوْمَ القِيامَةِ مَعَ الفِسْقِ ومَعَ هَذِهِ الخَشْيَةِ،
+= The second aspect: that this indicates that he guards himself against all acts of disobedience; for whoever guards against disobedience to Allah in solitude will without doubt guard against it where people see him. Our companions used this verse as proof that the threat to the sinners (fussāq) comes to an end. They said: The verse indicates that whoever is described by this fear will have the great reward. So if he comes on the Day of Resurrection with sinfulness and also with this fear,
 > فَقَدْ حَصَلَ الأمْرانِ فَإمّا أنْ يُثابَ ثُمَّ يُعاقَبَ وهو بِالإجْماعِ باطِلٌ، أوْ يُعاقَبَ ثُمَّ يُنْقَلَ إلى دارِ الثَّوابِ وهو المَطْلُوبُ.
-
+= then both things have occurred. So either he is rewarded and then punished, which is false by consensus, or he is punished and then moved to the abode of reward, which is what was to be proved.
 > واعْلَمْ أنَّهُ تَعالى لَمّا ذَكَرَ وعِيدَ الكُفّارِ ووَعْدَ المُؤْمِنِينَ عَلى سَبِيلِ المُغايَبَةِ رَجَعَ بَعْدَ ذَلِكَ إلى خِطابِ الكُفّارِ فَقالَ:
-
+= And know that when the Exalted mentioned the threat to the disbelievers and the promise to the believers in the third person, He returned after that to addressing the disbelievers, and said:
 > {وأسِرُّوا قَوْلَكم أوِ اجْهَرُوا بِهِ إنَّهُ عَلِيمٌ بِذاتِ الصُّدُورِ}
-
+= {And conceal your speech or proclaim it; indeed, He is Knowing of what is within the breasts}
 > وفِيهِ وجْهانِ:
-
+= There are two aspects to it:
 > الوَجْهُ الأوَّلُ: قالَ ابْنُ عَبّاسٍ: كانُوا يَنالُونَ مِن رَسُولِ اللَّهِ فَيُخْبِرُهُ جِبْرِيلُ فَقالَ بَعْضُهم لِبَعْضٍ: أسِرُّوا قَوْلَكم لِئَلّا يَسْمَعَ إلَهُ مُحَمَّدٍ، فَأنْزَلَ اللَّهُ هَذِهِ الآيَةَ.
-
+= The first aspect: Ibn ʿAbbās said: They used to speak ill of the Messenger of Allah, and Jibrīl would inform him. So some of them said to others: Speak secretly, so that the Allah of Muḥammad does not hear. Then Allah sent down this verse.
 > القَوْلُ الثّانِي: أنَّهُ خِطابٌ عامٌّ لِجَمِيعِ الخَلْقِ في جَمِيعِ الأعْمالِ، والمُرادُ أنَّ قَوْلَكم وعَمَلَكم عَلى أيِّ سَبِيلٍ وُجِدَ، فالحالُ واحِدٌ في عِلْمِهِ تَعالى بِهَذا، فاحْذَرُوا مِنَ المَعاصِي سِرًّا كَما تَحْتَرِزُونَ عَنْها جَهْرًا
-
+= The second view: that it is a general address to all creation concerning all deeds. What is meant is that your speech and your action, in whatever manner they occur, are one and the same in the Exalted's knowledge of this; so beware of disobedience in secret just as you guard against it openly,
 > صفحة ٥٩
-
+= Page 59
 > فَإنَّهُ لا يَتَفاوَتُ ذَلِكَ بِالنِّسْبَةِ إلى عِلْمِ اللَّهِ تَعالى، وكَما بَيَّنَ أنَّهُ تَعالى عالِمٌ بِالجَهْرِ وبِالسِّرِّ بَيَّنَ أنَّهُ عالِمٌ بِخَواطِرِ القُلُوبِ.
-
+= for that makes no difference in relation to the knowledge of Allah the Exalted. And just as He made clear that the Exalted knows what is proclaimed and what is secret, He made clear that He knows the passing thoughts of hearts.
 > ثُمَّ إنَّهُ تَعالى لَمّا ذَكَرَ كَوْنَهُ عالِمًا بِالجَهْرِ وبِالسِّرِّ وبِما في الصُّدُورِ ذَكَرَ الدَّلِيلَ عَلى كَوْنِهِ عالِمًا بِهَذِهِ الأشْياءِ فَقالَ:
-
+= Then, when the Exalted mentioned that He knows what is proclaimed, what is secret and what is in the breasts, He mentioned the proof that He knows these things, and said:
 > {ألا يَعْلَمُ مَن خَلَقَ وهو اللَّطِيفُ الخَبِيرُ} وفِيهِ مَسائِلُ:
-
+= {Does He who created not know, while He is the Subtle, the Aware?} There are several questions in it:
 > المَسْألَةُ الأُولى: أنَّ مَعْنى الآيَةِ أنَّ مَن خَلَقَ شَيْئًا لا بُدَّ وأنْ يَكُونَ عالِمًا بِمَخْلُوقِهِ، وهَذِهِ المُقَدِّمَةُ كَما أنَّها مُقَرَّرَةٌ بِهَذا النَّصِّ فَهي أيْضًا مُقَرَّرَةٌ بِالدَّلائِلِ العَقْلِيَّةِ؛ وذَلِكَ لِأنَّ الخَلْقَ عِبارَةٌ عَنِ الإيجادِ والتَّكْوِينِ عَلى سَبِيلِ القَصْدِ، والقاصِدُ إلى الشَّيْءِ لا بُدَّ وأنْ يَكُونَ عالِمًا بِحَقِيقَةِ ذَلِكَ الشَّيْءِ،
+= The first question: that the meaning of the verse is that whoever creates a thing must know what he has created. This premise, just as it is established by this text, is also established by rational proofs. That is because creation means bringing into existence and forming by way of intention, and one who intends a thing must know the reality of that thing,
 > فَإنَّ الغافِلَ عَنِ الشَّيْءِ يَسْتَحِيلُ أنْ يَكُونَ قاصِدًا إلَيْهِ، وكَما أنَّهُ ثَبَتَ أنَّ الخالِقَ لا بُدَّ وأنْ يَكُونَ عالِمًا بِماهِيَّةِ المَخْلُوقِ لا بُدَّ وأنْ يَكُونَ عالِمًا بِكَمِّيَّتِهِ؛ لِأنَّ وُقُوعَهُ عَلى ذَلِكَ المِقْدارِ دُونَ ما هو أزْيَدُ مِنهُ أوْ أنْقَصُ لا بُدَّ وأنْ يَكُونَ بِقَصْدِ الفاعِلِ واخْتِيارِهِ، والقَصْدُ مَسْبُوقٌ بِالعِلْمِ، فَلا بُدَّ وأنْ يَكُونَ قَدْ عَلِمَ ذَلِكَ المِقْدارَ،
+= for it is impossible for one who is heedless of a thing to intend it. And just as it is established that the Creator must know the essence (māhiyya) of what is created, He must also know its quantity; for its occurring in that amount, rather than in what is greater or less than it, must be by the intention and choice of the agent, and intention is preceded by knowledge. So He must have known that amount,
 > وأرادَ إيجادَ ذَلِكَ المِقْدارِ حَتّى يَكُونَ وُقُوعُ ذَلِكَ المِقْدارِ أوْلى مِن وُقُوعِ ما هو أزْيَدُ مِنهُ أوْ أنْقَصُ مِنهُ، وإلّا يَلْزَمُ أنْ يَكُونَ اخْتِصاصُ ذَلِكَ المِقْدارِ بِالوُقُوعِ دُونَ الأزْيَدِ أوِ الأنْقَصِ تَرْجِيحًا لِأحَدِ طَرَفَيِ المُمْكِنِ عَلى الآخَرِ لا لِمُرَجِّحٍ وهو مُحالٌ، فَثَبَتَ أنَّ مَن خَلَقَ شَيْئًا فَإنَّهُ لا بُدَّ وأنْ يَكُونَ عالِمًا بِحَقِيقَةِ ذَلِكَ المَخْلُوقِ وبِكَمِّيَّتِهِ وكَيْفِيَّتِهِ،
+= and willed to bring that amount into existence, such that the occurrence of that amount is preferable to the occurrence of what is greater or less than it. Otherwise it would follow that the singling out of that amount for occurrence, rather than the greater or the lesser, is a preponderating of one of the two sides of a possible thing over the other without anything to tip the balance (murajjiḥ), which is impossible. So it is established that whoever creates a thing must know the reality of that created thing, its quantity and its quality.
 > وإذا ثَبَتَتْ هَذِهِ المُقَدِّمَةُ فَنَقُولُ: تَمَسَّكَ أصْحابُنا بِهَذِهِ الآيَةِ في بَيانِ أنَّ العَبْدَ غَيْرُ مُوجِدٍ لِأفْعالِهِ مِن وجْهَيْنِ:
-
+= Once this premise is established, we say: Our companions held to this verse in showing that the servant is not the one who brings his own actions into existence, from two aspects:
 > الوَجْهُ الأوَّلُ: قالُوا: لَوْ كانَ العَبْدُ مُوجِدًا لِأفْعالِ نَفْسِهِ لَكانَ عالِمًا بِتَفاصِيلِها، لَكِنَّهُ غَيْرُ عالِمٍ بِتَفاصِيلِها فَهو غَيْرُ مُوجِدٍ لَها، بَيانُ المُلازِمَةِ مِن وجْهَيْنِ:
-
+= The first aspect: They said: If the servant were the one who brings his own actions into existence, he would know their details; but he does not know their details, so he is not the one who brings them into existence. The demonstration of the necessary connection is from two aspects:
 > الأوَّلُ: التَّمَسُّكُ بِهَذِهِ الآيَةِ.
-
+= The first: holding to this verse.
 > الثّانِي: أنَّ وُقُوعَ عَشَرَةِ أجْزاءٍ مِنَ الحَرَكَةِ مَثَلًا مُمْكِنٌ ووُقُوعَ الأزْيَدِ مِنهُ والأنْقَصِ مِنهُ أيْضًا مُمْكِنٌ، فاخْتِصاصُ العَشَرَةِ بِالوُقُوعِ دُونَ الأزْيَدِ ودُونَ الأنْقَصِ، لا بُدَّ وأنْ يَكُونَ لِأجْلِ أنَّ القادِرَ المُخْتارَ خَصَّهُ بِالإيقاعِ،
+= The second: that the occurrence of, for example, ten parts of motion is possible, and the occurrence of more than that or less than that is also possible. So the singling out of ten for occurrence, rather than more and rather than less, must be because the capable agent with choice (al-qādir al-mukhtār) singled it out for bringing about.
 > وإلّا لَكانَ وُقُوعُهُ دُونَ الأزْيَدِ والأنْقَصِ وُقُوعًا لِلْمُمْكِنِ المُحْدَثِ مِن غَيْرِ مُرَجِّحٍ؛ لِأنَّ القادِرَ المُخْتارَ إذا خَصَّ تِلْكَ العَشَرَةَ بِالإيقاعِ فَلا بُدَّ وأنْ يَكُونَ عالِمًا بِأنَّ الواقِعَ عَشَرَةٌ لا أزْيَدَ ولا أنْقَصَ، فَثَبَتَ أنَّ العَبْدَ لَوْ كانَ مُوجِدًا لِأفْعالِ نَفْسِهِ لَكانَ عالِمًا بِتَفاصِيلِها، وأمّا أنَّهُ غَيْرُ عالِمٍ بِتَفاصِيلِها فَلِوُجُوهٍ:
-
+= Otherwise its occurrence, rather than the greater or the lesser, would be the occurrence of a possible, originated thing without anything to tip the balance. For when the capable agent with choice singles out that ten for bringing about, he must know that what occurs is ten, no more and no less. So it is established that if the servant were the one who brings his own actions into existence, he would know their details. As for the fact that he does not know their details, that is for several reasons:
 > أحَدُها: أنَّ المُتَكَلِّمِينَ اتَّفَقُوا عَلى أنَّ التَّفاوُتَ بَيْنَ الحَرَكَةِ السَّرِيعَةِ والبَطِيئَةِ لِأجْلِ تَخَلُّلِ السَّكَناتِ، فالفاعِلُ لِلْحَرَكَةِ البَطِيئَةِ قَدْ فَعَلَ في بَعْضِ الأحْيازِ حَرَكَةً وفي بَعْضِها سُكُونًا مَعَ أنَّهُ لَمْ يَخْطُرْ ألْبَتَّةَ بِبالِهِ أنَّهُ فَعَلَ هَهُنا حَرَكَةً وهَهُنا سُكُونًا.
-
+= One of them: that the theologians (mutakallimūn) are agreed that the difference between fast motion and slow motion is due to pauses of rest coming in between. So the one who performs a slow motion has performed, in some positions in space, motion and, in others, rest, although it never at all occurred to his mind that he performed motion here and rest there.
 > وثانِيها: أنَّ فاعِلَ حَرَكَةٍ لا يَعْرِفُ عَدَدَ أجْزاءِ تِلْكَ الحَرَكاتِ إلّا إذا عَرَفَ عَدَدَ الأحْيازِ الَّتِي بَيْنَ مَبْدَأِ المَسْكَنَةِ ومُنْتَهاها، وذَلِكَ يَتَوَقَّفُ عَلى عِلْمِهِ بِأنَّ الجَواهِرَ الفَرْدِيَّةَ الَّتِي تَتَّسِعُ لَها تِلْكَ المَسافَةُ مِن أوَّلِها إلى آخِرِها كَمْ هي ؟ ومَعْلُومٌ أنَّ ذَلِكَ غَيْرُ مَعْلُومٍ.
-
+= The second: that the performer of a motion does not know the number of parts of those motions unless he knows the number of positions in space between the starting point of the distance and its end; and that depends on his knowing how many are the indivisible atoms (al-jawāhir al-fardiyya) that this distance can hold from its beginning to its end. And it is well known that this is not known.
 > وثالِثُها: أنَّ النّائِمَ والمُغْمى عَلَيْهِ قَدْ يَتَحَرَّكُ مِن جَنْبٍ إلى جَنْبٍ مَعَ أنَّهُ لا يَعْلَمُ ماهِيَّةَ تِلْكَ الحَرَكَةِ ولا كَمِّيَّتَها.
-
+= The third: that the sleeper and the unconscious person may move from one side to the other, although he does not know the essence of that motion or its quantity.
 > ورابِعُها: أنَّ عِنْدَ أبِي عَلِيٍّ، وأبِي هاشِمٍ، الفاعِلُ إنَّما يَفْعَلُ مَعْنًى يَقْتَضِي الحُصُولَ في الحَيِّزِ، ثُمَّ إنَّ ذَلِكَ المَعْنى المُوجِبَ مِمّا لا يَخْطُرُ بِبالِ أكْثَرِ الخَلْقِ، فَظَهَرَ بِهَذِهِ الدَّلالَةِ أنَّ العَبْدَ غَيْرُ مُوجِدٍ لِأفْعالِهِ.
-
+= The fourth: that according to Abū ʿAlī and Abū Hāshim, the agent only produces a "meaning" (maʿnā, an entity) that requires presence in a position in space; and that necessitating meaning is something that does not occur to the minds of most of creation. So it is clear from this proof that the servant is not the one who brings his actions into existence.
 > الوَجْهُ الثّانِي: في التَّمَسُّكِ بِهَذِهِ الآيَةِ عَلى أنَّ العَبْدَ غَيْرُ مُوجِدٍ أنْ نَقُولَ: إنَّهُ تَعالى لَمّا ذَكَرَ أنَّهُ عالِمٌ بِالسِّرِّ والجَهْرِ وبِكُلِّ ما في الصُّدُورِ قالَ بَعْدَهُ: {ألا يَعْلَمُ مَن خَلَقَ} وهَذا الكَلامُ إنَّما يَتَّصِلُ بِما قَبْلَهُ لَوْ كانَ تَعالى خالِقًا لِكُلِّ ما يَفْعَلُونَهُ في السِّرِّ والجَهْرِ، وفي الصُّدُورِ والقُلُوبِ،
+= The second aspect of holding to this verse as proof that the servant does not bring into existence is that we say: When the Exalted mentioned that He knows the secret and the proclaimed and all that is in the breasts, He said after it: {Does He who created not know?} These words connect with what precedes them only if the Exalted is the creator of all that they do in secret and openly, and in the breasts and hearts.
 > فَإنَّهُ لَوْ لَمْ يَكُنْ خالِقًا لَها لَمْ يَكُنْ قَوْلُهُ: {ألا يَعْلَمُ مَن خَلَقَ} مُقْتَضِيًا كَوْنَهُ تَعالى عالِمًا بِتِلْكَ الأشْياءِ، وإذا كانَ كَذَلِكَ ثَبَتَ أنَّهُ تَعالى هو الخالِقُ لِجَمِيعِ ما يَفْعَلُونَهُ في السِّرِّ والجَهْرِ مِن أفْعالِ الجَوارِحِ ومِن أفْعالِ القُلُوبِ،
-
+= For if He were not their creator, His saying {Does He who created not know?} would not entail that the Exalted knows those things. Since that is so, it is established that the Exalted is the creator of all that they do in secret and openly, of the actions of the limbs and the actions of the hearts.
 > صفحة ٦٠
-
+= Page 60
 > فَإنْ قِيلَ: لِمَ لا يَجُوزُ أنْ يَكُونَ المُرادُ: ألا يَعْلَمُ مَن خَلَقَ الأجْسامَ والعالِمُ الَّذِي خَلَقَ الأجْسامَ هو العالِمُ بِهَذِهِ الأشْياءِ ؟
+= If it is said: Why is it not possible that what is meant is: Does He who created the bodies not know, and the Knower who created the bodies is the One who knows these things?
 > قُلْنا: إنَّهُ لا يَلْزَمُ مِن كَوْنِهِ خالِقًا لِغَيْرِ هَذِهِ الأشْياءِ كَوْنُهُ عالِمًا بِها؛ لِأنَّ مَن يَكُونُ فاعِلًا لِشَيْءٍ لا يَجِبُ أنْ يَكُونَ عالِمًا بِشَيْءٍ آخَرَ، نَعَمْ يَلْزَمُ مِن كَوْنِهِ خالِقًا لَها كَوْنُهُ عالِمًا بِها؛ لِأنَّ خالِقَ الشَّيْءِ يَجِبُ أنْ يَكُونَ عالِمًا بِهِ.
-
+= We say: It does not follow from His being the creator of things other than these that He knows these; for one who is the maker of one thing need not know another thing. Yes, it does follow from His being their creator that He knows them; for the creator of a thing must know it.
 > المَسْألَةُ الثّانِيَةُ: الآيَةُ تَحْتَمِلُ ثَلاثَةَ أوْجُهٍ:
-
+= The second question: The verse admits of three aspects:
 > أحَدُها: أنْ يَكُونَ (مَن خَلَقَ) في مَحَلِّ الرَّفْعِ والمَنصُوبُ يَكُونُ مُضْمَرًا، والتَّقْدِيرُ: ألا يَعْلَمُ مَن خَلَقَ مَخْلُوقَهُ.
-
+= One of them: that (man khalaqa, "who created") is in the position of the nominative and the accusative object is implied, the full sense being: Does He who created not know His creation?
 > وثانِيها: أنْ يَكُونَ (مَن خَلَقَ) في مَحَلِّ النَّصْبِ ويَكُونُ المَرْفُوعُ مُضْمَرًا، والتَّقْدِيرُ ألا يَعْلَمُ اللَّهُ مَن خَلَقَ، والِاحْتِمالُ الأوَّلُ أوْلى؛ لِأنَّ الِاحْتِمالَ الثّانِيَ يُفِيدُ كَوْنَهُ تَعالى عالِمًا بِذاتِ مَن هو مَخْلُوقُهُ، ولا يَقْتَضِي كَوْنَهُ عالِمًا بِأحْوالِ مَن هو مَخْلُوقُهُ، والمَقْصُودُ مِنَ الآيَةِ هَذا لا الأوَّلُ.
-
+= The second: that (man khalaqa) is in the position of the accusative and the nominative subject is implied, the full sense being: Does Allah not know those whom He created? The first possibility is more fitting, because the second possibility conveys that the Exalted knows the self of whoever is His creature, but does not require that He knows the states of whoever is His creature; and what is intended by the verse is the latter, not the former.
 > وثالِثُها: أنْ تَكُونَ (مَن) في تَقْدِيرِ ما كَما تَكُونُ ما في تَقْدِيرِ مَن في قَوْلِهِ: {والسَّماءِ وما بَناها} (الشَّمْسِ: ٥) وعَلى هَذا التَّقْدِيرِ تَكُونُ (ما) إشارَةً إلى ما يُسِرُّهُ الخَلْقُ وما يَجْهَرُونَهُ ويُضْمِرُونَهُ في صُدُورِهِمْ، وهَذا يَقْتَضِي أنْ تَكُونَ أفْعالُ العِبادِ مَخْلُوقَةً لِلَّهِ تَعالى.
-
+= The third: that (man, "who") stands for mā ("what"), just as mā stands for man in His saying: {And by the sky and He who built it} [al-Shams 91:5]. On this reading, (mā) refers to what creation keeps secret, what they proclaim and what they hide in their breasts; and this requires that the actions of servants are created by Allah the Exalted.
 > أمّا قَوْلُهُ: {وهو اللَّطِيفُ الخَبِيرُ} فاعْلَمْ أنَّهُمُ اخْتَلَفُوا في (اللَّطِيفِ) فَقالَ بَعْضُهم: المُرادُ العالِمُ، وقالَ آخَرُونَ: بَلِ المُرادُ مَن يَكُونُ فاعِلًا لِلْأشْياءِ اللَّطِيفَةِ الَّتِي تَخْفى كَيْفِيَّةُ عَمَلِها عَلى أكْثَرِ الفاعِلِينَ، ولِهَذا يُقالُ: إنَّ لُطْفَ اللَّهِ بِعِبادِهِ عَجِيبٌ، ويُرادُ بِهِ دَقائِقُ تَدْبِيرِهِ لَهم وفِيهِمْ، وهَذا الوَجْهُ أقْرَبُ وإلّا لَكانَ ذِكْرُ الخَبِيرِ بَعْدَهُ تَكْرارًا.
+= As for His saying: {And He is the Subtle, the Aware}, know that they differed over (al-Laṭīf, the Subtle). Some of them said: What is meant is the Knower. Others said: Rather, what is meant is the one who makes subtle things, the manner of whose making is hidden from most makers. This is why it is said: "Allah's subtle kindness (luṭf) to His servants is wondrous", meaning by it the fine details of His management for them and in them. This aspect is closer, for otherwise the mention of the Aware after it would be a repetition.
+~ Having warned the disbelievers, Allah promises forgiveness and great reward to those who fear Him unseen, which Rāzī's companions use to argue that punishment of sinful believers is not permanent. He then tells people that secret and open speech are alike to Him, and proves this by the fact that the Creator must know what He creates. Rāzī draws from this a lengthy theological argument that human beings do not bring their own actions into existence, since they do not know their details, and that Allah creates them. He closes with the grammatical readings of {man khalaqa} and the meaning of al-Laṭīf, preferring that it refers to the fine subtlety of Allah's making and management.
 
 ### 15
 > قَوْلُهُ تَعالى: {هو الَّذِي جَعَلَ لَكُمُ الأرْضَ ذَلُولًا فامْشُوا في مَناكِبِها وكُلُوا مِن رِزْقِهِ وإلَيْهِ النُّشُورُ}
-
+= The Exalted's saying: {It is He who made the earth submissive to you, so walk on its shoulders and eat of His provision, and to Him is the resurrection}
 > فِيهِ مَسائِلُ:
-
+= There are several questions in it:
 > المَسْألَةُ الأُولى: اعْلَمْ أنَّ تَعَلُّقَ هَذِهِ الآيَةِ بِما قَبْلَها هو أنَّهُ تَعالى بَيَّنَ بِالدَّلائِلِ كَوْنَهُ عالِمًا بِما يُسِرُّونَ وما يُعْلِنُونَ، ثُمَّ ذَكَرَ بَعْدَهُ هَذِهِ الآيَةَ عَلى سَبِيلِ التَّهْدِيدِ، ونَظِيرُهُ مَن قالَ لِعَبْدِهِ الَّذِي أساءَ إلى مَوْلاهُ في السِّرِّ: يا فُلانُ أنا أعْرِفُ سِرَّكَ وعَلانِيَتَكَ فاجْلِسْ في هَذِهِ الدّارِ الَّتِي وهَبْتُها مِنكَ،
+= The first question: Know that the connection of this verse with what precedes it is that the Exalted made clear by proofs that He knows what they keep secret and what they proclaim, and then mentioned this verse after it by way of a threat. A parallel to it is someone who says to his servant who has wronged his master in secret: "So-and-so, I know your secret and your open conduct. So sit in this house that I have given you,
 > كُلُّ هَذا الخَيْرِ الَّذِي هَيَّأْتُهُ لَكَ ولا تَأْمَنُ تَأْدِيبِي، فَإنِّي إنْ شِئْتُ جَعَلْتُ هَذِهِ الدّارَ الَّتِي هي مَنزِلُ أمْنِكَ ومَرْكَزُ سَلامَتِكَ مَنشَأً لِلْآفاتِ الَّتِي تَتَحَيَّرُ فِيها ومَنبَعًا لِلْمِحَنِ الَّتِي تَهْلِكُ بِسَبَبِها، فَكَذا هَهُنا، كَأنَّهُ تَعالى قالَ: أيُّها الكُفّارُ اعْلَمُوا أنِّي عالِمٌ بِسِرِّكم وجَهْرِكم، فَكُونُوا خائِفِينَ مِنِّي مُحْتَرِزِينَ مِن عِقابِي،
+= with all this good that I have prepared for you, but do not feel safe from my disciplining you; for if I wish, I can make this house, which is your place of safety and the centre of your security, a source of calamities in which you will be bewildered and a spring of afflictions by which you will perish." So it is here. It is as though the Exalted said: "O disbelievers, know that I know your secret and your open speech, so be fearful of Me and on guard against My punishment.
 > فَهَذِهِ الأرْضُ الَّتِي تَمْشُونَ في مَناكِبِها، وتَعْتَقِدُونَ أنَّها أبْعَدُ الأشْياءِ عَنِ الإضْرارِ بِكم، أنا الَّذِي ذَلَّلْتُها إلَيْكم وجَعَلْتُها سَبَبًا لِنَفْعِكم، فامْشُوا في مَناكِبِها، فَإنَّنِي إنْ شِئْتُ خَسَفْتُ بِكم هَذِهِ الأرْضَ، وأنْزَلْتُ عَلَيْها مِنَ السَّماءِ أنْواعَ المِحَنِ، فَهَذا هو الوَجْهُ في اتِّصالِ هَذِهِ الآيَةِ بِما قَبْلَها.
-
+= For this earth on whose shoulders you walk, and which you believe to be the furthest of things from harming you, it is I who made it submissive to you and made it a means of your benefit. So walk on its shoulders; but if I wish, I will cause this earth to swallow you and send down upon it from the sky all kinds of afflictions." This, then, is the manner in which this verse connects with what precedes it.
 > المَسْألَةُ الثّانِيَةُ: الذَّلُولُ مِن كُلِّ شَيْءٍ: المُنْقادُ الَّذِي يَذِلُّ لَكَ، ومَصْدَرُهُ الذُّلُّ، وهو الِانْقِيادُ واللِّينُ، ومِنهُ يُقالُ: دابَّةٌ ذَلُولٌ، وفي وصْفِ الأرْضِ بِالذَّلُولِ أقْوالٌ:
-
+= The second question: The submissive (dhalūl) of anything is that which is compliant and yields to you. Its verbal noun is dhull, which is compliance and softness, and from it one says "a submissive riding beast". There are several views on the description of the earth as submissive:
 > أحَدُها: أنَّهُ تَعالى ما جَعَلَها صَخْرِيَّةً خَشِنَةً بِحَيْثُ يَمْتَنِعُ المَشْيُ عَلَيْها، كَما يَمْتَنِعُ المَشْيُ عَلى وُجُوهِ الصَّخْرَةِ الخَشِنَةِ.
-
+= One of them: that the Exalted did not make it rocky and rough such that walking on it would be impossible, as walking is impossible on the faces of rough rock.
 > وثانِيها: أنَّهُ تَعالى جَعَلَها لَيِّنَةً بِحَيْثُ يُمْكِنُ حَفْرُها، وبِناءُ الأبْنِيَةِ مِنها كَما يُرادُ، ولَوْ كانَتْ حَجَرِيَّةً صُلْبَةً لَتَعَذَّرَ ذَلِكَ.
-
+= The second: that the Exalted made it soft such that it can be dug, and buildings constructed from it as desired; and if it were hard stone, that would be impracticable.
 > وثالِثُها: أنَّها لَوْ كانَتْ حَجَرِيَّةً، أوْ
-
+= The third: that if it were of stone, or
 > صفحة ٦١
-
+= Page 61
 > كانَتْ مِثْلَ الذَّهَبِ أوِ الحَدِيدِ، لَكانَتْ تَسْخُنُ جِدًّا في الصَّيْفِ، وكانَتْ تَبْرُدُ جِدًّا في الشِّتاءِ، ولَكانَتِ الزِّراعَةُ فِيها مُمْتَنِعَةً، والغِراسَةُ فِيها مُتَعَذِّرَةً، ولَما كانَتْ كِفاتًا لِلْأمْواتِ والأحْياءِ.
-
+= like gold or iron, it would become extremely hot in summer and extremely cold in winter, farming in it would be impossible, planting in it would be impracticable, and it would not be a receptacle for the dead and the living.
 > ورابِعُها: أنَّهُ تَعالى سَخَّرَها لَنا بِأنْ أمْسَكَها في جَوِّ الهَواءِ، ولَوْ كانَتْ مُتَحَرِّكَةً عَلى الِاسْتِقامَةِ، أوْ عَلى الِاسْتِدارَةِ لَمْ تَكُنْ مُنْقادَةً لَنا.
-
+= The fourth: that the Exalted subjected it to us by holding it in the space of the air; and if it were moving in a straight line or in a circle, it would not be compliant to us.
 > المَسْألَةُ الثّالِثَةُ: قَوْلُهُ: {فامْشُوا في مَناكِبِها} أمْرُ إباحَةٍ، وكَذا القَوْلُ في قَوْلِهِ: {وكُلُوا مِن رِزْقِهِ} .
-
+= The third question: His saying {so walk on its shoulders} is a command of permission, and likewise His saying {and eat of His provision}.
 > المَسْألَةُ الرّابِعَةُ: ذَكَرُوا في مَناكِبِ الأرْضِ وُجُوهًا:
-
+= The fourth question: They mentioned several aspects regarding the "shoulders" (manākib) of the earth:
 > أحَدُها: قالَ صاحِبُ ”الكَشّافِ“: المَشْيُ في مَناكِبِها مَثَلٌ لِفَرْطِ التَّذْلِيلِ؛ لِأنَّ المَنكِبَيْنِ ومُلْتَقاهُما مِنَ الغارِبِ أرَقُّ شَيْءٍ مِنَ البَعِيرِ، وأبْعَدُهُ مِن إمْكانِ المَشْيِ عَلَيْهِ، فَإذا صارَ البَعِيرُ بِحَيْثُ يُمْكِنُ المَشْيُ عَلى مَنكِبِهِ، فَقَدْ صارَ نِهايَةً في الِانْقِيادِ والطّاعَةِ، فَثَبَتَ أنَّ قَوْلَهُ: {فامْشُوا في مَناكِبِها} كِنايَةٌ عَنْ كَوْنِها نِهايَةً في الذُّلُولِيَّةِ.
-
+= One of them: The author of al-Kashshāf said: Walking on its shoulders is an image for the utmost degree of being made submissive; for the two shoulders, and where they meet at the withers, are the most delicate part of the camel and the furthest from the possibility of being walked on. So if a camel becomes such that one can walk on its shoulder, it has reached the utmost in compliance and obedience. It is thus established that His saying {so walk on its shoulders} is a metonymy (kināya) for its being at the utmost degree of submissiveness.
 > وثانِيها: قَوْلُ قَتادَةَ والضَّحّاكِ وابْنِ عَبّاسٍ: إنَّ مَناكِبَ الأرْضِ جِبالُها وآكامُها، وسُمِّيَتِ الجِبالُ مَناكِبَ؛ لِأنَّ مَناكِبَ الإنْسانِ شاخِصَةٌ والجِبالُ أيْضًا شاخِصَةٌ، والمَعْنى أنِّي سَهَّلْتُ عَلَيْكُمُ المَشْيَ في مَناكِبِها، وهي أبْعَدُ أجْزائِها عَنِ التَّذْلِيلِ، فَكَيْفَ الحالُ في سائِرِ أجْزائِها.
-
+= The second: the view of Qatāda, al-Ḍaḥḥāk and Ibn ʿAbbās: that the shoulders of the earth are its mountains and hills. Mountains were called shoulders because the shoulders of a human being are raised and mountains too are raised. The meaning is: I have made it easy for you to walk on its shoulders, which are the parts of it furthest from being made submissive; so how must it be with the rest of its parts?
 > وثالِثُها: أنَّ مَناكِبَها هي الطُّرُقُ، والفِجاجُ والأطْرافُ والجَوانِبُ، وهو قَوْلُ الحَسَنِ ومُجاهِدٍ والكَلْبِيِّ ومُقاتِلٍ، ورِوايَةُ عَطاءٍ عَنِ ابْنِ عَبّاسٍ، واخْتِيارُ الفَرّاءِ، وابْنِ قُتَيْبَةَ، قالَ: مَناكِبُها جَوانِبُها، ومَنكِبا الرَّجُلِ جانِباهُ، وهو كَقَوْلِهِ تَعالى: {واللَّهُ جَعَلَ لَكُمُ الأرْضَ بِساطًا} {لِتَسْلُكُوا مِنها سُبُلًا فِجاجًا} (نُوحٍ: ١٩،
+= The third: that its shoulders are the roads, the mountain passes, the extremities and the sides. This is the view of al-Ḥasan, Mujāhid, al-Kalbī and Muqātil, and the narration of ʿAṭāʾ from Ibn ʿAbbās, and the choice of al-Farrāʾ and Ibn Qutayba, who said: Its shoulders are its sides, and the two shoulders of a man are his two sides. It is like the saying of the Exalted: {And Allah made the earth for you a carpet} {that you may follow therein wide roads} [Nūḥ 71:19,
 > ٢٠) أمّا قَوْلُهُ: {وكُلُوا مِن رِزْقِهِ} أيْ مِمّا خَلَقَهُ اللَّهُ رِزْقًا لَكم في الأرْضِ: {وإلَيْهِ النُّشُورُ} يَعْنِي يَنْبَغِي أنْ يَكُونَ مُكْثُكم في الأرْضِ وأكْلُكم مِن رِزْقِ اللَّهِ مُكْثَ مَن يَعْلَمُ أنَّ مَرْجِعَهُ إلى اللَّهِ، وأكْلَ مَن يَتَيَقَّنُ أنَّ مَصِيرَهُ إلى اللَّهِ، والمُرادُ تَحْذِيرُهم عَنِ الكُفْرِ والمَعاصِي في السِّرِّ والجَهْرِ،
+= 20]. As for His saying: {and eat of His provision}, it means of what Allah created in the earth as provision for you. {And to Him is the resurrection} means that your stay on the earth and your eating of Allah's provision ought to be the stay of one who knows that his return is to Allah, and the eating of one who is certain that his destination is to Allah. What is intended is to warn them against disbelief and disobedience in secret and openly.
 > ثُمَّ إنَّهُ تَعالى بَيَّنَ أنَّ بَقاءَهم مَعَ هَذِهِ السَّلامَةِ في الأرْضِ إنَّما كانَ بِفَضْلِ اللَّهِ ورَحْمَتِهِ، وأنَّهُ لَوْ شاءَ لَقَلَبَ الأمْرَ عَلَيْهِمْ، ولَأمْطَرَ عَلَيْهِمْ مِن سَحابِ القَهْرِ مَطَرَ الآفاتِ.
+= Then the Exalted made clear that their remaining in this safety on the earth was only by the grace and mercy of Allah, and that had He willed, He would have turned the matter against them and rained upon them, from the clouds of subjugation, a rain of calamities.
+~ Allah made the earth submissive so that people can walk on it and eat of His provision, and Rāzī reads this as a veiled warning: the very ground they trust can be turned against them. He lists ways the earth is made compliant and explains its "shoulders" as an image of extreme submissiveness, as mountains, or as roads and sides. The closing words {and to Him is the resurrection} call people to live and eat as those who know they will return to Allah.
 
 ### 16
 > فَقالَ تَقْرِيرًا لِهَذا المَعْنى: {أأمِنتُمْ مَن في السَّماءِ أنْ يَخْسِفَ بِكُمُ الأرْضَ فَإذا هي تَمُورُ}
-
+= So He said, confirming this meaning: {Do you feel secure that He who is in the heaven will not cause the earth to swallow you, and suddenly it sways?}
 > واعْلَمْ أنَّ هَذِهِ الآياتِ نَظِيرُها قَوْلُهُ تَعالى: {قُلْ هو القادِرُ عَلى أنْ يَبْعَثَ عَلَيْكم عَذابًا مِن فَوْقِكم أوْ مِن تَحْتِ أرْجُلِكُمْ} (الأنْعامِ: ٦٥) وقالَ: {فَخَسَفْنا بِهِ وبِدارِهِ الأرْضَ} (القَصَصِ: ٨١) .
-
+= And know that the parallel to these verses is the Exalted's saying: {Say: He is the One able to send upon you a punishment from above you or from beneath your feet} [al-Anʿām 6:65], and He said: {So We caused the earth to swallow him and his home} [al-Qaṣaṣ 28:81].
 > واعْلَمْ أنَّ المُشَبِّهَةَ احْتَجُّوا عَلى إثْباتِ المَكانِ لِلَّهِ تَعالى بِقَوْلِهِ: {أأمِنتُمْ مَن في السَّماءِ}، والجَوابُ عَنْهُ أنَّ هَذِهِ الآيَةَ لا يُمْكِنُ إجْراؤُها عَلى ظاهِرِها بِاتِّفاقِ المُسْلِمِينَ؛ لِأنَّ كَوْنَهُ في السَّماءِ يَقْتَضِي كَوْنَ السَّماءِ مُحِيطًا بِهِ مِن جَمِيعِ الجَوانِبِ، فَيَكُونُ أصْغَرَ مِنَ السَّماءِ، والسَّماءُ أصْغَرُ مِنَ العَرْشِ بِكَثِيرٍ،
+= And know that the anthropomorphists (mushabbiha) argued for affirming place for Allah the Exalted from His saying: {Do you feel secure from He who is in the heaven?} The answer to it is that this verse cannot be taken by its apparent sense, by the agreement of the Muslims; for His being in the heaven would require that the heaven surrounds Him on all sides, so that He would be smaller than the heaven, and the heaven is far smaller than the Throne.
 > فَيَلْزَمُ أنْ يَكُونَ اللَّهُ تَعالى شَيْئًا حَقِيرًا بِالنِّسْبَةِ إلى العَرْشِ، وذَلِكَ بِاتِّفاقِ أهْلِ الإسْلامِ مُحالٌ، ولِأنَّهُ تَعالى قالَ: {قُلْ لِمَن ما في السَّماواتِ والأرْضِ قُلْ لِلَّهِ} (الأنْعامِ: ١٢) فَلَوْ كانَ اللَّهُ في السَّماءِ لَوَجَبَ أنْ يَكُونَ مالِكًا لِنَفْسِهِ وهَذا مُحالٌ، فَعَلِمْنا أنَّ هَذِهِ الآيَةَ يَجِبُ صَرْفُها عَنْ ظاهِرِها إلى التَّأْوِيلِ، ثُمَّ فِيهِ وُجُوهٌ:
-
+= It would then follow that Allah the Exalted is something insignificant in relation to the Throne, and that is impossible by the agreement of the people of Islam. And also because the Exalted said: {Say: To whom belongs whatever is in the heavens and the earth? Say: To Allah} [al-Anʿām 6:12]; so if Allah were in the heaven, He would necessarily be the owner of Himself, which is impossible. So we know that this verse must be turned from its apparent sense to interpretation (taʾwīl). There are then several aspects to it:
 > أحَدُها: لِمَ لا يَجُوزُ أنْ يَكُونَ تَقْدِيرُ الآيَةِ: أأمِنتُمْ مَن في السَّماءِ عَذابُهُ؛ وذَلِكَ لِأنَّ عادَةَ اللَّهِ تَعالى جارِيَةٌ بِأنَّهُ إنَّما يَنْزِلُ البَلاءُ عَلى مَن يَكْفُرُ بِاللَّهِ ويَعْصِيهِ مِنَ السَّماءِ، فالسَّماءُ مَوْضِعُ عَذابِهِ تَعالى، كَما أنَّهُ مَوْضِعُ نُزُولِ رَحْمَتِهِ ونِعْمَتِهِ.
-
+= One of them: Why is it not possible that the full sense of the verse is: Do you feel secure from Him whose punishment is in the heaven? That is because the custom of Allah the Exalted has been that affliction descends from the heaven upon whoever disbelieves in Allah and disobeys Him. So the heaven is the place of the Exalted's punishment, just as it is the place from which His mercy and blessing descend.
 > وثانِيها: قالَ أبُو مُسْلِمٍ: كانَتِ العَرَبُ مُقِرِّينَ بِوُجُودِ الإلَهِ، لَكِنَّهم كانُوا يَعْتَقِدُونَ أنَّهُ في السَّماءِ عَلى وفْقِ قَوْلِ المُشَبِّهَةِ، فَكَأنَّهُ تَعالى
-
+= The second: Abū Muslim said: The Arabs acknowledged the existence of Allah, but they believed that He is in the heaven, in accordance with the view of the anthropomorphists. So it is as though the Exalted
 > صفحة ٦٢
-
+= Page 62
 > قالَ لَهم: أتَأْمَنُونَ مَن قَدْ أقْرَرْتُمْ بِأنَّهُ في السَّماءِ، واعْتَرَفْتُمْ لَهُ بِالقُدْرَةِ عَلى ما يَشاءُ، أنْ يَخْسِفَ بِكُمُ الأرْضَ.
-
+= said to them: Do you feel secure from the One whom you have acknowledged to be in the heaven, and to whom you have conceded power over whatever He wills, that He will not cause the earth to swallow you?
 > وثالِثُها: تَقْدِيرُ الآيَةِ: مَن في السَّماءِ سُلْطانُهُ ومُلْكُهُ وقُدْرَتُهُ، والغَرَضُ مِن ذِكْرِ السَّماءِ تَفْخِيمُ سُلْطانِ اللَّهِ وتَعْظِيمُ قُدْرَتِهِ، كَما قالَ: {وهُوَ اللَّهُ في السَّماواتِ وفي الأرْضِ} (الأنْعامِ: ٣) فَإنَّ الشَّيْءَ الواحِدَ لا يَكُونُ دُفْعَةً واحِدَةً في مَكانَيْنِ، فَوَجَبَ أنْ يَكُونَ المُرادُ مِن كَوْنِهِ في السَّماواتِ وفي الأرْضِ نَفاذَ أمْرِهِ وقُدْرَتِهِ، وجَرَيانَ مَشِيئَتِهِ في السَّماواتِ وفي الأرْضِ، فَكَذا هَهُنا.
-
+= The third: the full sense of the verse is: He whose authority, dominion and power are in the heaven. The purpose of mentioning the heaven is to magnify the authority of Allah and exalt His power, as He said: {And He is Allah in the heavens and on the earth} [al-Anʿām 6:3]. For a single thing cannot be in two places at one and the same time, so what is meant by His being in the heavens and on the earth must be the effectiveness of His command and power, and the running of His will in the heavens and on the earth; and so it is here.
 > ورابِعُها: لِمَ لا يَجُوزُ أنْ يَكُونَ المُرادُ بِقَوْلِهِ: {مَن في السَّماءِ} المَلَكَ المُوَكَّلَ بِالعَذابِ، وهو جِبْرِيلُ عَلَيْهِ السَّلامُ، والمَعْنى أنْ يَخْسِفَ بِهِمُ الأرْضَ بِأمْرِ اللَّهِ وإذْنِهِ.
-
+= The fourth: Why is it not possible that what is meant by His saying {He who is in the heaven} is the angel entrusted with punishment, who is Jibrīl, peace be upon him, the meaning being that he would cause the earth to swallow them by the command and permission of Allah?
 > وقَوْلُهُ: {فَإذا هي تَمُورُ} قالُوا مَعْناهُ: إنَّ اللَّهَ تَعالى يُحَرِّكُ الأرْضَ عِنْدَ الخَسْفِ بِهِمْ حَتّى تَضْطَرِبَ وتَتَحَرَّكَ، فَتَعْلُوَ عَلَيْهِمْ وهم يُخْسَفُونَ فِيها، فَيَذْهَبُونَ والأرْضُ فَوْقَهم تَمُورُ، فَتُلْقِيهِمْ إلى أسْفَلِ السّافِلِينَ، وقَدْ ذَكَرْنا تَفْسِيرَ المَوْرِ فِيما تَقَدَّمَ.
+= As for His saying: {and suddenly it sways}, they said its meaning is: Allah the Exalted sets the earth in motion when it swallows them, so that it shakes and moves and rises over them as they are being sunk into it. So they go down while the earth sways above them, and it casts them to the lowest of the low. We have already mentioned the explanation of swaying (mawr) earlier.
+~ Allah asks whether they feel safe that the earth will not swallow them. Rāzī argues that {He who is in the heaven} cannot be taken literally, since it would imply that Allah is contained in a place, and offers interpretations: His punishment or His authority is in heaven, it addresses the Arabs according to their own belief, or it means the angel of punishment. He describes how the swaying earth would close over those it swallows.
 
 ### 17
 > ثُمَّ زادَ في التَّخْوِيفِ فَقالَ: {أمْ أمِنتُمْ مَن في السَّماءِ أنْ يُرْسِلَ عَلَيْكم حاصِبًا} .
-
+= Then He increased the frightening, and said: {Or do you feel secure that He who is in the heaven will not send against you a storm of stones?}
 > قالَ ابْنُ عَبّاسٍ: كَما أرْسَلَ عَلى قَوْمِ لُوطٍ فَقالَ: {إنّا أرْسَلْنا عَلَيْهِمْ حاصِبًا} (القَمَرِ: ٣٤) والحاصِبُ رِيحٌ فِيها حِجارَةٌ وحَصْباءُ، كَأنَّها تَقْلَعُ الحَصْباءَ لِشِدَّتِها، وقِيلَ: هو سَحابٌ فِيها حِجارَةٌ.
-
+= Ibn ʿAbbās said: As He sent against the people of Lūṭ, for He said: {Indeed, We sent against them a storm of stones} [al-Qamar 54:34]. The ḥāṣib is a wind containing stones and pebbles, as though it tears up the pebbles because of its violence. It was also said: It is clouds containing stones.
 > ثُمَّ هَدَّدَ وأوْعَدَ فَقالَ: {فَسَتَعْلَمُونَ كَيْفَ نَذِيرِ} .
-
+= Then He threatened and gave warning, and said: {Then you will know how My warning is}.
 > قِيلَ في النَّذِيرِ هَهُنا إنَّهُ المُنْذِرُ، يَعْنِي مُحَمَّدًا عَلَيْهِ الصَّلاةُ والسَّلامُ، وهو قَوْلُ عَطاءٍ عَنِ ابْنِ عَبّاسٍ والضَّحّاكِ، والمَعْنى فَسَتَعْلَمُونَ رَسُولِي وصِدْقَهُ، لَكِنْ حِينَ لا يَنْفَعُكم ذَلِكَ، وقِيلَ: إنَّهُ بِمَعْنى الإنْذارِ، والمَعْنى فَسَتَعْلَمُونَ عاقِبَةَ إنْذارِي إيّاكم بِالكِتابِ والرَّسُولِ، و(كَيْفَ) في قَوْلِهِ: {كَيْفَ نَذِيرِ} يُنْبِئُ عَمّا ذَكَرْنا مِن صِدْقِ الرَّسُولِ وعُقُوبَةِ الإنْذارِ.
-
+= It was said that the "warning" (nadhīr) here is the warner, meaning Muḥammad, peace and blessings be upon him. This is the narration of ʿAṭāʾ from Ibn ʿAbbās and al-Ḍaḥḥāk. The meaning is: you will come to know My messenger and his truthfulness, but at a time when that will not benefit you. It was also said that it is in the sense of warning (indhār), the meaning being: you will come to know the outcome of My warning you through the Book and the Messenger. And (kayfa, "how") in His saying {how My warning is} tells of what we have mentioned regarding the truthfulness of the Messenger and the punishment that follows the warning.
 > واعْلَمْ أنَّهُ تَعالى لَمّا خَوَّفَ الكُفّارَ بِهَذِهِ التَّخْوِيفاتِ أكَّدَ ذَلِكَ التَّخْوِيفَ بِالمِثالِ والبُرْهانِ، أمّا المِثالُ فَهو أنَّ الكُفّارَ الَّذِينَ كانُوا قَبْلَهم شاهَدُوا أمْثالَ هَذِهِ العُقُوباتِ بِسَبَبِ كُفْرِهِمْ فَقالَ:
+= And know that when the Exalted frightened the disbelievers with these threats, He reinforced that frightening with an example and a proof. As for the example, it is that the disbelievers who were before them witnessed punishments like these because of their disbelief, so He said:
+~ Allah adds a second warning, a storm of stones like the one sent on the people of Lūṭ, and says they will then know how His warning is. Rāzī explains that the warning may mean the Prophet as warner or the act of warning itself, and that Allah next supports the threat with an example and a proof.
 
 ### 18,19
 > {ولَقَدْ كَذَّبَ الَّذِينَ مِن قَبْلِهِمْ فَكَيْفَ كانَ نَكِيرِ} يَعْنِي عادًا وثَمُودَ وكُفّارَ الأُمَمِ، وفِيهِ وجْهانِ:
-
+= {And those before them had already denied, so how was My rejection?} meaning ʿĀd, Thamūd and the disbelievers of the nations. There are two aspects to it:
 > أحَدُهُما: قالَ الواحِدِيُّ: {فَكَيْفَ كانَ نَكِيرِ} أيْ إنْكارِي وتَغْيِيرِي، ألَيْسَ وجَدُوا العَذابَ حَقًّا.
-
+= One of them: al-Wāḥidī said: {So how was My rejection?} means My disapproval and My changing of their condition. Did they not find the punishment to be true?
 > والثّانِي: قالَ أبُو مُسْلِمٍ: النَّكِيرُ عِقابُ المُنْكِرِ، ثُمَّ قالَ: وإنَّما سَقَطَ الياءُ مِن نَذِيرِي، ومِن نَكِيرِي حَتّى تَكُونَ مُشابِهَةً لِرُءُوسِ الآيِ المُتَقَدِّمَةِ عَلَيْها، والمُتَأخِّرَةِ عَنْها.
+= The second: Abū Muslim said: al-nakīr is the punishment of the one who does wrong. Then he said: The yāʾ was dropped from nadhīrī and from nakīrī only so that they would be similar to the verse endings that come before and after them.
 > وأمّا البُرْهانُ فَهو أنَّهُ تَعالى ذَكَرَ ما يَدُلُّ عَلى كَمالِ قُدْرَتِهِ، ومَتى ثَبَتَ ذَلِكَ ثَبَتَ كَوْنُهُ تَعالى قادِرًا عَلى إيصالِ جَمِيعِ أنْواعِ العَذابِ إلَيْهِمْ؛ وذَلِكَ البُرْهانُ مِن وُجُوهٍ:
-
+= As for the proof, it is that the Exalted mentioned what indicates the perfection of His power; and once that is established, it is established that the Exalted is able to bring all kinds of punishment upon them. That proof is from several aspects:
 > البُرْهانُ الأوَّلُ: هو قَوْلُهُ تَعالى: {أوَلَمْ يَرَوْا إلى الطَّيْرِ فَوْقَهم صافّاتٍ ويَقْبِضْنَ} .
-
+= The first proof: It is the Exalted's saying: {Have they not seen the birds above them, spreading and folding their wings?}
 > صفحة ٦٣
-
+= Page 63
 > {صافّاتٍ} أيْ باسِطاتٍ أجْنِحَتِهِنَّ في الجَوِّ عِنْدَ طَيَرانِها {ويَقْبِضْنَ} ويَضْمُمْنَها إذا ضَرَبْنَ بِها جُنُوبَهُنَّ.
+= {ṣāffāt} means spreading their wings in the air as they fly; {and folding} means drawing them in when they strike their sides with them.
 > فَإنْ قِيلَ: لِمَ قالَ: {ويَقْبِضْنَ} ولَمْ يَقُلْ: وقابِضاتٍ، قُلْنا: لِأنَّ الطَّيَرانَ في الهَواءِ كالسِّباحَةِ في الماءِ، والأصْلُ في السِّباحَةِ مَدُّ الأطْرافِ وبَسْطُها، وأمّا القَبْضُ فَطارِئٌ عَلى البَسْطِ لِلِاسْتِظْهارِ بِهِ عَلى التَّحَرُّكِ، فَجِيءَ بِما هو طارِئٌ غَيْرُ أصْلِيٍّ بِلَفْظِ الفِعْلِ عَلى مَعْنى أنَّهُنَّ صافّاتٍ، ويَكُونُ مِنهُنَّ القَبْضُ تارَةً بَعْدَ تارَةٍ، كَما يَكُونُ مِنَ السّابِحِ.
-
+= If it is said: Why did He say {and they fold} (yaqbiḍna, a verb) and not say "and folding" (qābiḍāt, a participle)? We say: Because flying in the air is like swimming in water, and the basic thing in swimming is stretching out and spreading the limbs. Folding, however, is something that intervenes upon spreading in order to gain help from it for moving. So what is intervening and not basic was expressed with a verb, with the sense that they are spreading their wings, and folding comes from them time after time, as it does from a swimmer.
 > * * *
-
+= * * *
 > ثُمَّ قالَ تَعالى: {ما يُمْسِكُهُنَّ إلّا الرَّحْمَنُ} وذَلِكَ لِأنَّها مَعَ ثِقَلِها وضَخامَةِ أجْسامِها لَمْ يَكُنْ بَقاؤُها في جَوِّ الهَواءِ إلّا بِإمْساكِ اللَّهِ وحِفْظِهِ، وهَهُنا سُؤالانِ:
-
+= Then the Exalted said: {None holds them up but the Most Merciful}. That is because, despite their weight and the bulk of their bodies, their remaining in the air is only through Allah's holding and preserving them. Here there are two questions:
 > السُّؤالُ الأوَّلُ: هَلْ تَدُلُّ هَذِهِ الآيَةُ عَلى أنَّ الأفْعالَ الِاخْتِيارِيَّةَ لِلْعَبْدِ مَخْلُوقَةٌ لِلَّهِ، قُلْنا: نَعَمْ، وذَلِكَ لِأنَّ اسْتِمْساكَ الطَّيْرِ في الهَواءِ فِعْلٌ اخْتِيارِيٌّ لِلطَّيْرِ.
-
+= The first question: Does this verse indicate that the voluntary actions of the servant are created by Allah? We say: Yes, because the bird's holding itself up in the air is a voluntary action of the bird.
 > ثُمَّ إنَّهُ تَعالى قالَ: {ما يُمْسِكُهُنَّ إلّا الرَّحْمَنُ} فَدَلَّ هَذا عَلى أنَّ فِعْلَ العَبْدِ مَخْلُوقٌ لِلَّهِ تَعالى.
-
+= Then the Exalted said: {None holds them up but the Most Merciful}, and this indicates that the action of the servant is created by Allah the Exalted.
 > السُّؤالُ الثّانِي: أنَّهُ تَعالى قالَ: {ألَمْ يَرَوْا إلى الطَّيْرِ مُسَخَّراتٍ في جَوِّ السَّماءِ ما يُمْسِكُهُنَّ إلّا اللَّهُ} (النَّحْلِ: ٧٩) وقالَ هَهُنا: {ما يُمْسِكُهُنَّ إلّا الرَّحْمَنُ} فَما الفَرْقُ ؟
+= The second question: The Exalted said: {Have they not seen the birds, subjected in the atmosphere of the sky? None holds them up but Allah} [al-Naḥl 16:79], and He said here: {None holds them up but the Most Merciful}. So what is the difference?
 > قُلْنا: ذَكَرَ في النَّحْلِ أنَّ الطَّيْرَ مُسَخَّراتٍ في جَوِّ السَّماءِ فَلا جَرَمَ كانَ إمْساكُها هُناكَ مَحْضَ الإلَهِيَّةِ، وذَكَرَ هَهُنا أنَّها صافّاتٌ وقابِضاتٌ، فَكانَ إلْهامُها إلى كَيْفِيَّةِ البَسْطِ والقَبْضِ عَلى الوَجْهِ المُطابِقِ لِلْمَنفَعَةِ مِن رَحْمَةِ الرَّحْمَنِ.
-
+= We say: In al-Naḥl He mentioned that the birds are subjected in the atmosphere of the sky, so naturally their being held up there was purely a matter of divinity. Here He mentioned that they spread and fold their wings, so their being inspired with the manner of spreading and folding, in the way that accords with their benefit, is from the mercy of the Most Merciful.
 > * * *
-
+= * * *
 > ثُمَّ قالَ تَعالى: {إنَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ} وفِيهِ وجْهانِ:
-
+= Then the Exalted said: {Indeed, He is Seeing of all things}. There are two aspects to it:
 > الوَجْهُ الأوَّلُ: المُرادُ مِنَ البَصِيرِ، كَوْنُهُ عالِمًا بِالأشْياءِ الدَّقِيقَةِ، كَما يُقالُ: فُلانٌ بَصُرَ في هَذا الأمْرِ، أيْ حَذَقَ.
-
+= The first aspect: What is meant by "Seeing" (baṣīr) is His being knowing of fine matters, as one says: "So-and-so has insight (baṣura) into this matter", that is, he is skilled in it.
 > والوَجْهُ الثّانِي: أنْ نُجْرِيَ اللَّفْظَ عَلى ظاهِرِهِ فَنَقُولُ: إنَّهُ تَعالى شَيْءٌ، واللَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ، فَيَكُونُ رائِيًا لِنَفْسِهِ ولِجَمِيعِ المَوْجُوداتِ، وهَذا هو الَّذِي يَقُولُهُ أصْحابُنا مِن أنَّهُ تَعالى يَصِحُّ أنْ يَكُونَ مَرْئِيًّا وأنَّ كُلَّ المَوْجُوداتِ كَذَلِكَ، فَإنْ قِيلَ: البَصِيرُ إذا عُدِّيَ بِالباءِ يَكُونُ بِمَعْنى العالِمِ، يُقالُ: فُلانٌ بَصِيرٌ بِكَذا إنْ كانَ عالِمًا بِهِ، قُلْنا: لا نُسَلِّمُ،
+= The second aspect: that we take the wording by its apparent sense and say: the Exalted is a thing, and Allah sees all things, so He sees Himself and all existing things. This is what our companions say: that it is possible for the Exalted to be seen, and that all existing things are likewise. If it is said: When baṣīr takes the preposition bāʾ, it has the sense of "knowing"; one says "so-and-so is baṣīr of such a thing" if he knows it. We say: We do not concede that,
 > فَإنَّهُ يُقالُ: إنَّ اللَّهَ سَمِيعٌ بِالمَسْمُوعاتِ، بَصِيرٌ بِالمُبْصَراتِ.
+= for it is said: "Allah is Hearing of the things heard, Seeing of the things seen."
+~ Earlier nations denied their messengers and found Allah's rejection of them to be a real punishment. Rāzī then presents the first proof of Allah's power: the birds that spread and fold their wings, held aloft only by the Most Merciful. He uses it to argue that voluntary actions are created by Allah, explains why this verse says al-Raḥmān while al-Naḥl says Allah, and discusses whether "Seeing" means knowing or literally seeing.
 
 ### 20,21,22
 > قَوْلُهُ تَعالى: {أمَّنْ هَذا الَّذِي هو جُنْدٌ لَكم يَنْصُرُكم مِن دُونِ الرَّحْمَنِ إنِ الكافِرُونَ إلّا في غُرُورٍ} .
-
+= The Exalted's saying: {Or who is it that could be an army for you to help you other than the Most Merciful? The disbelievers are only in delusion}.
 > اعْلَمْ أنَّ الكافِرِينَ كانُوا يَمْتَنِعُونَ عَنِ الإيمانِ، ولا يَلْتَفِتُونَ إلى دَعْوَةِ الرَّسُولِ عَلَيْهِ الصَّلاةُ والسَّلامُ، وكانَ تَعْوِيلُهم عَلى شَيْئَيْنِ:
-
+= Know that the disbelievers used to refuse to believe and paid no attention to the call of the Messenger, peace and blessings be upon him, and they relied on two things:
 > أحَدُهُما: القُوَّةُ الَّتِي كانَتْ حاصِلَةً لَهم بِسَبَبِ مالِهِمْ وجُنْدِهِمْ.
-
+= One of them: the strength they had because of their wealth and their troops.
 > والثّانِي: أنَّهم كانُوا يَقُولُونَ: هَذِهِ الأوْثانُ تُوصِلُ إلَيْنا جَمِيعَ الخَيْراتِ، وتَدْفَعُ عَنّا كُلَّ الآفاتِ.
-
+= The second: that they used to say: These idols bring us all good things and repel all calamities from us.
 > وقَدْ أبْطَلَ اللَّهُ عَلَيْهِمْ كُلَّ واحِدٍ مِن هَذَيْنِ الوَجْهَيْنِ، أمّا الأوَّلُ فَبِقَوْلِهِ: {أمَّنْ هَذا الَّذِي هو جُنْدٌ لَكم يَنْصُرُكم مِن دُونِ الرَّحْمَنِ} وهَذا نَسَقٌ
-
+= Allah refuted each of these two against them. As for the first, it was by His saying: {Or who is it that could be an army for you to help you other than the Most Merciful?} This is coordinated
 > صفحة ٦٤
-
+= Page 64
 > عَلى قَوْلِهِ: {أمْ أمِنتُمْ مَن في السَّماءِ} (المُلْكِ: ١٦) والمَعْنى أمْ مَن يُشارُ إلَيْهِ مِنَ المَجْمُوعِ، ويُقالُ: هَذا الَّذِي هو جُنْدٌ لَكم يَنْصُرُكم مِن دُونِ اللَّهِ إنْ أرْسَلَ عَذابَهُ عَلَيْكم، ثُمَّ قالَ: {إنِ الكافِرُونَ إلّا في غُرُورٍ} أيْ مِنَ الشَّيْطانِ يَغُرُّهم بِأنَّ العَذابَ لا يَنْزِلُ بِهِمْ.
-
+= with His saying: {Or do you feel secure that He who is in the heaven} [al-Mulk 67:16]. The meaning is: or who is the one in the whole assembly who can be pointed to and of whom it can be said: This is the one who is an army for you, who will help you against Allah if He sends His punishment upon you? Then He said: {The disbelievers are only in delusion}, meaning from Satan, who deludes them that the punishment will not befall them.
 > أمّا الثّانِي فَهو قَوْلُهُ: {أمَّنْ هَذا الَّذِي يَرْزُقُكم إنْ أمْسَكَ رِزْقَهُ} .
-
+= As for the second, it is His saying: {Or who is it that would provide for you if He withheld His provision?}
 > والمَعْنى: مَنِ الَّذِي يَرْزُقُكم مِن آلِهَتِكم إنْ أمْسَكَ اللَّهُ الرِّزْقَ عَنْكم، وهَذا أيْضًا مِمّا لا يُنْكِرُهُ ذُو عَقْلٍ، وهَذا أنَّهُ تَعالى لَوْ أمْسَكَ أسْبابَ الرِّزْقِ كالمَطَرِ والنَّباتِ وغَيْرِهِما لَما وُجِدَ رازِقٌ سِواهُ فَعِنْدَ وُضُوحِ هَذا الأمْرِ قالَ تَعالى: {بَلْ لَجُّوا في عُتُوٍّ ونُفُورٍ} والمُرادُ أصَرُّوا وتَشَدَّدُوا مَعَ وُضُوحِ الحَقِّ، في عُتُوٍّ أيْ في تَمَرُّدٍ وتَكَبُّرٍ ونُفُورٍ،
+= The meaning is: Who from among your gods would provide for you if Allah withheld provision from you? This too is something no person of intellect denies: that if the Exalted were to withhold the means of provision, such as rain, plants and the like, no provider other than Him would be found. Since this matter is so clear, the Exalted said: {But they have persisted in insolence and aversion}. What is meant is that they insisted and stiffened despite the clarity of the truth, in insolence, that is, in rebellion and arrogance, and aversion,
 > أيْ تَباعُدٍ عَنِ الحَقِّ وإعْراضٍ عَنْهُ، فالعُتُوُّ بِسَبَبِ حِرْصِهِمْ عَلى الدُّنْيا وهو إشارَةٌ إلى فَسادِ القُوَّةِ العَمَلِيَّةِ، والنُّفُورُ بِسَبَبِ جَهْلِهِمْ، وهَذا إشارَةٌ إلى فَسادِ القُوَّةِ النَّظَرِيَّةِ.
-
+= that is, keeping far from the truth and turning away from it. The insolence is because of their greed for this world, and it indicates the corruption of the practical faculty; the aversion is because of their ignorance, and this indicates the corruption of the theoretical faculty.
 > واعْلَمْ أنَّهُ تَعالى لَمّا وصَفَهم بِالعُتُوِّ والنُّفُورِ، نَبَّهَ عَلى ما يَدُلُّ عَلى قُبْحِ هَذَيْنِ الوَصْفَيْنِ؛ فَقالَ تَعالى: {أفَمَن يَمْشِي مُكِبًّا عَلى وجْهِهِ أهْدى أمَّنْ يَمْشِي سَوِيًّا عَلى صِراطٍ مُسْتَقِيمٍ} وفِيهِ مَسائِلُ:
-
+= And know that when the Exalted described them with insolence and aversion, He drew attention to what indicates the ugliness of these two qualities; so the Exalted said: {Is he who walks fallen on his face better guided, or he who walks upright on a straight path?} There are several questions in it:
 > المَسْألَةُ الأُولى: قالَ الواحِدِيُّ: أكَبَّ مُطاوِعُ كَبَّهُ، يُقالُ: كَبَبْتُهُ فَأكَبَّ، ونَظِيرُهُ قَشَعَتِ الرِّيحُ السَّحابَ فَأقْشَعَ، قالَ صاحِبُ ”الكَشّافِ“: لَيْسَ الأمْرُ كَذَلِكَ، وجاءَ شَيْءٌ مِن بِناءِ أفْعَلَ مُطاوِعًا ؟
+= The first question: al-Wāḥidī said: akabba is the reflexive-resultative (muṭāwiʿ) of kabba; one says "I threw him down (kababtuhu), so he fell on his face (akabba)". A parallel is "the wind dispelled (qashaʿat) the clouds, so they cleared (aqshaʿa)". The author of al-Kashshāf said: The matter is not so; has anything of the pattern afʿala ever come as a resultative?
 > بَلْ قَوْلُكَ: أكَبَّ مَعْناهُ دَخَلَ في الكَبِّ وصارَ ذا كَبٍّ، وكَذَلِكَ أقْشَعَ السَّحابُ دَخَلَ في القَشْعِ، وأنْفَضَ أيْ دَخَلَ في النَّفْضِ، وهو نَفْضُ الوِعاءِ، فَصارَ عِبارَةً عَنِ الفَقْرِ، وألامَ دَخَلَ في اللَّوْمِ، وأمّا مُطاوِعُ كَبَّ وقَشَعَ فَهو انْكَبَّ وانْقَشَعَ.
-
+= Rather, your saying akabba means that he entered into falling (kabb) and became one in a state of falling. Likewise aqshaʿa of clouds means they entered into dispersal (qashʿ); anfaḍa means he entered into shaking out (nafḍ), that is, shaking out the container, and so it became an expression for poverty; and alāma means he entered into blame (lawm). As for the resultative of kabba and qashaʿa, it is inkabba and inqashaʿa.
 > المَسْألَةُ الثّانِيَةُ: ذَكَرُوا في تَفْسِيرِ قَوْلِهِ: {يَمْشِي مُكِبًّا عَلى وجْهِهِ} وُجُوهًا:
-
+= The second question: In explaining His saying {walks fallen on his face} they mentioned several aspects:
 > أحَدُها: مَعْناهُ أنَّ الَّذِي يَمْشِي في مَكانٍ غَيْرِ مُسْتَوٍ، بَلْ فِيهِ ارْتِفاعٌ وانْخِفاضٌ فَيَعْثُرُ كُلَّ ساعَةٍ ويَخِرُّ عَلى وجْهِهِ مُكِبًّا، فَحالُهُ نَقِيضُ حالِ مَن يَمْشِي سَوِيًّا أيْ قائِمًا سالِمًا مِنَ العُثُورِ والخُرُورِ.
-
+= One of them: Its meaning is that one who walks in a place that is not level, but has rises and dips, stumbles all the time and falls headlong on his face. His state is the opposite of the state of one who walks upright, that is, standing and safe from stumbling and falling.
 > وثانِيها: أنَّ المُتَعَسِّفَ الَّذِي يَمْشِي هَكَذا وهَكَذا عَلى الجَهالَةِ والحَيْرَةِ لا يَكُونُ كَمَن يَمْشِي إلى جِهَةٍ مَعْلُومَةٍ مَعَ العِلْمِ واليَقِينِ.
-
+= The second: that the one who blunders along, walking this way and that in ignorance and confusion, is not like one who walks towards a known direction with knowledge and certainty.
 > وثالِثُها: أنَّ الأعْمى الَّذِي لا يَهْتَدِي إلى الطَّرِيقِ فَيَتَعَسَّفُ ولا يَزالُ يَنْكَبُّ عَلى وجْهِهِ لا يَكُونُ كالرَّجُلِ السَّوِيِّ الصَّحِيحِ البَصَرِ الماشِي في الطَّرِيقِ المَعْلُومِ، ثُمَّ اخْتَلَفُوا فَمِنهم مَن قالَ: هَذا حِكايَةُ حالِ الكافِرِ في الآخِرَةِ، قالَ قَتادَةُ: الكافِرُ أكَبَّ عَلى مَعاصِي اللَّهِ فَحَشَرَهُ اللَّهُ يَوْمَ القِيامَةِ عَلى وجْهِهِ،
+= The third: that the blind man who cannot find the way, so that he blunders along and keeps falling on his face, is not like the sound man with healthy sight who walks on the known road. Then they differed. Some of them said: This is an account of the state of the disbeliever in the hereafter. Qatāda said: The disbeliever fell headlong into acts of disobedience to Allah, so Allah will gather him on the Day of Resurrection on his face,
 > والمُؤْمِنُ كانَ عَلى الدِّينِ الواضِحِ فَحَشَرَهُ اللَّهُ تَعالى عَلى الطَّرِيقِ السَّوِيِّ يَوْمَ القِيامَةِ، وقالَ آخَرُونَ: بَلْ هَذا حِكايَةُ حالِ المُؤْمِنِ والكافِرِ والعالِمِ والجاهِلِ في الدُّنْيا، واخْتَلَفُوا أيْضًا فَمِنهم مَن قالَ: هَذا عامٌّ في حَقِّ جَمِيعِ المُؤْمِنِينَ والكُفّارِ، ومِنهم مَن قالَ: بَلِ المُرادُ مِنهُ شَخْصٌ مُعَيَّنٌ، فَقالَ مُقاتِلٌ: المُرادُ أبُو جَهْلٍ والنَّبِيُّ عَلَيْهِ الصَّلاةُ والسَّلامُ،
+= while the believer was upon the clear religion, so Allah the Exalted will gather him on the level path on the Day of Resurrection. Others said: Rather, this is an account of the state of the believer and the disbeliever, and of the knowledgeable and the ignorant, in this world. They also differed: some of them said this is general concerning all believers and disbelievers, and some said that rather a particular person is meant by it. Muqātil said: Abū Jahl and the Prophet, peace and blessings be upon him, are meant;
 > وقالَ عَطاءٌ عَنِ ابْنِ عَبّاسٍ: المُرادُ أبُو جَهْلٍ وحَمْزَةُ بْنُ عَبْدِ المُطَّلِبِ، وقالَ عِكْرِمَةُ: هو أبُو جَهْلٍ وعَمّارُ بْنُ ياسِرٍ.
+= and ʿAṭāʾ narrated from Ibn ʿAbbās: Abū Jahl and Ḥamza ibn ʿAbd al-Muṭṭalib are meant; and ʿIkrima said: It is Abū Jahl and ʿAmmār ibn Yāsir.
+~ Allah refutes the two things the disbelievers relied on: no army can help them against the Most Merciful, and no one else can provide for them if He withholds provision. Yet they persist in insolence and aversion, which Rāzī links to corruption of the practical and theoretical faculties. The image of one walking fallen on his face versus one walking upright contrasts disbeliever and believer, whether in this world or the next, with several named individuals suggested.
 
 ### 23
 > البُرْهانُ الثّانِي عَلى كَمالِ قُدْرَتِهِ قَوْلُهُ تَعالى:
-
+= The second proof of the perfection of His power is the Exalted's saying:
 > {قُلْ هو الَّذِي أنْشَأكم وجَعَلَ لَكُمُ السَّمْعَ والأبْصارَ والأفْئِدَةَ قَلِيلًا ما تَشْكُرُونَ}
-
+= {Say: It is He who produced you and made for you hearing, sight and hearts; little thanks you give}
 > صفحة ٦٥
-
+= Page 65
 > اعْلَمْ أنَّهُ تَعالى لَمّا أوْرَدَ البُرْهانَ أوَّلًا مِن حالِ سائِرِ الحَيَواناتِ، وهو وُقُوفُ الطَّيْرِ في الهَواءِ، أوْرَدَ البُرْهانَ بَعْدَهُ مِن أحْوالِ النّاسِ وهو هَذِهِ الآيَةُ، وذَكَرَ مِن عَجائِبِ ما فِيهِ حالَ السَّمْعِ والبَصَرِ والفُؤادِ، ولَقَدْ تَقَدَّمَ شَرْحُ أحْوالِ هَذِهِ الأُمُورِ الثَّلاثَةِ في هَذا الكِتابِ مِرارًا فَلا فائِدَةَ في الإعادَةِ، واعْلَمْ أنَّ في ذِكْرِها هَهُنا تَنْبِيهًا عَلى دَقِيقَةٍ لَطِيفَةٍ،
+= Know that when the Exalted first brought the proof from the state of the other animals, namely the birds remaining aloft in the air, He brought after it the proof from the states of human beings, which is this verse. Among the wonders in them He mentioned the state of hearing, sight and the heart. The explanation of the states of these three things has already been given many times in this book, so there is no benefit in repeating it. And know that in mentioning them here there is an alerting to a subtle point:
 > كَأنَّهُ تَعالى قالَ: أعْطَيْتُكم هَذِهِ الإعْطاءاتِ الثَّلاثَةَ مَعَ ما فِيها مِنَ القُوى الشَّرِيفَةِ، لَكِنَّكم ضَيَّعْتُمُوها فَلَمْ تَقْبَلُوا ما سَمِعْتُمُوهُ ولا اعْتَبَرْتُمْ بِما أبْصَرْتُمُوهُ، ولا تَأمَّلْتُمْ في عاقِبَةِ ما عَقَلْتُمُوهُ، فَكَأنَّكم ضَيَّعْتُمْ هَذِهِ النِّعَمَ وأفْسَدْتُمْ هَذِهِ المَواهِبَ،
+= it is as though the Exalted said: I gave you these three gifts, with the noble faculties they contain, but you squandered them: you did not accept what you heard, nor take a lesson from what you saw, nor reflect on the outcome of what you understood. So it is as though you have squandered these blessings and ruined these gifts.
 > فَلِهَذا قالَ: {قَلِيلًا ما تَشْكُرُونَ} وذَلِكَ لِأنَّ شُكْرَ نِعْمَةِ اللَّهِ تَعالى هو أنْ يَصْرِفَ تِلْكَ النِّعْمَةَ إلى وجْهِ رِضاهُ، وأنْتُمْ لَمّا صَرَفْتُمُ السَّمْعَ والبَصَرَ والعَقْلَ لا إلى طَلَبِ مَرْضاتِهِ فَأنْتُمْ ما شَكَرْتُمْ نِعْمَتَهُ ألْبَتَّةَ.
+= That is why He said: {little thanks you give}. That is because thankfulness for the blessing of Allah the Exalted is to direct that blessing towards what pleases Him; and since you directed hearing, sight and reason to something other than seeking His good pleasure, you have not thanked Him for His blessing at all.
+~ The second proof of Allah's power is His creation of human beings and His gift of hearing, sight and hearts. People squander these by not accepting what they hear or reflecting on what they see and understand. True thanks is to use these gifts in what pleases Allah.
 
 ### 24,25,26
 > البُرْهانُ الثّالِثُ: قَوْلُهُ تَعالى: {قُلْ هو الَّذِي ذَرَأكم في الأرْضِ وإلَيْهِ تُحْشَرُونَ} اعْلَمْ أنَّهُ تَعالى اسْتَدَلَّ بِأحْوالِ الحَيَواناتِ أوَّلًا ثُمَّ بِصِفاتِ الإنْسانِ ثانِيًا وهي السَّمْعُ والبَصَرُ والعَقْلُ،
+= The third proof: the Exalted's saying: {Say: It is He who scattered you throughout the earth, and to Him you will be gathered}. Know that the Exalted first drew proof from the states of animals, then second from the attributes of the human being, namely hearing, sight and reason,
 > ثُمَّ بِحُدُوثِ ذاتِهِ ثالِثًا وهو قَوْلُهُ: {هُوَ الَّذِي ذَرَأكم في الأرْضِ} واحْتَجَّ المُتَكَلِّمُونَ بِهَذِهِ الآيَةِ عَلى أنَّ الإنْسانَ لَيْسَ هو الجَوْهَرُ المُجَرَّدُ عَنِ التَّحَيُّزِ والكَمِّيَّةِ عَلى ما يَقُولُهُ الفَلاسِفَةُ وجَماعَةٌ مِنَ المُسْلِمِينَ لِأنَّهُ قالَ: {قُلْ هو الَّذِي ذَرَأكم في الأرْضِ} فَبَيَّنَ أنَّهُ ذَرَأ الإنْسانَ في الأرْضِ، وهَذا يَقْتَضِي كَوْنَ الإنْسانِ مُتَحَيِّزًا جِسْمًا،
+= then third from the coming into being of his very self, which is His saying: {It is He who scattered you throughout the earth}. The theologians used this verse as proof that the human being is not a substance free of occupying space and of quantity, as the philosophers and a group of Muslims say; for He said: {Say: It is He who scattered you throughout the earth}, thereby making clear that He scattered the human being in the earth, and this requires that the human being be a body occupying space.
 > واعْلَمْ أنَّ الشُّرُوعَ في هَذِهِ الدَّلائِلِ إنَّما كانَ لِبَيانِ صِحَّةِ الحَشْرِ والنَّشْرِ لِيُثْبِتَ ما ادَّعاهُ مِنَ الِابْتِلاءِ في قَوْلِهِ: {لِيَبْلُوَكم أيُّكم أحْسَنُ عَمَلًا وهو العَزِيزُ الغَفُورُ} (المُلْكِ: ٢) ثُمَّ لِأجْلِ إثْباتِ هَذا المَطْلُوبِ، ذَكَرَ وُجُوهًا مِنَ الدَّلائِلِ عَلى قُدْرَتِهِ،
+= And know that entering upon these proofs was only to show the truth of the gathering and the resurrection, so as to establish what He had claimed regarding the testing in His saying: {that He may test you as to which of you is best in deed; and He is the Mighty, the Forgiving} [al-Mulk 67:2]. Then, in order to establish this point, He mentioned various kinds of proofs of His power,
 > ثُمَّ خَتَمَها بِقَوْلِهِ: {قُلْ هو الَّذِي ذَرَأكم في الأرْضِ} ولَمّا كانَتِ القُدْرَةُ عَلى الخَلْقِ ابْتِداءً تُوجِبُ القُدْرَةَ عَلى الإعادَةِ لا جَرَمَ قالَ بَعْدَهُ: {وإلَيْهِ تُحْشَرُونَ} فَبَيَّنَ بِهَذا أنَّ جَمِيعَ ما تَقَدَّمَ ذِكْرُهُ مِنَ الدَّلائِلِ إنَّما كانَ لِإثْباتِ هَذا المَطْلُوبِ.
-
+= then concluded them with His saying: {Say: It is He who scattered you throughout the earth}. And since the power to create in the first place necessitates the power to bring back, naturally He said after it: {and to Him you will be gathered}. He thereby made clear that all the proofs mentioned before were only to establish this point.
 > واعْلَمْ أنَّهُ تَعالى لَمّا أمَرَ مُحَمَّدًا ﷺ بِأنْ يُخَوِّفَهم بِعَذابِ اللَّهِ حَكى عَنِ الكُفّارِ شَيْئَيْنِ:
-
+= And know that when the Exalted commanded Muḥammad ﷺ to frighten them with the punishment of Allah, He related two things from the disbelievers:
 > أحَدُهُما: أنَّهم طالَبُوهُ بِتَعْيِينِ الوَقْتِ، وهو قَوْلُهُ تَعالى: {ويَقُولُونَ مَتى هَذا الوَعْدُ إنْ كُنْتُمْ صادِقِينَ} .
-
+= One of them: that they demanded that he specify the time, which is the Exalted's saying: {And they say: When is this promise, if you are truthful?}
 > وفِيهِ مَسائِلُ:
-
+= There are several questions in it:
 > المَسْألَةُ الأُولى: قالَ أبُو مُسْلِمٍ: إنَّهُ تَعالى قالَ: يَقُولُ، بِلَفْظِ المُسْتَقْبَلِ فَهَذا يَحْتَمِلُ ما يُوجَدُ مِنَ الكُفّارِ مِن هَذا القَوْلِ في المُسْتَقْبَلِ، ويَحْتَمِلُ الماضِيَ، والتَّقْدِيرُ: فَكانُوا يَقُولُونَ هَذا الوَعْدَ.
-
+= The first question: Abū Muslim said: The Exalted said "they say" in the future-tense form. This may refer to what will occur from the disbelievers of this saying in the future, and it may refer to the past, the full sense being: they used to say: this promise.
 > المَسْألَةُ الثّانِيَةُ: لَعَلَّهم كانُوا يَقُولُونَ ذَلِكَ عَلى سَبِيلِ السُّخْرِيَةِ، ولَعَلَّهم كانُوا يَقُولُونَها إبْهامًا لِلضَّعَفَةِ أنَّهُ لَمّا لَمْ يَتَعَجَّلْ فَلا أصْلَ لَهُ.
-
+= The second question: Perhaps they used to say that by way of mockery, and perhaps they used to say it to give the weak the false impression that since it had not come quickly, there was no basis for it.
 > المَسْألَةُ الثّالِثَةُ: الوَعْدُ المَسْؤُولُ عَنْهُ ما هو ؟ فِيهِ وجْهانِ:
-
+= The third question: What is the promise being asked about? There are two aspects to it:
 > أحَدُهُما: أنَّهُ القِيامَةُ.
-
+= One of them: that it is the Resurrection.
 > والثّانِي: أنَّهُ مُطْلَقُ العَذابِ.
-
+= The second: that it is punishment in general.
 > وفائِدَةُ هَذا الِاخْتِلافِ تَظْهَرُ بَعْدَ ذَلِكَ إنْ شاءَ اللَّهُ.
-
+= The benefit of this difference will appear later, if Allah wills.
 > صفحة ٦٦
-
+= Page 66
 > ثُمَّ أجابَ اللَّهُ عَنْ هَذا السُّؤالِ بِقَوْلِهِ تَعالى: {قُلْ إنَّما العِلْمُ عِنْدَ اللَّهِ وإنَّما أنا نَذِيرٌ مُبِينٌ}
-
+= Then Allah answered this question with the Exalted's saying: {Say: The knowledge is only with Allah, and I am only a clear warner}
 > والمُرادُ أنَّ العِلْمَ بِالوُقُوعِ غَيْرُ العِلْمِ بِوَقْتِ الوُقُوعِ، فالعِلْمُ الأوَّلُ حاصِلٌ عِنْدِي، وهو كافٍ في الإنْذارِ والتَّحْذِيرِ، أمّا العِلْمُ الثّانِي فَلَيْسَ إلّا لِلَّهِ، ولا حاجَةَ في كَوْنِي نَذِيرًا مُبِينًا إلَيْهِ.
+= What is meant is that knowledge that it will occur is different from knowledge of the time of its occurring. The first knowledge I have, and it is sufficient for warning and cautioning. As for the second knowledge, it belongs only to Allah, and I have no need of it in order to be a clear warner.
+~ The third proof is that Allah scattered people across the earth and will gather them back, since the one able to create can also restore; this is the goal of all the proofs given. The theologians also take it to show that the human being is a physical body. When the disbelievers ask when the promise will come, the Prophet is told to answer that only Allah knows the time, and that knowing it will happen is enough for him to warn.
 
 ### 27
 > ثُمَّ إنَّهُ تَعالى بَيَّنَ حالَهم عِنْدَ نُزُولِ ذَلِكَ الوَعْدِ، فَقالَ تَعالى: {فَلَمّا رَأوْهُ زُلْفَةً سِيئَتْ وُجُوهُ الَّذِينَ كَفَرُوا} وفِيهِ مَسائِلُ:
-
+= Then the Exalted made clear their state when that promise comes down, and the Exalted said: {But when they see it close at hand, the faces of those who disbelieved will be distressed}. There are several questions in it:
 > المَسْألَةُ الأُولى: قَوْلُهُ {فَلَمّا رَأوْهُ} الضَّمِيرُ لِلْوَعْدِ، والزُّلْفَةُ القُرْبُ والتَّقْدِيرُ: فَلَمّا رَأوْهُ قُرْبًا، ويُحْتَمَلُ أنَّهُ لَمّا اشْتَدَّ قُرْبُهُ، جَعَلَ كَأنَّهُ في نَفْسِ القُرْبِ.
+= The first question: In His saying {But when they see it}, the pronoun refers to the promise. Zulfa means nearness, and the full sense is: when they see it as something near. It is also possible that because its nearness became so intense, it was treated as though it were nearness itself.
 > وقالَ الحَسَنُ: مُعايَنَةً، وهَذا مَعْنًى ولَيْسَ بِتَفْسِيرٍ؛ وذَلِكَ لِأنَّ ما قَرُبَ مِنَ الإنْسانِ رَآهُ مُعايَنَةً.
-
+= And al-Ḥasan said: "with their own eyes". This is the sense and not an explanation of the word; that is because whatever draws near to a human being, he sees with his own eyes.
 > المَسْألَةُ الثّانِيَةُ: قَوْلُهُ: {سِيئَتْ وُجُوهُ الَّذِينَ كَفَرُوا} قالَ ابْنُ عَبّاسٍ: اسْوَدَّتْ وعَلَتْها الكَآبَةُ والقَتَرَةُ، وقالَ الزَّجّاجُ: تَبَيَّنَ فِيها السُّوءُ، وأصْلُ السُّوءِ القُبْحُ، والسَّيِّئَةُ ضِدُّ الحَسَنَةِ، يُقالُ: ساءَ الشَّيْءُ يَسُوءُ فَهو سَيِّئٌ إذا قَبُحَ، وسِيءَ يُساءُ إذا قَبُحَ،
+= The second question: On His saying {the faces of those who disbelieved will be distressed}, Ibn ʿAbbās said: They will turn black, and dejection and gloom will cover them. Al-Zajjāj said: The evil will become visible in them. The root of sūʾ is ugliness, and the sayyiʾa (evil deed) is the opposite of the ḥasana (good deed). One says sāʾa al-shayʾu yasūʾu (the thing was bad), so it is sayyiʾ, when it is ugly; and sīʾa yusāʾu when it is made ugly.
 > وهو فِعْلٌ لازِمٌ ومُتَعَدٍّ فَمَعْنى سِيئَتْ وُجُوهُهم قَبُحَتْ بِأنْ عَلَتْها الكَآبَةُ وغَشِيَها الكُسُوفُ والقَتَرَةُ وكَلَحُوا، وصارَتْ وُجُوهُهم كَوَجْهِ مَن يُقادُ إلى القَتْلِ.
-
+= It is a verb that is both intransitive and transitive. So the meaning of "their faces will be distressed" is that they will be made ugly in that dejection will cover them, eclipse and gloom will overwhelm them and they will grimace, and their faces will become like the face of one being led to execution.
 > المَسْألَةُ الثّالِثَةُ: اعْلَمْ أنَّ قَوْلَهُ: {فَلَمّا رَأوْهُ زُلْفَةً} إخْبارٌ عَنِ الماضِي، فَمَن حَمَلَ الوَعْدَ في قَوْلِهِ: {ويَقُولُونَ مَتى هَذا الوَعْدُ} عَلى مُطْلَقِ العَذابِ سَهُلَ تَفْسِيرُ الآيَةِ عَلى قَوْلِهِ فَلِهَذا قالَ أبُو مُسْلِمٍ في قَوْلِهِ: {فَلَمّا رَأوْهُ زُلْفَةً} يَعْنِي أنَّهُ لَمّا أتاهم عَذابُ اللَّهِ المُهْلِكُ لَهم كالَّذِي نَزَلَ بِعادٍ وثَمُودَ سِيئَتْ وُجُوهُهم عِنْدَ قُرْبِهِ مِنهم،
+= The third question: Know that His saying {But when they see it close at hand} is a report about the past. So whoever takes the promise in His saying {And they say: When is this promise} as punishment in general finds the explanation of the verse easy on his view. This is why Abū Muslim said regarding His saying {But when they see it close at hand}: it means that when the punishment of Allah that destroys them came to them, like that which came down on ʿĀd and Thamūd, their faces were distressed when it drew near to them.
 > وأمّا مَن فَسَّرَ ذَلِكَ الوَعْدَ بِالقِيامَةِ كانَ قَوْلُهُ: {فَلَمّا رَأوْهُ زُلْفَةً} مَعْناهُ فَمَتى ما رَأوْهُ زُلْفَةً، وذَلِكَ لِأنَّ قَوْلَهُ: {فَلَمّا رَأوْهُ زُلْفَةً} إخْبارٌ عَنِ الماضِي وأحْوالُ القِيامَةِ مُسْتَقْبِلَةٌ لا ماضِيَةٌ فَوَجَبَ تَفْسِيرُ اللَّفْظِ بِما قُلْناهُ، قالَ مُقاتِلٌ: {فَلَمّا رَأوْهُ زُلْفَةً} أيْ لَمّا رَأوُا العَذابَ في الآخِرَةِ قَرِيبًا.
-
+= As for whoever explains that promise as the Resurrection, the meaning of His saying {But when they see it close at hand} is: whenever they see it close at hand. That is because His saying {But when they see it close at hand} is a report in the past tense, while the states of the Resurrection are future and not past, so the wording must be explained as we have said. Muqātil said: {But when they see it close at hand} means when they see the punishment near in the hereafter.
 > * * *
-
+= * * *
 > وأمّا قَوْلُهُ تَعالى: {وقِيلَ هَذا الَّذِي كُنْتُمْ بِهِ تَدَّعُونَ} فَفِيهِ مَسائِلُ:
-
+= As for the Exalted's saying: {and it will be said: This is that for which you used to call}, there are several questions in it:
 > المَسْألَةُ الأُولى: قالَ بَعْضُهم: القائِلُونَ هُمُ الزَّبانِيَةُ، وقالَ آخَرُونَ: بَلْ يَقُولُ بَعْضُهم لِبَعْضٍ ذَلِكَ.
-
+= The first question: Some of them said: Those who say this are the Zabāniya (the guardians of Hell). Others said: Rather, they will say that to one another.
 > المَسْألَةُ الثّانِيَةُ: في قَوْلِهِ: {تَدَّعُونَ} وُجُوهٌ:
-
+= The second question: There are several aspects regarding His saying {taddaʿūn}:
 > أحَدُها: قالَ الفَرّاءُ: يُرِيدُ تَدَّعُونَ مِنَ الدُّعاءِ أيْ تَطْلُبُونَ وتَسْتَعْجِلُونَ بِهِ، وتَدْعُونَ وتَدَّعُونَ واحِدٌ في اللُّغَةِ مِثْلُ تَذْكُرُونَ وتَذَّكَّرُونَ وتَدْخَرُونَ وتَدَّخِرُونَ.
-
+= One of them: al-Farrāʾ said: He means taddaʿūna from duʿāʾ (calling), that is, you used to demand it and seek to hasten it. Tadʿūn and taddaʿūn are one and the same in the language, like tadhkurūn and tadhdhakkarūn, and tadkharūn and taddakhirūn.
 > وثانِيها: أنَّهُ مِنَ الدَّعْوى مَعْناهُ: هَذا الَّذِي كُنْتُمْ تُبْطِلُونَهُ أيْ تَدَّعُونَ أنَّهُ باطِلٌ لا يَأْتِيكم أوْ هَذا الَّذِي كُنْتُمْ بِسَبَبِهِ تَدَّعُونَ أنَّكم لا تُبْعَثُونَ.
-
+= The second: that it is from daʿwā (claim), its meaning being: This is what you used to declare false, that is, you used to claim that it was false and would not come to you; or: This is that because of which you used to claim that you would not be resurrected.
 > وثالِثُها: أنْ يَكُونَ هَذا اسْتِفْهامًا عَلى سَبِيلِ الإنْكارِ، والمَعْنى أهَذا الَّذِي تَدَّعُونَ، لا بَلْ كُنْتُمْ تَدَّعُونَ عَدَمَهُ.
-
+= The third: that this is a question by way of denial, the meaning being: Is this what you claim? No, rather you used to claim that it did not exist.
 > المَسْألَةُ الثّالِثَةُ: قَرَأ يَعْقُوبُ الحَضْرَمِيُّ: (تَدْعُونَ) خَفِيفَةً مِنَ الدُّعاءِ، وقَرَأ السَّبْعَةُ (تَدَّعُونَ) مُثَقَّلَةً مِنَ الِادِّعاءِ.
-
+= The third question: Yaʿqūb al-Ḥaḍramī read (tadʿūn), light, from duʿāʾ, and the seven reciters read (taddaʿūn), with doubling, from iddiʿāʾ (claiming).
 > صفحة ٦٧
+= Page 67
+~ When the disbelievers see the promised punishment drawing near, their faces will darken with gloom, like those led to execution. Rāzī discusses whether this refers to a worldly punishment or the Resurrection. They are told that this is what they used to call for, or what they claimed would never come, and he explains both readings of the word.
 
 ### 28,29,30
 > قَوْلُهُ تَعالى: {قُلْ أرَأيْتُمْ إنْ أهْلَكَنِيَ اللَّهُ ومَن مَعِيَ أوْ رَحِمَنا فَمَن يُجِيرُ الكافِرِينَ مِن عَذابٍ ألِيمٍ} .
-
+= The Exalted's saying: {Say: Have you considered: if Allah should destroy me and those with me, or have mercy on us, then who will protect the disbelievers from a painful punishment?}
 > اعْلَمْ أنَّ هَذا الجَوابَ هو مِنَ النَّوْعِ الثّانِي مِمّا قالَهُ الكُفّارُ لِمُحَمَّدٍ ﷺ حِينَ خَوَّفَهم بِعَذابِ اللَّهِ، يُرْوى أنَّ كَفّارَ مَكَّةَ كانُوا يَدْعُونَ عَلى رَسُولِ اللَّهِ ﷺ وعَلى المُؤْمِنِينَ بِالهَلاكِ، كَما قالَ تَعالى: {أمْ يَقُولُونَ شاعِرٌ نَتَرَبَّصُ بِهِ رَيْبَ المَنُونِ} (الطُّورِ: ٣٠) وقالَ: {بَلْ ظَنَنْتُمْ أنْ لَنْ يَنْقَلِبَ الرَّسُولُ والمُؤْمِنُونَ إلى أهْلِيهِمْ أبَدًا} (الفَتْحِ: ١٢) ثُمَّ إنَّهُ تَعالى أجابَ عَنْ ذَلِكَ مِن وجْهَيْنِ:
-
+= Know that this answer relates to the second kind of thing the disbelievers said to Muḥammad ﷺ when he frightened them with the punishment of Allah. It is narrated that the disbelievers of Mecca used to pray for the destruction of the Messenger of Allah ﷺ and the believers, as the Exalted said: {Or do they say: A poet; let us await for him the misfortunes of time} [al-Ṭūr 52:30], and He said: {Rather, you thought that the Messenger and the believers would never return to their families} [al-Fatḥ 48:12]. Then the Exalted answered that from two aspects:
 > الوَجْهُ الأوَّلُ: هو هَذِهِ الآيَةُ، والمَعْنى قُلْ لَهم: إنَّ اللَّهَ تَعالى سَواءٌ أهْلَكَنِي بِالإماتَةِ أوْ رَحِمَنِي بِتَأْخِيرِ الأجَلِ، فَأيُّ راحَةٍ لَكم في ذَلِكَ، وأيُّ مَنفَعَةٍ لَكم فِيهِ، ومَنِ الَّذِي يُجِيرُكم مِن عَذابِ اللَّهِ إذا نَزَلَ بِكم، أتَظُنُّونَ أنَّ الأصْنامَ تُجِيرُكم أوْ غَيْرَها، فَإذا عَلِمْتُمْ أنْ لا مُجِيرَ لَكم فَهَلّا تَمَسَّكْتُمْ بِما يُخَلِّصُكم مِنَ العَذابِ وهو العِلْمُ بِالتَّوْحِيدِ والنُّبُوَّةِ والبَعْثِ.
-
+= The first aspect: it is this verse. The meaning is: Say to them: Whether Allah the Exalted destroys me by causing me to die, or has mercy on me by delaying my term, what relief is there for you in that, what benefit is there for you in it, and who is it that will protect you from the punishment of Allah when it befalls you? Do you think that the idols or anything else will protect you? Since you know that you have no protector, why have you not held fast to what will save you from the punishment, namely knowledge of Allah's oneness, of prophethood and of the resurrection?
 > الوَجْهُ الثّانِي: في الجَوابِ قَوْلُهُ تَعالى: {قُلْ هو الرَّحْمَنُ آمَنّا بِهِ وعَلَيْهِ تَوَكَّلْنا فَسَتَعْلَمُونَ مَن هو في ضَلالٍ مُبِينٍ}
-
+= The second aspect of the answer is the Exalted's saying: {Say: He is the Most Merciful; we have believed in Him and upon Him we rely. So you will come to know who is in clear error}
 > والمَعْنى أنَّهُ الرَّحْمَنُ آمَنّا بِهِ وعَلَيْهِ تَوَكَّلْنا فَيَعْلَمُ أنَّهُ لا يَقْبَلُ دُعاءَكم وأنْتُمْ أهْلُ الكُفْرِ والعِنادِ في حَقِّنا، مَعَ أنّا آمَنّا بِهِ ولَمْ نَكْفُرْ بِهِ كَما كَفَرْتُمْ، ثُمَّ قالَ: {وعَلَيْهِ تَوَكَّلْنا} لا عَلى غَيْرِهِ كَما فَعَلْتُمْ أنْتُمْ حَيْثُ تَوَكَّلْتُمْ عَلى رِجالِكم وأمْوالِكم، وقُرِئَ (فَسَتَعْلَمُونَ) عَلى المُخاطَبَةِ، وقُرِئَ بِالياءِ لِيَكُونَ عَلى وفْقِ قَوْلِهِ: {فَمَن يُجِيرُ الكافِرِينَ} .
-
+= The meaning is: He is the Most Merciful; we have believed in Him and upon Him we rely. So it is known that He will not accept your prayer against us while you are people of disbelief and obstinacy, whereas we have believed in Him and have not disbelieved in Him as you have. Then He said: {and upon Him we rely}, not upon other than Him as you have done, in that you have relied upon your men and your wealth. It was read (fa-sa-taʿlamūn, "you will come to know") as direct address, and it was read with yāʾ ("they will come to know") so as to agree with His saying: {then who will protect the disbelievers}.
 > واعْلَمْ أنَّهُ لَمّا ذَكَرَ أنَّهُ يَجِبُ أنْ يُتَوَكَّلَ عَلَيْهِ لا عَلى غَيْرِهِ، وذَكَرَ الدَّلِيلَ عَلَيْهِ، فَقالَ تَعالى: {قُلْ أرَأيْتُمْ إنْ أصْبَحَ ماؤُكم غَوْرًا فَمَن يَأْتِيكم بِماءٍ مَعِينٍ}
-
+= And know that when He mentioned that reliance must be placed on Him and not on other than Him, He mentioned the proof of it, and the Exalted said: {Say: Have you considered: if your water were to sink away, then who could bring you flowing water?}
 > والمَقْصُودُ أنْ يَجْعَلَهم مُقِرِّينَ بِبَعْضِ نِعَمِهِ لِيُرِيَهم قُبْحَ ما هم عَلَيْهِ مِنَ الكُفْرِ، أيْ أخْبِرُونِي إنْ صارَ ماؤُكم ذاهِبًا في الأرْضِ فَمَن يَأْتِيكم بِماءٍ مَعِينٍ، فَلا بُدَّ وأنْ يَقُولُوا: هو اللَّهُ، فَيُقالُ لَهم حِينَئِذٍ: فَلِمَ تَجْعَلُونَ مَن لا يَقْدِرُ عَلى شَيْءٍ أصْلًا شَرِيكًا لَهُ في المَعْبُودِيَّةِ ؟
+= The purpose is to make them acknowledge some of His blessings, in order to show them the ugliness of the disbelief they are upon. That is: tell me, if your water were to disappear into the earth, who would bring you flowing water? They could only say: He is Allah. It would then be said to them: Why then do you make one who has no power over anything at all a partner with Him in being worshipped?
 > وهو كَقَوْلِهِ: {أفَرَأيْتُمُ الماءَ الَّذِي تَشْرَبُونَ} {أأنْتُمْ أنْزَلْتُمُوهُ مِنَ المُزْنِ أمْ نَحْنُ المُنْزِلُونَ} (الواقِعَةِ: ٦٨، ٦٩)، وقَوْلُهُ: {غَوْرًا} أيْ غائِرًا ذاهِبًا في الأرْضِ يُقالُ: غارَ الماءُ يَغُورُ غَوْرًا، إذا نَضَبَ وذَهَبَ في الأرْضِ، والغَوْرُ هَهُنا بِمَعْنى الغائِرِ سُمِّيَ بِالمَصْدَرِ كَما يُقالُ: رَجُلٌ عَدْلٌ ورِضًا، والمَعِينُ الظّاهِرُ الَّذِي تَراهُ العُيُونُ فَهو مِن مَفْعُولِ العَيْنِ كَمَبِيعٍ،
+= It is like His saying: {Have you seen the water that you drink?} {Is it you who sent it down from the clouds, or is it We who send it down?} [al-Wāqiʿa 56:68, 69]. His saying {ghawran} means sinking, going away into the earth. One says ghāra al-māʾu yaghūru ghawran when water dries up and goes into the earth. Ghawr here has the sense of ghāʾir (sinking), being named by the verbal noun, as one says "a just man" (rajulun ʿadl) and "an approved man" (riḍan). Maʿīn is what is apparent, which the eyes see, so it is a passive participle from ʿayn (eye), like mabīʿ (sold).
 > وقِيلَ: المَعِينُ الجارِي مِنَ العُيُونِ مِنَ الإمْعانِ في الجَرْيِ كَأنَّهُ قِيلَ: مُمْعِنٌ في الجَرْيِ، واللَّهُ سُبْحانَهُ وتَعالى أعْلَمُ، وصَلّى اللَّهُ عَلى سَيِّدِنا مُحَمَّدٍ وعَلى آلِهِ وصَحْبِهِ وسَلَّمَ.
+= It was also said: maʿīn is that which runs from springs, from imʿān (going far) in flowing, as though it were said: going far in its flow. And Allah, glorified and exalted, knows best. May Allah send blessings and peace upon our master Muḥammad and upon his family and companions.
+~ The disbelievers wished for the Prophet's destruction, and he is told to answer that whether he dies or is granted respite, nothing will protect them from punishment. The believers trust in the Most Merciful alone, and the disbelievers will learn who is in error. The final question, who could restore their water if it sank into the earth, forces them to admit Allah's blessing and exposes the folly of giving Him partners.
 

@@ -616,3 +616,60 @@ label.tool2{display:inline-flex;align-items:center;cursor:pointer}
 .sub .tfmark{margin:0 2px;vertical-align:middle}
 .empty.notaf{text-align:left;max-width:68ch}
 .empty.notaf p{margin:0 0 8px}
+/* ---------- wide compare, collapsible side panels (24 Dec) ---------- */
+#view[data-mode=compare]{max-width:none}
+[data-layout=focus] #view[data-mode=compare]{max-width:none;padding-left:max(16px,2.5vw);padding-right:max(16px,2.5vw)}
+#view[data-mode=compare] .cols{grid-auto-columns:minmax(320px,1fr)}
+.pcol{position:absolute;top:10px;width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font:600 18px/1 var(--ui);cursor:pointer;display:grid;place-items:center;padding:0;z-index:2}
+.pcol:hover{color:var(--ink);border-color:var(--mute)}
+.rail .pcol-l{right:10px}
+.rail .rhead{padding-right:44px}
+.margin{position:relative}
+[data-layout=folio] .margin .pcol-r{position:absolute;top:-4px;right:0}
+[data-layout=folio] .margin>div:first-of-type h4{padding-right:36px}
+[data-layout=folio] .read:not(:has(.margin)){grid-template-columns:210px minmax(0,1fr)}
+.etab{position:fixed;top:50%;transform:translateY(-50%);z-index:8;width:22px;height:64px;border:1px solid var(--line);background:var(--paper);color:var(--mute);font:600 16px/1 var(--ui);cursor:pointer;padding:0;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.etab:hover{color:var(--ink);width:26px}
+.etab-l{left:0;border-left:0;border-radius:0 10px 10px 0}
+.etab-r{right:0;border-right:0;border-radius:10px 0 0 10px}
+.etab[hidden]{display:none}
+@media print{.etab,.pcol{display:none!important}}
+/* plain Ctrl+P of a page: always print dark text on white, whatever the theme */
+@media print{:root,:root[data-layout],:root[data-theme],:root[data-layout][data-theme]{--bg:#fff!important;--paper:#fff!important;--ink:#000!important;--mute:#444!important;--line:#ccc!important;--sel:#eee!important;color-scheme:light}html,body{background:#fff!important;color:#000!important}}
+/* ---------- lecture customisation (24 Dec) ---------- */
+.sadd{font:600 11.5px var(--ui);border:1px solid var(--line);background:var(--bg);color:var(--link,var(--lapis2));border-radius:999px;padding:2px 9px;cursor:pointer;margin-left:4px;white-space:nowrap}
+.sadd:hover{border-color:currentColor}
+.ctools{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:6px 0 4px}
+.cseg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.cseg button{font:600 12px var(--ui);border:0;background:transparent;color:var(--mute);padding:4px 9px;cursor:pointer}
+.cseg button[aria-pressed=true]{background:var(--sel);color:var(--ink)}
+.cedited{font:12px var(--ui);color:var(--mute);font-style:italic}
+.cedit{width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);padding:8px;font:15px/1.5 var(--en);margin:4px 0}
+.cedit[lang=ar]{font:19px/1.8 var(--ar)}
+.chint{font:12.5px var(--ui);color:var(--mute);margin:2px 0}
+.csp{font:12.5px var(--ui);color:var(--mute);display:inline-flex;gap:6px;align-items:center;margin-top:6px}
+.csp select{font:12.5px var(--ui);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 4px}
+.clip.sp{border-style:dashed;background:transparent}
+.clip.tx{background:transparent}
+.clip.st{border-left:3px solid var(--acc)}
+.ctitle{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);padding:6px 8px;font:600 14px var(--ui);margin:6px 0 4px}
+.hopts{margin-top:8px;font:13px var(--ui)}
+.hopts summary{cursor:pointer;color:var(--link,var(--lapis2));font-weight:600}
+.hopts .chk2{display:flex;gap:6px;align-items:center;margin:6px 0}
+.hopts select{font:13px var(--ui);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+@media print{
+  #printArea .phd{font:600 9.5pt "Figtree",sans-serif;color:#555;margin:0 0 3pt;text-transform:none}
+  #printArea .pnum{font-weight:700;color:#000}
+  #printArea .ptext h3{font:700 12.5pt "Figtree",sans-serif;margin:14pt 0 4pt}
+  #printArea .ptext p{margin:0 0 6pt}
+  #printArea .pspace{margin:6pt 0 4pt}
+  #printArea .pspace .pl{height:9mm}
+  #printArea .pspace.ruled .pl{border-bottom:0.6pt solid #999}
+  #printArea .pgap{break-inside:auto}
+  #printArea.sz-s{font-size:10pt}
+  #printArea.sz-l{font-size:13.5pt}
+  #printArea.sz-l .par{font-size:20pt}
+  #printArea.sz-l .par.sm{font-size:16.5pt}
+  #printArea.mg-1{padding-right:35mm}
+  #printArea.mg-2{padding-right:65mm}
+}

@@ -1,494 +1,850 @@
 ### 1,2
 > قوله: {إِذَا وَقَعَتِ} : فيها أوجهٌ أحدها: أنها ظرفٌ محْضٌ ليس فيه معنى الشرط والعامل فيها «ليس». والثاني: أنَّ العاملَ فيها اذْكُر مقدراً. قال الزمخشري: «فإنْ قلتَ: بم انتصبت» إذا «؟
+= His words {When the Event occurs} (idhā waqaʿat): there are several views on it. The first is that it is a pure adverb of time with no sense of condition in it, and what governs it is "laysa". The second is that what governs it is an implied "Remember". Al-Zamakhsharī said: "If you say: By what is 'idhā' put in the accusative?
 > قلت: بليس، كقولك:» يومَ الجمعة ليس لي شُغْلٌ «ثم قال:» أو بإضمارِ اذكُرْ «.
+= I say: By laysa, as when you say: 'On Friday I have no work.'" Then he said: "Or by an implied 'Remember'."
 > قال الشيخ:» ولا يقول هذا نَحْوِيٌّ، ولا مَنْ شدا شيئاً مِنْ صناعةِ النحوِ «.
+= The Shaykh (Abū Ḥayyān) said: "No grammarian says this, nor anyone who has picked up anything at all of the craft of grammar."
 > قال:» لأن «لَيْسَ» مثل «ما» النافية، فلا حَدَثَ فيها، فكيف يعملُ في الظرف مِنْ غير حَدَثٍ؟ وتَسْمِيتُها فِعْلاً مجازٌ.
+= He said: "Because 'laysa' is like the negative 'mā': there is no event (ḥadath) in it, so how can it govern an adverb without an event? Calling it a verb is figurative.
 > فإنَّ حَدَّ الفعل غير مُنْطَبِقٍ عليها «، وكَثَّرَ الشيخُ عليه من هذا المعنى.
-
+= For the definition of a verb does not apply to it." And the Shaykh went on at length in this vein.
 > ثم قال:» وأما المثال الذي نَظَّر به فالظرف ليس معمولاً ل «ليس» بل للخبر، وتقَدَّمَ معمولُ خبرِها عليها، وهي مسألةُ خلاف «انتهى. قلت: الظروفُ تعملُ فيها روائحُ الأفعالِ.
+= Then he said: "As for the example he offered as a parallel, the adverb there is not governed by 'laysa' but by the predicate, and what is governed by its predicate has been placed before it, which is a disputed question." End of quote. I say: Even a mere scent of verbal meaning can govern adverbs.
 > ومعنى كلامِ الزمخشريِّ: أنَّ النفي المفهومَ مِنْ» ليس «هو العاملُ في» إذا «كأنه قيل: ينفي كَذِبُ وقوعِها إذا وَقَعَتْ.
+= What al-Zamakhsharī's words mean is that the negation understood from "laysa" is what governs "idhā", as if it were said: The denial of its occurrence is negated when it occurs.
 > ويدلُّ على ما قُلْتُه قولُ أبي البقاء:» والثاني ظرفٌ لِما دَلَّ عليه {لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ}، أي: إذا وقعت لم تكذبْ «فإنْ قيل فَلْيَجُزْ ذلك في» ما «النافية أيضاً، فالجواب: أنَّ الفعلَ أقربُ إلى الدلالةِ على الحَدَثِ من الحرفِ. الثالث: أنَّها شرطيةٌ.
+= What shows the truth of what I have said is the statement of Abū al-Baqāʾ: "The second is that it is an adverb for what is indicated by {there is no denying its occurrence} [al-Wāqiʿa 56:2], that is: when it occurs it will not be denied." If it is said: Then let that be allowed with the negative "mā" as well, the answer is that a verb is closer to indicating an event than a particle is. The third view is that it is conditional.
 > وجوابُها مقدرٌ، أي: إذا وقعَتْ كان كيتَ وكيتَ، وهو العاملُ فيها.
+= Its apodosis is implied, that is: When it occurs, such and such will happen; and that is what governs it.
 > والرابع: أنها شرطيةٌ، والعاملُ فيها الفعلُ الذي بعدَها ويليها، وهو اختيارُ الشيخ، وتبَع في ذلك مكيَّاً.
-
+= The fourth is that it is conditional, and what governs it is the verb that comes after it and follows it directly. This is the Shaykh's choice, and in it he followed Makkī.
 > قال مكي:» والعاملُ فيها «وَقَعَتْ» لأنها قد يُجازى بها، فعَمِل فيها الفعلُ الذي بعدها كما يَعْمل في «ما» و «مَنْ» اللتَيْن للشرط في قولك: ما تفعَلُ أفعَلْ، ومَنْ تُكرِمْ أُكْرِمْ «، ثم ذكر كلاماً كثيراً.
+= Makkī said: "What governs it is 'waqaʿat', because it (idhā) is sometimes used conditionally, so the verb after it governs it just as it does with the conditional 'mā' and 'man' when you say: 'Whatever you do, I will do' and 'Whomever you honour, I will honour.'" Then he said a great deal more.
 > الخامس: أنها مبتدأٌ، و» إذا رُجَّتْ «خبرُها، وهذا على قولِنا: إنها تَتَصرَّفُ، وقد مَضَى القولُ فيه مُحرَّراً، إلاَّ أن هذا الوجهَ إنما جَوَّزه الشيخُ، جمالُ الدين ابن مالك وابن جني وأبو الفضل الرازي على قراءةِ مَنْ نصب» خافضةً رافعةً «على الحالِ.
+= The fifth is that it is a subject (mubtadaʾ) and "idhā rujjat" is its predicate. This rests on our view that it is a fully declinable adverb; the discussion of that has already been set out carefully. However, the Shaykh, as well as Jamāl al-Dīn ibn Mālik, Ibn Jinnī and Abū al-Faḍl al-Rāzī, allowed this view only according to the reading of those who put "khāfiḍatan rāfiʿatan" in the accusative as a circumstantial qualifier (ḥāl).
 > وحكاه بعضُهم عن الأخفش، ولا أدري اختصاص ذلك يوجه النصب.
+= Some have reported it from al-Akhfash, and I do not know why that should be specific to the accusative reading.
 > السادس: أنه ظرفٌ ل» خافضة «أو» رافعة «، قاله أبو البقاء، أي: إذا وَقَعَتْ خَفَضَتْ ورفعَتْ.
+= The sixth is that it is an adverb of "khāfiḍa" or "rāfiʿa"; Abū al-Baqāʾ said this, that is: when it occurs it brings low and raises high.
 > السابع: أَنْ يكونَ ظرفاً ل» رُجَّتْ «» وإذا «الثانيةُ على هذا إمَّا بدلٌ من الأولى أو تكريرٌ لها.
-
+= The seventh is that it is an adverb of "rujjat", and the second "idhā" is, on this view, either a substitute (badal) for the first or a repetition of it.
 > الثامن: أنَّ العاملَ فيه ما دلَّ عليه قوله: {فأصحابُ المَيْمَنَةِ}، أي: إذا وَقَعَتْ باتَتْ أحوالُ الناسِ فيها.
+= The eighth is that what governs it is what is indicated by His words {Then the companions of the right}, that is: When it occurs, people's conditions in it will become distinct.
 > التاسع: أنَّ جوابَ الشرطِ قولُه: {فأصحابُ المَيْمنةِ} إلى آخره. و «لِوَقْعَتِها» خبرٌ مقدمٌ و «كاذبة» اسم مؤخرٌ.
+= The ninth is that the apodosis of the condition is His words {Then the companions of the right} to the end of it. "Li-waqʿatihā" is a fronted predicate and "kādhiba" is a delayed subject (ism).
 > و «كاذبة» يجوزُ أَنْ يكونَ اسم فاعل وهو الظاهرُ، وهو صفةٌ لمحذوف، فقَدَّره الزمخشريُّ: «نفسٌ كاذبةٌ، أي: إنه ذلك اليومَ لا يَكْذِبُ على الله أحدٌ، ولا يُكَذِّبُ بيوم القيامةِ أحد» ثم قال: «واللامُ مثلُها في قولِه {قَدَّمْتُ لِحَيَاتِي} [الفجر: ٢٤] إذ ليس لها نفسُ تُكَذِّبها وتقول: لم تكوني كما لها نفوسٌ كثيرةٌ يُكّذِّبْنَها اليومَ يَقُلْنَ لها: لم تكوني،
+= "Kādhiba" may be an active participle, which is the apparent view, describing an omitted noun. Al-Zamakhsharī supplied it as: "a lying soul, that is: on that day no one will lie against Allah, and no one will deny the Day of Resurrection." Then he said: "The lām is like the one in His words {I had sent ahead for my life} [al-Fajr 89:24], since at that time it will have no soul that denies it and says to it: 'You will not be,' as today it has many souls that deny it, saying to it: 'You will not be.'
 > أو هو مِنْ قولهم: كَذَّبَتْ فلاناً نفسُه في الخطر العظيم إذا شَجَّعَتْهُ على مباشرته وقالَتْ له: إنَّك تُطيقه وما فوقه فَتَعَرَّضْ له، ولا تبال به على معنى أنها وقعةٌ لا تُطاقُ شدةً وفظاعةً، وأنْ لا نفس حينئذٍ تُحدِّث صاحبَها بما تُحَدِّثه به عند عظائمِ الأمورِ، وتزيِّن له احتمالها وإطاقتها؛ لأنهم يومئذٍ أضعفُ مِنْ ذلكَ وأَذلُّ.
+= Or it is from their saying 'So-and-so's soul lied to him' in a grave and dangerous matter, when it encourages him to undertake it and says to him: 'You can bear it and more, so face it and do not care about it'; the meaning being that it is an event unbearably severe and dreadful, and that at that time no soul will tell its owner what it tells him when great matters arise, making it seem to him that he can bear and endure them, for on that day they will be too weak and too humbled for that.
 > ألا ترى إلى قولِه تعالى {كالفراش المبثوث} [القارعة: ٤] والفَراشُ مَثَلٌ في الضعف».
-
+= Do you not see His words, Exalted is He, {like scattered moths} [al-Qāriʿa 101:4]? The moth is a byword for weakness."
 > وقَدَّره ابن عطية: «حالٌ كاذبةٌ» قال: «وَيْحتمل الكلامُ على هذا معنيين، أحدهما: كاذبة، أي: مكذوبة فيما أَخْبر به عنها فسَمَّاها كاذبةً لهذا، كما تقول: هذه قصةٌ كاذبةٌ، أي: مكذوبٌ فيها.
+= Ibn ʿAṭiyya supplied it as "a lying state". He said: "On this the words bear two meanings. One is that 'lying' means lied about, in what has been reported of it, and He called it lying for this reason, as you say: 'This is a lying story', that is, one in which lies have been told.
 > والثاني: أي: / لا يَمْضي وقوعُها كقولك: فلانٌ إذا حَلَّ لم يكذِبْ.
+= And the second is that its occurrence will not turn back, as when you say: 'So-and-so, when he attacks, does not lie (does not falter).'
 > والثاني: أن كاذبة مصدرٌ بمعنى التكذيب نحو: خائنة الأعين.
+= The second view is that kādhiba is a verbal noun meaning denial (takdhīb), like 'khāʾinat al-aʿyun' (the treachery of the eyes).
 > قال الزمخشري:» مِنْ قولِك حَمَلَ فلانٌ على قرْنِه فما كَذَبَ، أي: فما جَبُنَ ولا تَثَبَّط.
+= Al-Zamakhsharī said: "It is from your saying 'So-and-so charged at his opponent and did not lie', that is, he did not turn coward or hold back.
 > وحقيقتهُ فما كَذَّب نفسَه فيما حَدَّثَتْه به من إطاقتِه له وإقدامهِ عليه وأنشد لزهير: ٤٢٠٠ - لَيْثٌ بعَثَّرَ يَصْطادُ الرجالُ إذا … ما الليثُ كَذَّب عن أقرانِه صَدَقا أي: إذا وَقَعَتْ لم يكن لها رَجْعَةٌ ولا ارْتدادٌ «، انتهى. وهو كلامٌ حسنٌ جداً.
-
+= Its real sense is that he did not give the lie to his soul in what it had told him about his ability to face him and advance upon him." And he quoted Zuhayr: 4200 - "A lion at ʿAththar who hunts men; when the lion flinches (kadhdhaba) from his rivals, he stands true." That is: when it occurs there will be no returning and no turning back for it. End of quote. This is very fine speech.
 > ثم لك في هذه الجملةِ وجهان، أحدُهما: أنها لا محلَّ لها من الإِعرابِ: إمَّا لأنَّها ابتدائيةٌ ولا سيما على رَأْيِ الزمخشري، حيث جَعَلَ الظرفَ مُتَعَلِّقاً بها وإمَّا لأنَّها اعتراضيةٌ بين الشرطِ وجوابِه المحذوف.
+= Then you have two views on this sentence. One is that it has no place in the grammatical parsing, either because it is an initial sentence, especially on al-Zamakhsharī's view, since he made the adverb attach to it, or because it is parenthetical between the condition and its omitted apodosis.
 > والثاني: أنَّ مَحَلَّها النصبُ على الحال، قاله ابن عطية، ولم يُبَيِّن صاحب الحال ماذا؟
+= The second is that its place is accusative as a ḥāl; Ibn ʿAṭiyya said this, but he did not explain what the thing described by the ḥāl is.
 > وهو واضحٌ إذا لم يكُنْ هنا إلاَّ الواقعةُ، وقد صَرَّحَ أبو الفضل بذلك.
+= It is clear, since there is nothing here except the Event, and Abū al-Faḍl stated that explicitly.
 > وقرأ العامَّةُ برفعِ» خافضةٌ رافعةٌ «على خبرِ ابتداءٍ مضمرٍ، أي: هي خافضةٌ قوماً إلى النار ورافعةٌ آخرين إلى الجنةِ، فالمفعولُ محذوفٌ لفَهْمِ المعنى، أو يكونُ المعنى: أنَّها ذاتُ خَفْضٍ ورَفْعٍ كقوله: {يُحْيِي وَيُمِيتُ} [آل عمران: ١٥٦] {وكُلُواْ واشربوا} [البقرة: ١٨٧] وقرأ زيد بن علي وعيسى والحسن وأبو حيوة وابن مقسم واليزيدي بنصِبها على الحالِ، ويُروى عن الكسائيِّ أنه قال:» لولا أنَّ اليزيديَّ سَبَقني إليه لقَرَأْتُ به «انتهى. ولا أظنُّ مثلَ هذا يَصِحُّ عن مثل هذا.
+= The majority read "khāfiḍatun rāfiʿatun" in the nominative as the predicate of an implied subject, that is: it brings some people low into the Fire and raises others to the Garden, the object being omitted because the meaning is understood; or the meaning is that it is possessed of bringing low and raising, like His words {He gives life and causes death} [Āl ʿImrān 3:156] and {and eat and drink} [al-Baqara 2:187]. Zayd ibn ʿAlī, ʿĪsā, al-Ḥasan, Abū Ḥaywa, Ibn Miqsam and al-Yazīdī read them in the accusative as a ḥāl. It is narrated from al-Kisāʾī that he said: "Had al-Yazīdī not preceded me to it, I would have read it so." End of quote. I do not think that anything like this is authentic from someone like him.
 > واخْتُلف في ذي الحال، فقال أبو البقاء: «من الضمير في» كاذبة «أو في» وَقَعَتْ «، وإصلاحُه أن يقولَ: أو فاعل» وقعَتْ «إذ لا ضميرَ في» وقعَتْ «.
-
+= There is disagreement about what the ḥāl describes. Abū al-Baqāʾ said: "It is from the pronoun in 'kādhiba' or in 'waqaʿat'." To correct it he should say: or the subject of "waqaʿat", since there is no pronoun in "waqaʿat".
 > وقال ابن عطية وأبو الفضل مِنْ» الواقعة «، ثم قَرَّرا مجيءَ الحالِ متعددةً من ذي حالٍ واحدةٍ كما تجيءُ الأخبارُ متعددةً.
+= Ibn ʿAṭiyya and Abū al-Faḍl said it is from "al-wāqiʿa", and then they established that several ḥāls may come from a single thing described, just as several predicates may.
 > وقد بَيَّنْتُ لك هذا فيما تقدَّم فاستغْنَيْت عن كلامِهما.
+= I have already explained this to you earlier, so you can do without what they said.
 > قال أبو الفضل:» وإذا جُعِلَتْ هذه كلُّها أحوالاً كان العامل في «إذا وَقَعَتْ» محذوفاً يَدُلُّ عليه الفحوى، أي: إذا وقعتْ يُحاسَبون.
+= Abū al-Faḍl said: "If all these are made ḥāls, then what governs 'idhā waqaʿat' is omitted and indicated by the drift of the speech, that is: when it occurs they will be called to account."
+~ The section parses {When the Event occurs, there is no denying its occurrence; bringing low, raising high}. Al-Samīn lists nine views on what governs idhā (when), including laysa (is not), an implied "remember", its own verb, or an implied apodosis, and he defends al-Zamakhsharī against Abū Ḥayyān. He then explains kādhiba (lying or denying) as either describing a soul or a state, or as a verbal noun meaning there will be no turning back. Finally, khāfiḍa rāfiʿa (bringing low, raising high) is read by the majority in the nominative and by some in the accusative as a circumstantial qualifier (ḥāl).
 
 ### 4
 > قوله: {إِذَا رُجَّتِ} : يجوزُ أَنْ يكونَ بدلاً مِنْ «إذا» الأولى، أو تأكيداً لها أو خبراً لها على أنها مبتدأةٌ كما تقدَّم تحريرُ هذا جميعِه، وأَنْ يكونَ شرطاً، والعامل فيها: إمَّا مقدَّرٌ وإمَّا فِعْلُها الذي يليها كما تقدَّم في نظيرتِها.
+= His words {When [the earth] is shaken} (idhā rujjat): it may be a substitute (badal) for the first "idhā", or an emphasis of it, or a predicate of it on the view that the first is a subject, as all of this has been set out above; or it may be conditional, what governs it being either implied or its verb that follows it, as was said of its counterpart.
 > وقال الزمشخري: «ويجوز أَنْ تنتصِب بخافضة رافعة، أي: تَخْفِضُ وترفعُ وقتَ رَجِّ الأرض وبَسِّ الجبالِ، لأنه عند ذلك ينخفضُ ما هو مرتفعٌ ويرتفعُ ما هو منخفضٌ».
+= Al-Zamakhsharī said: "It may be put in the accusative by khāfiḍa rāfiʿa, that is: it brings low and raises high at the time of the shaking of the earth and the crumbling of the mountains, because at that time what is raised will be brought low and what is low will be raised."
 > قال الشيخ: «ولا يجوزُ أَنْ تنتصِبَ بهما معاً بل بأحدِهما، لأنه لا يجتمعُ مؤثِّران على أثرٍ واحد» .
+= The Shaykh said: "It cannot be put in the accusative by both of them together, only by one of them, because two causes do not combine on one effect."
 > قلت: معنى كلامِه أنَّ كلاً منهما متسلِّطٌ عليه من جهة المعنى، وتكونُ المسألة من التنازع، وحيئنذٍ تكون العبارةُ صحيحةً إذ يَصْدُقُ أنَّ كلاً منهما عاملٌ فيه، وإن كان على التعاقُب. والرَّجُّ: التحريكُ الشديدُ بمعنى زُلزلت.
+= I say: The meaning of his (al-Zamakhsharī's) words is that each of the two bears upon it in terms of meaning, so the case is one of two governors competing (tanāzuʿ). Then the expression is sound, since it is true that each of them governs it, even if by turns. "Rajj" is violent shaking, in the sense of being convulsed by earthquake.
 > وبُسَّت الجبالُ: سُيِّرت مِنْ قولهم: بَسَّ الغنمَ، أي: ساقَها أو بمعنى فُتِّتَتْ كقوله: {يَنسِفُهَا رَبِّي نَسْفاً} [طه: ١٠٥] يدلُّ عليَه {فَكَانَتْ هَبَآءً مُّنبَثّاً}.
-
+= "Bussat al-jibāl": the mountains are driven along, from their saying "bassa the sheep", that is, he drove them; or it means they are crumbled, like His words {My Lord will blast them away utterly} [Ṭā Hā 20:105], which is indicated by {and become scattered dust}.
 > وقرأ زيد بن علي «رَجَّتْ» و «بَسِّتْ» مبنيين للفاعل على أنِّ رجَّ وبَسَّ يكونان لازمَيْن ومُتَعَدِّيَيْن، أي: اُزِيحت وذهَبَتْ.
+= Zayd ibn ʿAlī read "rajjat" and "bassat" in the active voice, on the basis that rajja and bassa can each be both intransitive and transitive, that is: it was removed and went away.
 > وقرأ النخعي «مْنْبَتَّاً» بنقطتين مِنْ فوق، أي: متقطعاً من البَتِّ. ومعنى الآية يَنْبو عنه.
+= Al-Nakhaʿī read "munbattan", with two dots above, that is, cut off, from "batt". But the sense of the verse does not sit well with it.
+~ The second idhā (when) may repeat or replace the first, or be a condition of its own, or be governed by "bringing low, raising high". Al-Samīn explains rajj as violent shaking and bassat as the mountains being driven along or crumbled, and notes variant readings in the active voice and munbatt (cut off) for munbathth (scattered).
 
 ### 8
 > قوله: {فَأَصْحَابُ الميمنة مَآ أَصْحَابُ الميمنة} :«أصحاب» الأولى مبتدأٌ، و «ما» استفهامٌ فيه تعظيمٌ مبتدأٌ ثانٍ، و «أصحاب» الثاني خبرُه والجملةُ خبرُ الأولِ، وتكرارُ المبتدأ هنا بلفظِه مُغْنٍ عن الضمير ومثلُه {الحاقة مَا الحآقة} [الحاقة: ١-٢] {القارعة مَا القارعة} [القارعة: ١-٢] ولا يكون ذلك إلاَّ في مواضعِ التعظيم.
+= His words {Then the companions of the right — what are the companions of the right?}: the first "aṣḥāb" is a subject; "mā" is an interrogative expressing magnification and is a second subject; the second "aṣḥāb" is its predicate; and the sentence is the predicate of the first subject. Repeating the subject here in its own wording does away with the need for a linking pronoun. Similar are {The Inevitable Reality — what is the Inevitable Reality?} [al-Ḥāqqa 69:1-2] and {The Striking Calamity — what is the Striking Calamity?} [al-Qāriʿa 101:1-2]. This occurs only in contexts of magnification.
 > وهنا سؤالٌ: وهو أنَّ «ما» نكرةٌ وما بعده معرفةٌ، فكان ينبغي أَنْ يقال «ما» خبر مقدمٌ، «وأصحاب» الثاني وشبهُه مبتدأٌ؛ لأن المعرفة أحقٌّ بالابتداء من النكرةِ.
+= There is a question here: "mā" is indefinite and what follows it is definite, so it ought to be said that "mā" is a fronted predicate and the second "aṣḥāb" and its like is the subject, because the definite has a better right to be the subject than the indefinite.
 > وهذا السؤال واردٌ على سيبويه من مثل هذا، وفي قولك: «كم مالُك» و «مَرَرْتُ برجل خيرٌ منه أبوه»، فإنه يُعْرِبُ ما الاستفهامية و «كم» و «أَفْعَل» مبتدأ، وما بعدها خبرُها.
+= This question is raised against Sībawayh over examples like this and over your saying "How much is your wealth?" (kam māluka) and "I passed by a man whose father is better than he", for he parses the interrogative mā, "kam" and the comparative form (afʿal) as subjects and what follows them as their predicates.
 > والجوابُ: أنه كَثُرَ وقوعُ النكرةِ خبراً عن هذه الأشياء كثرةً متزايدةً، فاطَّردَ البابُ ليجريَ على سَننٍ واحدٍ.
+= The answer is that the indefinite occurs very frequently indeed as a predicate after these things, so the pattern was made uniform so that it runs along a single course.
 > هكذا أجابوا، وهذا لا ينهضُ مانعاً مِنْ جوازِ أَنْ تكونَ «ما» و «كم» وأفعلُ خبراً مقدماً. ولو قيل به لم يكنْ خطأ بل أقربُ إلى الصوابِ.
-
+= That is how they answered, but this does not stand as a bar to "mā", "kam" and afʿal being fronted predicates. If someone held that, it would not be an error; rather it is closer to what is correct.
 > والمَيْمَنَةُ: مَفْعَلَةُ من لفظِ اليُمْن وكذلك المَشْأَمَة من اليدِ الشُّؤمى وهي الشِمالُ لتشاؤمِ العربِ بها، أو من الشُّؤْم.
+= "Maymana" is on the pattern mafʿala from the word yumn (good fortune). Likewise "mashʾama" is from the "unlucky hand" (al-yad al-shuʾmā), which is the left, because the Arabs saw ill omen in it, or from shuʾm (ill fortune).
+~ In {the companions of the right, what are the companions of the right?} the first aṣḥāb (companions) is the subject and the rest is a sentence serving as its predicate, the repetition magnifying their rank. Al-Samīn discusses whether mā (what) is subject or fronted predicate, preferring the latter as closer to correct, and derives maymana from good fortune and mashʾama from ill omen or the left hand.
 
 ### 10
 > قوله: {والسابقون السابقون} : فيه أوجهٌ: أحدُها: أنهما مبتدأٌ وخبرٌ.
+= His words {And the foremost, the foremost}: there are several views on it. The first is that they are a subject and predicate.
 > وفي ذلك تأويلان، أحدهما: أنه بمعنى السابقون، هم الذي اشْتُهِرَتْ حالُهم بذلك كقولِهم: أنت أنت، والناسُ الناسُ، وقولِه: ٤٢٠١ - أنا أبو النجمِ وشِعْري شِعْري … وهذا يُقال في تعظيمِ الأمرِ وتفخيمهِ، وهو مذهبُ سُيبويه.
+= There are two interpretations of this. One is that it means: the foremost are those whose condition is famous for that, like their saying "You are you" and "People are people", and the poet's words: 4201 - "I am Abū al-Najm, and my poetry is my poetry." This is said to magnify and exalt a matter, and it is the view of Sībawayh.
 > التأويل الثاني: أنَّ مُتَعلَّقَ السَّبْقَتْينِ مختلفٌ، إذ التقدير: والسابقونَ إلى الإِيمانِ السابقونَ إلى الجنة، / أو السابقونَ إلى طاعةِ اللَّهِ السابقون إلى رحمتِه، أو السابقون إلى الخيرِ السابقون إلى الجنة.
+= The second interpretation is that what the two instances of foremost-ness relate to is different, the implied sense being: those foremost to faith are those foremost to the Garden; or those foremost to obeying Allah are those foremost to His mercy; or those foremost to good are those foremost to the Garden.
 > الوجه الثاني: أَنْ يكونَ «السابقون» الثاني تأكيداً للأول تأكيداً لفظيَّاً، و «أولئك المقرَّبون» جملةٌ ابتدائيةٌ في موضوع خبرِ الأولِ، والرابطُ اسمُ الإِشارةِ، كقولِه تعالى: {وَلِبَاسُ التقوى ذلك خَيْرٌ} [الأعراف: ٢٦] في قراءة مَنْ قرأ برفع «لباسُ» في أحد الأُوجه.
+= The second view is that the second "al-sābiqūn" is a verbal emphasis of the first, and "those are the ones brought near" is a nominal sentence in the place of the predicate of the first, the link being the demonstrative pronoun, like His words, Exalted is He, {and the garment of piety, that is best} [al-Aʿrāf 7:26] in the reading of those who put "libās" in the nominative, according to one of the views.
 > الثالث: أَنْ يكونَ «السابقون» نعتاً للأول، والخبرُ الجملةُ المذكورةُ.
-
+= The third is that the second "al-sābiqūn" is an adjective of the first, and the predicate is the sentence just mentioned.
 > وهذا ينبغي أَنْ لا يُعَرَّجَ عليه، كيف يُوْصَفُ الشيءُ بلفِظه وأيُّ فائدةٍ في ذلك؟
+= This ought not to be given any attention: how can a thing be described by its own wording, and what benefit would there be in that?
 > والأقربُ عندي إنْ وَرَدَتْ هذه العبارةُ مِمَّن يُعتبر أَنْ يكون سَمَّى التأكيدَ صفةً، وقد فعل سيبويه قريباً من هذا.
+= What seems most likely to me, if this expression has come from someone whose opinion counts, is that he called emphasis "description"; Sībawayh did something close to this.
 > الرابع: أَنْ يكونَ الوقفُ على قولِه «والسابقون» ويكونَ قولُه «السابقون، أولئك المقرَّبون» ابتداءً وخبراً، وهذا يقتضي أن يُعْطَفَ «والسابقون» على ما قبلَه، لكنْ لا يليق عَطْفُه على ما قبلَه ويليه، وإنما يليقُ عطفُه على «أصحابُ المَيْمنة» كأنه قيل: وأصحابُ الميمنة ما أصحابُ الميمنة، والسابقون، أي: ما السابقون تعظيماً لهم، فيكون شركاءَ لأصحابِ الميمنة في التعظيم، ويكون قولُه على هذا «وأصحابُ المَشْأمَةِ، ما أصحابُ المشأمة» اعتراضاً بين المتعاطفَيْن.
+= The fourth is that one pauses on His words "and the foremost", and His words "the foremost, those are the ones brought near" are subject and predicate. This requires that "and the foremost" be joined to what precedes it; but it is not fitting to join it to what immediately precedes it, only to "the companions of the right", as if it were said: And the companions of the right, what are the companions of the right! And the foremost, that is: what are the foremost! — in magnification of them. So they share with the companions of the right in the magnification, and on this view His words "and the companions of the left, what are the companions of the left" are parenthetical between the two joined items.
 > وفي هذا الوجهِ تكلُّفٌ كثير جداً.
+= There is a great deal of strain in this view.
+~ {And the foremost, the foremost} is parsed in four ways: subject and predicate (either meaning "the foremost are the renowned foremost" or "those foremost to faith are foremost to the Garden"), verbal emphasis with the next sentence as predicate, adjective, which al-Samīn rejects, or a coordination onto the companions of the right, which he finds very forced.
 
 ### 12
 > قوله: {ثُلَّةٌ} : خبرُ مبتدأ مضمرٍ، أي: هم. ويجوزُ أَنْ يكونَ مبتدأ خبرُه مضمرٌ، أي: منهم ثُلَّةٌ، أي: من السابقين يعني: أن التقسيمَ وقع في السابقين، وأَنْ يكونَ مبتدأً خبرُه {فِي جَنَّاتِ النعيم} أو قولُه «على سُرُر» فهذه أربعةُ أوجهٍ. والثُّلَّة: الجماعةُ من الناس.
+= His words {A large group} (thulla): the predicate of an implied subject, that is: they are. It may also be a subject whose predicate is implied, that is: among them is a thulla, meaning among the foremost, the division having occurred within the foremost. Or it may be a subject whose predicate is {in Gardens of Delight} or His words "on couches". These are four views. "Thulla" is a group of people.
 > وقَيَّدها الزمخشريُّ بالكثيرة وأنشد: ٤٢٠٢ - وجاءَتْ إليهم ثُلَّةٌ خِنْدِفِيَّةٌ … بجيشٍ كتَيَّارٍ مِنْ البحرِ مُزْبِدِ ولم يُقَيِّدْها غيرُه، بل صَرَّح بأنها الجماعة قلَّت أو كَثُرَتْ.
+= Al-Zamakhsharī restricted it to a large group and quoted: 4202 - "A thulla of Khindif came to them with an army like the foaming current of the sea." No one else restricted it; rather they stated that it is a group, whether few or many.
 > وقال الراغب: «الثُّلَّةُ قطعةٌ مجتمعةٌ من الصوف، ولذلك قيل للغنم: ثَلَّة.
+= Al-Rāghib said: "Thulla is a collected clump of wool, and for that reason a flock of sheep is called thalla."
 > قلت: يعني بفتح الثاء، ومنه قولُه: ٤٢٠٣ - أَمْرَعَتِ الأرضُ لَوَ أنَّ مالا … لَوْ أن نُوْقاً لك أو جِمالا أو ثَلَّةً مِنْ غنم إمَّا لا... انتهى.
+= I say: He means with a fatḥa on the thāʾ, and from it are the words: 4203 - "The land would have grown lush, had there been livestock, had you had she-camels or he-camels, or a flock (thalla) of sheep, if nothing else..." End of quote.
 > ثم قال الراغب:» ولاعتبار الاجتماع قيل: «ثُلَّة من الأوَّلين، وثُلَّة من الآخِرين» ، أي: جماعة وثَلَّلْتُ كذا: تناوَلْتُ ثُلَّةً منه. وثَلَّ عرشَه: أسقطَ ثُلَّة منه. والثَّلَلُ: قِصَرُ الأسنانِ لسُقوط ثُلَّةٍ منها. وأثَلَّ فَمُه سَقَطَتْ أسنانُه. وتَثَلَّلَتِ الرَّكِيَّةُ: تَهَدَّمَتْ «انتهى.
-
+= Then al-Rāghib said: "And in view of the idea of gathering it was said: 'A thulla of the earlier ones, and a thulla of the later ones', that is, a group. 'Thalaltu' such a thing means I took a portion (thulla) of it. 'Thalla ʿarshahu' means he brought down a portion of it. 'Thalal' is shortness of the teeth due to some of them falling out. 'Athalla famuhu': his teeth fell out. 'Tathallalat al-rakiyya': the well collapsed." End of quote.
 > فقد أطلق أنها الجماعة من غيرِ قَيْدٍ بقِلَّة ولا كثرةٍ، والكثرةُ التي فهمها الزمخشريُّ قد تكونُ من السِّياق.
+= So he stated that it is a group without restricting it to fewness or multitude; the multitude that al-Zamakhsharī understood may come from the context.
 > و» مِنْ الأوَّلِين «صفةٌ لثُلَّة، وكذلك» مِنْ الآخِرين «صفةٌ لقليل.
+= "Of the earlier ones" is an adjective of thulla, and likewise "of the later ones" is an adjective of "a few".
+~ Thulla (a group) may be the predicate of an implied "they", or a subject with an implied or stated predicate. Al-Zamakhsharī takes it to mean a large group, but al-Samīn, with al-Rāghib, holds that the word itself means a group of any size, the sense of multitude coming from the context.
 
 ### 13
 > قوله :{ثُلَّةٌ} : خبرُ مبتدأ مضمرٍ، أي : هم. ويجوزُ أَنْ يكونَ مبتدأ خبرُه مضمرٌ، أي : منهم ثُلَّةٌ، أي : من السابقين يعني : أن التقسيمَ وقع في السابقين، وأَنْ يكونَ مبتدأً خبرُه {فِي جَنَّاتِ النَّعِيمِ} أو قولُه " على سُرُر " فهذه أربعةُ أوجهٍ. والثُّلَّة : الجماعةُ من الناس.
+= His words {A large group} (thulla): the predicate of an implied subject, that is: they are. It may also be a subject whose predicate is implied, that is: among them is a thulla, meaning among the foremost, the division having occurred within the foremost. Or it may be a subject whose predicate is {in Gardens of Delight} or His words "on couches". These are four views. "Thulla" is a group of people.
 > وقَيَّدها الزمخشريُّ بالكثيرة وأنشد : وجاءَتْ إليهم ثُلَّةٌ خِنْدِفِيَّةٌ … بجيشٍ كتَيَّارٍ مِنْ البحرِ مُزْبِدِ ولم يُقَيِّدْها غيرُه، بل صَرَّح بأنها الجماعة قلَّت أو كَثُرَتْ.
+= Al-Zamakhsharī restricted it to a large group and quoted: "A thulla of Khindif came to them with an army like the foaming current of the sea." No one else restricted it; rather they stated that it is a group, whether few or many.
 > وقال الراغب :" الثُّلَّةُ قطعةٌ مجتمعةٌ من الصوف، ولذلك قيل للغنم : ثَلَّة.
+= Al-Rāghib said: "Thulla is a collected clump of wool, and for that reason a flock of sheep is called thalla."
 > قلت : يعني بفتح الثاء، ومنه قولُه : أَمْرَعَتِ الأرضُ لَوَ أنَّ مالا … لَوْ أن نُوْقاً لك أو جِمالا أو ثَلَّةً مِنْ غنم إمَّا لا *** انتهى.
+= I say: He means with a fatḥa on the thāʾ, and from it are the words: "The land would have grown lush, had there been livestock, had you had she-camels or he-camels, or a flock (thalla) of sheep, if nothing else..." End of quote.
 > ثم قال الراغب :" ولاعتبار الاجتماع قيل :" ثُلَّة من الأوَّلين، وثُلَّة من الآخِرين "، أي : جماعة وثَلَّلْتُ كذا : تناوَلْتُ ثُلَّةً منه. وثَلَّ عرشَه : أسقطَ ثُلَّة منه. والثَّلَلُ : قِصَرُ الأسنانِ لسُقوط ثُلَّةٍ منها. وأثَلَّ فَمُه سَقَطَتْ أسنانُه. وتَثَلَّلَتِ الرَّكِيَّةُ : تَهَدَّمَتْ " انتهى.
-
+= Then al-Rāghib said: "And in view of the idea of gathering it was said: 'A thulla of the earlier ones, and a thulla of the later ones', that is, a group. 'Thalaltu' such a thing means I took a portion (thulla) of it. 'Thalla ʿarshahu' means he brought down a portion of it. 'Thalal' is shortness of the teeth due to some of them falling out. 'Athalla famuhu': his teeth fell out. 'Tathallalat al-rakiyya': the well collapsed." End of quote.
 > فقد أطلق أنها الجماعة من غيرِ قَيْدٍ بقِلَّة ولا كثرةٍ، والكثرةُ التي فهمها الزمخشريُّ قد تكونُ من السِّياق.
+= So he stated that it is a group without restricting it to fewness or multitude; the multitude that al-Zamakhsharī understood may come from the context.
 > و " مِنْ الأوَّلِين " صفةٌ لثُلَّة، وكذلك " مِنْ الآخِرين " صفةٌ لقليل.
+= "Of the earlier ones" is an adjective of thulla, and likewise "of the later ones" is an adjective of "a few".
+~ This repeats the previous note: thulla (a group) has four possible parsings, and in itself means a group whether small or large, although al-Zamakhsharī restricted it to a large one.
 
 ### 15
 > وقرأ زيد بن علي وأبو السَّمَّال «سُرَر» بفتح الراء الأولى وقد تقدَّم أنها لغةٌ لبعضِ كلبٍ وتميم.
+= Zayd ibn ʿAlī and Abū al-Sammāl read "surar" with a fatḥa on the first rāʾ, and it was mentioned earlier that this is the dialect of some of Kalb and Tamīm.
 > والمَوْضونة: المَنْسوجة وأصلُه مِنْ: وضَّنْتُ الشيءَ، أي: رَكَّبْتُ بعضَه على بعض. ومنه قيل للدِّرْعِ: مَوْضونة لتراكُبِ حِلَقِهِا.
+= "Mawḍūna" means woven, its root being from "I waḍana-ed the thing", that is, I set parts of it upon one another. Hence a coat of mail is called mawḍūna because its rings overlie one another.
 > قال الأعشى: ٤٢٠٤ - ومِن نَسْجِ داودَ مَوْضَوْنَةً … تسيرُ مع الحيِّ عِيْراً فَعِيْرا ومنه أيضاً «وَضِين الناقة، وهو حِزامُها لتراكُبِ طاقاته قال الراجز: ٤٢٠٥ - إليك تَعْدُو قِلقاً وضِيْنُها … مُعْتَرضاً في بَطْنِها جنينُها مُخالفاً دينَ النَّصارى دينُها... وقال الراغب:» الوَضْنُ: نَسْيجُ الدِّرعِ.
+= Al-Aʿshā said: 4204 - "And mail of David's weaving, closely linked, carried with the tribe camel train after camel train." From it too is the "waḍīn" of a she-camel, which is her girth, because its strands overlie one another. The rajaz poet said: 4205 - "To you she runs, her girth shifting, her unborn young lying crosswise in her belly, her religion differing from the religion of the Christians..." Al-Rāghib said: "Waḍn is the weaving of a coat of mail,
 > ويُسْتعار لكل نَسْجٍ مُحْكَم «، فجعله أصلاً في نَسْج الدَّرْع.
+= and it is borrowed for any firm weave." So he made it originally apply to the weaving of mail.
 > قال الشاعر: ٤٢٠٦ - تقولُ وقد دَرَأْتُ لها وَضِيْني … أهذا دينُه أبداً ودِيني أي: حِزامي.
+= The poet said: 4206 - "She says, when I spread out my girth (waḍīn) for her: 'Is this to be his way and mine for ever?'" That is, my girth.
+~ This note mentions the reading surar (couches) with a fatḥa and explains mawḍūna as closely woven, with parts set upon one another, as in linked coats of mail and a camel's plaited girth.
 
 ### 16
 > قوله: {مُّتَّكِئِينَ، مُتَقَابِلِينَ} : حالان من الضمير في «على سُرُر» ويجوز أَنْ تكونَ حالاً متداخلةً، فيكون «متقابلين» حالاً من ضمير «متَّكئين».
+= His words {reclining, facing one another} (muttakiʾīn, mutaqābilīn): two ḥāls from the pronoun in "on couches". It may also be an interlocking ḥāl, so that "facing one another" is a ḥāl from the pronoun of "reclining".
+~ "Reclining" and "facing one another" are both circumstantial qualifiers (ḥāl), either of those on the couches, or the second nested within the first.
 
 ### 17
 > قوله: {يَطُوفُ} : يجوزُ أَنْ يكونَ حالاً، وأنْ يكون استئنافاً.
+= His words {There will circulate} (yaṭūfu): it may be a ḥāl, or it may be a new sentence.
+~ The verb "will circulate" may be a circumstantial clause or the start of a new sentence.
 
 ### 18
 > و «بأكْواب» متعلقٌ ب «يَطُوف». والأباريق: / جمع إبْريق، وهو مِنْ آنيةِ الخَمْر قال: ٤٢٠٧ - أَفْنى تِلادي وما جَمَّعْتُ مِنْ نَشَبٍ … قَرْعُ القواقيزِ أَفْواهَ الأباريقِ وقال عدي بن زيد: ٤٢٠٨ - وتداعَوا إلى الصَّبوحِ فجاءتْ … قَيْنةٌ في يمينِها إبْريقُ وقال آخر: ٤٢٠٩ - كأن إبْريقَهم ظبيٌ على شَرَفٍ … مُفَدَّمٍ بسَبا الكَتَّانِ مَلْثُوْمُ ووزنُه إفْعيل لاشتقاقِه مِنْ البَريق والإِبريقُ ما له خُرطومٌ. قال بعضهم: وأُذُنٌ. وتقدَّم تفسيرُ الأكواب.
+= "With cups" is attached to "yaṭūfu". "Abārīq" is the plural of "ibrīq" (ewer), which is one of the vessels for wine. The poet said: 4207 - "What consumed my inherited wealth and all the property I had gathered was the clinking of goblets against the mouths of ewers." ʿAdī ibn Zayd said: 4208 - "They called one another to the morning draught, and there came a singing girl with a ewer in her right hand." Another said: 4209 - "Their ewer is like a gazelle on a height, its mouth covered with strips of linen, muzzled." Its pattern is ifʿīl, as it is derived from "barīq" (gleam). An ibrīq is what has a spout; some said: and a handle. The explanation of "akwāb" (cups) has already been given.
+~ "With cups" attaches to "will circulate". Abārīq are gleaming wine ewers with spouts, illustrated here from poetry.
 
 ### 19
 > قوله: {لاَّ يُصَدَّعُونَ} : يجوزُ أَنْ تكونَ مستأنفة أخبر عنهم بذلك، وأن تكونَ حالاً من الضمير في «عليهم» ومعنى لا يُصَدَّعون عنها أي: بسببها.
+= His words {They will get no headache} (lā yuṣaddaʿūna): it may be a new sentence reporting this about them, or a ḥāl from the pronoun in "ʿalayhim". The meaning of "lā yuṣaddaʿūna ʿanhā" is: because of it.
 > قال الزمخشري: «وحقيقتُه: لا يَصْدُرُ صُداعُهم عنها» والصُّداع: هو الداءُ المعروفُ الذي يَلْحَقُ الإِنسانَ في رأسِه، والخمر تؤثِّر فيه.
+= Al-Zamakhsharī said: "Its real sense is: their headache does not issue from it." "Ṣudāʿ" is the well-known ailment that afflicts a person in his head, and wine has an effect on it.
 > قال علقمة بن عبدة في وصف الخمر: ٤٢١٠ - تَشْفي الصُّداعَ ولا يُؤْذِيك صالبُها … ولا يخالِطُها في الرأس تدويمُ ولما قرأت هذا الديوان على الشيخ أثير الدين أبي حيان رحمه الله قال لي: هذه صفةُ خمر الجنة.
+= ʿAlqama ibn ʿAbada said, describing wine: 4210 - "It cures the headache, its fever does not harm you, and no dizziness from it mingles in the head." When I read this dīwān under the Shaykh Athīr al-Dīn Abū Ḥayyān, may Allah have mercy on him, he said to me: "This is a description of the wine of the Garden."
 > وقال لي: لَمَّا قرأتُه على الشيخ أبي جعفر ابن الزبير قال لي: هذه صفةُ خمر الجنة.
+= And he said to me: "When I read it under the Shaykh Abū Jaʿfar ibn al-Zubayr, he said to me: 'This is a description of the wine of the Garden.'"
 > وقيل: لا يُصَدَّعون: لا يُفَرَّقون كما يتفرَّق الشَّربُ عن الشَّراب للعوارض الدنيوية.
-
+= It was also said: "lā yuṣaddaʿūna" means they will not be separated, as drinkers become separated from their drink because of worldly mishaps.
 > ومِنْ مجيء تَصَدَّعَ بمعنى تَفَرَّق قولُه: «فتصدَّع السحابُ عن المدينة»، أي: تفرَّق.
+= An instance of taṣaddaʿa meaning "to separate" is the saying "The clouds broke apart (taṣaddaʿa) from Medina", that is, they dispersed.
 > ويُرَجِّحه قراءةُ مجاهد «لا يَصَّدَّعون» بفتح الياءِ وتشديد الصادِ.
+= This is supported by Mujāhid's reading "lā yaṣṣaddaʿūna", with a fatḥa on the yāʾ and a doubled ṣād.
 > والأصلُ: يَتَصَدَّعون، أي: يتفرَّقون كقوله تعالى: {يَوْمَئِذٍ يَصَّدَّعُونَ} [الروم: ٤٣].
+= Its origin is "yataṣaddaʿūna", that is, they separate, like His words, Exalted is He, {on that Day they will be divided} [al-Rūm 30:43].
 > وحكى الزمخشري قراءةً وهي «لا يُصَدِّعون» بضم الياء وتخفيفِ الصادِ وكسرِ الدال مشددةً.
+= Al-Zamakhsharī reported a reading "lā yuṣaddiʿūna", with a ḍamma on the yāʾ, a light ṣād and a doubled dāl with kasra.
 > قال: أي لا يُصَدِّعُ بعضُهم بعضاً، أي: لا يُفَرِّقُونهم.
-
+= He said: that is, they do not split one another up, that is, they do not separate them.
 > وتقدَّم الخلافُ بين السبعة في «يُنزِفُونَ» وتفسيرُ ذلك.
+= The difference among the seven readers over "yunzifūna" and its explanation have already been given.
 > وقرأ ابن أبي إسحاق بفتح الياء وكسر الزاي مِنْ نَزَفَ البِئْرُ، أي: اسْتُقِيَ ما فيها. والمعنى: لا تَنْفَدُ خمرُهم.
+= Ibn Abī Isḥāq read it with a fatḥa on the yāʾ and a kasra on the zāy, from "the well was drained (nazafa)", that is, what was in it was drawn out. The meaning is: their wine will not run out.
 > قال الشيخ: «وابن أبي إسحاق أيضاً، وعبد الله والجحدريُّ والأعمش وطلحة وعيسى، بضمِّ الياء وكسر الزاي أي: لا يَفْنى لهم شراب» .
+= The Shaykh said: "Ibn Abī Isḥāq also, and ʿAbd Allāh, al-Jaḥdarī, al-Aʿmash, Ṭalḥa and ʿĪsā, read with a ḍamma on the yāʾ and a kasra on the zāy, that is: no drink of theirs will be exhausted."
 > قلت: وهذا عجيبٌ منه فإنَّه قد تقدَّم في الصافات أن الكوفيين يَقْرَؤون في الواقعة بكسر الزاي، وقد نقل هو هذه القراءة في قصيدته.
+= I say: This is strange from him, for it was mentioned earlier, in al-Ṣāffāt, that the Kufans read with a kasra on the zāy in al-Wāqiʿa, and he himself transmitted this reading in his poem.
+~ "They will get no headache from it" may also mean they will not be separated from their drink, a sense supported by Mujāhid's reading. Al-Samīn then reviews the readings of yunzifūna, concerning whether the drinkers are not intoxicated or their wine never runs out, and faults a remark of Abū Ḥayyān.
 
 ### 20
 > قوله: {وَفَاكِهَةٍ} : العامَّةُ على جَرِّ «فاكهة ولحم» نَسَقاً على «أكواب» أي: يطوفون عليهم بهذه الأشياء: المأكول والمشروبِ والمتفكَّهِ به، وهذا كمالُ العِيشةِ الراضيةِ.
+= His words {And fruit} (wa-fākihatin): the majority read "fākiha" and "laḥm" (meat) in the genitive, coordinated with "cups", that is: they go round to them with these things: what is eaten, what is drunk and what is enjoyed as fruit; and this is the perfection of a pleasing life.
 > وقرأ زيد بن علي وأبو عبد الرحمن برفعهما، على الابتداء، والخبرُ مقدَّرٌ أي: ولهم كذا.
+= Zayd ibn ʿAlī and Abū ʿAbd al-Raḥmān read both in the nominative as subjects, the predicate being implied, that is: and they have such and such.
+~ "Fruit" and "meat" are genitive by coordination with "cups" in the majority reading; a variant puts them in the nominative, meaning "and they have" these.
 
 ### 22
 > قوله: {وَحُورٌ} قرأ الأخَوان بجرِّ «حور عين». والباقون برفعِهما.
+= His words {And fair-eyed maidens} (wa-ḥūr): the two brothers (Ḥamza and al-Kisāʾī) read "ḥūrin ʿīnin" in the genitive, and the rest read both in the nominative.
 > والنخعيُّ: «وحِيرٍ عين» بقلب الواو ياءً وجرِّهما، وأُبَيٌّ وعبد الله «حُوْراً عيناً» بنصبهما.
+= Al-Nakhaʿī read "wa-ḥīrin ʿīnin", changing the wāw into yāʾ, with both genitive; and Ubayy and ʿAbd Allāh read "ḥūran ʿīnan", with both accusative.
 > فأمَّا الجرُّ فمن أوجه، أحدها: أنه عطفٌ على {جَنَّاتِ النعيم} [الواقعة: ١٢] كأنه قيل: هم في جنات وفاكهة ولحمٍ وحورٍ، قاله الزمخشري.
+= As for the genitive, it can be explained in several ways. The first is that it is coordinated with {the Gardens of Delight} [al-Wāqiʿa 56:12], as if it were said: they are in gardens, and fruit, and meat, and maidens; al-Zamakhsharī said this.
 > قال الشيخ: «وهذا فيه بُعْدٌ وتفكيكُ كلامٍ مرتبطٍ بعضُه ببعض، وهو فُهْمُ أعجمي» .
+= The Shaykh said: "This is far-fetched and breaks up speech whose parts are tied to one another; it is a non-Arab's way of understanding."
 > قلت: والذي ذهب إليه معنى حسنٌ جداً، وهو على حَذْفِ مضافٍ أي: وفي مقاربة حور، وهذا هو الذي عناه الزمخشري. وقد صرَّح غيرُه بتقدير هذا المضاف.
-
+= I say: What he (al-Zamakhsharī) held is a very fine meaning, and it rests on the omission of an annexed noun, that is: and in the company of maidens. This is what al-Zamakhsharī intended, and others have stated this implied noun explicitly.
 > الثاني: أنه معطوفٌ على «بأكواب» وذلك بتجوُّزٍ في قوله: «يطُوفُ» إذ معناه: يُنَعَّموْن فيها باكواب وبكذا وبُحور، قاله الزمخشري.
+= The second is that it is coordinated with "with cups", by a figurative use of His word "yaṭūfu", since its meaning is: they are given delight there with cups, and such and such, and maidens; al-Zamakhsharī said this.
 > الثالث: أنه معطوفٌ عليه حقيقةً، وأن الوِلْدانَ يَطُوفون عليهم بالحور أيضاً، فإن فيه لذةً لهم، طافُوا عليهم بالمأكولِ والمشروبِ والمُتَفَكَّهِ بعد المنكوحِ، وإلى هذا ذهب أبو عمرو بن العلاء وقطرب.
+= The third is that it is coordinated with it in the literal sense, and that the youths go round to them with the maidens too, for there is delight for them in that: they go round to them with food, drink and fruit, after spouses. Abū ʿAmr ibn al-ʿAlāʾ and Quṭrub held this.
 > ولا التفات إلى قولِ أبي البقاء: «عطفاً على أكواب في اللفظ دون المعنى؛ لأنَّ الحوَر لا يُطاف بها» .
+= No attention is to be paid to the statement of Abū al-Baqāʾ: "It is coordinated with 'cups' in wording but not in meaning, because maidens are not carried round."
 > وأمَّا الرفعُ فمِنْ أوجهٍ أيضاً، عطفاً على «ولْدانٌ»، أي: إنَّ الحورَ يَطُفْنَ عليهم بذلك، كما الوَلائدُ في الدنيا.
+= As for the nominative, it too can be explained in several ways. One is coordination with "youths", that is: the maidens go round to them with these things, as servant girls do in this world.
 > وقال أبو البقاء: «أي: يَطُفْنَ عليهم للتنعُّمِ لا للخدمة» قلت: / وهو للخدمةِ أبْلَغُ؛ لأنهم إذا خدمهم مثلُ أولئك، فما الظنُّ بالمَوْطوءات؟
-
+= Abū al-Baqāʾ said: "That is, they go round to them to give them delight, not to serve them." I say: Rather, it conveys service more forcefully, because if such as these serve them, what then would you think of the consorts?
 > الثاني: أَنْ يُعطفَ على الضمير المستكنِّ في «مُتَّكِئين» وسَوَّغ ذلك الفصلُ بما بينهما.
+= The second is that it is coordinated with the pronoun concealed in "reclining", which is made permissible by the words separating them.
 > الثالث: أَنْ يُعْطفَ على مبتدأ وخبر حُذِفا معاً تقديرُه: لهم هذا كلُّه وحورٌ عين، قاله الشيخ، وفيه نظر؛ لأنَّه إنما عُطِف على المبتدأ وحدَهُ، وذلك الخبرُ له ولِما عُطِف هو عليه.
+= The third is that it is coordinated with a subject and predicate both omitted, the implied sense being: theirs is all this, and fair-eyed maidens; the Shaykh said this. But it is open to question, for it is coordinated only with the subject, and that predicate belongs to it and to what is coordinated with it.
 > الرابع: أَنْ يكونَ مبتدأً، خبرُه مضمرٌ تقديرُه: ولهم، أو فيها، أو ثَمَّ حورٌ.
+= The fourth is that it is a subject whose predicate is implied, as: and for them, or in them, or there, are maidens.
 > وقال الزمخشري «على وفيها حُوْرٌ كبيت الكتاب: ٤٢١١ -..........................
+= Al-Zamakhsharī said: "on the basis of 'and in them are maidens', like the verse in the Book (of Sībawayh): 4211 - ..........................
 > … إلاَّ رَواكدَ جَمْرُهُنَّ هَباءُ الخامس: أن يكونَ خبراً لمبتدأ مضمر، أي: نساؤهم حورٌ، قاله أبو البقاء.
-
+= ... except motionless stones whose embers are dust." The fifth is that it is the predicate of an implied subject, that is: their women are maidens; Abū al-Baqāʾ said this.
 > وأمَّا النصبُ ففيه وجهان، أحدهما: أنه منصوبٌ بإضمارِ فِعْل، أي: يَعْطَوْن، أو يَرِثُون حُوْراً، والثاني: أن يكونَ محمولاً على معنى: يَطوف عليهم؛ لأن معناه يُعْطَوْن كذا وكذا فعطف عليه هذا.
+= As for the accusative, there are two views on it. One is that it is put in the accusative by an implied verb, that is: they are given, or they inherit, maidens. The second is that it is based on the meaning of "there go round to them", since its meaning is that they are given such and such, so this was coordinated with it.
 > وقال مكي:» ويجوز النصبُ على أَنْ يُحْمَلَ أيضاً على المعنى؛ لأنَّ معنى يَطوفُ وِلْدانٌ بكذا وكذا يُعْطَوْن كذا وكذا، ثم عطف حوراً على معناه «فكأنه لم يَطَّلعْ عليها قراءةً.
+= Makkī said: "The accusative is permissible if it is likewise based on the meaning, because the meaning of 'youths go round with such and such' is that they are given such and such; then maidens were coordinated with its meaning." It is as if he had not come across it as a reading.
 > وأمَّا قراءةُ» وحِيْرٍ «فلمجاورتها» عين «ولأنَّ الياءَ أخفُّ من الواو، ونظيرهُ في التغيير للمجاورة:» أَخَذَه ما قَدُم وما حَدُث «بضم دال» حَدُث «لأجل» قَدُم «وإذا أُفْرِد منه فَتَحْتَ دالَه فقط، وقوله عليه السلام: «وربِّ السماوات ومَنْ أَظْلَلْنَ ورَبِّ الشياطين ومَنْ أَضْلَلْنَ» وقوله عليه السلام: «أيتكنَّ صاحبةُ الجمل الأَرْبَب تَنْبَحُها كلابُ الحَوْءَب» فَكَّ «الأَرْبَبَ» لأجل «الحَوْءَب».
+= As for the reading "ḥīr", it is due to its adjacency to "ʿīn", and because yāʾ is lighter than wāw. A parallel for change due to adjacency is: "akhadhahu mā qaduma wa-mā ḥaduth" (old and new worries seized him), with a ḍamma on the dāl of "ḥaduth" because of "qaduma"; when it stands alone you give its dāl only a fatḥa. So too his saying, peace be upon him: "Lord of the heavens and what they shade, and Lord of the devils and whom they lead astray (aḍlalna)", and his saying, peace be upon him: "Which of you is the owner of the hairy-faced (al-arbab) camel, at whom the dogs of al-Ḥawʾab will bark?" He undoubled "al-arbab" to match "al-Ḥawʾab".
 > وقرأ قتادة «وحورُ عينٍ» بالرفع والإِضافة ل «عين» وابن مقسم بالنصب والإِضافةِ وقد تقدَّم توجيهُ الرفع والنصب.
+= Qatāda read "wa-ḥūru ʿīnin" in the nominative and annexed to "ʿīn", and Ibn Miqsam in the accusative with annexation; the explanation of the nominative and accusative has been given.
 > وأمَّا الإِضافةُ فمِنْ إضافة الموصوف لصفته مؤولاً.
-
+= As for the annexation, it is an interpreted case of annexing the thing described to its description.
 > وقرأ عكرمةُ «وحَوْراءَ عَيْناءَ» بإفرادِهما على إرادةِ الجنس.
+= ʿIkrima read "wa-ḥawrāʾa ʿaynāʾa", both in the singular, intending the genus.
 > وهذه القراءةُ تحتمل وجهَيْن: أحدهما: أَنْ تكونَ نصباً كقراءة أُبَيّ وعبد الله، وأن تكونَ جرَّاً، كقراءة الأخوَيْن؛ لأن هذين الاسمَيْن لا ينصرفان فهما محتملان للوجَهْين. وتقدَّم الكلام في اشتقاق العِين.
+= This reading bears two possibilities: that they are accusative, like the reading of Ubayy and ʿAbd Allāh, or genitive, like the reading of the two brothers, because these two nouns are diptotes and so can be taken either way. The discussion of the derivation of "ʿīn" has been given earlier.
+~ Ḥūr ʿīn (fair-eyed maidens) is read in all three cases. The genitive joins them to the gardens or to the things brought round; the nominative joins them to the youths or treats them as subject or predicate; the accusative assumes "they are given" them. Al-Samīn defends al-Zamakhsharī against Abū Ḥayyān and also explains the variants ḥīr, the annexed forms and the singular reading.
 
 ### 23,24
 > و {كَأَمْثَالِ} صفةٌ أو حالٌ. و «جزاءً» مفعول من أجله، أو مصدر، أي: يُجْزَوْن جزاءً.
+= "Like the likeness of" (ka-amthāl) is an adjective or a ḥāl. "As a reward" (jazāʾan) is an object of purpose, or a verbal noun, that is: they are rewarded with a reward.
+~ "Like" (ka-amthāl) is a description of the maidens, and "as a reward" is either an object of purpose or an absolute verbal noun.
 
 ### 26
 > قوله: {إِلاَّ قِيلاً} : فيه قولان، أحدهما: أنه استثناءٌ منقطعٌ وهذا واضحٌ؛ لأنه لم يندَرِجْ تحت اللَّغْو والتأثيم.
+= His words {Only the saying} (illā qīlan): there are two views on it. One is that it is a disconnected exception, which is clear, because it does not fall under idle talk and accusation of sin.
 > والثاني: أنه متصلٌ وفيه بُعْدٌ، وكأن هذا رأى أن الأصلَ لا يَسْمعون فيها كلاماً فاندرَج عنده فيه.
+= The second is that it is connected, which is far-fetched. It is as if the holder of this view thought that the original sense is "they hear no speech there", so that in his view it falls within it.
 > وقال مكي: «وقيل: منصوبٌ بيَسْمعون» وكأنه أرادَ هذا القول.
-
+= Makkī said: "It has been said: it is put in the accusative by 'they hear'." It seems he intended this view.
 > قوله: {سَلاَماً سَلاَماً} فيه أوجهٌ، أحدها: أنه بدلٌ مِنْ «قيلاً» أي: لا يسمعُون فيها إلاَّ سلاماً سلاماً. الثاني: أنه نعتٌ لقِيلا.
+= His words {Peace, peace} (salāman salāman): there are several views on it. The first is that it is a substitute for "qīlan", that is: they hear there only "Peace, peace". The second is that it is an adjective of "qīlan".
 > الثالث: أنه منصوبٌ بنفس «قيلاً» أي: إلاَّ أَنْ يقولوا: سلاماً سلاماً، هو قولُ الزجَّاج.
+= The third is that it is put in the accusative by "qīlan" itself, that is: only that they say "Peace, peace". This is the view of al-Zajjāj.
 > الرابع: أَنْ يكونَ منصوباً بفعلٍ مقدرٍ، ذلك الفعلُ مَحْكِيٌّ ب «قيلاً» تقديره: إلاَّ قيلاً اسْلَموا سَلاماً.
+= The fourth is that it is put in the accusative by an implied verb, and that verb is quoted speech after "qīlan", the implied sense being: only a saying "Be safe in peace".
 > وقُرىء «سَلامٌ» بالرفع قال الزمخشري: «على الحكاية».
+= It was also read "salāmun" in the nominative. Al-Zamakhsharī said: "as quoted speech."
 > قال مكي: «ويجوزُ في الكلام الرفعُ على معنى: سلامٌ عليكم، ابتداءٌ وخبرٌ» وكأنه لم يَعْرِفْها قراءةً.
+= Makkī said: "In ordinary speech the nominative is permissible in the sense of 'Peace be upon you', as subject and predicate." It seems he did not know it as a reading.
+~ "Only the saying, Peace, peace" is best taken as a disconnected exception, since it is not a kind of idle or sinful talk. "Peace" may substitute for or describe "saying", be its object, or be governed by an implied verb, and there is a nominative variant.
 
 ### 28
 > قوله: {مَّخْضُودٍ} : المخضودُ: الذي قُطِع شَوْكُه، مِنْ خَضَدْتُه أي: قَطَعْتُه.
+= His words {thornless} (makhḍūd): the makhḍūd is that whose thorns have been cut off, from "khaḍadtuhu", that is, I cut it.
 > وقيل المُوْقَرُ من الحَمْل حتى لا يَتَبَيَّن ساقُه وتَنْثَنِيَ أغصانُه مِنْ خَضَدْت الغصنَ أي ثنيْتُه.
+= It was also said: that which is so laden with fruit that its trunk cannot be seen and its branches bend, from "khaḍadtu" the branch, that is, I bent it.
 > قال أمية بن أبي الصلت: ٤٢١٢ - إن الحَدائقَ في الجِنانِ ظليلةٌ … فيها الكواعِبُ سِدْرُها مَخْضُوْدُ والطَّلْحُ: جمع الطلحةُ وهي العظيمةُ من العِضاه. وقيل: هي أم غَيْلان. قال مجاهد: ولكنَّ ثمرَها أَحْلى من العسل. وقيل: هو المَوْزُ. ومعنى مَنْضود أي: متراكبٌ. وفي التفسير: لا يُرى له ساقٌ مِنْ كثرةِ ثمرِه.
+= Umayya ibn Abī al-Ṣalt said: 4212 - "The orchards in the Gardens are shady; in them are full-breasted maidens, and their lote-trees are thornless." "Ṭalḥ" is the plural of "ṭalḥa", which is a large thorny tree. It was also said: it is umm ghaylān (the acacia). Mujāhid said: But its fruit is sweeter than honey. It was also said: it is the banana. The meaning of "manḍūd" is piled one upon another. In exegesis: no trunk of it is seen because of the abundance of its fruit.
 > وقرأ علي رضي الله عنه وعبد الله وجعفر بن محمد «وطَلْع» بالعين، ولمَّا قرأها علي رضي الله عنه قال: وما شَأْنُ الطَّلْح؟
+= ʿAlī, may Allah be pleased with him, ʿAbd Allāh and Jaʿfar ibn Muḥammad read "wa-ṭalʿin" with ʿayn. When ʿAlī, may Allah be pleased with him, recited it, he said: What business has ṭalḥ here?
 > واستدلَّ بقولِه: {لَّهَا طَلْعٌ نَّضِيدٌ} [ق: ١٠] فقيل له: أنُحَوِّلُها؟ فقال: آيُ القرآنِ لا تُهاجُ اليومَ ولا تُحَوَّلُ. ويُرْوى عن ابن عباس مثلُه. ومَسْكوب: أي مَصْبُوبٌ بكثرةٍ.
-
+= And he cited as evidence His words {having clustered spathes} [Qāf 50:10]. It was said to him: Shall we change it? He said: The verses of the Qurʾān are not to be disturbed or changed today. The like of it is narrated from Ibn ʿAbbās. "Maskūb" means poured out in abundance.
 > وقُرِىءَ برفع «فاكهة» أي: وهناك، أولهم، أو فيها، أو ثَمَّ فاكهة.
+= "Fruit" was also read in the nominative, that is: and there is, or: they have, or: in it, or: there is fruit.
+~ Makhḍūd means stripped of thorns, or bent under the weight of fruit. Ṭalḥ is a large thorny tree or the banana, and manḍūd means layered; a reported reading has ṭalʿ (spathes), though ʿAlī held that the text should not be changed.
 
 ### 29
 > والطَّلْحُ : جمع الطلحةُ وهي العظيمةُ من العِضاه. وقيل : هي أم غَيْلان. قال مجاهد : ولكنَّ ثمرَها أَحْلى من العسل. وقيل : هو المَوْزُ. ومعنى مَنْضود أي : متراكبٌ. وفي التفسير : لا يُرى له ساقٌ مِنْ كثرةِ ثمرِه.
+= "Ṭalḥ" is the plural of "ṭalḥa", which is a large thorny tree. It was also said: it is umm ghaylān (the acacia). Mujāhid said: But its fruit is sweeter than honey. It was also said: it is the banana. The meaning of "manḍūd" is piled one upon another. In exegesis: no trunk of it is seen because of the abundance of its fruit.
 > وقرأ علي رضي الله عنه وعبد الله وجعفر بن محمد " وطَلْع " بالعين، ولمَّا قرأها علي رضي الله عنه قال : وما شَأْنُ الطَّلْح ؟
+= ʿAlī, may Allah be pleased with him, ʿAbd Allāh and Jaʿfar ibn Muḥammad read "wa-ṭalʿin" with ʿayn. When ʿAlī, may Allah be pleased with him, recited it, he said: What business has ṭalḥ here?
 > واستدلَّ بقولِه : {لَّهَا طَلْعٌ نَّضِيدٌ} [ق: ١٠] فقيل له : أنُحَوِّلُها ؟
+= And he cited as evidence His words {having clustered spathes} [Qāf 50:10]. It was said to him: Shall we change it?
 > فقال : آيُ القرآنِ لا تُهاجُ اليومَ ولا تُحَوَّلُ. ويُرْوى عن ابن عباس مثلُه.
+= He said: The verses of the Qurʾān are not to be disturbed or changed today. The like of it is narrated from Ibn ʿAbbās.
+~ Ṭalḥ is a large thorny tree, the acacia or the banana, and manḍūd means layered with fruit. A reading with ʿayn (ṭalʿ) is reported, but ʿAlī held that the Qurʾānic text is not to be changed.
 
 ### 31
 > ومَسْكوب : أي مَصْبُوبٌ بكثرةٍ.
+= "Maskūb" means poured out in abundance.
+~ "Maskūb" describes water poured out abundantly.
 
 ### 32
 > وقُرِىءَ برفع " فاكهة " أي : وهناك، أولهم، أو فيها، أو ثَمَّ فاكهة.
+= "Fruit" was also read in the nominative, that is: and there is, or: they have, or: in it, or: there is fruit.
+~ A variant reads "fruit" in the nominative, meaning that there is fruit there for them.
 
 ### 33
 > قوله: {لاَّ مَقْطُوعَةٍ} : فيه وجهان، أظهرهُما: أنه نعتٌ لفاكهة «ولا» للنفي، كقولك: «مَرَرْتُ برجلٍ لا طويلٍ ولا قصير» ولذلك لزم تكرارُها.
+= His words {neither cut off} (lā maqṭūʿa): there are two views on it. The more obvious is that it is an adjective of "fruit", and "lā" is for negation, as when you say: "I passed by a man neither tall nor short"; for that reason it had to be repeated.
 > والثاني: هو معطوفٌ على فاكهة، / و «لا» عاطفةٌ قاله أبو البقاء.
+= The second is that it is coordinated with "fruit", and "lā" is a coordinating particle; Abū al-Baqāʾ said this.
 > وحينئذٍ لا بُدَّ مِنْ حَذْفِ موصوفٍ أي: لا فاكهةٍ مقطوعةٍ؛ لئلا تُعْطَفَ الصفةُ على موصوفِها.
+= In that case a described noun must be taken as omitted, that is: nor fruit that is cut off; so that the adjective is not coordinated with the thing it describes.
+~ "Neither cut off" is most likely an adjective of the fruit with a negating lā; the alternative, coordination, requires an implied noun "fruit".
 
 ### 34
 > قوله: {وَفُرُشٍ} : العامَّةُ على ضمِّ الراء جمع فِراش. وأبو حيوة بسكونها وهي مخففةٌ من المشهورة. والفُرُشُ قيل: هي القماشُ المعهودُ. ومرفوعة على الأَسِرَّة.
+= His words {And couches/bedding} (wa-furush): the majority read it with a ḍamma on the rāʾ, the plural of "firāsh". Abū Ḥaywa read it with a sukūn, a lightened form of the well-known one. It was said that "furush" are the familiar fabrics, raised upon the couches.
 > وقيل: هي كنايةٌ عن النساءِ، كما كُنِي عنهنَّ باللِّباس، قاله أبو عبيدة وغيرُه.
+= It was also said: it is a metonym for women, just as they are alluded to as "garment"; Abū ʿUbayda and others said this.
 > قالوا: ولذلك أعاد الضميرَ عليهنَّ في قوله: «إنَّا أنشأناهنَّ».
+= They said: That is why the pronoun refers back to them in His words "Indeed, We have created them".
 > وأجاب غيرُهم: بأنه عائدٌ على النساءِ الدالِّ عليهنَّ الفُرُشُ. وقيل: يعودُ على «حُور» المتقدمة.
+= Others answered that it refers to the women who are indicated by the bedding. It was also said that it refers to the "ḥūr" mentioned earlier.
 > وعن الأخفش: هُنَّ ضميرٌ لمَنْ لم يَجْرِ له ذِكْرٌ، يعني يدلُّ عليه السِّياقُ.
+= It is reported from al-Akhfash: "them" is a pronoun for those who have not been mentioned, meaning that the context indicates them.
+~ Furush is the plural of firāsh (bedding), either literal raised bedding or a figure for women, which bears on what the pronoun in "We have created them" refers to.
 
 ### 37
 > قوله: {عُرُباً} : جمع عَروب كصَبور وصُبُر. والعَرُوْب: المتحبِّبة إلى بَعْلِها. وقيل: الحسناءُ. وقيل: المُحْسِنة لكلامها.
+= His words {loving} (ʿuruban): the plural of "ʿarūb", like ṣabūr and ṣubur. The ʿarūb is a woman who shows love to her husband. It was also said: a beautiful woman. It was also said: one who speaks well.
 > وقرأ حمزة وأبو بكر بسكونِ الراء، وهذا كرسُل ورُسْل، وفُرُش وفُرْش، وقال ابن عباس: «هي العواتِقُ».
+= Ḥamza and Abū Bakr read it with a sukūn on the rāʾ, which is like rusul and rusl, furush and fursh. Ibn ʿAbbās said: "They are young maidens."
 > وأنشد للبيد: ٤٢١٣ - وفي الخُدورِ عَروبٌ غيرُ فاحِشةٍ … رَيَّا الرَّوادِفِ يَعْشى دونَها البصَرُ
-
+= And he quoted Labīd: 4213 - "In the women's quarters is a loving woman, not indecent, full of hip, before whom the sight is dazzled."
 > قوله: {أَتْرَاباً} جمع تِرْب وهو المساوي لك في سِنِّك؛ لأنَّه يَمَسُّ جِلْدَهما الترابُ في وقتٍ واحد، وهو آكد في الائتلافِ، وهو من الأسماءِ التي لا تتعرَّفُ بالإِضافةِ لأنه في معنى الصفةِ، إذ معناه: مُساويك، ومثلُه «خِدْنُك» لأنَّه في معنى صاحبك.
+= His words {of equal age} (atrāban) is the plural of "tirb", who is your equal in age, because the dust (turāb) touched both their skins at the same time; this is stronger for harmony between them. It is one of the nouns that do not become definite by annexation, because it has the sense of an adjective, its meaning being "your equal"; like it is "khidnuka", because it has the sense of "your companion".
+~ ʿUrub are women loving to their husbands, or beautiful and sweet of speech, and atrāb are those of equal age, a word that stays indefinite even when annexed.
 
 ### 38
 > قوله: {لأِّصْحَابِ اليمين} : في هذه اللامِ وجهان؛ أحدهما: أنها متعلِّقةٌ ب «أَنْشَأْنَاهُنَّ» أي: لأجل.
+= His words {for the companions of the right}: there are two views on this lām. One is that it attaches to "We created them", that is: for the sake of.
 > والثاني: أنها متعلقةٌ ب «أَتْراباً» كقولك: هذا تِرْبٌ لهذا أي: مُساوٍ له.
+= The second is that it attaches to "of equal age", as when you say: "This one is of an age with that one", that is, equal to him.
+~ The lām in "for the companions of the right" attaches either to "We created them" or to "of equal age".
 
 ### 43
 > واليَحْموم وزنه فَيْعول. قال أبو البقاء: «مِنْ الحِمَم أو الحَميم» واليَحْموم قيل: هو الدُّخان الأسود البهيم. وقيل: وادٍ في جهنم. وقيل: اسمٌ من أسمائها، والأولُ أظهرُ.
+= "Yaḥmūm" is on the pattern fayʿūl. Abū al-Baqāʾ said: "From ḥumam (charcoal) or ḥamīm (scalding water)." It was said that yaḥmūm is pitch-black smoke. It was also said: a valley in Hell. It was also said: one of its names. The first is the most evident.
+~ Yaḥmūm, derived from charcoal or scalding water, is most evidently thick black smoke, though it has been taken as a valley or name of Hell.
 
 ### 44
 > قوله: {لاَّ بَارِدٍ وَلاَ كَرِيمٍ} : صفتان للظلِّ كقولِه: «من يَحْموم».
+= His words {neither cool nor beneficial}: two adjectives of the shade, like His words "of black smoke".
 > وفيه أنه قد قَدَّم غيرَ الصريحة على الصريحة، فالأَوْلَى أن يُجْعَلَ صفةً ليَحْموم، وإن كان السياقُ يُرْشِدُ إلى الأول.
+= This involves placing the non-explicit adjective before the explicit one, so it is better to make them adjectives of "yaḥmūm", even though the context points to the first view.
 > وقرأ ابنُ أبي عبلة «لا باردٌ ولا كريمٌ» برفعهما أي: هو لا باردٌ كقوله: ٤٢١٤ -.............................. فأَبِيْتُ لا حَرِجٌ ولا مَحْرومُ
+= Ibn Abī ʿAbla read "lā bāridun wa-lā karīmun" with both in the nominative, that is: it is not cool, like the poet's words: 4214 - .............................. "so I pass the night neither restricted nor deprived."
+~ "Neither cool nor kindly" most naturally describes the shade, though grammar favours attaching it to the black smoke; a variant reads both words in the nominative as "it is neither".
 
 ### 46
 > قوله: {الحنث} : هو في أصلِ كلامهم العِدْلُ الثقيل، وسُمِّي به الذنبُ والإِثم لثقلِهما، قاله الخطابي: وفلانٌ حَنَثَ في يمينه أي: لم يَفِ بها؛ لأنه يَأْثَمُ غالباً، ويُعَبَّرُ بالحِنْث عن البلوغِ ومنه «لم يَبْلُغوا الحنث» وإنما قيل ذلك لأنَّ الإِنسانَ عند بلوغِه إياه يُؤَاخذ بالحِنْث أي بالذنب. وتَحَنَّثَ فلانٌ أي: جانَبَ الحِنْثَ.
+= His words {the great sin} (al-ḥinth): in the original speech of the Arabs it is a heavy load, and sin and wrongdoing were named by it because of their weight; al-Khaṭṭābī said this. "So-and-so broke his oath (ḥanitha)" means he did not fulfil it, because he usually sins thereby. "Ḥinth" is also used for reaching maturity, and from it is "they had not reached ḥinth". This was said because when a person reaches it he becomes accountable for ḥinth, that is, for sin. "So-and-so did taḥannuth" means he avoided sin.
 > وفي الحديث: «كان يَتَحَنَّثُ بغار حراء» أي يتعبَّد لمجانبته الإِثمَ نحو: تَحَرَّجَ ف تَفَعَّلَ في هذه كلِّها للسَلْب.
+= In the ḥadīth: "He used to perform taḥannuth in the cave of Ḥirāʾ", that is, he devoted himself to worship in order to keep away from sin; like "taḥarraja". In all of these the form tafaʿʿala is for removal.
+~ Ḥinth originally means a heavy load and hence sin; it is also used of breaking an oath and of reaching the age of accountability, while taḥannuth means keeping away from sin through worship.
 
 ### 47
 > قوله: {أَإِذَا مِتْنَا} : قد تقدَّم تقرير هذا كلِّه في الصافات.
+= His words {When we have died, will we...?}: the whole of this has been established already in al-Ṣāffāt.
 > وتقدَّم الكلامُ على الاستفهامَيْن في سورة الرعد فأغنى ذلك عن إعادةِ كلِّ ذلك ولله الحمد.
+= The discussion of the two interrogatives was given earlier in Sūrat al-Raʿd, which spares us repeating all of that, and praise belongs to Allah.
+~ This phrase, with its two questions, was already explained in Sūrat al-Ṣāffāt and Sūrat al-Raʿd.
 
 ### 52
 > قوله: {مِن شَجَرٍ مِّن زَقُّومٍ} : فيه أوجه، أحدها: أَنْ تكونَ «مِنْ» الأولى لابتداء الغاية، والثانية للبيان أي: مُبْتَدِئون الأكلَ من شجرٍ هو زَقُّوم.
+= His words {from trees of Zaqqūm} (min shajarin min zaqqūm): there are several views on it. The first is that the first "min" marks the starting point, and the second is explanatory, that is: they begin eating from trees which are zaqqūm.
 > الثاني: أَنْ تكونَ «مِنْ» الثانيةُ صفةً لشجر، فتتعلَّقَ بمحذوفٍ أي: مستقرٍ.
+= The second is that the second "min" is an adjective of "trees", so it attaches to an omitted word, that is: "existing".
 > والثالث: أَنْ تكونَ «مِنْ» الأولى مزيدةً أي: لآكلون شجراً، و «مِنْ» الثانيةُ على ما تقدَّم فيها من الوجهَيْن.
+= The third is that the first "min" is redundant, that is: they will be eating trees; and the second "min" is according to the two views already mentioned for it.
 > الرابع: عكسُ هذا، وهو أَنْ تكونَ الثانيةُ مزيدةً أي: لآكلون زَقُّوماً، و «مِنْ» الأُولى للابتداء، أو في محلِّ نصبٍ على الحال مِنْ «زَقُّوم» أي: كائناً مِنْ شجرٍ، ولو تأخَّر لكان صفةً.
+= The fourth is the reverse of this: that the second is redundant, that is: they will be eating zaqqūm; and the first "min" marks the starting point, or it is in the place of an accusative as a ḥāl from "zaqqūm", that is: being from trees; had it come after, it would have been an adjective.
 > الخامس: أنَّ «مِنْ شجر» صفةٌ لمفعولٍ محذوفٍ أي: لآكلون شيئاً مِنْ شجرٍ، «ومِنْ زَقُّوم» على هذا نعتٌ لشجر، أو لشيء المحذوفِ.
-
+= The fifth is that "min shajar" is an adjective of an omitted object, that is: they will be eating something from trees; and "min zaqqūm" on this view is an adjective of "trees", or of the omitted "something".
 > السادس: أنَّ الأولى للتبعيض، والثانيةَ بدلٌ منها، والضميرُ في «منها» عائدٌ على الشجر.
+= The sixth is that the first is partitive and the second a substitute for it. The pronoun in "minhā" refers back to "trees".
 > وفي «عليه» للشجر أيضاً، وقد تقدَّم أنه يجوزُ تذكيرُ اسم الجنس وتأنيثُه، وأنهما لغتان. وقيل: في «عليه» عائدةٌ على الزقوم. وقال أبو البقاء: «للمأكول». وقال ابن عطية: «للمأكول أو الأكل». انتهى وفي قوله: «الأكل» بُعْدٌ.
+= And that in "ʿalayhi" refers to the trees too; it was said earlier that a generic noun may be treated as masculine or feminine, and that these are two dialects. It was also said that the pronoun in "ʿalayhi" refers to the zaqqūm. Abū al-Baqāʾ said: "to what is eaten." Ibn ʿAṭiyya said: "to what is eaten, or the eating." End of quote. His saying "the eating" is far-fetched.
 > وقال الزمخشري: «وأنَّثَ ضميرَ الشجر على المعنى، وذكَّره على اللفظ في» منها «و» عليه «.
+= Al-Zamakhsharī said: "He made the pronoun for the trees feminine according to the meaning, and masculine according to the wording, in 'minhā' and 'ʿalayhi'."
 > ومَنْ قرأ {مِن شَجَرٍ مِّن زَقُّومٍ} فقد جعل الضميرين للشجرةِ، وإنما ذكَّر الثاني على تأويلِ الزَّقُّوم لأنه تفسيرُها».
+= "Whoever reads {from trees of Zaqqūm} has made both pronouns refer to the tree, and made the second masculine only by interpreting it as the zaqqūm, because that is the explanation of it."
+~ Al-Samīn gives six ways of parsing the two instances of min (from) in "from trees of Zaqqūm", as starting point, explanation, partitive, substitute or redundant, and explains why the following pronouns switch between feminine (for the trees) and masculine (for the word, the zaqqūm or what is eaten).
 
 ### 55
 > قوله: {شُرْبَ الهيم} : قرأ نافعٌ وعاصمٌ وحمزةُ بضم الشين، وباقي السبعة بفتحِها، ومجاهد وأبو عثمان النهدي بكسرِها فقيل: الثلاثُ لغاتٌ في مصدر شَرِب، والمقيسُ منها إنما هو المفتوحُ.
+= His words {drinking like that of thirst-stricken camels} (shurba al-hīm): Nāfiʿ, ʿĀṣim and Ḥamza read "shurb" with a ḍamma on the shīn, the rest of the seven with a fatḥa, and Mujāhid and Abū ʿUthmān al-Nahdī with a kasra. It was said: these are three dialectal forms of the verbal noun of "shariba", and only the one with fatḥa follows the regular rule.
 > وقيل: المصدرُ هو المفتوحُ والمضموم والمكسورُ اسمان لِمَا يُشْرَبُ كالرِّعْي والطِّحْن. / وقال الكسائي: يُقالُ شرِبْتُ شُرباً وشَرْباً.
+= It was also said: the verbal noun is the one with fatḥa, while those with ḍamma and kasra are names for what is drunk, like riʿy (pasture) and ṭiḥn (flour). Al-Kisāʾī said: One says "sharibtu shurban" and "sharban".
 > ويروى قولُ جعفر: «أيامُ مِنى أيامُ أكلٍ وشُرْبٍ وبِعال» بفتح الشين.
+= The saying of Jaʿfar is narrated: "The days of Minā are days of eating, drinking and marital relations", with a fatḥa on the shīn.
 > والشَّرْب في غيرِ هذا اسمٌ للجماعة الشاربين قال: ٤٢١٥ - كأنَّه خارِجٌ من جَنْبِ صَفْحَتِهِ … سَفُّوْدُ شَرْبٍ نَسُوْهُ عند مُفْتَأَدِ والمعنى: مثلَ شُرْبِ الهِيم.
+= Elsewhere "sharb" is a noun for a party of drinkers. The poet said: 4215 - "As though it, coming out of the side of its flank, were a skewer of drinkers, forgotten at the roasting place." The meaning is: like the drinking of the hīm.
 > والهِيْمُ فيه أوجهٌ، أحدها: أنه جَمْعُ أَهْيمَ أو هَيْماء، وهو الجَمَلَُ والناقةُ التي أصابها الهُيامُ وهو داءٌ مُعْطِشٌ تشرب الإِبلُ منه إلى أن تموتَ أو تَسْقُمُ سُقْماً شديداً، والأصلُ: هُيْم بضمِّ الهاءِ كأَحْمر وحُمْراء وحُمْر، فقُلِبت الضمةُ كسرةً لتصِحَّ الياءُ، وذلك نحو: بِيْض في أبيض.
-
+= There are several views on "al-hīm". The first is that it is the plural of "ahyam" or "haymāʾ", the male or female camel afflicted with "huyām", a thirst-causing disease through which camels drink until they die or become severely ill. The original form is "huym", with a ḍamma on the hāʾ, like aḥmar, ḥamrāʾ, ḥumr; the ḍamma was changed to kasra so that the yāʾ would be preserved, as in "bīḍ" from "abyaḍ".
 > وأُنْشد لذي الرمة: ٤٢١٦ - فأصبَحْتُ كالهَيْماءِ لا الماءُ مُبْرِدٌ … صَداها ولا يَقْضي عليها هُيامُها الثاني: أنه جمع هائِم وهائِمة من الهُيام أيضاً، إلاَّ أنَّ جَمْعَ فاعِل وفاعِلة على فُعْل قليلٌ نادرٌ نحو: بازِل وبُزْل وعائِذ وعُوْذ ومنه: العُوْذُ المَطافيل.
+= And a verse of Dhū al-Rumma was quoted: 4216 - "I became like the thirst-stricken she-camel: no water cools her burning thirst, nor does her huyām put an end to her." The second is that it is the plural of "hāʾim" and "hāʾima", also from huyām, except that pluralising fāʿil and fāʿila on the pattern fuʿl is rare and unusual, like bāzil and buzl, ʿāʾidh and ʿūdh; from it is "al-ʿūdh al-maṭāfīl" (she-camels with their young).
 > وقيل: هو من الهُيام وهو الذَّهابُ؛ لأنَّ الجملَ إذا أصابه ذلك هامَ على وَجْهه.
+= It was also said: it is from huyām meaning wandering off, because when a camel is struck with that it wanders off aimlessly.
 > الثالث: أنه جمع هَيام بفتح الهاء وهو الرَّمْلُ غيرُ المتماسكِ الذي لا يُرْوَى من الماء أصلاً، فيكونُ مثلَ سَحاب وسُحُب بضمتين، ثم خُفِّف بإسكان عينه ثم كُسِرَتْ فاؤه لتصِحَّ الياء، كما فُعِلَ بالذي قبله.
+= The third is that it is the plural of "hayām", with a fatḥa on the hāʾ, which is loose sand that is never quenched by water at all. It would then be like saḥāb and suḥub with two ḍammas, then lightened by making its middle letter vowelless, then its first letter given kasra to preserve the yāʾ, as was done with the one before it.
 > الرابع: أنَّه جمعُ «هُيام» بضم الهاء وهو الرَّمْل غيرُ المتماسكِ أيضاً لغةً في «الهَيام» بالفتح، حكاها ثعلب، إلاَّ أن المشهورَ الفتحُ ثم جُمع على فُعْل نحو: قُراد وقُرْد، ثم خُفِّفَ وكُسِرَتْ فاؤُه لتصِحَّ الياء والمعنى: أنَّه يُصيبهم من الجوع ما يُلجِئُهم إلى أَكْلِ الزَّقُّوم، ومن العطشِ ما يَضْطرُّهم إلى شُرْب الحميم مثلَ شُرْبِ الهِيْم.
+= The fourth is that it is the plural of "huyām", with a ḍamma on the hāʾ, which is also loose sand, a dialectal form of "hayām" with fatḥa, reported by Thaʿlab, although the fatḥa is the well-known one. It was then pluralised on fuʿl, like qurād and qurd, then lightened and its first letter given kasra to preserve the yāʾ. The meaning is that such hunger afflicts them as drives them to eat zaqqūm, and such thirst as forces them to drink scalding water like the drinking of the hīm.
 > وقال الزمخشري: «فإن قلتَ: كيف صَحَّ عَطْفُ الشاربين على الشاربين، وهما لذواتٍ واحدةٍ، وصفتان متفقتان، فكان عطفاً للشيء على نفسِه؟
-
+= Al-Zamakhsharī said: "If you say: How can 'drinkers' be coordinated with 'drinkers', when they are the same persons and the two descriptions agree, so that it would be coordinating a thing with itself?
 > قلت: لَيْستا بمتفقتَيْن من حيث إنَّ كونَهم شاربين على ما هو عليه مِنْ تناهي الحرارة وقَطْع الأمعاء أمرٌ عجيبٌ، وشُرْبُهم له على ذلك كما تَشْرَب الهِيم أمرٌ عجيب أيضاً، فكانتا صفتَيْن مختلفتَيْن» انتهى يعنى قولَه: «فشاربون عليه من الحميم، فشاربون» وهو سؤالٌ حسنٌ، وجوابُه مثلُه.
+= I say: The two do not agree, in that their drinking it, given its extreme heat and its severing of the intestines, is an astonishing thing, and their drinking it in that state as thirst-stricken camels drink is also an astonishing thing; so they are two different descriptions." End of quote. He means His words: "and drinking on top of it scalding water, and drinking". It is a good question, and its answer is equally good.
 > وأجاب بعضُهم عنه بجواب آخر: وهو أنَّ قولَه: {فَشَارِبُونَ شُرْبَ الهيم} تفسيرٌ للشُرْب قبلَه، ألا ترى أنَّ ما قبلَه يَصْلُح أن يكونَ مثلَ شُرْبِ الهيمِ ومثلَ شُرْبِ غيرِها ففَسَّره بأنه مثلُ شُرْبِ هؤلاء البهائم أو الرِّمالِ.
+= Some gave another answer: that His words {drinking like that of the hīm} explain the drinking before it. Do you not see that what precedes could be like the drinking of the hīm or like the drinking of others, so He explained that it is like the drinking of these beasts, or of the sands.
 > وفي ذلك فائدتان، إحداهما: التنبيهُ على كثرةِ شُرْبهم منه والثاني: عَدمُ جَدْوَى الشُّرْب، وأن المشروبَ لا يَنْجَعُ فيهم كما لا يَنْجَعُ في الهِيْم على التفسيرَين.
+= In this there are two benefits: one is drawing attention to how much they drink of it; the second is the uselessness of the drinking, and that what is drunk does them no good, just as it does no good to the hīm, on both explanations.
 > وقال الشيخ: «والفاءُ تقتضي التعقيبَ في الشُّرْبَيْنِ، وأنهم أولاً لمَّا عَطِشوا شَرِبوا من الحميم، ظَنّاً منهم أنه يُسَكِّنُ عَطَشَهُم، فازداد العطشُ بحرارةِ الحميمِ، فشربوا بعده شُرْباً لا يقع بعدَه رِيٌّ أبداً.
+= The Shaykh said: "The fāʾ requires that the two drinkings follow in succession: first, when they became thirsty, they drank the scalding water, thinking it would calm their thirst, but the thirst increased with the heat of the water, so after it they drank a drinking after which no quenching ever comes.
 > وهو مِثْلُ شُرْبِ الهيم فهما شُربان مِنَ الحَميم لا شُرْبٌ واحدٌ، اختلفَتْ صفتاه فَعَطف.
-
+= That is like the drinking of the hīm. So there are two drinkings of the scalding water, not one drinking, whose description differed so that He used coordination.
 > والمشروبُ مِنْه في {فَشَارِبُونَ شُرْبَ الهيم} محذوفٌ لفَهْمِ المعنى تقديرُه: فشاربون منه» انتهى.
+= What is drunk from in {and drinking like the hīm} is omitted because the meaning is understood, the implied sense being: drinking from it." End of quote.
 > والظاهرُ أنه شُرْبٌ واحدٌ بل الذي نعتقدُ هذا فقط، وكيف يُناسِبُ أَنْ تكونَ زيادتُهم العطشَ بشُرْبِه مقتضيةً لشُرْبِهم منه ثانياً؟
+= The apparent meaning is that it is a single drinking; indeed this alone is what we believe. How could it be fitting that the increase of their thirst through drinking it should require them to drink of it a second time?
+~ Al-Samīn gives the readings shurb, sharb and shirb (drinking) and four derivations of al-hīm: diseased camels with unquenchable thirst, wandering camels, or loose sand that never drinks its fill. He reports al-Zamakhsharī's and Abū Ḥayyān's explanations of why drinking is mentioned twice, and holds that it is one and the same drinking.
 
 ### 56
 > وقرأ العامَّةُ «نُزُلُهم» بضمتين. ورُوي عن أبي عمروٍ من طُرُق، وعن نافعٍ وابنِ محيصنٍ بضمةٍ وسكونٍ، وهو تخفيفٌ. وقد تقدَّم أن النُّزُلَ ما يُعَدُّ للضيفِ.
+= The majority read "nuzuluhum" (their welcome) with two ḍammas. It is narrated from Abū ʿAmr by several routes, and from Nāfiʿ and Ibn Muḥayṣin, with a ḍamma and a sukūn, which is a lightening. It was said earlier that "nuzul" is what is prepared for a guest.
 > وقيل: هو أولُ ما يأكلُه فسُمِّي به هذا تهكُّماً بمَنْ أُعِدَّ له، وهو في المعنى كقولِ أبي السعر الضَّبِّي: ٤٢١٧ - وكُنَّا إذا الجبَّارُ أَنْزَلَ جَيْشَه … جَعَلْنَا القَنا والمُرْهَفاتِ له نُزْلا
+= It was also said: it is the first thing he eats; and this was called by that name in mockery of the one for whom it was prepared. In meaning it is like the words of Abū al-Siʿr al-Ḍabbī: 4217 - "When the tyrant brought down his army, we made the spears and sharpened swords his welcome."
+~ Nuzul is the hospitality prepared for a guest, used here in mockery.
 
 ### 57
 > قوله: {فَلَوْلاَ تُصَدِّقُونَ} : تحضيضٌ. ومتعلَّقُ التصديقِ محذوفٌ تقديرُه: فلولا تُصَدِّقُون بخَلْقِنا.
+= His words {So why do you not believe?} is an urging. What the believing relates to is omitted, the implied sense being: why then do you not believe in Our creating?
+~ This is an urging to believe, the implied object being Allah's act of creation.
 
 ### 58
 > وقوله: {أَفَرَأَيْتُمْ} : هي بمعنى أَخْبِرْني. ومفعولُها الأولُ «ما تُمْنُوْن»، والثاني: الجملةُ الاستفهاميةُ، وقد تقدَّم تقريرُ هذا.
+= His words {Have you seen?}: it means "Tell me". Its first object is "what you emit" and its second is the interrogative sentence. This has been explained earlier.
+~ "Have you seen?" means "Tell me", with "what you emit" as first object and the following question as second.
 
 ### 59
 > و {أَأَنتُمْ} : يجوزُ فيه وجهان، أحدُهما: أنه فاعل/ فعلٍ مقدرٍ أي: أتخلقونه، فلَمَّا حُذِفَ الفعل لدلالةِ ما بعدَه عليه انفصل الضميرُ، وهذا من بابِ الاشتغال. والثاني: أنَّ «أنتم» مبتدأٌ، والجملةُ بعده خبرُه. والأولُ أرجحُ لأجلِ أداةِ الاستفهام.
+= "Is it you?" (a-antum): two views are possible. One is that it is the subject of an implied verb, that is: do you create it? When the verb was omitted because what follows indicates it, the pronoun became detached; this belongs to the topic of ishtighāl (a verb preoccupied with a pronoun). The second is that "antum" is a subject and the sentence after it is its predicate. The first is preferable because of the interrogative particle.
 > وقوله: {أَم} يجوز فيها وجهان، أحدهما: أنها منقطعةٌ؛ لأن بعدها جملةً، وهي إنما تَعْطِفُ المفرداتِ. والثاني: أنها متصلةٌ.
+= In His word {or} (am) two views are possible. One is that it is disconnected, because a sentence follows it, whereas it only joins single words. The second is that it is connected.
 > وأجابوا عن وقوعِ الجملةِ بعدها: بأنَّ مجيءَ الخبرِ بعد «نحن» أُتي به على سبيلِ التوكيدِ إذ لو قال: «أم نحنُ» لاكتُفِيَ به دونَ الخبرِ. ونظيرُ ذلك جوابُ مَنْ قال: [مَنْ] في الدار؟
+= They answered the point about a sentence coming after it by saying that the predicate after "We" was brought by way of emphasis, since if He had said "or We", that would have sufficed without the predicate. A parallel is the answer to someone who says: Who is in the house?
 > زيدٌ في الدار، أو زيدٌ فيها، ولو اقْتُصِر على «زيد» لكان كافياً.
+= "Zayd is in the house", or "Zayd is in it"; had he limited himself to "Zayd", it would have been enough.
 > قلت: ويؤيِّد كونَها متصلة أنَّ الكلامَ يَقْتَضي تأويلَه: أيُّ الأمرَيْن واقعٌ؟
-
+= I say: What supports its being connected is that the speech requires it to be interpreted as: Which of the two things is the case?
 > وإذا صَلَحَ ذلك كانت متصلةً إذ الجملةُ بتأويلِ المفردِ.
+= Since that is sound, it is connected, the sentence being interpretable as a single word.
 > ومفعولُ «الخالقون» محذوفٌ لفَهْم المعنى أي: الخالِقوه.
+= The object of "the creators" is omitted because the meaning is understood, that is: its creators.
 > وقرأ العامَّةُ «تُمْنُوْن» بضمِّ التاء مِنْ أَمْنَى يُمْني.
+= The majority read "tumnūna" with a ḍamma on the tāʾ, from amnā yumnī.
 > وابن عباس وأبو السَّمَّال بفتحِها مِنْ مَنَى يَمْنِي. وقال الزمخشري: يقال: «أمْنَى النُّطْفَةَ ومَناها.
+= Ibn ʿAbbās and Abū al-Sammāl read it with a fatḥa, from manā yamnī. Al-Zamakhsharī said: One says "amnā the drop" and "manāhā".
 > قال اللَّهُ تعالى: {مِن نُّطْفَةٍ إِذَا تمنى} [النجم: ٤٦] انتهى.
-
+= Allah, Exalted is He, said: {from a drop when it is emitted} [al-Najm 53:46]. End of quote.
 > فظاهرُ هذا أنه استشهادٌ للثلاثي، وليس فيه دليلٌ له؛ إذ يُقال من الرباعي أيضاً» تُمْنَى «كقول:» أنت تُكْرَم «وهو مِنْ أَكْرَم.
+= The apparent sense of this is that he cites it as evidence for the three-letter verb, but it contains no evidence for him, since "tumnā" can also be said from the four-letter verb, as when you say "anta tukramu" (you are honoured), from "akrama".
+~ The pronoun "you" in "Is it you who create it?" is preferably the subject of an implied verb, and am (or) is taken as connected, meaning "which of the two is it?". The section also gives the two readings of "you emit".
 
 ### 60
 > وقرأ ابن كثير «قَدَرْنا» بتخفيفِ الدال. والباقون بالتشديد هنا، وهما لغتان بمعنىً واحدٍ في التقدير الذي هو القضاءُ.
+= Ibn Kathīr read "qadarnā" with a light dāl, and the rest read it doubled here. They are two dialectal forms with one meaning, that of decreeing, which is the divine determination.
+~ Qadarnā and qaddarnā (We decreed) are two forms with the same meaning.
 
 ### 61
 > قوله: {على أَن نُّبَدِّلَ} : يجوزُ أَنْ يتعلَّقَ ب «مَسْبوقين» وهو الظاهرُ، ولم يَسْبِقْنا أحدٌ على تبديلِنا أمثالَكم أي: يُعْجِزْنا يُقال: سبقَه على كذا أي: أَعْجَزه عنه وغَلَبه عليه.
+= His words {from replacing} (ʿalā an nubaddila): it may attach to "outstripped" (masbūqīn), which is the apparent view; that is, no one will forestall Us in replacing you with your likes, meaning render Us unable. One says "sabaqahu ʿalā" such a thing, that is, he rendered him unable to do it and overcame him in it.
 > والثاني: أنه متعلِّقٌ بقوله: «قَدَّرنا» أي: قَدَّرْنا بينكم على أَنْ نُبَدِّلَ أي: نُمَوِّت طائفةً ونَخْلُقَها طائفةً أخرى، قال معناه الطبري.
+= The second is that it attaches to His words "We have decreed", that is: We have decreed among you that We shall replace, that is, We cause one group to die and create another group. Al-Ṭabarī said the sense of this.
 > فعلى هذا يكون قولُه: {وَمَا نَحْنُ بِمَسْبُوقِينَ} معترضاً، وهو اعتراضٌ حسنٌ.
+= On this view His words {and We are not to be outstripped} are parenthetical, and it is a fine parenthesis.
 > ويجوز في «أمثالَكم» وجهان، أحدهما: أنه جمعُ «مِثْل» بكسر الميم وسكون الثاء، أي: نحن قادرون على أن نُعدِمَكم ونَخْلُقَ قوماً آخرين أمثالَكم، ويؤيِّده: «إنْ يَشَأْ يُذْهِبْكم أيها الناسُ ويَأْتِ بآخرين» والثاني: أنه جمع «مَثَل» بفتحتين، وهو الصفةُ أي: نُغَيِّرُ صفاتِكم التي أنتم عليها خَلْقاً وخُلُقاً، ونُنْشِئُكم في صفاتٍ غيرِها.
+= In "amthālakum" two views are possible. One is that it is the plural of "mithl", with a kasra on the mīm and a sukūn on the thāʾ, that is: We are able to annihilate you and create another people like you; this is supported by "If He wills, He can remove you, O people, and bring others". The second is that it is the plural of "mathal", with two fatḥas, which means description, that is: We change your qualities which you now have, in form and character, and bring you into being with other qualities.
+~ "From replacing" attaches to "outstripped" (no one can prevent Us) or to "We decreed". Amthālakum may mean people like you, or your qualities, which Allah can change.
 
 ### 62
 > وتقدَّم قراءتا «النشأة» في العنكبوت.
+= The two readings of "al-nashʾa" (the creation) have been given earlier in al-ʿAnkabūt.
+~ The two readings of al-nashʾa were covered in Sūrat al-ʿAnkabūt.
 
 ### 63
 > قوله: {أَفَرَأَيْتُم} : وما بعده قد تَقَدَّم نظيرُه.
+= His words {Have you seen?} and what follows: the like of it has come before.
 > وأُتي هنا بجواب «لو» مقروناً باللام وهو الأكثرُ؛ لأنه مُثْبَتٌ وحُذف في قولِه: «جَعَلْناه أُجاجاً» لأنَّ المِنَّةَ بالمأكولِ أعظمُ منها بالمشروب. وقرأ طلحة «تَذْكُرُون» بسكون الذال وضمِّ الكاف.
+= The apodosis of "law" (if) is here brought with a lām, which is the more frequent usage, because it is affirmative; while it is omitted in His words "We could make it bitter", because the favour of food is greater than that of drink. Ṭalḥa read "tadhkurūn" with a sukūn on the dhāl and a ḍamma on the kāf.
+~ The lām is used in the reply to "if" about the crops and dropped about the water, because the favour of food is the greater; a variant reading of "you remember" is noted.
 
 ### 65
 > قوله: {فَظَلْتُمْ} : هذه قراءةُ العامَّةِ أعني فتحَ الظاء مع لامِ واحدة. وقد تقدَّم الكلامُ عليها مستوفى في طه. وأبو حيوة وأبو بكرٍ في روايةٍ بكسرِ الظاء.
+= His words {and you would remain} (fa-ẓaltum): this is the reading of the majority, I mean with a fatḥa on the ẓāʾ and a single lām. It was discussed fully in Ṭā Hā. Abū Ḥaywa, and Abū Bakr in one transmission, read it with a kasra on the ẓāʾ.
 > وعبد الله والجحدريُّ «فظَلِلْتُمْ» على الأصل بلامَيْن، أُولاهما مكسورةٌ. ورُوي عن الجحدري فتحُها، وهي لغةٌ أيضاً.
+= ʿAbd Allāh and al-Jaḥdarī read "fa-ẓaliltum", according to the original form, with two lāms, the first with a kasra. A fatḥa on it is also narrated from al-Jaḥdarī, and that too is a dialectal form.
 > والعامةُ «تَفَكَّهون» بالهاء، ومعناه: تَنْدَمون، وحقيقتُه: تُلْقُون الفُكاهةَ عن أَنْفسِكم، ولا تُلْقَى الفُكاهةُ إلاَّ من الخِزْيِ فهو من بابِ: تَحَرَّج وتَأَثَّم وتَحَوَّب. وقيل: تَفَكَّهون: تَعْجَبون.
+= The majority read "tafakkahūna" with hāʾ, and its meaning is: you regret. Its real sense is: you cast fukāha (merriment) away from yourselves, and merriment is cast away only out of grief; so it belongs to the pattern of taḥarraja, taʾaththama and taḥawwaba. It was also said: "tafakkahūna" means you marvel.
 > وقيل: تَلاومون، وقيل: تَتَفَجَّعون، وهذا تفسيرٌ باللازم.
+= It was also said: you blame one another; and it was said: you lament, which is explanation by the implied consequence.
 > وقرأ أبو حرام العكلي «تَفَكَّنون» بالنون مثل تَتَنَدَّمون.
-
+= Abū Ḥizām al-ʿUklī read "tafakkanūna" with nūn, like "tatanaddamūna" (you regret).
 > قال ابن خالويه: «تَفَكَّهَ تَعَجَّب، وتَفَكَّن تندَّمَ».
+= Ibn Khālawayh said: "Tafakkaha means to marvel, and tafakkana means to regret."
 > وفي الحديث: «مَثَلُ العالِمِ مَثَلُ الحَمَّة يَأْتيها البُعَداء ويترُكها القُرَباء.
+= In the ḥadīth: "The likeness of the scholar is that of a hot spring: those far off come to it and those nearby neglect it.
 > فبيناهُمْ إذ غار ماؤها فانتفع بها قومٌ وبقي قومٌ يَتَفَكَّنون» أي: يَتَنَدَّمون.
+= While they are so, its water sinks away, after some people have benefited from it and others are left regretting (yatafakkanūna)", that is, feeling remorse.
+~ The section gives the readings of fa-ẓaltum and explains tafakkahūn as regretting, literally casting off merriment, with other glosses of marvelling, blaming or lamenting, and a variant tafakkanūn meaning to feel remorse.
 
 ### 66
 > قوله: {إِنَّا لَمُغْرَمُونَ} : قرأ أبو بكر «أإنا» بالاستفهام وهو على أصلِه في تحقيقِ الهمزتَيْن وعَدَمِ إدْخال ألفٍ بينهما والباقون بالخبر. وقبلَ هذه الجملةِ قولٌ مقدرٌ على كلتا القراءتين.
+= His words {Indeed, we are burdened with debt}: Abū Bakr read "a-innā" as a question, keeping to his rule of pronouncing both hamzas fully without inserting an alif between them; the rest read it as a statement. Before this sentence a saying is implied in both readings.
 > وذلك في محلِّ نصبٍ على الحالِ تقديرُه: فَظَلْتُم تَفَكَّهون قائلين أو تقولون: إنا لمُغْرَمون أي: لَمُلْزَمون غَرامةَ ما أَنْفَقْنا أو مُهْلَكون لهلاكِ رِزْقِنا، من الغَرام وهو الهلاكُ. قاله الزمخشري.
+= That is in the accusative place of a ḥāl, the implied sense being: and you would remain regretting, saying, or: you would say: "We are indeed burdened", that is, saddled with the loss of what we spent, or destroyed through the destruction of our provision, from "gharām", which is destruction. Al-Zamakhsharī said this.
 > ومن الغَرام بمعنى الهَلاك قولُه: ٤٢١٨ - إن يُعَذِّبْ يَكُنْ غَراماً وإنْ يُعْ … طِ جَزيلاً فإنَّه لا يُبالي
+= An instance of gharām meaning destruction is the poet's words: 4218 - "If he punishes, it is ruin (gharām), and if he gives abundantly, he does not care."
+~ "We are burdened" is speech introduced by an implied "you would say", meaning we are stuck with the loss of our outlay, or ruined, since gharām can mean destruction.
 
 ### 69,70
 > قوله: {لَوْ نَشَآءُ جَعَلْنَاهُ أُجَاجاً} :/ قد تقدَّم عدمُ دخولِ اللامِ في جواب «لو» هذه.
+= His words {If We willed, We could make it bitter}: it was mentioned earlier that the lām does not enter the apodosis of this "law".
 > وقال الزمشخري: «فإن قلتَ: لِمَ أُُدخِلَتِ اللامُ في جواب» لو «في قوله: {لَجَعَلْنَاهُ حُطَاماً} [الواقعة: ٦٥] ونُزِعَتْ منه ههنا؟
+= Al-Zamakhsharī said: "If you say: Why was the lām inserted in the apodosis of 'law' in His words {We could make it dry debris} [al-Wāqiʿa 56:65] and removed from it here?
 > قلت: إنَّ» لو «لمَّا كانَتْ داخلةً على جملتَيْن، مُعَلَّقةٍ ثانيتُهما بالأولى تعليقَ الجزاءِ بالشرط، ولم تكن مُخَلِّصةً للشرط ك» إنْ «ولا عاملةً مثلَها، وإنما سَرَى فيها معنى الشرطِ اتفاقاً، من حيث إفادتُها في مضومونَيْ جملَتَيْها أنَّ الثاني امتنع لامتناع الأولِ، افتقرَتْ في جوابِها إلى ما يَنْصَبُّ عَلَماً على هذا التعليقِ، فزِيْدَتْ هذه اللامُ لتكونَ عَلَماً على ذلك،
+= I say: Since 'law' enters upon two sentences, the second of which is made dependent on the first as a result depends on a condition, and since it is not devoted purely to condition like 'in' and does not govern as it does, but the sense of condition has only passed into it incidentally, in that it conveys, regarding the contents of its two sentences, that the second did not happen because the first did not happen, it needed in its apodosis something set up as a sign of this dependence; so this lām was added to be a sign of that.
 > فإذا حُذِفَتْ بعدما صارَتْ عَلَماً مشهوراً مكانُه فلأِنَّ الشيءَ إذا عُلِمَ وشُهِر مَوْقِعُه وصار مَأْلوفاً ومَأْنوساً به لم يُبالَ بإسقاطِه عن اللفظِ، استغناءً بمعرفةِ السامع.
+= Then when it is omitted after it has become a well-known sign in its place, it is because when a thing is known, and its position is famous, and it has become familiar and accustomed, there is no concern about dropping it from the wording, relying on the hearer's knowledge.
 > ألا ترى إلى ما يُحْكى عن رؤبةَ أنه كان يقول:» خير «لمَنْ يقولُ له: كيف أصبحْتَ؟
-
+= Do you not see what is told of Ruʾba, that he used to say 'Khayrin' (well) to whoever asked him: 'How are you this morning?'
 > فَحَذَفَ الجارَّ لِعِلْمِ كلِّ أحدٍ بمكانِه وتَساوي حالَيْ إثباتِه وحَذْفِه لشُهْرةِ أَمْرِه.
+= He omitted the preposition because everyone knew its place, and because stating it and omitting it were the same, its matter being so well known.
 > وناهِيك بقولَ أوس: ٤٢١٩ - حتى إذا الكَلاَّبُ قال لها … كاليومِ مَطْلوباً ولا طَلَبا فحذفَ» لم أَرَ «حَذْفُها اختصارٌ لفظي، وهي ثابتةٌ في المعنى فاستوى الموضعان بلا فرقٍ بينهما.
+= And the words of Aws are enough for you: 4219 - 'Until, when the dog-handler said to them: "Like today, a quarry, and no pursuit!"' He omitted 'I have not seen'. Its omission is an abbreviation in wording, but it remains in meaning, so the two places are equal, with no difference between them.
 > على أن تَقَدُّمَ ذِكْرِها والمسافةُ قصيرةٌ مُغْنٍ عن ذِكْرِها ثانيةً.
+= Besides, its having been mentioned before, at a short distance, makes mentioning it a second time unnecessary.
 > ويجوزُ أَنْ يُقال: إنَّ هذه اللامَ مفيدةٌ معنى التوكيدِ لا مَحالةَ، فأُدْخِلَتْ في آيةِ المطعوم دونَ آيةِ المَشْروبِ، للدلالةِ على أنَّ أَمْرَ المطعومِ مُقَدَّمٌ على أَمْرِ المشروبِ، وأنَّ الوعيدَ بفَقْدِهِ أشدُّ وأصعبُ من قِبَلِ أنَّ المشروبَ إنما يُحتاجُ إليه تَبَعاً للمطعوم، ألا ترى أنك إنما تَسْقي ضيفَك بعدما تُطْعِمُهُ،
+= It may also be said that this lām without doubt conveys the sense of emphasis, so it was inserted in the verse about food and not in the verse about drink to show that the matter of food takes precedence over the matter of drink, and that the threat of losing it is harsher and harder, since drink is needed only as a consequence of food. Do you not see that you give your guest drink only after you have fed him?
 > ولو عَكَسْتَ قَعَدْتَ تحت قولِ أبي العلاءِ: ٤٢٢٠ - إذا سُقِيَتْ ضُيوفُ الناس مَحْضاً … سَقَوْا أضيافَهم شَبِماً زُلالا وسُقِي بعضُ العربِ فقال: أنا لا أَشْرَبُ إلاَّ على ثميلة، ولهذا قُدِّمَتْ آيةُ المطعومِ على آيةِ المشروب» انتهى.
-
+= If you reversed it you would fall under the saying of Abū al-ʿAlāʾ: 4220 - 'When other people's guests are given pure milk to drink, they give their guests cold clear water.' One of the Arabs was offered a drink and said: 'I drink only on top of some food.' For this reason the verse about food was placed before the verse about drink." End of quote.
 > قال الشيخ: «وقد طوَّل الزمخشريُّ» فلم يَذْكُرْ هذا الكلامَ الحسنَ، ثم ذَكَر بعض كلامِه، وواخَذَه في قولِه: «إنَّ الثاني امتنع لامتناعِ الأول» وجعلها عبارةَ بعض ضعفاءِ المُعْرِبين، ثم ذكر عبارةَ سيبويه، وهي: حرفٌ لِما كان سيقعُ لوقوعِ غيرِه، وذكر أنَّ قولَ مَنْ قال: «امتناع لامتناع» فاسدٌ بقولك: لو كان هذا إنساناً لكان حيواناً، يعني أنه لا يَلْزَمُ مِن امتناع الإِنسانية امتناعُ الحيوانية.
+= The Shaykh said: "Al-Zamakhsharī went on at length"; but he did not mention this fine discussion. Then he mentioned some of his words and took him to task for saying "the second did not happen because the first did not happen", treating it as the phrasing of some weak parsers. Then he mentioned Sībawayh's phrasing, which is: a particle for what would have happened because of the happening of something else. And he stated that the view of whoever says "non-occurrence because of non-occurrence" is refuted by your saying: "If this had been a human, it would have been an animal", meaning that the absence of humanity does not necessitate the absence of animality.
 > ومِثْلُ هذه الإِيراداتِ سهلةٌ وإذا تَبِعَ الرجلُ الناسَ في عبارتهم لا عليه.
+= Objections like these are easy to answer, and if a man follows people in their usual phrasing, no blame is on him.
 > على أنها عبارةُ المتقدِّمين من النحاة، نَصَّ على ذلك غيرُ واحدٍ.
+= Moreover, it is the phrasing of the early grammarians; more than one has stated that.
 > وقوله: {مِنَ المزن} : السحاب وهو اسم جنس واحدُه مُزْنة.
+= His words {from the clouds} (min al-muzn): the clouds; it is a generic noun whose singular is "muzna".
 > قال الشاعر: ٤٢٢١ - فلا مُزْنَةٌ وَدَقَتْ وَدْقَها … ولا أرضَ أَبْقَلَ إبْقالَها وقال الآخر: ٤٢٢٢ - ونحن كماءِ المُزْنِ ما في نِصابِنا … كَهامٌ ولا فينا يُعَدُّ بخيلُ
+= The poet said: 4221 - "No rain cloud poured rain as it poured, and no land put forth herbage as it did." And another said: 4222 - "We are like the water of the clouds: there is no dullness in our stock, and no miser is counted among us."
+~ Al-Samīn explains why the reply to law (if) takes the lām with the crops but not with the water: al-Zamakhsharī says the omitted particle is understood from the nearby mention, or that food outranks drink and so receives the emphasis. He reports Abū Ḥayyān's objection to the definition of law, which he considers minor, and notes that muzn means clouds.
 
 ### 71
 > قوله: {تُورُونَ} : مِنْ أَوْرَيْتُ الزَّنْدَ أي: قَدَحْتَه فاستخرجتَ نارَه، ووَرِي الزَّنْدُ يَرِي أي: خَرَجَتْ نارُه. وأصلُ تُوْرُوْن تُوْرِيُون.
+= His words {you kindle} (tūrūn): from "awraytu al-zand", that is, you struck the fire-stick and drew out its fire. "Wariya al-zand yarī" means its fire came out. The original of "tūrūna" is "tūriyūna".
+~ Tūrūn means drawing fire from a fire-stick by striking it.
 
 ### 73
 > قوله: {لِّلْمُقْوِينَ} : يُقال: أَقْوَى الرجلُ: إذا حلَّ في الأرض القِواءِ، وهي القَفْرُ، كأصْحَرَ: دَخَلَ في الصحراء.
+= His words {for the travellers in the desert} (lil-muqwīn): one says "aqwā al-rajul" when a man stops in "al-qiwāʾ" land, which is barren wasteland; like "aṣḥara", he entered the desert.
 > وأَقْوَتِ الدار: خَلَتْ، مِنْ ذلك لأنها تصير قَفْراً.
+= "Aqwat al-dār" means the dwelling became empty; it is from that, because it becomes a wasteland.
 > قال النابغة: ٤٢٢٣ - يا دارَميَّةَ بالعَلْياءِ فالسَّنَدِ … أَقْوَتْ وطال عليها سالفُ الأبَدِ
+= Al-Nābigha said: 4223 - "O dwelling of Mayya at al-ʿAlyāʾ and al-Sanad! It has become empty, and long ages past have gone over it."
+~ Muqwīn are those who halt in barren wasteland, from a root that also describes an abandoned dwelling.
 
 ### 75
 > قوله: {فَلاَ أُقْسِمُ} : قرأه العامَّةُ «فلا»، لامَ ألفٍ، وفيها أوجهٌ، أحدُها: أنها حرفُ نفي، وأنَّ المنفيَّ بها محذوفٌ، وهو كلامُ الكافرِ الجاحدِ تقديرُه: فلا حُجَّةَ لِما يقولُ الكافرُ، ثم ابتدأ قَسَماً بما ذَكَر، وإليه ذهب جماعةٌ من المفسِّرين والنَّحْويين. وضُعِّفَ هذا: بأنَّ فيه حَذْفَ اسمِ «لا» وخبرِها.
+= His words {So I swear} (fa-lā uqsimu): the majority read it "fa-lā", with lām-alif, and there are several views on it. The first is that it is a negative particle, and what it negates is omitted, namely the words of the denying unbeliever, the implied sense being: there is no proof for what the unbeliever says; then He began an oath by what He mentioned. A group of exegetes and grammarians held this. It has been deemed weak because it involves omitting both the noun and the predicate of "lā".
 > قال الشيخ: «ولا يجوز» ولا ينبغي؛ فإن القائلَ بذلكَ مثلُ سعيدِ بنِ جُبير تلميذِ حَبْر القرآنِ وبحرِه عبدِ اللَّهِ ابن عباس رضي الله عنهما، ويَبْعُدُ أَنْ يقولَه سعيدٌ إلاَّ بتوقيف.
+= The Shaykh said: "It is not permissible"; yet one ought not to say so, for the one who held that is such as Saʿīd ibn Jubayr, the student of the great scholar and ocean of the Qurʾān, ʿAbd Allāh ibn ʿAbbās, may Allah be pleased with them both, and it is unlikely that Saʿīd would say it except on the basis of instruction received.
 > الثاني: أنها زائدةٌ للتوكيدِ، مِثْلُها في قولِه تعالى: {لِّئَلاَّ يَعْلَمَ} [الحديد: ٢٩] والتقدير: فأُقْسِمُ، وليَعْلَمَ، وكقولِه: ٤٢٢٤ -.........................
+= The second is that it is redundant, for emphasis, like the one in His words, Exalted is He, {so that [the People of the Book] may know} [al-Ḥadīd 57:29]. The implied sense is: so I swear, and "so that they may know"; and like the poet's words: 4224 - .........................
 > … فلا وأَبي أعدائِها لا أَخُوْنُها الثالث: أنَّها لامُ الابتداءِ.
+= "... No, by the father of her enemies, I will not betray her." The third is that it is the lām of inception.
 > والأصلُ: فَلأُقْسِمُ فأُشْبِعَتْ الفتحةُ فتولَّد منها ألفٌ، كقولِه: ٤٢٢٥ - أَعوذُ باللَّهِ من العَقْرابِ... قاله الشيخُ، واستشهدَ بقراءةِ هشام «أَفْئِيْدَة». قلت.
-
+= The original is "fa-la-uqsimu"; the fatḥa was lengthened so that an alif was generated from it, like the words: 4225 - "I seek refuge in Allah from the scorpion (al-ʿaqrāb)..." The Shaykh said this, and cited as evidence Hishām's reading "afʾīda". I say:
 > وهذا ضعيفٌ جداً، واستند أيضاً لقراءةِ الحسن وعيسى/ «فَلأُقْسِمُ» بلامٍ واحدةٍ.
+= This is very weak. He also relied on the reading of al-Ḥasan and ʿĪsā, "fa-la-uqsimu" with a single lām.
 > قلت: وفي هذه القراءةِ تخريجان أحدُهما: أنَّ اللامَ لامُ الابتداءِ، وبعدَها مبتدأٌ محذوفٌ، والفعلُ خبرُه، فلمَّا حُذِفَ المبتدأُ اتصلَتْ اللامُ بخبرِه وتقديرُه: فلأَنا أٌقْسِمُ نحو: لَزيدٌ منطلقٌ، قاله الزمخشري وابن جني.
+= I say: There are two explanations of this reading. One is that the lām is the lām of inception, after it is an omitted subject, and the verb is its predicate; when the subject was omitted, the lām joined its predicate, the implied sense being "fa-la-anā uqsimu" (indeed I swear), like "la-Zaydun munṭaliq" (indeed Zayd is setting off). Al-Zamakhsharī and Ibn Jinnī said this.
 > والثاني: أنها لامُ القسمِ دخَلَتْ على الفعل الحالي.
+= The second is that it is the lām of the oath, entering upon a verb in the present sense.
 > ويجوز أَنْ يكونَ القسم جواباً للقسمِ كقوله: {وَلَيَحْلِفُنَّ إِنْ أَرَدْنَا} [التوبة: ١٠٧] فنفسُ «ليَحْلِفُنَّ» قسمٌ جوابُه «إنْ أرَدْنَا» وهو جوابٌ لقسمٍ مقدرٍ، كذلك هذا، وهو قولُ الكوفيين: يُجيزون أَنْ يُقْسَم على فعلِ الحالِ.
+= It is possible for an oath to be the answer to an oath, like His words {and they will surely swear: "We intended only..."} [al-Tawba 9:107]: "they will surely swear" is itself an oath whose answer is "We intended", and it is the answer to an implied oath. This case is likewise, and it is the view of the Kufans, who allow swearing upon a verb in the present sense.
 > البصريُّون يَأْبَوْنه ويُخَرِّجون ما يُوهم ذلك على إضمار مبتدأ فيعود القسم على جملةٍ اسمية.
-
+= The Basrans reject it, and explain what gives that impression by supplying a subject, so that the oath comes back to a nominal sentence.
 > ومنع الزمخشري أن تكونَ لامَ القسمِ قال: «لأمرَيْن، أحدهما: أنَّ حَقَّها أَنْ تُقْرَنَ بالنونِ المؤكدةِ، والإِخلالُ بها ضعيفٌ قبيحٌ.
+= Al-Zamakhsharī denied that it could be the lām of the oath. He said: "For two reasons. One is that it ought to be joined to the emphatic nūn, and leaving that out is weak and ugly.
 > والثاني: أنَّ لأفعلنَّ في جواب القسم للاستقبالِ، وفعلُ القسمِ يجب أَنْ يكونَ للحال» وهذا كما تقدَّم أنه يرى مذهبَ البَصرْيين، ومعنى قولِه: «وفعلُ القَسَمِ يجبُ أنْ يكونَ للحال» يعني أنَّ فِعْلَ القسمِ إنشاءٌ والإِنشاءُ حالٌ.
+= The second is that 'la-afʿalanna' in the answer of an oath is for the future, while the verb of swearing must be in the present." This is, as was said earlier, because he holds the Basran view. The meaning of his saying "the verb of swearing must be in the present" is that the act of swearing is a performative utterance, and a performative is in the present.
 > وإمَّا قولُه: «أَنْ يُقْرن بها النونُ» هذا مذهبُ البصريين.
+= As for his saying "that the nūn be joined to it", this is the view of the Basrans.
 > وأمَّا الكوفيون فيجيزون التعاقبَ بين اللام والنونِ نحو: واللَّهِ لأَضْرِبُ زيداً كقولِه: ٤٢٢٦ - لَئِن تَكُ قد ضاقَتْ عليكم بيوتُكمْ … لَيَعْلَمُ ربِّي أنَّ بيتيَ واسعُ وواللَّهِ اضربَنَّ زيداً كقولِه: ٤٢٢٧ - وقتيلُ مُرَّةَ أَثْأَرَنَّ.......... … ..........................
+= The Kufans, however, allow the lām and the nūn to alternate, as in: "By Allah, la-aḍribu Zayd", like the words: 4226 - "If your houses have become too narrow for you, my Lord surely knows that my house is spacious"; and "By Allah, iḍribanna Zayd", like the words: 4227 - "And the slain of Murra, I will surely avenge.........." ..........................
 > وقد تقدَّم قريبٌ من هذه الآية في قولِه تعالى: {فَلاَ وَرَبِّكَ لاَ يُؤْمِنُونَ حتى يُحَكِّمُوكَ} [النساء: ٦٥] ولكن هناك ما لا يُمْكن القولُ به هنا كما أنَّ هنا ما لا يمكن القولُ به هناك، وسيأتي قريبٌ منه في القيامةِ في قراءةِ ابن كثير {لأُقْسِمُ بيوم القيامة} [القيامة: ١].
-
+= Something close to this verse came earlier in His words, Exalted is He, {But no, by your Lord, they will not believe until they make you judge} [al-Nisāʾ 4:65]. But there is something that can be said there which cannot be said here, just as there is something here which cannot be said there. Something close to it will come in al-Qiyāma, in Ibn Kathīr's reading {I do swear by the Day of Resurrection} [al-Qiyāma 75:1].
 > وقرأ العامَّة «بمواقِع» جمعاً، والأخَوان «بموقع» مفرداً بمعنى الجمع لأنَّه مصدرٌ فوُحِّدَ، ومواقعُها: مَساقِطُها ومَغارِبُها. وقيل: سُقوطُها يوم تَنْكَدِرُ.
+= The majority read "bi-mawāqiʿ" in the plural, and the two brothers "bi-mawqiʿ" in the singular with a plural meaning, because it is a verbal noun and so was kept singular. Its "places of falling" are where the stars drop and set. It was also said: their falling on the day when they are scattered.
 > وقيل: النجومُ للقرآن، ويؤيِّدُه «وإنَّه لَقَسَمٌ»، و {إِنَّهُ لَقُرْآنٌ كَرِيمٌ} والمُقْسَمُ عليه قولُه: {إِنَّهُ لَقُرْآنٌ كَرِيمٌ} وعلى هذا فيكونُ في الكلام اعتراضان، أحدُهما: الاعتراضُ بقوله: «وإنه لَقَسَمٌ» بين القسمِ والمُقْسَم عليه، والثاني: الاعتراضُ بقولِه: «لو تعلمون» بين الصفةِ والموصوفِ.
+= It was also said: the "stars" are the portions of the Qurʾān; this is supported by "And indeed it is an oath" and {Indeed it is a noble Qurʾān}, the thing sworn to being His words {Indeed it is a noble Qurʾān}. On this view there are two parentheses in the speech: one is the parenthesis of His words "and indeed it is an oath" between the oath and what is sworn to, and the second is the parenthesis of His words "if you only knew" between the adjective and the thing it describes.
 > وأبى ابنُ عطية أَنْ يُجْعَلَ قولُه: «وإنَّه لَقَسَمٌ» اعتراضاً فقال: «وإنه لَقَسَمٌ» تأكيدٌ للأمرِ وتنبيهُ المُقْسَم به، وليس هذا باعتراضٍ بين الكلامَيْن، بل هذا معنىً قُصِدَ التَّهَمُّمُ به، وإنما الاعتراضُ قولُه: «لو تعلمون» قلت: وكونُه تأكيداً ومُنَبِّهاً على تعظيمِ المُقْسَمِ به لا يُنافي الاعتراضَ بل هذا معنى الاعتراضِ وفائدتُه.
+= Ibn ʿAṭiyya refused to treat His words "And indeed it is an oath" as a parenthesis. He said: "'And indeed it is an oath' is an emphasis of the matter and a drawing of attention to what is sworn by; it is not a parenthesis between the two parts of the speech, but a meaning that was meant to be given weight. The parenthesis is only His words 'if you only knew'." I say: Its being an emphasis and a pointer to the greatness of what is sworn by does not rule out its being a parenthesis; rather this is the very meaning and benefit of a parenthesis.
+~ Al-Samīn discusses the lā in "So I swear": it may negate the unbelievers' claim before the oath begins, be redundant for emphasis, or be an emphatic lām lengthened into lā, a view he finds very weak. He reviews the single-lām reading and the Basran and Kufan dispute over swearing on a present-tense verb, then explains mawāqiʿ al-nujūm as the setting places of the stars or the instalments of the Qurʾān, with the parentheses in the passage.
 
 ### 76,77
 > نص مكرر لاشتراكه مع الآية ٧٥:قوله :{فَلاَ أُقْسِمُ} : قرأه العامَّةُ " فلا "، لامَ ألفٍ، وفيها أوجهٌ، أحدُها : أنها حرفُ نفي، وأنَّ المنفيَّ بها محذوفٌ، وهو كلامُ الكافرِ الجاحدِ تقديرُه : فلا حُجَّةَ لِما يقولُ الكافرُ، ثم ابتدأ قَسَماً بما ذَكَر، وإليه ذهب جماعةٌ من المفسِّرين والنَّحْويين.
+= Repeated text because it is shared with verse 75: His words {So I swear} (fa-lā uqsimu): the majority read it "fa-lā", with lām-alif, and there are several views on it. The first is that it is a negative particle, and what it negates is omitted, namely the words of the denying unbeliever, the implied sense being: there is no proof for what the unbeliever says; then He began an oath by what He mentioned. A group of exegetes and grammarians held this.
 > وضُعِّفَ هذا : بأنَّ فيه حَذْفَ اسمِ " لا " وخبرِها.
+= It has been deemed weak because it involves omitting both the noun and the predicate of "lā".
 > قال الشيخ :" ولا يجوز " ولا ينبغي ؛ فإن القائلَ بذلكَ مثلُ سعيدِ بنِ جُبير تلميذِ حَبْر القرآنِ وبحرِه عبدِ اللَّهِ ابن عباس رضي الله عنهما، ويَبْعُدُ أَنْ يقولَه سعيدٌ إلاَّ بتوقيف.
+= The Shaykh said: "It is not permissible"; yet one ought not to say so, for the one who held that is such as Saʿīd ibn Jubayr, the student of the great scholar and ocean of the Qurʾān, ʿAbd Allāh ibn ʿAbbās, may Allah be pleased with them both, and it is unlikely that Saʿīd would say it except on the basis of instruction received.
 > الثاني : أنها زائدةٌ للتوكيدِ، مِثْلُها في قولِه تعالى :{لِّئَلاَّ يَعْلَمَ} [الحديد: ٢٩] والتقدير : فأُقْسِمُ، وليَعْلَمَ، وكقولِه : ٤٢٢٤.........................
+= The second is that it is redundant, for emphasis, like the one in His words, Exalted is He, {so that [the People of the Book] may know} [al-Ḥadīd 57:29]. The implied sense is: so I swear, and "so that they may know"; and like the poet's words: 4224 .........................
 > … فلا وأَبي أعدائِها لا أَخُوْنُها الثالث : أنَّها لامُ الابتداءِ.
-
+= "... No, by the father of her enemies, I will not betray her." The third is that it is the lām of inception.
 > والأصلُ : فَلأُقْسِمُ فأُشْبِعَتْ الفتحةُ فتولَّد منها ألفٌ، كقولِه : أَعوذُ باللَّهِ من العَقْرابِ *** قاله الشيخُ، واستشهدَ بقراءةِ هشام " أَفْئِيْدَة ". قلت.
+= The original is "fa-la-uqsimu"; the fatḥa was lengthened so that an alif was generated from it, like the words: "I seek refuge in Allah from the scorpion (al-ʿaqrāb)..." The Shaykh said this, and cited as evidence Hishām's reading "afʾīda". I say:
 > وهذا ضعيفٌ جداً، واستند أيضاً لقراءةِ الحسن وعيسى/ " فَلأُقْسِمُ " بلامٍ واحدةٍ.
+= This is very weak. He also relied on the reading of al-Ḥasan and ʿĪsā, "fa-la-uqsimu" with a single lām.
 > قلت : وفي هذه القراءةِ تخريجان أحدُهما : أنَّ اللامَ لامُ الابتداءِ، وبعدَها مبتدأٌ محذوفٌ، والفعلُ خبرُه، فلمَّا حُذِفَ المبتدأُ اتصلَتْ اللامُ بخبرِه وتقديرُه : فلأَنا أٌقْسِمُ نحو : لَزيدٌ منطلقٌ، قاله الزمخشري وابن جني.
+= I say: There are two explanations of this reading. One is that the lām is the lām of inception, after it is an omitted subject, and the verb is its predicate; when the subject was omitted, the lām joined its predicate, the implied sense being "fa-la-anā uqsimu" (indeed I swear), like "la-Zaydun munṭaliq" (indeed Zayd is setting off). Al-Zamakhsharī and Ibn Jinnī said this.
 > والثاني : أنها لامُ القسمِ دخَلَتْ على الفعل الحالي.
+= The second is that it is the lām of the oath, entering upon a verb in the present sense.
 > ويجوز أَنْ يكونَ القسم جواباً للقسمِ كقوله :{وَلَيَحْلِفُنَّ إِنْ أَرَدْنَا} [التوبة: ١٠٧] فنفسُ " ليَحْلِفُنَّ " قسمٌ جوابُه " إنْ أرَدْنَا " وهو جوابٌ لقسمٍ مقدرٍ، كذلك هذا، وهو قولُ الكوفيين : يُجيزون أَنْ يُقْسَم على فعلِ الحالِ.
-
+= It is possible for an oath to be the answer to an oath, like His words {and they will surely swear: "We intended only..."} [al-Tawba 9:107]: "they will surely swear" is itself an oath whose answer is "We intended", and it is the answer to an implied oath. This case is likewise, and it is the view of the Kufans, who allow swearing upon a verb in the present sense.
 > البصريُّون يَأْبَوْنه ويُخَرِّجون ما يُوهم ذلك على إضمار مبتدأ فيعود القسم على جملةٍ اسمية.
+= The Basrans reject it, and explain what gives that impression by supplying a subject, so that the oath comes back to a nominal sentence.
 > ومنع الزمخشري أن تكونَ لامَ القسمِ قال :" لأمرَيْن، أحدهما : أنَّ حَقَّها أَنْ تُقْرَنَ بالنونِ المؤكدةِ، والإِخلالُ بها ضعيفٌ قبيحٌ.
+= Al-Zamakhsharī denied that it could be the lām of the oath. He said: "For two reasons. One is that it ought to be joined to the emphatic nūn, and leaving that out is weak and ugly.
 > والثاني : أنَّ لأفعلنَّ في جواب القسم للاستقبالِ، وفعلُ القسمِ يجب أَنْ يكونَ للحال " وهذا كما تقدَّم أنه يرى مذهبَ البَصرْيين، ومعنى قولِه :" وفعلُ القَسَمِ يجبُ أنْ يكونَ للحال " يعني أنَّ فِعْلَ القسمِ إنشاءٌ والإِنشاءُ حالٌ.
+= The second is that 'la-afʿalanna' in the answer of an oath is for the future, while the verb of swearing must be in the present." This is, as was said earlier, because he holds the Basran view. The meaning of his saying "the verb of swearing must be in the present" is that the act of swearing is a performative utterance, and a performative is in the present.
 > وإمَّا قولُه :" أَنْ يُقْرن بها النونُ " هذا مذهبُ البصريين.
+= As for his saying "that the nūn be joined to it", this is the view of the Basrans.
 > وأمَّا الكوفيون فيجيزون التعاقبَ بين اللام والنونِ نحو : واللَّهِ لأَضْرِبُ زيداً كقولِه : لَئِن تَكُ قد ضاقَتْ عليكم بيوتُكمْ … لَيَعْلَمُ ربِّي أنَّ بيتيَ واسعُ وواللَّهِ اضربَنَّ زيداً كقولِه : وقتيلُ مُرَّةَ أَثْأَرَنَّ.......... … ..........................
-
+= The Kufans, however, allow the lām and the nūn to alternate, as in: "By Allah, la-aḍribu Zayd", like the words: "If your houses have become too narrow for you, my Lord surely knows that my house is spacious"; and "By Allah, iḍribanna Zayd", like the words: "And the slain of Murra, I will surely avenge.........." ..........................
 > وقد تقدَّم قريبٌ من هذه الآية في قولِه تعالى :{فَلاَ وَرَبِّكَ لاَ يُؤْمِنُونَ حَتَّى يُحَكِّمُوكَ} [النساء: ٦٥] ولكن هناك ما لا يُمْكن القولُ به هنا كما أنَّ هنا ما لا يمكن القولُ به هناك، وسيأتي قريبٌ منه في القيامةِ في قراءةِ ابن كثير {لأُقْسِمُ بيوم القيامة} [القيامة: ١].
+= Something close to this verse came earlier in His words, Exalted is He, {But no, by your Lord, they will not believe until they make you judge} [al-Nisāʾ 4:65]. But there is something that can be said there which cannot be said here, just as there is something here which cannot be said there. Something close to it will come in al-Qiyāma, in Ibn Kathīr's reading {I do swear by the Day of Resurrection} [al-Qiyāma 75:1].
 > وقرأ العامَّة " بمواقِع " جمعاً، والأخَوان " بموقع " مفرداً بمعنى الجمع لأنَّه مصدرٌ فوُحِّدَ، ومواقعُها : مَساقِطُها ومَغارِبُها. وقيل : سُقوطُها يوم تَنْكَدِرُ. وقيل : النجومُ للقرآن.
+= The majority read "bi-mawāqiʿ" in the plural, and the two brothers "bi-mawqiʿ" in the singular with a plural meaning, because it is a verbal noun and so was kept singular. Its "places of falling" are where the stars drop and set. It was also said: their falling on the day when they are scattered. It was also said: the "stars" are the portions of the Qurʾān.
 > ويؤيِّدُه " وإنَّه لَقَسَمٌ "، و {إِنَّهُ لَقُرْآنٌ كَرِيمٌ} والمُقْسَمُ عليه قولُه :{إِنَّهُ لَقُرْآنٌ كَرِيمٌ} وعلى هذا فيكونُ في الكلام اعتراضان، أحدُهما : الاعتراضُ بقوله :" وإنه لَقَسَمٌ " بين القسمِ والمُقْسَم عليه، والثاني : الاعتراضُ بقولِه :" لو تعلمون " بين الصفةِ والموصوفِ.
+= This is supported by "And indeed it is an oath" and {Indeed it is a noble Qurʾān}, the thing sworn to being His words {Indeed it is a noble Qurʾān}. On this view there are two parentheses in the speech: one is the parenthesis of His words "and indeed it is an oath" between the oath and what is sworn to, and the second is the parenthesis of His words "if you only knew" between the adjective and the thing it describes.
 > وأبى ابنُ عطية أَنْ يُجْعَلَ قولُه :" وإنَّه لَقَسَمٌ " اعتراضاً فقال :" وإنه لَقَسَمٌ " تأكيدٌ للأمرِ وتنبيهُ المُقْسَم به، وليس هذا باعتراضٍ بين الكلامَيْن، بل هذا معنىً قُصِدَ التَّهَمُّمُ به، وإنما الاعتراضُ قولُه :" لو تعلمون " قلت : وكونُه تأكيداً ومُنَبِّهاً على تعظيمِ المُقْسَمِ به لا يُنافي الاعتراضَ بل هذا معنى الاعتراضِ وفائدتُه.
+= Ibn ʿAṭiyya refused to treat His words "And indeed it is an oath" as a parenthesis. He said: "'And indeed it is an oath' is an emphasis of the matter and a drawing of attention to what is sworn by; it is not a parenthesis between the two parts of the speech, but a meaning that was meant to be given weight. The parenthesis is only His words 'if you only knew'." I say: Its being an emphasis and a pointer to the greatness of what is sworn by does not rule out its being a parenthesis; rather this is the very meaning and benefit of a parenthesis.
+~ This repeats the note on verse 75: the views on lā in "So I swear", the reading with a single lām and the Basran and Kufan dispute about it, the meaning of the places of the stars (their settings, or the portions of the Qurʾān), and the parenthetical clauses in the oath.
 
 ### 79
 > قوله: {لاَّ يَمَسُّهُ} : في «لا» هذه وجهان، أحدهما: أنها نافيةٌ فالضمةُ في «لا يَمَسُّه» ضمةُ إعرابٍ، وعلى هذا القولِ ففي الجملةِ وجهان، أحدهما: أنَّ محلَّها الجرُّ صفةً ل «كتاب» والمرادُ ب «كتاب» : إمَّا اللوحُ المحفوظُ، والمُطهَّرون حينئذٍ الملائكةُ أو المرادُ به المصاحف، والمرادُ بالمُطهَّرين المكلَّفون كلُّهم.
+= His words {None touches it} (lā yamassuhu): there are two views on this "lā". One is that it is negating, so the ḍamma in "lā yamassuhu" is a ḍamma of grammatical inflection. On this view there are two views on the sentence. One is that its place is genitive as an adjective of "Book", and what is meant by "Book" is either the Preserved Tablet, in which case "the purified" are the angels, or what is meant by it is the written copies (maṣāḥif), and what is meant by "the purified" is all those legally responsible.
 > والثاني: أن محلَّها الرفعُ صفةً لقرآنِ، والمرادُ بالمطهَّرينِ الملائكةُ فقط أي: لا يَطَّلع عليه أو لا يَمَسُّ لَوْحَه.
+= The second is that its place is nominative as an adjective of "Qurʾān", and what is meant by the purified is the angels only, that is: none looks upon it, or none touches its Tablet.
 > لا بُدَّ من أحد هَذَيْن التجوُّزَيْن؛ لأن نسبةَ المسِّ إلى المعاني حقيقةً متعذَّرٌ.
+= One of these two figurative usages is unavoidable, because ascribing literal touching to meanings is impossible.
 > ويؤيِّد كونَ هذه نفياً قراءةُ عبد الله «ما يَمَسُّه» ب «ما» النافيةِ.
+= What supports this being a negation is the reading of ʿAbd Allāh, "mā yamassuhu", with the negative "mā".
 > والثاني من الوجهين الأوَّلَيْن: أنها ناهيةٌ، والفعلُ بعدها مجزومٌ؛ لأنه لو فُكَّ عن الإِدغامِ لظهر ذلك فيه كقولِه: {لَّمْ يَمْسَسْهُمْ سواء} [آل عمران: ١٧٤] ولكنه أَدْغم، ولَمَّا أُدْغِمَ حُرِّك آخرُه بالضمِّ لأجلِ هاء ضميرِ المذكرِ الغائبِ، ولم يَحْفَظْ سيبويه في نحوِ هذا إلاَّ الضمَّ.
-
+= The second of the first two views is that it is prohibitive, and the verb after it is jussive, because if the doubling were undone this would appear in it, as in His words {no harm having touched them} [Āl ʿImrān 3:174]. But it was assimilated, and when it was assimilated its end was vowelled with ḍamma because of the hāʾ of the third-person masculine pronoun; and Sībawayh recorded nothing but ḍamma in cases like this.
 > وفي الحديث: «إنَّا لم نَرُدُّه عليك إلاَّ أننا حُرُمٌ» وإن كان القياسُ يَقْتضي جوازَ فَتْحِه تخفيفاً، وبهذا الذي ذكرْتُه يظهر فسادُ رَدِّ/ مَنْ رَدَّ: بأنَّ هذا لو كان نَهْياً لكان يُقال: «لا يَمَسَّه» بالفتح؛ لأنه خَفي عليه جوازُ ضَمِّ ما قبل الهاءِ في هذا النحوِ، لا سيما على رأيِ سيبويه فإنه لا يُجيز غيرَه.
+= In the ḥadīth: "We have only returned it (lam narudduhu) to you because we are in the state of iḥrām", though analogy would require that fatḥa too be permissible for lightness. By what I have mentioned the unsoundness appears of the refutation by whoever objected that if this were a prohibition it would be said "lā yamassahu" with fatḥa; for it was hidden from him that ḍamma on the letter before the hāʾ is permissible in such cases, especially on Sībawayh's view, for he allows nothing else.
 > وقد ضَعَّفَ ابنُ عطية كونَه نهياً: بأنه إذا كان خبراً فهو في موضعِ الصفةِ، وقولُه بعد ذلك «تنْزيلٌ» صفةٌ فإذا جعلناه نَهْياً كان أجنبياً معترضاً بين الصفاتِ وذلك لا يَحْسُن في رَصْفِ الكلامِ فتدبَّرْه. وفي حرف ابن مسعود «ما يمسُّه» انتهى.
+= Ibn ʿAṭiyya deemed its being a prohibition weak, because if it is a statement it is in the position of an adjective, and His words after it, "a revelation", are an adjective; so if we make it a prohibition, it would be extraneous and interrupting between the adjectives, and that is not good in the arrangement of speech, so reflect on it. And in the reading of Ibn Masʿūd it is "mā yamassuhu". End of quote.
 > وليس فيما ذكرَه ضَعْفٌ لهذا القول؛ لأنَّا لا نُسَلِّم أنَّ «تنزيل» صفةٌ، بل هو خبرُ مبتدأ محذوفٍ، أي: هو تنزيلٌ فلا يَلْزَم ما ذَكرَه من الاعتراضِ.
+= But there is nothing in what he mentioned that weakens this view, because we do not concede that "a revelation" is an adjective; rather it is the predicate of an omitted subject, that is: it is a revelation, so the objection he mentioned does not follow.
 > ولَئِنْ سَلَّمْنَا أنه صفةٌ ف «لا يَمَسُّه» صفةٌ أيضاً، فيُعْترض علينا: بأنه طلبٌ.
+= And even if we concede that it is an adjective, then "lā yamassuhu" is an adjective too, and it may then be objected to us that it is a demand.
 > فيُجاب: بأنه على إضمارِ القولِ أي: مقولٌ فيه: لا يمسُّه، كما قالوا ذلك في قوله: «فتنةً لا تصيبَنَّ» على أنَّ «لا تصيبنَّ» نَهْيٌ وهو كقولِه: ٤٢٢٨ - جاؤوا بمَذْقٍ هل رأيْتَ الذئبَ قطّ … وقد تقدَّم تحقيقُه في الأنفال، وهذه المسألةُ يتعلَّقُ بها خلافُ العلماء في مَسِّ المُحْدِث المصحفَ، وهو مبنيٌّ على هذا، وسيأتي تحقيقُه بأشبعَ مِنْ هذا في كتاب «أحكام القرآن» إن شاء الله تعالى إتمامَه.
-
+= The reply is that it is with an implied saying, that is: one of which it is said: let none touch it; as they said regarding His words "a trial which will not strike", on the view that "lā tuṣībanna" is a prohibition. It is like the words: 4228 - "They brought watered-down milk: 'Have you ever seen the wolf?'..." It was established earlier in al-Anfāl. To this question is linked the disagreement of the scholars about one in a state of ritual impurity touching the muṣḥaf, which is built upon this. A fuller treatment of it than this will come in the book "Aḥkām al-Qurʾān", if Allah, Exalted is He, wills its completion.
 > وقرأ العامَّةُ «المُطَهَّرون» بتخفيف الطاء وتشديد الهاء مفتوحةً اسمَ مفعول، وعن سلمان الفارسي كذلك، إلاَّ أنه بكسرِ الهاء اسمَ فاعلٍ أي: المُطَهِّرون أنفسَهم، فحذف مفعولَه.
+= The majority read "al-muṭahharūn" with a light ṭāʾ and a doubled hāʾ with fatḥa, as a passive participle. From Salmān al-Fārisī it is the same, except that the hāʾ has kasra, as an active participle, that is: those who purify themselves, its object being omitted.
 > ونافع وأبو عمروٍ في رواية عنهما وعيسى بسكون الطاء وفتح الهاء خفيفة اسم مَفعول من أطهر.
+= Nāfiʿ and Abū ʿAmr in a transmission from each, and ʿĪsā, read with a sukūn on the ṭāʾ and a light fatḥa on the hāʾ, a passive participle from "aṭhara".
 > وزيد والحسن وعبد الله بن عون وسلمان أيضاً «المُطَّهِّرُوْن» بتشديدِ الطاءِ والهاءِ المكسورةِ، وأصلُه المتطهِّرون فأُدْغِم. وقد قُرىءَ بهذا الأصلِ أيضاً.
+= Zayd, al-Ḥasan, ʿAbd Allāh ibn ʿAwn, and Salmān also, read "al-muṭṭahhirūn" with doubled ṭāʾ and hāʾ with kasra; its origin is "al-mutaṭahhirūn", then assimilated. It has also been read with this original form.
+~ The lā in "none touches it" may be negation, describing either the Preserved Tablet, touched only by angels, or the written copies, or it may be a prohibition whose ḍamma results from assimilation. Al-Samīn defends the possibility of prohibition against Ibn ʿAṭiyya, notes its bearing on the ruling about touching the muṣḥaf without ritual purity, and lists the readings of al-muṭahharūn (the purified).
 
 ### 80
 > وقرِىء «تنزيلاً» بالنصب على أنه حال من النكرة. وجاز ذلك لتخصُّصِها بالصفةِ، أو أَنْ يكونَ مصدراً لعاملٍ مقدر أي: نُزِّل تنزيلاً، وغَلَب التنزيلُ على القرآن.
+= It was also read "tanzīlan" in the accusative, as a ḥāl from an indefinite noun, which is allowed because the noun is specified by the adjective; or it is a verbal noun for an implied governor, that is: it was sent down, a sending down. "Tanzīl" came to be used predominantly for the Qurʾān.
 > و «من رَبِّ» يجوزُ أَنْ يتعلَّقَ به على الأول لا الثاني؛ لأن المؤكَّد لا يعملُ، فيتعلَّقُ بمحذوفٍ لأنه صفةٌ له، وأمَّا على قراءةِ «تنزيل» بالرفعِ فيجوز الوجهان.
+= "From the Lord" may attach to it on the first view but not the second, because an emphasising verbal noun does not govern, so it attaches to an omitted word since it is its adjective. As for the reading "tanzīl" in the nominative, both ways are possible.
+~ Tanzīl (a revelation) also has an accusative reading; how "from the Lord" attaches depends on which reading and analysis is taken.
 
 ### 81
 > قوله: {أفبهذا} : متعلِّقٌ بالخبر، وجازَ تقديمُه على المبتدأ؛ لأنَّ عامله يجوزُ فيه ذلك. والأصل: أفأنتم مُدْهِنون بهذا الحديث وهو القرآنُ.
+= His words {Is it then this?} (a-fa-bi-hādhā): attached to the predicate, and it may be placed before the subject because its governor permits that. The original order is: Are you then being dismissive of this discourse, namely the Qurʾān?
 > ومعنى «مُدْهِنون» : مُتهاوِنون كمن يُدْهِنُ في الأمر أي: يُلَيِّنُ جانبَه ولا يتصلَّب فيه تهاوُناً به يقال: أَدْهَن فلانٌ أي: لايَنَ وهاوَدَ فيما لا يُحْمَلُ عند المُدْهَنِ.
+= The meaning of "mudhinūn" is: taking it lightly, like one who is pliant in a matter, that is, one who softens his side and does not stand firm in it, out of disregard for it. One says "adhana so-and-so", that is, he was soft and accommodating in what, in the eyes of the one indulged, should not be tolerated.
 > قال الشاعر: ٤٢٢٩ - الحَزْمُ والقُوَّةُ خيرٌ من الْ … إدْهانِ والفَهَّةِ والهاعِ وقال الراغب: «والإِدهانُ في الأصل مثلُ التدهين لكن جُعِل عبارةً عن المُداراة والمُلاينة وتَرْكِ الجدِّ، كما جُعِل التقريدُ وهو نَزْعُ القُراد، عبارةً عن ذلك» .
+= The poet said: 4229 - "Firmness and strength are better than pliancy, feebleness and faint-heartedness." Al-Rāghib said: "Idhān is originally like anointing with oil (tadhīn), but it was made an expression for flattery, softness and giving up seriousness, just as taqrīd, which is removing ticks, was made an expression for that."
+~ "Of this" attaches to the predicate and was brought forward. Mudhinūn means treating the Qurʾān lightly and with slack compromise, from an image of softening with oil.
 
 ### 82
 > قوله: {وَتَجْعَلُونَ رِزْقَكُمْ} : فيه أوجهٌ، أحدُها: أنَّه على التهكُّم بهم؛ لأنهم وَضَعوا الشيءَ غيرَ موضعِه كقولك: «شَتَمني حيث أَحْسَنْتُ إليه» أي: عَكَسَ قضيةَ الإِحسانِ ومنه: ٤٢٣٠ - كأن شُكْرَ القَوْمِ عند المِنَنِ … كيُّ الصَحيحاتِ وفَقْءُ الأعينِ أي: شُكْرَ رِزْقِكم تكذيبَكم، الثاني: أنَّ ثَمَّ مضافَيْنِ محذوفَيْنِ، أي: بَدَل شُكْرِ رِزْقكم ليَصِحَّ المعنى قاله جمال الدين بن مالك، وقد تقدَّم لك في قولِه: {فَكَانَ قَابَ قَوْسَيْنِ} [النجم: ٩] أكثرُ من هذا.
+= His words {And you make your provision}: there are several views on it. The first is that it is by way of mocking them, because they put the thing in other than its place, as when you say: "He abused me because I did good to him", that is, he turned the rule of kindness upside down. From it is: 4230 - "As though people's thanks for favours were the branding of the healthy and the gouging of eyes." That is: your thanks for your provision is your denial. The second is that there are two omitted annexed nouns, that is: instead of thanks for your provision, so that the meaning is sound; Jamāl al-Dīn ibn Mālik said this. You have already had more than this on His words {and was at a distance of two bow lengths} [al-Najm 53:9].
 > الثالث: أنَّ الرِّزْقَ هو الشُّكْرُ في لغةِ أزدِ شنوءة: ما رَزَقَ فلانٌ فلاناً أي: ما شكره، فعلى هذا لا حَذْفَ البتةَ، ويُؤَيِّدُهُ قراءةُ علي بنِ أبي طالب وتلميذِه عبد الله بن عباس رضي الله عنهم «وتَجْعَلون شُكْرَكم» مكان «رِزْقَكم». وقرأ العامَّةُ «تُكَذِّبون» من التكذيب.
+= The third is that "rizq" means thanks in the dialect of Azd Shanūʾa: "mā razaqa fulānun fulānan" means he did not thank him. On this there is no omission at all. It is supported by the reading of ʿAlī ibn Abī Ṭālib and his student ʿAbd Allāh ibn ʿAbbās, may Allah be pleased with them, "And you make your thanks" in place of "your provision". The majority read "tukadhdhibūn" from takdhīb (denying).
 > وعلي رضي الله عنه وعاصمٌ في رواية المفضل عنه «تَكْذِبون» مخففاً من الكَذِب.
+= ʿAlī, may Allah be pleased with him, and ʿĀṣim in the transmission of al-Mufaḍḍal from him, read "takdhibūn", light, from kadhib (lying).
+~ "You make your provision that you deny" means either, in irony, that denial is your thanks, or "instead of thanks for your provision", or rizq itself means thanks in the dialect of Azd. Some read "you lie" for "you deny".
 
 ### 83
 > قوله: {فَلَوْلاَ إِذَا بَلَغَتِ الحلقوم} : ترتيبُ الآيةِ/ الكريمة: فلولا تَرْجِعُونها أي النفسَ إذا بلغت الحلقومَ إن كنتم غيرَ مَدِيْنين. و «فلولا» الثانيةُ مكررةٌ للتوكيدِ. قاله الزمخشريُّ.
+= His words {Then why, when it reaches the throat}: the ordering of the noble verse is: why then do you not bring it back, that is, the soul, when it reaches the throat, if you are not to be held to account. The second "fa-lawlā" is repeated for emphasis. Al-Zamakhsharī said this.
 > قلت: فيكونُ التقدير: فلولا فلولا تَرْجِعونها، من باب التوكيد اللفظي، وتكون «إذا بَلَغَت» ظرفاً ل «تَرْجِعونها» مقدَّماً عليه؛ إذ لا مانعَ مِنْه، أي: فلولا تَرْجِعون النفسَ في وقتِ بُلوغها الحلقومَ.
+= I say: The implied order is then: "fa-lawlā, fa-lawlā you bring it back", as verbal emphasis; and "when it reaches" is an adverb of "you bring it back", placed before it, since nothing prevents this; that is: why then do you not bring the soul back at the time of its reaching the throat?
 > وقوله: {وَأَنتُمْ حِينَئِذٍ تَنظُرُونَ} جملةٌ حالية مِنْ فاعل بَلَغَتْ، والتنوينُ في «حينئذٍ» عِوَضٌ من الجملة المضافِ إليها «إذا»، أي: إذا بلغَتْ الحلقومَ خلافاً للأخفش حيث زعمَ أن التنوينَ للصَّرْفِ والكسرَ للإِعرابِ، وقد مضى تحقيقُه.
+= His words {while you at that moment are looking on} is a circumstantial sentence from the subject of "reaches". The tanwīn in "ḥīnaʾidhin" stands in place of the sentence to which "idh" was annexed, that is: when it reaches the throat; contrary to al-Akhfash, who claimed that the tanwīn is that of full declension and the kasra an inflection. This has been established before.
+~ The sense is: why do you not return the soul when it reaches the throat, if you are not to be held to account? The second "why not" repeats the first for emphasis, and "while you are looking on" is a circumstantial clause.
 
 ### 84
 > وقرأ العامَّةُ بفتحِ نونِ «حينئذٍ» لأنَّه منصوبٌ على الظرفِ ناصبُه «تَنْظُرون» وعيسى بكسرها، وهي مُشْكِلَةٌ لا تَبْعُدُ عن الغَلَطِ عيله، وخُرِّجَتْ على الإِتباع لحركة الهمزة، ولا غَرْوَ في ذلك فليسَتْ بأبعدَ من قراءةِ «الحمد للَّهِ» [الفاتحة: ١] بكسر الدال لتلازُمِ المتضايفَيْنِ ولكثرةِ دَوْرِهما على الخصوص.
+= The majority read the nūn of "ḥīnaʾidhin" with fatḥa, because it is accusative as an adverb governed by "you are looking"; ʿĪsā read it with kasra, which is problematic, and error on his part is not unlikely. It was explained as vowel harmony with the vowel of the hamza. That is nothing to wonder at, for it is no more far-fetched than the reading "al-ḥamdi lillāh" [al-Fātiḥa 1:1] with a kasra on the dāl, because of the inseparability of the two annexed words, and especially because of how often they are used.
+~ ḥīnaʾidhin (at that moment) is read with fatḥa as an adverb; a problematic variant with kasra is explained as vowel harmony.
 
 ### 85
 > قوله: {وَنَحْنُ أَقْرَبُ} : يجوزُ أَنْ يكونَ حالاً أي: تَنْظُرون في هذه الحالِ التي تَخْفَى عليكم، وأن تكونَ مستأنفةً، فتكونَ اعتراضاً، والاستدراكُ ظاهرٌ.
+= His words {And We are nearer}: it may be a ḥāl, that is: you are looking in this state which is hidden from you; or it may be a new sentence, and so a parenthesis. The corrective force (of "but") is clear.
 > والبَصَرُ: يجوز أَنْ يكونَ من البصيرة، وأَنْ يكونَ من البَصَرِ أي: لا تَنْظُرون أعوانَ مَلَكِ الموتِ.
+= "Seeing" may be from insight (baṣīra), or it may be from eyesight, that is: you do not see the helpers of the Angel of Death.
+~ "And We are nearer" is a circumstantial or parenthetical clause, and "you do not see" may refer to inner insight or physical sight of the angels of death.
 
 ### 86
 > و {إِن كُنتُمْ} : شرطٌ جوابُه محذوفٌ عند البَصْريين لدلالةِ «فلولا» عليه أو مقدَّمٌ عند مَنْ يرى ذلك، كما تقدَّمَ تقريرُه. والحُلْقُوْمُ: مَجْرى الطعامِ.
+= "If you are": a condition whose apodosis is omitted according to the Basrans, because "fa-lawlā" indicates it; or it has been placed earlier, according to those who hold that, as was explained before. The "ḥulqūm" (throat) is the passage for food.
 > و «مَدِيْنين» أي: مَسُوسين، أو محاسَبين، أو مجازِين. وقد تقدَّم ذلك أولَ الفاتحة ولله الحمدُ. وهذا ما تلخص في الآية الكريمة محرَّراً.
+= "Madīnīn" means ruled over, or called to account, or requited. This was given earlier at the beginning of al-Fātiḥa, and praise belongs to Allah. This is what has been distilled and set out on the noble verse.
 > وقال أبو البقاء: «وتَرْجِعونها جوابُ» لولا «الأولى، وأغنى ذلك عن جوابِ الثانية وقيل عكسُ ذلك. وقيل: لولا الثانيةُ تكريرٌ» انتهى.
+= Abū al-Baqāʾ said: "'You bring it back' is the apodosis of the first 'lawlā', and that dispenses with an apodosis for the second; and it was said the reverse. And it was said: the second 'lawlā' is a repetition." End of quote.
 > وتسميةُ مثلِ هذا جواباً ليس بصحيح البتَة؛ لأنَّ هذه تحضيضيةٌ لا جوابَ لها، إنما الجوابُ للامتناعيةِ لوجودٍ نحو: {وَلَوْلاَ فَضْلُ الله} [النساء: ٨٣].
+= Calling something like this an apodosis is not correct at all, because this is the "lawlā" of urging, which has no apodosis; only the "lawlā" of non-occurrence due to existence has an apodosis, as in {And were it not for the favour of Allah} [al-Nisāʾ 4:83].
 > وقال ابن عطية: «وقولُه:» تَرْجِعونها «سَدَّ مَسَدَّ الأجوبةِ والبياناتِ التي تَقْتَضيها التَّحْضيضاتُ، و» إذا «مِنْ قولِه:» فلولا إذا «و» إنْ «المكررة، وحَمَلَ بعضُ القولِ بعضاً إيجازاً» واقتضاباً «انتهى. فجعل» إذا «شرطيةً.
-
+= Ibn ʿAṭiyya said: "His words 'you bring it back' stand in place of the answers and clarifications required by the urgings, and by 'idhā' in His words 'fa-lawlā idhā', and by the repeated 'in'; and part of the speech carries part, for conciseness and brevity." End of quote. So he made "idhā" conditional.
 > وقولُه:» الأجوبة «يعني ل» إذا «ول» إنْ «ول» إنْ «في قولِه: {إِن كُنتُمْ غَيْرَ مَدِينِينَ}، {إِنْ كُنْتُمْ صَادِقِينَ}.
+= His saying "the answers" means those of "idhā", of "in" and of "in" in His words {if you are not to be held to account}, {if you should be truthful}.
 > والبياناتُ يعني الأفعالَ التي حَضَّض عليها، وهي عبارةٌ قَلِقَةٌ، ولذلك فَسَّرْتُها.
+= "Clarifications" means the actions urged; it is an awkward expression, which is why I have explained it.
 > قال الشيخ:» وإذا ليسَتْ شرطاً؛ بل ظرفاً يعمل فيها «تَرْجعونها» المحذوفُ بعد «لولا» لدلالةِ «تَرْجِعونها» في التحضيض الثاني عليه، فجاء التحضيضُ الأولُ مقيَّداً بوقتِ بلوغِ الحُلْقومِ.
+= The Shaykh said: "'Idhā' is not conditional; rather it is an adverb governed by the 'you bring it back' which is omitted after 'lawlā' because the 'you bring it back' in the second urging indicates it. So the first urging is restricted to the time of reaching the throat.
 > وجاء التحضيضُ الثاني مُعَلَّقاً على انتفاء مَرْبُوْبيَّتهم وهم لا يَقْدرون على رَجْعِها إذ مَرْبُوبِيَّتُهم موجودةٌ، فهم مقْهورون لا قُدْرَةَ لهم «انتهى.
+= And the second urging is made conditional on their not being under lordship; yet they cannot bring it back, since their being under lordship is a reality, so they are subjugated and have no power." End of quote.
 > فجعل» تَرْجِعونها «المذكورَ ل» لولا «الثانية، وهو دالٌّ على محذوفٍ بعد الأولى، وهو أحد الأقوالِ التي نَقَلها أبو البقاء فيما تقدم.
+= So he made the stated "you bring it back" belong to the second "lawlā", indicating an omitted one after the first; it is one of the views that Abū al-Baqāʾ transmitted, as above.
+~ Madīnīn means ruled, held to account or requited. Al-Samīn reviews where "you bring it back" belongs between the two instances of "why not", insists that the urging lawlā takes no true apodosis, and reports the views of Abū al-Baqāʾ, Ibn ʿAṭiyya and Abū Ḥayyān.
 
 ### 87,88
 > قوله: {إِنْ كُنْتُمْ صَادِقِينَ} : شرطٌ آخرُ، وليس هذا من اعتراضِ الشرطِ على الشرطِ نحو: «إنْ ركبتِ إنْ لَبِسْتِ فأنتِ طالق» حتى يجيءَ فيه ما قَدَّمْتُه في هذه المسألةِ؛ لأنَّ المرادَ هنا: إنْ وُجِد الشرطان كيف كانا فهلا رَجَعْتُمْ بنفِس الميتِ.
-
+= His words {if you should be truthful}: another condition. This is not a case of one condition interposed upon another, such as "If you ride, if you dress, you are divorced", so that what I set out on that question should apply to it; because what is meant here is: if the two conditions are found, however they may be, then why do you not bring back the soul of the dying one?
 > قوله: {فَأَمَّآ إِن كَانَ} قد تقدَّم الكلامُ في «إمَّا» في أولِ هذا الموضوعِ مستوفىً ولله الحمدُ. وهنا أمرٌ زائدٌ وهو وقوعُ شرطٍ آخرَ بعدها.
+= His words {So as for, if he was}: the discussion of "ammā" has been given in full at the beginning of this subject, and praise belongs to Allah. Here there is an additional matter, which is the occurrence of another condition after it.
 > واختلف النحاةُ في الجوابِ المذكورِ بعدها: هل هو ل «أمَّا» أو ل «إنْ»، وجوابُ الأخرى محذوفٌ لدلالةِ المنطوقِ عليه، أو الجوابُ لهما معاً؟
+= The grammarians disagreed about the apodosis mentioned after it: does it belong to "ammā" or to "in", the apodosis of the other being omitted because what is stated indicates it, or does the apodosis belong to both together?
 > ثلاثةُ أقوالٍ، الأولُ لسيبويه والثاني للفارسيِّ في أحدِ قولَيْه، وله قولٌ آخرُ كسيبويهِ، والثالث للأخفش، وهذا كما تقدَّم في الجوابِ بعد الشرطَيْن المتواردَيْن.
+= There are three views: the first is that of Sībawayh; the second that of al-Fārisī in one of his two statements, and he has another statement like Sībawayh's; and the third is that of al-Akhfash. This is as was mentioned earlier about the apodosis after two successive conditions.
 > وقال مكي: «ومعنى» أمَّا «عند أبي إسحاقَ الخروجُ مِنْ شيءٍ إلى شيءٍ، أي: دَعْ ما كُنَّا فيه وخُذْ في غيره» .
+= Makkī said: "The meaning of 'ammā' according to Abū Isḥāq is passing from one thing to another, that is: leave what we were in and take up something else."
 > قلت: وعلى هذا فيكونُ الجوابُ ل «إنْ» فقط لأنَّ «أمَّا» ليسَتْ شرطاً.
-
+= I say: On this the apodosis belongs to "in" alone, because "ammā" is not a condition.
 > ورجَّح بعضُهم أنَّ الجوابَ ل «أمَّا» ؛ لأنَّ «إنْ» كَثُرَ حَذْفُ جوابِها/ منفردةً، فادِّعاءُ ذلك مع شرطٍ آخرَ أَوْلَى.
+= Some preferred that the apodosis belongs to "ammā", because the apodosis of "in" is often omitted when it stands alone, so claiming that in the presence of another condition is all the more appropriate.
 > والضميرُ في «كان» و «كان» للمتوفَّى لدلالةِ قولِه: «فلولا تَرْجِعُونَها».
+= The pronoun in "kāna" (he was), in both places, refers to the one dying, because His words "then why do you not bring it back" indicate him.
+~ "If you should be truthful" is a second condition joined with the first. After "So as for, if he was" comes a dispute whether the following apodosis belongs to ammā (as for), to in (if) or to both; the implied subject is the dying person.
 
 ### 89
 > والرَّوْحُ: الاستراحةُ، وقد تقدَّم ذلك في يوسف. وقرأ ابن عباس وعائشة والحسن وقتادة في جماعةٍ كثيرة بضمِّ الراءِ، وتُرْوَى عن النبيِّ صلَّى الله عليه وسلَّم.
+= "Rawḥ" is rest, as was mentioned earlier in Yūsuf. Ibn ʿAbbās, ʿĀʾisha, al-Ḥasan and Qatāda, among a large group, read it with a ḍamma on the rāʾ, and this is narrated from the Prophet, may Allah bless him and grant him peace.
 > قال الحسن: الرَّوْحُ: الرحمةُ؛ لأنها كالحياة للمرحومِ. وعنه أيضاً: رُوْحُه تَخْرُج في رَيْحان.
+= Al-Ḥasan said: "Rūḥ" is mercy, because it is like life for the one shown mercy. Also from him: his spirit comes out in sweet basil.
 > وقد تقدَّم الكلامُ على {رَيْحَانٌ} والخلافُ فيه وكيفيةُ تصريفِه في السورةِ قبلها.
+= The discussion of {sweet basil} (rayḥān), the disagreement over it and how it is morphologically formed were given earlier in the preceding sūra.
 > و [قوله] :{فَرَوْحٌ} مبتدأٌ، خبرُه مقدَّر قبلَه أي: فله رَوْحٌ.
+= [His words]: {Then rest} (fa-rawḥun) is a subject whose predicate is implied before it, that is: then for him is rest.
 > ويجوزُ أَنْ يُقَدَّر بعدَه لاعتمادِه على فاءِ الجزاءِ.
+= It may also be implied after it, since it is supported by the fāʾ of the apodosis.
+~ Rawḥ means rest; a reading rūḥ is understood as mercy. It is the subject of an implied predicate, "for him is rest".
 
 ### 91
 > قوله: {فَسَلاَمٌ لَّكَ} : مبتدأٌ وخبرٌ. و «مِنْ أصحاب».
+= His words {then peace be to you}: subject and predicate. And "from the companions of".
 > قال الزمخشري: «فسلامٌ لك يا صاحبَ اليمين من إخوانك إصحابِ اليمينِ، أي: يُسَلِّمون عليك» .
+= Al-Zamakhsharī said: "Then peace be to you, O companion of the right, from your brothers the companions of the right, that is, they greet you with peace."
 > وقال ابن جرير: «معناه فسلامٌ لكَ أنت مِنْ أصحابِ» .
+= Ibn Jarīr said: "Its meaning is: peace be to you; you are from the companions of."
 > وهذا يَحْتمل أَنْ يكونَ كقولِ الزمخشريِّ، ويكونَ «أنت» تأكيداً للكافِ في «لك»، ويَحْتمل أَنْ يكونَ أراد أنَّ «أنت» مبتدأٌ و «من أصحابِ» خبرُه، ويؤيِّدُ هذا ما حكاه قومٌ مِنْ أنَّ المعنى: فيُقال لهم: سلامٌ لك إنَّك من أصحاب اليمين.
+= This may be like al-Zamakhsharī's statement, with "you" being an emphasis of the kāf in "to you"; or he may have meant that "you" is a subject and "from the companions of" its predicate. This is supported by what some have reported, that the meaning is: it will be said to them: Peace be to you, you are from the companions of the right.
 > وأولُ هذه الأقوالِ هو الواضحُ البيِّن؛ ولذلك لم يُعرِّجْ أبو القاسمِ على غيرِه.
+= The first of these views is the clear and evident one, and for that reason Abū al-Qāsim gave no attention to any other.
+~ "Peace be to you from the companions of the right" is subject and predicate; the clearest meaning is that his fellows of the right greet him, though it may also mean "peace to you, you are one of them".
 
 ### 94
 > قوله: {وَتَصْلِيَةُ} : عطفٌ على «فُنُزُل» أي: فله نُزُلٌ وتَصْلِيَةٌ.
+= His words {and burning} (wa-taṣliya): coordinated with "fa-nuzul", that is: for him is a welcome and a burning.
 > وقرأ أبو عمروٍ في روايةِ اللُّؤْلؤي عنه وأحمد بن موسى والمنقري بجرِّ التاءِ عَطْفاً على «مِنْ حميمٍ».
+= Abū ʿAmr, in the transmission of al-Luʾluʾī from him, and Aḥmad ibn Mūsā and al-Minqarī read it with the tāʾ genitive, coordinated with "of scalding water".
+~ "Burning" is coordinated with "welcome", or in a variant reading with "scalding water".
 
 ### 95
 > قوله: {حَقُّ اليقين} : فيه وجهان، أحدهما: هو من إضافةِ الموصوفِ لصفتِه.
+= His words: {ḥaqqu l-yaqīn} [the truth of certainty]: there are two views on it. The first is that it is a case of annexing (iḍāfa) the thing described to its own adjective.
 > والثاني: أنه من باب إضافةِ المترادَفَيْن على سبيل المبالغةِ. وسهَّلَ ذلك تخالُفُ لفظِهما.
+= The second is that it belongs to the category of annexing two synonyms to one another by way of emphasis (mubālagha). What made this easy is that the two differ in wording.
 > وإذا كانوا فعلوا ذلك في اللفظِ الواحدِ فقالوا: صوابُ الصوابِ، ونفس النفس، مبالغةً فَلأَنْ يَفْعلوه عند اختلافِ اللفظِ أَوْلَى.
+= And if they have done this with one and the same word, saying "the rightness of rightness" (ṣawāb al-ṣawāb) and "the self of the self" (nafs al-nafs) by way of emphasis, then it is all the more fitting that they should do it when the wording differs.
+~ The author gives two explanations of the phrase ḥaqqu l-yaqīn ("the truth of certainty"): either a described noun is annexed to its own adjective, or two synonyms are joined in a genitive construction (iḍāfa) for emphasis. Their different wording makes the second natural, since Arabs do this even when repeating the same word.
 
 ### 96
 > قوله: {باسم رَبِّكَ} : يجوزُ أَنْ تكونَ الباءُ للحال أي: فسَبِّحْ مُلْتَبِساً باسمِ ربك على سبيلِ التبرُّكِ كقوله: {وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ} [البقرة: ٣٠]، وأَنْ تكونَ للتعديةِ، على أنَّ «سَبَّح» يتعدَّى بنفسه تارةً كقولِه: {سَبِّحِ اسم رَبِّكَ} [الأعلى: ١] وبحرفِ الجرِّ تارةً كهذه الآيةِ، وادعاءُ زيادتها خلافُ الأصلِ.
+= His words: {bi-smi rabbika} [with/by the name of your Lord]: it is possible that the bāʾ expresses a state (ḥāl), that is: glorify while being accompanied by the name of your Lord, by way of seeking blessing, as in His words: {while we glorify with Your praise} [al-Baqara 2:30]. It is also possible that it serves to make the verb transitive (taʿdiya), on the basis that "sabbaḥa" (to glorify) sometimes takes its object directly, as in His words: {Glorify the name of your Lord} [al-Aʿlā 87:1], and sometimes through a preposition, as in this verse. The claim that the bāʾ is redundant goes against the basic principle.
 > و «العظيم» يجوزُ أَنْ يكونَ صفةً للاسم، وأَنْ يكونَ لربك؛ لأنَّ كلاً منهما مجرورٌ.
+= And "al-ʿaẓīm" (the Most Great) may be an adjective of "ism" (name), or it may be an adjective of "rabbika" (your Lord), because each of the two is in the genitive.
 > وقد وُصِفَ كلٌّ منهما في قوله: «تَبَارَكَ اسم رَبِّكَ ذُو الجلال» [الرحمن: ٧٨] و {ذي الجلال}.
+= And each of the two has been given a description in His words: "Blessed is the name of your Lord, Possessor of Majesty (dhū l-jalāl)" [al-Raḥmān 55:78], and {Possessor of Majesty (dhī l-jalāl)}.
 > ولتغايُرِ المتضايفَيْن في الإِعراب ظهر الفرقُ في الوصف.
+= And because the two terms of the genitive construction differed in their case endings there, the difference in which one was being described became apparent.
+~ The bāʾ in bi-smi rabbika may indicate a state (glorify while seeking blessing through your Lord's name) or may make the verb sabbiḥ transitive; treating it as redundant is rejected as contrary to the norm. The adjective al-ʿaẓīm can describe either "name" or "Lord", since both are genitive, whereas in al-Raḥmān 55:78 the differing case endings (dhū or dhī l-jalāl) show which is meant.
 

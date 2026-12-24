@@ -1,203 +1,292 @@
 ### 1,2,3,4,5,6,7
 > مكية [إلا آيتي 81 و 82 فمدنيتان] وآياتها 96 وقيل 97 آية [نزلت بعد طه] بِسْمِ اللَّهِ الرَّحْمنِ الرَّحِيمِ
-
+= Meccan [except verses 81 and 82, which are Medinan]. It has 96 verses, and some say 97 verses [it was revealed after Ṭā Hā]. In the name of Allah, the Most Merciful, the Especially Merciful.
 > وَقَعَتِ الْواقِعَةُ كقولك: كانت الكائنة، وحدثت الحادثة، والمراد القيامة: وصفت بالوقوع لأنها تقع لا محالة، فكأنه قيل: إذا وقعت التي لا بدّ من وقوعها، ووقوع الأمر: نزوله.
-
+= {When the Occurrence occurs} is like your saying: "the happening happened" and "the event took place". What is meant is the Resurrection: it is described as "occurring" because it will occur without fail, so it is as though it were said: "When that which must inevitably occur does occur." The "occurring" of a matter is its coming down.
 > يقال: وقع ما كنت أتوقعه، أى: نزل ما كنت أترقب نزوله. فإن قلت: بم انتصب إذا؟
-
+= One says: "What I had been expecting has occurred," meaning: what I had been watching for has come down. If you say: what puts {when} (idhā) in the accusative?
 > قلت: بليس. كقولك يوم الجمعة ليس لي شغل. أو بمحذوف، يعنى: إذا وقعت كان كيت وكيت: أو بإضمار اذكر كاذِبَةٌ نفس كاذبة، أى: لا تكون حين تقع نفس تكذب على الله وتكذب في تكذيب الغيب، لأنّ كل نفس حينئذ مؤمنة صادقة مصدّقة، وأكثر النفوس اليوم كواذب مكذبات، كقوله تعالى فَلَمَّا رَأَوْا بَأْسَنا قالُوا آمَنَّا بِاللَّهِ وَحْدَهُ، لا يُؤْمِنُونَ بِهِ حَتَّى يَرَوُا الْعَذابَ الْأَلِيمَ،
+= I say: (the word) {there is not} (laysa), as in your saying "On Friday I have no work." Or by an omitted verb, meaning: when it occurs, such and such will happen; or by an implied "remember". {(No) denier} (kādhiba): a lying soul, meaning: when it occurs there will be no soul that lies against Allah and lies in denying the unseen, because every soul at that time will be believing, truthful and affirming, whereas most souls today are liars and deniers; as in His saying, Exalted is He: {So when they saw Our punishment they said: We believe in Allah alone} [Ghāfir 40:84], {they will not believe in it until they see the painful punishment} [al-Shuʿarāʾ 26:201],
 > وَلا يَزالُ الَّذِينَ كَفَرُوا فِي مِرْيَةٍ مِنْهُ حَتَّى تَأْتِيَهُمُ السَّاعَةُ بَغْتَةً واللام مثلها في قوله تعالى يا لَيْتَنِي قَدَّمْتُ لِحَياتِي أو: ليس لها نفس تكذبها وتقول لها: لم تكوني كما لها اليوم نفوس كثيرة يكذبنها، يقلن لها: لن تكوني.
+= {And those who disbelieve will not cease to be in doubt about it until the Hour comes upon them suddenly} [al-Ḥajj 22:55]. The lām (in {li-waqʿatihā}) is like the one in His saying, Exalted is He: {Oh, I wish I had sent ahead for my life} [al-Fajr 89:24]. Or (the meaning is): it has no soul that will belie it and say to it "You will not be," as many souls today belie it and say to it: "You will never be."
 > أو هي من قولهم: كذبت فلانا نفسه في الخطب، بعظيم، إذا شجعته على مباشرته وقالت له: إنك تطيقه وما فوقه فتعرّض له ولا تبال به، على معنى: أنها وقعة لا تطاق شدّة وفظاعة.
+= Or it is from their saying: "So-and-so's soul lied to him" concerning a grave, momentous affair, when it encouraged him to take it on and said to him: "You can manage it and even more than it, so confront it and pay it no heed." The meaning is then: it is an event of such severity and horror that it cannot be borne,
 > وأن لا نفس حينئذ تحدث صاحبها بما تحدثه به عند عظائم الأمور وتزين له احتمالها وإطاقتها، لأنهم يومئذ أضعف من ذلك وأذل.
+= and that no soul at that time will talk to its owner in the way it talks to him when great affairs arise, making it seem to him that he can bear and endure them, because on that day they will be too weak and too abased for that.
 > ألا ترى إلى قوله تعالى كَالْفَراشِ الْمَبْثُوثِ والفراش مثل في الضعف.
-
+= Do you not see His saying, Exalted is He: {like scattered moths} [al-Qāriʿa 101:4]? The moth is proverbial for weakness.
 > وقيل كاذِبَةٌ مصدر كالعاقبة بمعنى التكذيب، من قولك: حمل على قرنه فما كذب، أى: فما جبن وما ثبط. وحقيقته: فما كذب نفسه فيما حدثته به. من إطاقته له وإقدامه عليه. قال زهير:
-
+= It has also been said that kādhiba is a verbal noun, like ʿāqiba, meaning "belying" (takdhīb), from your saying: "He charged at his opponent and did not 'lie'," meaning: he did not turn coward or hold back. Its literal sense is: he did not belie his own soul in what it had told him, that he could manage him and could advance against him. Zuhayr said:
 > ............... .. إذا ... ما اللّيث كذّب عن أقرانه صدقا
-
+= "............ when ... the lion 'lies' (shrinks back) from his rivals, he proves true."
 > أى: إذا وقعت لم تكن لها رجعة ولا ارتداد خافِضَةٌ رافِعَةٌ على: هي خافضة رافعة، ترفع أقواما وتضع آخرين: إما وصفا لها بالشدّة، لأنّ الواقعات العظام كذلك:
-
+= That is: when it occurs there will be no going back for it and no reversal. {Lowering, raising}: it is (understood as) "it is lowering and raising", raising some people and putting down others. This is either to describe its severity, because great events are like that:
 > يرتفع فيها ناس إلى مراتب ويتضع ناس، وإما لأنّ الأشقياء يحطون إلى الدركات، والسعداء يرفعون إلى الدرجات، وإما أنها تزلزل الأشياء وتزيلها عن مقارّها، فتخفض بعضا وترفع بعضا:
-
+= in them some people rise to high ranks and others are brought low; or because the wretched are brought down to the lower depths and the blessed are raised to the higher degrees; or because it shakes things and removes them from their places, lowering some and raising others,
 > حيث تسقط السماء كسفا وتنتثر الكواكب وتنكدر وتسير الجبال فتمرّ في الجوّ مرّ السحاب، وقرئ: خافضة رافعة بالنصب على الحال رُجَّتِ حرّكت تحريكا شديدا حتى ينهدم كل شيء فوقها من جبل وبناء وَبُسَّتِ الْجِبالُ وفتت حتى تعود كالسويق، أو سيقت من بس العنم إذا ساقها، كقوله وَسُيِّرَتِ الْجِبالُ، مُنْبَثًّا متفرقا. وقرئ بالتاء أى:
-
+= when the sky falls in pieces, the stars are strewn about and darkened, and the mountains are set in motion and pass through the air like the passing of clouds. It has also been read "khāfiḍatan rāfiʿatan" in the accusative as a circumstantial qualifier (ḥāl). {Is shaken} (rujjat): moved with a violent motion until everything on top of it, mountain and building, collapses. {And the mountains are crumbled} (bussat): broken up until they become like sawīq (parched meal); or driven, from "bassa the sheep", when one drives them, like His saying {And the mountains are set in motion} [al-Nabaʾ 78:20]. {Dispersed} (munbathth): scattered. It has also been read with a tāʾ (munbattan), meaning:
 > منقطعا. وقرئ: رجت وبست، أى: ارتجت وذهبت. وفي كلام بنت الخس : عينها هاج، وصلاها راج. وهي تمشى وتفاج. فإن قلت: بم انتصب إذا رجت؟ قلت: هو بدل من إذا وقعت. ويجوز أن ينتصب بخافضة رافعة.
+= cut off. It has also been read "rajjat" and "bassat", meaning: it quakes and they pass away. In the speech of the daughter of al-Khuss: "Her eye is sunken and her hindquarters shake; she walks and straddles her legs." If you say: what puts {when (the earth) is shaken} in the accusative? I say: it is a substitute (badal) for {when (the Occurrence) occurs}. It may also be put in the accusative by {lowering, raising},
 > أى: تخفض وترفع وقت رج الأرض، وبس الجبال لأنه عند ذلك ينخفض ما هو مرتفع ويرتفع ما هو منخفض أَزْواجاً أصنافا، يقال للأصناف التي بعضها مع بعض أو يذكر بعضها مع بعض: أزواج.
+= that is: it lowers and raises at the time when the earth is shaken and the mountains crumbled, because at that point what is high will be lowered and what is low will be raised. {Kinds} (azwāj): classes. Classes that are with one another, or are mentioned along with one another, are called azwāj.
+~ Al-Zamakhsharī notes that the sūra is Meccan apart from verses 81 and 82, and that "the Occurrence" is the Resurrection, so named because it will certainly happen. He weighs several readings of "there is no denier of its occurrence": no soul will then lie about the unseen, none will be able to deny it, none will be able to persuade itself it can endure it, or kādhiba means that there is no turning it back. "Lowering, raising" points to its severity, to the sinking of the wretched and the raising of the blessed, or to the upheaval of the cosmos. He also explains the grammar of "when", the variant readings, the shaking and crumbling of the mountains, and the word azwāj as "classes".
 
 ### 8,9
 > فَأَصْحابُ الْمَيْمَنَةِ الذين يؤتون صحائفهم بأيمانهم وَأَصْحابُ الْمَشْئَمَةِ الذين يؤتونها بشمائلهم.
+= {So the companions of the right} (maymana) are those who will be given their records in their right hands, {and the companions of the left} (mashʾama) are those who will be given them in their left hands.
 > أو أصحاب المنزلة السنية وأصحاب المنزلة الدنية، من قولك: فلان منى باليمين، فلان منى بالشمال: إذا وصفتهما بالرفعة عندك والضعة، وذلك لتيمنهم بالميامن وتشاؤمهم بالشمائل، ولتفاؤلهم بالسانح وتطيرهم من البارح، ولذلك اشتقوا لليمين الاسم من اليمن، وسموا الشمائل الشؤمى.
+= Or (they are) those of the exalted station and those of the lowly station, from your saying: "So-and-so is at my right hand" and "So-and-so is at my left," when you describe them as high or low in your regard. That is because they saw good omens in what is on the right and bad omens in what is on the left, and took as auspicious the creature crossing from the right (sāniḥ) and as inauspicious the one crossing from the left (bāriḥ). For that reason they derived the name of the right hand (yamīn) from yumn (good fortune), and called the left side al-shuʾmā (the unlucky one).
 > وقيل: أصحاب الميمنة وأصحاب المشأمة: أصحاب اليمن والشؤم، لأنّ السعداء هيامين على أنفسهم بطاعتهم، والأشقياء مشائيم عليها بمعصيتهم. وقيل: يؤخذ بأهل الجنة ذات اليمين وبأهل النار ذات الشمال.
+= It has also been said that the companions of the maymana and the companions of the mashʾama are the people of good fortune and of ill fortune, because the blessed bring good fortune upon themselves by their obedience and the wretched bring ill fortune upon themselves by their disobedience. And it has been said: the people of Paradise will be taken toward the right and the people of the Fire toward the left.
+~ The "companions of the right" and "of the left" are those given their records in the right or left hand, or those of high and low standing, reflecting the Arab habit of linking the right with good fortune and the left with bad. Others explain them as the fortunate and the unfortunate through their own deeds, or as those led to the right toward Paradise and to the left toward the Fire.
 
 ### 10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26
 > وَالسَّابِقُونَ المخلصون الذين سبقوا إلى ما دعاهم الله إليه وشقوا الغبار في طلب مرضاة الله عز وجل وقيل: الناس ثلاثة فرجل ابتكر الخير في حداثة سنه، ثم داوم عليه حتى خرج من الدنيا، فهذا السابق المقرّب، ورجل ابتكر عمره بالذنب وطول الغفلة، ثم تراجع بتوبة، فهذا صاحب اليمين، ورجل ابتكر الشر في حداثة سنه، ثم يزل عليه حتى خرج من الدنيا، فهذا صاحب الشمال ما أصحاب الميمنة. ما أصحاب المشأمة؟ تعجيب من حال الفريقين في السعادة والشقاوة .
-
+= {And the foremost} are the sincere ones who were first to respond to what Allah called them to, and who raced ahead (raising the dust) in seeking the good pleasure of Allah, Mighty and Majestic. It has also been said: people are of three kinds. A man who began with good in his youth and kept to it until he left the world: this is the foremost one brought near. A man who began his life with sin and long heedlessness, then turned back in repentance: this is the companion of the right. And a man who began with evil in his youth and then did not cease from it until he left the world: this is the companion of the left. {What are the companions of the right? What are the companions of the left?} is an expression of amazement at the state of the two groups in happiness and misery.
 > والمعنى: أى شيء هم؟ والسابقون السابقون، يريد: والسابقون من عرفت حالهم وبلغك وصفهم، كقوله وعبد الله عبد الله.
+= The meaning is: what a thing they are! {And the foremost are the foremost} means: and the foremost are those whose state you have come to know and whose description has reached you, like the saying "And ʿAbd Allāh is ʿAbd Allāh",
 > وقول أبى النجم: وشعري شعري ، كأنه قال: وشعري ما انتهى إليك وسمعت بفصاحته وبراعته، وقد جعل السابقون تأكيدا. وأولئك المقرّبون:
-
+= and the line of Abū al-Najm: "And my poetry is my poetry," as though he said: my poetry is what has reached you, and whose eloquence and excellence you have heard of. Some have made (the second) "the foremost" an emphatic repetition, with {those are the ones brought near}
 > خبرا وليس بذاك. ووقف بعضهم على: والسابقون، وابتدأ السابقون أولئك المقرّبون، والصواب أن يوقف على الثاني، لأنه تمام الجملة، وهو في مقابلة: ما أصحاب الميمنة، وما أصحاب المشأمة الْمُقَرَّبُونَ فِي جَنَّاتِ النَّعِيمِ الذين قربت درجاتهم في الجنة من العرش وأعليت مراتبهم.
-
+= as the predicate, but that is not strong. Some stop at "and the foremost" and begin with "the foremost, those are the ones brought near", but the correct thing is to stop at the second, because it completes the sentence, and it stands parallel to {what are the companions of the right} and {what are the companions of the left}. {Those are the ones brought near, in the Gardens of Bliss}: those whose degrees in Paradise are brought near to the Throne and whose ranks are raised high.
 > وقرئ: في جنة النعيم. والثلة: الأمة من الناس الكثيرة. قال:
-
+= It has also been read "in the Garden of Bliss". A thulla is a numerous community of people. (The poet) said:
 > وجاءت إليهم ثلّة خندفيّة ... بجيش كتيّار من السّيل مزبد
-
+= "And there came to them a Khindifī host (thulla) ... with an army like a foaming current of a flood."
 > وقوله عز وجل وَقَلِيلٌ مِنَ الْآخِرِينَ كفى به دليلا على الكثرة، وهي من الثل وهو الكسر، كما أنّ الأمّة من الأمّ وهو الشج، كأنها جماعة كسرت من الناس وقطعت منهم.
+= His saying, Mighty and Majestic, {and a few of the later ones} is sufficient proof that it denotes a large number. It comes from thall, which is breaking, just as umma comes from amm, which is splitting the head, as though it were a group broken off and cut away from mankind.
 > والمعنى: أنّ السابقين من الأوّلين كثير، وهم الأمم من لدن آدم عليه السلام إلى محمد ﷺ وَقَلِيلٌ مِنَ الْآخِرِينَ وهم أمّة محمد ﷺ.
+= The meaning is: the foremost from among the earlier ones are many, and they are the nations from Adam, peace be upon him, to Muḥammad ﷺ; {and a few of the later ones}, and they are the community of Muḥammad ﷺ.
 > وقيل مِنَ الْأَوَّلِينَ من متقدّمى هذه الأمة، ومِنَ الْآخِرِينَ من متأخريها. وعن النبي ﷺ: «الثلثان جميعا من أمّتى» .
+= It has also been said that {of the earlier ones} means of the early members of this community, and {of the later ones} means of its later members. It is reported from the Prophet ﷺ: "Both hosts are from my community."
 > فإن قلت: كيف قال: وقليل من الآخرين، ثم قال: وَثُلَّةٌ مِنَ الْآخِرِينَ؟
+= If you say: how can He say {and a few of the later ones}, and then say {and a host of the later ones}?
 > قلت: هذا في السابقين وذلك في أصحاب اليمين، وأنهم يتكاثرون من الأولين والآخرين جميعا.
-
+= I say: the former is about the foremost and the latter about the companions of the right; the latter are numerous among both the earlier and the later ones.
 > فإن قلت: فقد روى أنها لما نزلت شق ذلك على المسلمين، فما زال رسول الله ﷺ يراجع ربه حتى نزلت ثُلَّةٌ مِنَ الْأَوَّلِينَ وَثُلَّةٌ مِنَ الْآخِرِينَ.
+= If you say: but it has been reported that when it was revealed, it weighed heavily on the Muslims, and the Messenger of Allah ﷺ kept appealing to his Lord until {A host of the earlier ones and a host of the later ones} was revealed.
 > قلت: هذا لا يصح لأمرين، أحدهما: أنّ هذه الآية واردة في السابقين ورودا ظاهرا، وكذلك الثانية في أصحاب اليمين.
-
+= I say: this is not sound, for two reasons. The first is that this verse clearly concerns the foremost, and likewise the second one concerns the companions of the right.
 > ألا ترى كيف عطف أصحاب اليمين ووعدهم، على السابقين ووعدهم، والثاني: أنّ النسخ في الأخبار غير جائز.
+= Do you not see how He joined the companions of the right and the promise to them onto the foremost and the promise to them? The second is that abrogation of factual reports is not possible.
 > وعن الحسن رضى الله عنه: سابقو الأمم أكثر من سابقي أمّتنا، وتابعو الأمم مثل تابعي هذه الأمّة.
+= It is reported from al-Ḥasan, may Allah be pleased with him: "The foremost of the (earlier) nations are more numerous than the foremost of our community, and the followers of the (earlier) nations are equal to the followers of this community."
 > وثلة: خبر مبتدإ محذوف، أى: هم ثلة مَوْضُونَةٍ مرمولة بالذهب، مشبكة بالدرّ والياقوت، قد دوخل بعضها في بعض كما توضن حلق الدرع.
-
+= {A thulla} is the predicate of an omitted subject, meaning: they are a host. {Woven} (mawḍūna): inlaid with gold and latticed with pearls and rubies, one part interwoven with another as the rings of a coat of mail are plaited.
 > قال الأعشى:
-
+= Al-Aʿshā said:
 > ومن نسج داود موضونة
-
+= "and of the weaving of David, closely plaited (mawḍūna)."
 > وقيل: متواصلة، أدنى بعضها من بعض. مُتَّكِئِينَ حال من الضمير في على، وهو العامل فيها، أى: استقرّوا عليها متكئين مُتَقابِلِينَ لا ينظر بعضهم في أقفاء بعض.
+= It has also been said: joined together, one placed close to another. {Reclining} is a circumstantial qualifier (ḥāl) of the pronoun in {on}, which is what governs it, meaning: they settle upon them reclining. {Facing one another}: none of them looks at the back of another's neck.
 > وصفوا بحسن العشرة وتهذيب الأخلاق والآداب مُخَلَّدُونَ مبقون أبدا على شكل الولدان وحدّ الوصافة، لا يتحوّلون عنه. وقيل: مقرّطون، والخلدة: القرط.
+= They are described as having excellent companionship and refined character and manners. {Made immortal} (mukhalladūn): kept forever in the form of youths and at the age of young servants, never changing from it. It has also been said: wearing earrings, khilda being an earring.
 > وقيل: هم أولاد أهل الدنيا: لم تكن لهم حسنات فيثابوا عليها، ولا سيئات فيعاقبوا عليها. روى عن على رضى الله عنه وعن الحسن.
-
+= It has also been said: they are the children of the people of this world, who had no good deeds to be rewarded for and no bad deeds to be punished for. This is reported from ʿAlī, may Allah be pleased with him, and from al-Ḥasan.
 > وفي الحديث: «أولاد الكفار خدّام أهل الجنة» . الأكواب: أوان بلا عرى وخراطيم، والأباريق، ذوات الخراطيم لا يُصَدَّعُونَ عَنْها أى بسببها، وحقيقته: لا يصدر صداعهم عنها. أو لا يفرّقون عنها.
+= And in the ḥadīth: "The children of the unbelievers are the servants of the people of Paradise." Akwāb are vessels without handles or spouts, and abārīq are those with spouts. {They will get no headache from it} (lā yuṣaddaʿūna ʿanhā), meaning because of it; its literal sense is: their headache does not issue from it. Or: they will not be separated from it.
 > وقرأ مجاهد: لا يصدعون، بمعنى: لا يتصدعون لا يتفرقون، كقوله يَوْمَئِذٍ يَصَّدَّعُونَ ويصدعون، أى: لا يصدع بعضهم بعضا، لا يفرّقونهم يَتَخَيَّرُونَ يأخذون خيره وأفضله يَشْتَهُونَ يتمنون. وقرئ: ولحوم طير. قرئ: وحور عين، بالرفع على: وفيها حور عين، كبيت الكتاب:
-
+= Mujāhid read "lā yaṣṣaddaʿūna", meaning: they will not split up or disperse, like His saying {That Day they will be divided} [al-Rūm 30:43]. It was also read "yuṣaddiʿūna", meaning: none of them splits off another, they do not separate them. {(Of what) they choose}: they take the best and finest of it. {(Of what) they desire}: they wish for. It was also read "and the meats of birds". It was read {and fair ones with lovely eyes} (wa-ḥūrun ʿīnun) in the nominative, on the sense "and in it are ḥūr ʿīn", like the verse in the Book (of Sībawayh):
 > إلّا رواكد جمرهنّ هباء ... ومشجّج.......... ..
-
+= "Except for hearthstones whose embers are fine dust ... and a tent peg with its head split .........."
 > أو للعطف على ولدان، وبالجر: عطفا على جنات النعيم، كأنه قال: هم في جنات النعيم، وفاكهة ولحم وحور.
+= Or it is by conjunction with "youths". In the genitive it is by conjunction with "the Gardens of Bliss", as though He said: they are in the Gardens of Bliss, and fruit and meat and ḥūr;
 > أو على أكواب، لأن معنى يَطُوفُ عَلَيْهِمْ وِلْدانٌ مُخَلَّدُونَ بِأَكْوابٍ ينعمون بأكواب، وبالنصب على: ويؤتون حورا جَزاءً مفعول له، أى: يفعل بهم ذلك كله جزاء بأعمالهم سَلاماً سَلاماً إما بدل من قِيلًا بدليل قوله لا يَسْمَعُونَ فِيها لَغْواً إِلَّا سَلاماً وإما مفعول به لقيلا، بمعنى: لا يسمعون فيها إلا أن يقولوا سلاما سلاما. والمعنى:
-
+= or with "cups", because the meaning of {there circulate among them immortal youths with cups} is: they are given the delight of cups. In the accusative it is on the sense "and they are given ḥūr". {As a recompense} is an accusative of purpose (mafʿūl lahu), meaning: all this is done for them as a recompense for their deeds. {"Peace, peace"} (salāman salāman) is either a substitute for {a saying} (qīlan), as shown by His saying {They will not hear therein any idle talk, only "Peace"} [Maryam 19:62], or it is the object of qīlan, meaning: they will not hear therein anything except that they say "Peace, peace". The meaning is
 > أنهم يفشون السلام بينهم، فيسلمون سلاما بعد سلام. وقرئ سلام سلام، على الحكاية.
+= that they spread the greeting of peace among themselves, greeting with one "peace" after another. It was also read "salāmun salāmun", as direct quotation.
+~ The foremost are those who were first and most sincere in answering Allah, and the repetition "the foremost are the foremost" means they are the ones whose renown is already known. A thulla is a large host; the many foremost of earlier times are the past nations, and the few later ones are Muḥammad's community, though some read both as within this community. Al-Zamakhsharī rejects the report that the verse about the later "host" abrogated "a few", since the two concern different groups and factual statements cannot be abrogated. He then explains the woven couches, the immortal youths, the drink that causes no headache, and the various readings and grammar of the ḥūr, and of "peace, peace".
 
 ### 27,28,29,30,31,32,33,34,35,36,37,38,39,40
 > السدر: شجر النبق. والمخضود: الذي لا شوك له، كأنما خضد شوكه . وعن مجاهد:
-
+= Sidr is the nabq (lote) tree, and makhḍūd is that which has no thorns, as though its thorns had been cut off. From Mujāhid:
 > الموقر الذي تثنى أغصانه كثرة حمله، من خضد الغصن إذا ثناء وهو رطب. والطلح: شجر الموز. وقيل: هو شجر أم غيلان، وله نوار كثير طيب الرائحة. وعن السدى: شجر يشبه طلح الدنيا، ولكن له ثمر أحلى من العسل.
+= (it is) the laden one whose branches bend from the abundance of its fruit, from "khaḍada the branch", when one bends it while it is moist. Ṭalḥ is the banana tree. It has also been said: it is the umm ghaylān (acacia) tree, which has abundant, sweet-smelling blossom. From al-Suddī: a tree resembling the ṭalḥ of this world, but with fruit sweeter than honey.
 > وعن على رضى الله عنه أنه قرأ: وطلع، وما شأن الطلح، وقرأ قوله لَها طَلْعٌ نَضِيدٌ فقيل له: أو نحوّلها؟ فقال: آي القرآن لا تهاج اليوم ولا تحوّل. وعن ابن عباس نحوه.
+= It is reported from ʿAlī, may Allah be pleased with him, that he read "wa-ṭalʿ" (spathes), saying: "What has ṭalḥ to do with it?", and he recited His saying {having spathes ranged in layers} [Qāf 50:10]. He was asked: "Shall we change it then?" He said: "The verses of the Qur'an are not to be disturbed today, nor changed." Something similar is reported from Ibn ʿAbbās.
 > والمنضود: الذي نضد بالحمل من أسفله إلى أعلاه، فليست له ساق بارزة وَظِلٍّ مَمْدُودٍ ممتدّ منبسط لا يتقلص، كظلّ ما بين طلوع الفجر وطلوع الشمس مَسْكُوبٍ يسكب لهم أين شاءوا وكيف شاءوا لا يتعنون فيه. وقيل: دائم الجرية لا ينقطع.
+= Manḍūd is that which is piled with fruit from bottom to top, so that it has no bare trunk showing. {And extended shade}: stretching, spread out, not shrinking, like the shade between the break of dawn and sunrise. {Poured out} (maskūb): poured for them wherever and however they wish, with no toil on their part. It has also been said: flowing constantly without interruption.
 > وقيل: مصبوب يجرى على الأرض في غير أخدود لا مَقْطُوعَةٍ هي دائمة لا تنقطع في بعض الأوقات كفواكه الدنيا وَلا مَمْنُوعَةٍ لا تمنع عن متناولها بوجه، ولا يحظر عليها كما يحظر على بساتين الدنيا.
+= It has also been said: poured so that it runs on the ground without a channel. {Not cut off}: it is perpetual, not ceasing at certain times like the fruits of this world. {Nor forbidden}: it is not withheld in any way from the one who takes it, nor fenced off as the orchards of this world are fenced off.
 > وقرئ: وفاكهة كثيرة، بالرفع على: وهناك فاكهة، كقوله: وحور عين وَفُرُشٍ جمع فراش. وقرئ: وفرش، بالتخفيف مَرْفُوعَةٍ نضدت حتى ارتفعت. أو مرفوعة على الأسرة.
-
+= It was also read "and abundant fruit" in the nominative, on the sense "and there is fruit there", like His saying {and fair ones with lovely eyes}. {And couches} (furush) is the plural of firāsh; it was also read "fursh", with the lighter form. {Raised}: piled up until they are high, or raised on the couches (sarīr).
 > وقيل: هي النساء، لأن المرأة يكنى عنها بالفراش مرفوعة على الأرائك.
+= It has also been said that they are the women, because a woman is referred to metonymically as a firāsh (bed), "raised" upon the couches.
 > قال الله تعالى هُمْ وَأَزْواجُهُمْ فِي ظِلالٍ عَلَى الْأَرائِكِ مُتَّكِؤُنَ، ويدل عليه قوله تعالى إِنَّا أَنْشَأْناهُنَّ إِنْشاءً وعلى التفسير الأول أضمر لهنّ، لأنّ ذكر الفرش وهي المضاجع دلّ عليهن أَنْشَأْناهُنَّ إِنْشاءً أى ابتدأنا خلقهن ابتداء جديدا من غير ولادة، فإما أن يراد. اللاتي ابتدئ إنشاؤهن، أو اللاتي أعيد إنشاؤهن. وعن رسول الله ﷺ . أنّ أمّ سلمة رضى الله عنها سألته عن قوله الله تعالى.
+= Allah, Exalted is He, said: {They and their spouses are in shade, reclining on couches} [Yā Sīn 36:56]. This is indicated by His saying, Exalted is He, {Indeed, We have produced them as a new creation}. On the first interpretation, the pronoun "them" (feminine) refers to something implied, since the mention of the beds, which are places of lying, points to them. {We have produced them anew}: We have begun their creation as a fresh beginning without birth; what is meant is either those whose creation was originated, or those whose creation was repeated. It is reported from the Messenger of Allah ﷺ that Umm Salama, may Allah be pleased with her, asked him about the words of Allah, Exalted is He,
 > إِنَّا أَنْشَأْناهُنَّ فقال: يا أم سلمة هنّ اللواتي قبضن في دار الدنيا عجائز شمطاء رمصاء ، جعلهنّ الله بعد الكبر» أَتْراباً على ميلاد واحد في الاستواء ، كلما أتاهنّ أزواجهنّ وجدوهنّ أبكارا، فلما سمعت عائشة رضى الله عنها ذلك من رسول الله ﷺ قالت: وأوجعاه فقال رسول الله ﷺ: ليس هناك وجع.
+= {Indeed, We have produced them}, and he said: "O Umm Salama, they are the ones who were taken in the abode of this world as old women, grey-haired and bleary-eyed; Allah made them, after old age, {of equal age}, born at one time, equal in age; whenever their husbands come to them, they find them virgins." When ʿĀʾisha, may Allah be pleased with her, heard that from the Messenger of Allah ﷺ, she said: "Oh, the pain!" The Messenger of Allah ﷺ said: "There is no pain there."
 > وقالت عجوز لرسول الله ﷺ: ادع الله أن يدخلني الجنة، لقال: إنّ الجنة لا تدخلها العجائز، فولت وهي تبكى، فقال عليه الصلاة السلام: «أخبروها أنها ليست يومئذ بعجوز» وقرأ الآية عُرُباً وقرئ: عربا، بالتخفيف جمع عروب وهي المتحببة إلى زوجها الحسنة التبعل أَتْراباً مستويات في السن بنات ثلاث وثلاثين، وأزواجهنّ أيضا كذلك.
+= An old woman said to the Messenger of Allah ﷺ: "Pray to Allah to admit me into Paradise." He said: "Old women do not enter Paradise." She turned away weeping, so he, blessing and peace be upon him, said: "Tell her that on that day she will not be an old woman," and he recited the verse. {Loving} (ʿuruban), also read "ʿurban" with the lighter form, is the plural of ʿarūb, a woman who is affectionate to her husband and a good wife. {Of equal age} (atrāb): equal in age, thirty-three years old, and their husbands likewise.
 > وعن رسول الله ﷺ: يدخل أهل الجنة الجنة جردا مردا بيضا جعادا مكحلين أبناء ثلاث وثلاثين» واللام في لِأَصْحابِ الْيَمِينِ من صلة أنشأنا وجعلنا.
+= It is reported from the Messenger of Allah ﷺ: "The people of Paradise will enter Paradise hairless, beardless, fair, curly-haired, with eyes lined with kohl, aged thirty-three." The lām in {for the companions of the right} is connected with "We produced" and "We made".
+~ The thornless lote, the piled ṭalḥ (banana or acacia), the long shade, the flowing water and the fruit that is never cut off or forbidden describe the reward of the companions of the right. The raised couches are either literal beds or a figure for women, whom Allah creates anew; reports say that old women of this world are remade as young, loving virgins of equal age, about thirty-three, like their husbands. Al-Zamakhsharī also records ʿAlī's reading "ṭalʿ" and his refusal to change the established text.
 
 ### 41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56
 > فِي سَمُومٍ في حر نار ينفذ في المسام وَحَمِيمٍ وماء حار متناه في الحرارة وَظِلٍّ مِنْ يَحْمُومٍ من دخان أسود بهيم لا بارِدٍ وَلا كَرِيمٍ نفى لصفتى الظل عنه، يريد: أنه ظل، ولكن لا كسائر الظلال: سماه ظلا، ثم نفى عنه برد الظل وروحه ونفعه لمن يأوى إليه من أذى الحر وذلك كرمه ليمحق ما في مدلول الظل من الاسترواح إليه.
+= {In a scorching wind} (samūm): in the heat of a fire that penetrates the pores. {And boiling water} (ḥamīm): water that is hot to the utmost degree. {And a shade of black smoke} (yaḥmūm): of pitch-black smoke. {Neither cool nor beneficial (karīm)} denies it the two qualities of shade. He means that it is a shade, but not like other shades: He called it a shade, then denied it the coolness of shade, its refreshment and its benefit to one who takes refuge in it from the harm of the heat, which is its nobility (karam), in order to wipe out the sense of seeking comfort that is implied by the word "shade".
 > والمعنى أنه ظل حارّ ضارّ إلا أنّ للنفي في نحو هذا شأنا ليس للإثبات.
+= The meaning is that it is a hot, harmful shade; except that negation in such cases has a force that affirmation does not.
 > وفيه تهكم بأصحاب الشأمة، وأنهم لا يستأهلون الظل البارد الكريم الذي هو لأضدادهم في الجنة.
+= It also contains mockery of the companions of the left, and (implies) that they do not deserve the cool and noble shade that belongs to their opposites in Paradise.
 > وقرئ: لا بارد ولا كريم بالرفع، أى: لا هو كذلك والْحِنْثِ الذنب العظيم.
+= It was also read "lā bāridun wa-lā karīmun" in the nominative, meaning: it is neither of these. Ḥinth is grave sin.
 > ومنه قولهم: بلغ الغلام الحنث، أى: الحلم ووقت المؤاخذة بالمآثم.
-
+= From it is their saying "the boy has reached the ḥinth", that is, puberty and the time of being held to account for sins.
 > ومنه: حنث في يمينه، خلاف: برّ فيها. ويقال: تحنث إذا تأثم وتحرج أَوَآباؤُنَا دخلت همزة الاستفهام على حرف العطف.
+= From it also is "ḥanitha in his oath", the opposite of being true to it. One says taḥannatha when someone shuns sin and keeps clear of it. {Or our forefathers?}: the interrogative hamza is placed before the conjunction.
 > فإن قلت: كيف حسن العطف على المضمر في لَمَبْعُوثُونَ من غير تأكيد بنحن؟
+= If you say: how is it good to join onto the implied pronoun in {will we be resurrected} without the emphatic "we" (naḥnu)?
 > قلت: حسن للفاصل الذي هو الهمزة، كما حسن في قوله تعالى ما أَشْرَكْنا وَلا آباؤُنا لفصل لا المؤكدة النفي. وقرئ: أو آباؤنا.
+= I say: it is good because of the separating element, which is the hamza, just as it is good in His saying, Exalted is He, {we would not have associated (partners), nor our forefathers} [al-Anʿām 6:148], because of the separation by the lā that emphasises the negation. It was also read "aw ābāʾunā" (or our forefathers).
 > وقرئ: لمجمعون إِلى مِيقاتِ يَوْمٍ مَعْلُومٍ إلى ما وقتت به الدنيا من يوم معلوم، والإضافة بمعنى من، كخاتم فضة. والميقات:
-
+= It was also read "la-mujmaʿūna". {To the appointed time of a known Day}: to that by which this world has been given its term, namely a known day. The annexation carries the sense of "from", as in "a ring of silver". Mīqāt
 > ما وقت به الشيء، أى: حدّ. ومنه مواقيت الإحرام: وهي الحدود التي لا يتجاوزها من يريد دخول مكة إلا محرما أَيُّهَا الضَّالُّونَ عن الهدى الْمُكَذِّبُونَ بالبعث، وهم أهل مكة ومن في مثل حالهم مِنْ شَجَرٍ مِنْ زَقُّومٍ من الأولى لابتداء الغاية، والثانية لبيان الشجر وتفسيره.
+= is that by which a thing is given a time, that is, a limit. From it are the mawāqīt of iḥrām, which are the boundaries that no one intending to enter Mecca may pass except in iḥrām. {O you who are astray} from guidance, {who deny} the resurrection; these are the people of Mecca and those in a like condition. {From trees of zaqqūm}: the first "from" marks the starting point, and the second clarifies and explains the trees.
 > وأنث ضمير الشجر على المعنى، وذكره على اللفظ في قوله مِنْهَا وعَلَيْهِ ومن قرأ مِنْ شَجَرٍ مِنْ زَقُّومٍ فقد جعل الضميرين للشجرة، وإنما ذكر الثاني على تأويل الزقوم، لأنه تفسيرها وهي في معناه شُرْبَ الْهِيمِ قرئ بالحركات الثلاث، فالفتح والضم: مصدران.
-
+= He made the pronoun referring to the trees feminine according to the meaning, and masculine according to the wording in His saying {from it} and {on it}. Whoever read "from a tree of zaqqūm" has made both pronouns refer to the tree; the second is masculine only by interpreting it as zaqqūm, because zaqqūm explains it and it is the same in meaning. {The drinking of thirst-crazed camels} (shurb al-hīm): it has been read with all three vowels on the shīn. With fatḥa and ḍamma they are verbal nouns.
 > وعن جعفر الصادق رضى الله عنه، أيام أكل وشرب، بفتح الشين. وأما المكسور فبمعنى المشروب، أى: ما يشربه الهيم وهي الإبل التي بها الهيام، وهو داء تشرب منه فلا تروى:
-
+= From Jaʿfar al-Ṣādiq, may Allah be pleased with him: "days of eating and drinking (sharb)", with a fatḥa on the shīn. The form with kasra means "what is drunk", that is, what the hīm drink. These are camels suffering from huyām, a disease from which they drink without their thirst being quenched.
 > جمع أهيم وهيماء. قال ذو الرمّة: فأصبحت كالهيماء لا الماء مبرد ... صداها ولا يقضى عليها هيامها
-
+= It is the plural of ahyam and haymāʾ. Dhū al-Rumma said: "So I became like the thirst-crazed she-camel: no water cools ... her burning thirst, nor does her craving put an end to her."
 > وقيل الهيم: الرمال. ووجهه أن يكون جمع الهيام بفتح الهاء وهو الرمل الذي لا يتماسك، جمع على فعل كسحاب وسحب، ثم خفف وفعل به ما فعل بجمع أبيض.
+= It has also been said that the hīm are sands. The explanation is that it is the plural of hayām, with fatḥa on the hāʾ, which is loose sand that does not hold together. It was pluralised on the pattern fuʿul, like saḥāb and suḥub, then lightened, and treated as the plural of abyaḍ (white) was treated.
 > والمعنى: أنه يسلط عليهم من الجوع ما يضطرّهم إلى أكل الزقوم الذي هو كالمهل، فإذا ملؤوا منه البطون يسلط عليهم من العطش ما يضطرّهم إلى شرب الحميم الذي يقطع أمعاءهم، فيشربونه شرب الهيم.
+= The meaning is: hunger will be set upon them that forces them to eat the zaqqūm, which is like molten metal; then, when they have filled their bellies with it, thirst will be set upon them that forces them to drink the boiling water that cuts up their bowels, and they will drink it as thirst-crazed camels drink.
 > فإن قلت: كيف صحّ عطف الشاربين على الشاربين، وهما لذوات متفقة، وصفتان متفقتان، فكان عطفا للشيء على نفسه؟
+= If you say: how is it correct to join "drinkers" to "drinkers", when they refer to the same persons and the two descriptions are the same, so that a thing is being joined to itself?
 > قلت: ليسنا بمتفقتين، من حيث إنّ كونهم شاربين للحميم على ما هو عليه: من تناهى الحرارة وقطع الأمعاء: أمر عجيب، وشربهم له على ذلك كما تشرب الهيم الماء:
-
+= I say: they are not the same, in that their being drinkers of boiling water, given what it is (extreme heat and the cutting of the bowels), is an amazing thing; and their drinking it in that state as thirst-crazed camels drink water
 > أمر عجيب أيضا، فكانتا صفتين مختلفتين. النزل: الرزق الذي يعدّ للنازل تكرما له.
+= is also an amazing thing. So they are two different descriptions. Nuzul is the provision prepared for a guest in his honour.
 > وفيه تهكم، كما في قوله تعالى فَبَشِّرْهُمْ بِعَذابٍ أَلِيمٍ وكقول أبى الشعر الضبي.
-
+= It contains mockery, as in His saying, Exalted is He, {So give them tidings of a painful punishment} [Āl ʿImrān 3:21], and as in the line of Abū al-Shiʿr al-Ḍabbī:
 > وكنّا إذا الجبّار بالجيش ضافنا ... جعلنا القنا والموهفات له نزلا
-
+= "When the tyrant came to us as a guest with an army ... we made lances and sharp swords his welcoming fare."
 > وقرئ: نزلهم بالتخفيف.
+= It was also read "nuzluhum", with the lighter form.
+~ The companions of the left are in scorching wind, boiling water and a shade of black smoke that is neither cool nor kindly, a mocking "shade" that offers none of the comfort of shade. Their great sin is denial of the resurrection, and al-Zamakhsharī explains the grammar of their question about their forefathers, the word mīqāt and the pronouns for the zaqqūm tree. Hunger drives them to eat it and thirst then drives them to gulp boiling water like diseased camels that cannot be satisfied (or like loose sand). Calling this their "hospitality" is pointed irony.
 
 ### 57,58,59,60,61,62
 > فَلَوْلا تُصَدِّقُونَ تحضيض على التصديق: إما بالخلق لأنهم وإن كانوا مصدّقين به، إلا أنهم لما كان مذهبهم خلاف ما يقتضيه التصديق، فكأنهم مكذبون به.
+= {So why do you not believe?} is an urging to believe: either in the creation, because although they affirm it, since their position is contrary to what that affirmation requires, it is as though they deny it;
 > وإما بالبعث، لأنّ من خلق أولا لم يمتنع عليه أن يخلق ثانيا ما تُمْنُونَ ما تمنونه، أى: تقذفونه في الأرحام من النطف. وقرأ أبو السمال بفتح التاء، يقال: أمنى النطفة ومناها. قال الله تعالى مِنْ نُطْفَةٍ إِذا تُمْنى.
+= or in the resurrection, because He who created the first time is not prevented from creating a second time. {(That) which you emit} (tumnūn): that which you discharge, that is, the drops of fluid you cast into the wombs. Abū al-Sammāl read it with a fatḥa on the tāʾ; one says amnā and manā of the drop. Allah, Exalted is He, said: {from a drop when it is emitted} [al-Najm 53:46].
 > تَخْلُقُونَهُ تقدرونه وتصوّرونه قَدَّرْنا بَيْنَكُمُ الْمَوْتَ تقديرا وقسمناه عليكم قسمة الرزق على اختلاف وتفاوت كما تقتضيه مشيئتنا، فاختلفت أعماركم من قصير وطويل ومتوسط.
-
+= {(Is it you) who create it?}: who determine it and form it. {We have decreed death among you} with a decree, and apportioned it to you as sustenance is apportioned, with difference and disparity as Our will requires, so that your lifespans differ between short, long and middling.
 > وقرئ: قدرنا بالتخفيف. سبقته على الشيء: إذا أعجزته عنه وغلبته عليه ولم تمكنه منه، فمعنى قوله وَما نَحْنُ بِمَسْبُوقِينَ عَلى أَنْ نُبَدِّلَ أَمْثالَكُمْ أنا قادرون على ذلك لا تغلبوننا عليه، وأمثالكم جمع مثل: أى على أن نبدل منكم ومكانكم أشباهكم من الخلق، وعلى أن نُنْشِئَكُمْ
-
+= It was also read "qadarnā", with the lighter form. "I outstripped him to a thing" is said when you render him unable to reach it, overpower him for it and do not let him get hold of it. So the meaning of His saying {and We are not to be outstripped, in replacing your likes} is: We are able to do that and you cannot overpower Us in it. Amthāl is the plural of mithl, that is: (able) to substitute, from among you and in your place, others like you from among creation; and to {produce you}
 > في خلق لا تعلمونها وما عهدتم بمثلها، يعنى: أنا نقدر على الأمرين جميعا: على خلق ما يماثلكم، وما لا يماثلكم، فكيف نعجز عن إعادتكم. ويجوز أن يكون أَمْثالَكُمْ
-
+= in a form of creation that you do not know and the like of which you have not experienced. He means: We are able to do both things, to create what resembles you and what does not resemble you, so how could We be unable to bring you back? It is also possible that amthāl
 > جمع مثل، أى: على أن نبدل ونغير صفاتكم التي أنتم عليها في خلقكم وأخلاقكم، وننشئكم في صفات لا تعلمونها.
-
+= is the plural of mathal (description), that is: (able) to change and alter your qualities in your physical makeup and your characters, and to produce you with qualities that you do not know.
 > قرئ النشأة والنشاءة. وفي هذا دليل على صحة القياس حيث جهّلهم في ترك قياس النشأة الأخرى على الأولى.
+= It was read "al-nashʾa" and "al-nashāʾa". In this is evidence for the validity of analogical reasoning (qiyās), since He charged them with ignorance for failing to draw an analogy from the first creation to the other creation.
+~ Allah urges the deniers to believe: the One who created them from a drop can recreate them. He has apportioned death and differing lifespans, and nothing can stop Him from replacing people with others like them or reshaping them into forms they do not know. Al-Zamakhsharī takes the rebuke for not inferring the second creation from the first as support for analogical reasoning.
 
 ### 63,64,65,66,67
 > أَفَرَأَيْتُمْ ما تَحْرُثُونَ من الطعام، أى: تبذرون حبه وتعملون في أرضه أَأَنْتُمْ تَزْرَعُونَهُ تنبتونه وتردونه نباتا، يرف وينمى إلى أن يبلغ الغاية. وعن رسول الله ﷺ:
-
+= {Have you seen what you sow (taḥruthūn)?} of food, meaning: you scatter its seed and work its soil. {Is it you who make it grow?}: do you make it sprout and turn it into a plant that flourishes and grows until it reaches its full extent? It is reported from the Messenger of Allah ﷺ:
 > «لا يقولن أحدكم: زرعت، وليقل: حرثت» قال أبو هريرة: أرأيتم إلى قوله: أَفَرَأَيْتُمْ ... الآية.
+= "Let none of you say 'I grew (zaraʿtu)', but let him say 'I tilled (ḥarathtu)'." Abū Hurayra said: "Have you not seen His saying: {Have you seen ...} the verse."
 > والحطام: من حطم، كالفتات والجذاذ من فت وجذ: وهو ما صار هشيما وتحطم فَظَلْتُمْ وقرئ بالكسر. وفظللتم على الأصل تَفَكَّهُونَ تعجبون. وعن الحسن رضى الله عنه: تندمون على تعبكم فيه وإنفاقكم عليه. أو على ما اقترفتم من المعاصي التي أصبتم يذلك من أجلها. وقرئ: تفكنون.
+= Ḥuṭām is from ḥaṭama, like futāt and judhādh from fatta and jadhdha: it is that which has become dry chaff and broken up. {And you would remain}: it was also read with a kasra (ẓiltum), and "ẓaliltum" according to the original form. {Wondering} (tafakkahūn): you would be astonished. From al-Ḥasan, may Allah be pleased with him: you would feel regret for your toil on it and your spending on it, or for the sins you committed because of which you were afflicted with this. It was also read "tafakkanūn".
 > ومنه الحديث «مثل العالم كمثل الحمة يأتيها البعداء ويتركها القرباء فبيناهم إذ غار ماؤها فانتفع بها قوم وبقي قوم يتفكنون» أى:
-
+= From it is the ḥadīth: "The likeness of the scholar is that of a hot spring to which those far away come while those nearby neglect it. Then while they are thus, its water sinks, after some people have benefited from it and others remain regretting (yatafakkanūn)," that is,
 > يتندمون إِنَّا لَمُغْرَمُونَ لملزمون غرامة ما أنفقنا. ومهلكون لهلاك رزقنا، من الغرام:
-
+= feeling remorse. {Indeed, we are burdened with debt} (mughramūn): made to bear the loss of what we spent; or: destroyed through the destruction of our sustenance, from gharām,
 > وهو الهلاك بَلْ نَحْنُ قوم مَحْرُومُونَ محارفون محدودون، لاحظ لنا ولا بخت لنا، ولو كنا مجدودين، لما جرى علينا هذا. وقرئ: أئنا.
+= which is destruction. {Rather, we} are a people {deprived}: luckless and thwarted, with no share and no fortune; had we been fortunate, this would not have happened to us. It was also read "a-innā" (are we indeed?).
+~ People sow and till, but only Allah makes the seed grow, which is why a report says to say "I tilled", not "I grew". He could turn the crop into dry chaff, leaving them astonished or regretful, lamenting that they are saddled with loss, or destroyed, and utterly unlucky.
 
 ### 68,69,70
 > الْماءَ الَّذِي تَشْرَبُونَ يريد: الماء العذب الصالح للشرب. والْمُزْنِ السحاب: الواحدة مزنة.
+= {The water that you drink}: He means sweet water fit for drinking. Muzn is cloud; the singular is muzna.
 > وقيل: هو السحاب الأبيض خاصة، وهو أعذب ماء أُجاجاً ملحا زعاقا لا يقدر على شربه.
+= It has also been said that it is white cloud in particular, which has the sweetest water. {Bitter} (ujāj): salty and harsh, which one cannot drink.
 > فإن قلت: لم أدخلت اللام على جواب لَوْ في قوله لَجَعَلْناهُ حُطاماً ونزعت منه هاهنا؟
+= If you say: why was the lām attached to the apodosis of law in His saying {We could have made it dry chaff} but removed from it here?
 > قلت: إنّ «لو» لما كانت داخلة على جملتين معلقة ثانيتهما بالأولى تعلق الجزاء بالشرط، ولم تكن مخلصة للشرط كإن ولا عاملة مثلها، وإنما سرى فيها معنى الشرط اتفاقا من حيث إفادتها في مضمونى جملتيها أنّ الثاني امتنع لامتناع الأوّل: افتقرت في جوابها إلى ما ينصب علما على هذا التعلق، فزيدت هذه اللام لتكون علما على ذلك، فإذا حذفت بعد ما صارت علما مشهورا مكانه، فلأن الشيء إذا علم وشهر موقعه وصار مألوفا ومأنوسا به: لم يبال بإسقاطه عن اللفظ، استغناء بمعرفة السامع.
+= I say: law is used with two clauses, the second of which depends on the first as the apodosis depends on the condition. Yet it is not purely a conditional particle like in, nor does it govern grammatically as in does; the sense of condition entered it only incidentally, in that it indicates, regarding the contents of its two clauses, that the second did not happen because the first did not happen. So it needed in its apodosis something to stand as a sign of this dependence, and this lām was added to be a sign of it. Then, if it is omitted after it has become a well-known sign in its place, that is because when a thing is known, its position is well recognised and it has become familiar, one does not mind dropping it from the wording, relying on the listener's knowledge.
 > ألا ترى إلى ما يحكى عن رؤبة أنه كان يقول: خير، لمن قال له: كيف أصبحت؟ فحذف الجار لعلم كل أحد بمكانه. وتساوى حالى حذفه وإثباته لشهرة أمره. وناهيك بقول أوس:
-
+= Do you not see what is told of Ruʾba, that he used to say "khayrin" (in good state) to someone who asked him "How are you this morning?", dropping the preposition because everyone knows where it belongs? Its omission and its retention are equal because it is so well known. It is enough for you (to consider) the words of Aws:
 > حتى إذا الكلّاب قال لها ... كاليوم مطلوبا ولا طلبا وحذفه «لم أر» فإذن حذفها اختصار لفظي وهي ثابتة في المعنى، فاستوى الموضعان بلا فرق بينهما، على أن تقدّم ذكرها والمسافة قصيرة مغن عن ذكرها ثانية ونائب عنه.
+= "Until, when the handler of the hounds said to them ... 'Like today, one sought, and no seeking!'" He omitted "I have not seen". So its omission is a verbal abbreviation while it remains present in the meaning; thus the two places are equal with no difference between them, especially since its prior mention at a short distance makes mentioning it a second time unnecessary and stands in its place.
 > ويجوز أن يقال: إنّ هذه اللام مفيدة معنى التوكيد لا محالة، فأدخلت في آية المطعوم دون آية المشروب، للدلالة على أن أمر المطعوم مقدّم على أمر المشروب، وأن الوعيد بفقده أشد وأصعب، من قبل أن المشروب إنما يحتاج إليه تبعا للمطعوم.
+= It may also be said that this lām certainly conveys a sense of emphasis, so it was inserted in the verse about food and not in the verse about drink, to indicate that the matter of food takes precedence over the matter of drink, and that the threat of its loss is more severe and harder, because drink is needed only as a consequence of food.
 > ألا ترى أنك إنما تسقى ضيفك بعد أن تطعمه، ولو عكست قعدت تحت قول أبى العلاء:
-
+= Do you not see that you give your guest a drink only after you have fed him? Were you to reverse it, you would fall under the words of Abū al-ʿAlāʾ:
 > إذا سقيت ضيوف النّاس محضا ... سقوا أضيافهم شبما زلالا
-
+= "When the guests of (other) people are given pure milk to drink ... they give their own guests cold, clear water."
 > وسقى بعض العرب فقال: أنا لا أشرب إلا على ثميلة، ولهذا قدّمت آية المطعوم على آية المشروب.
+= One of the Arabs was offered a drink and said: "I drink only upon something left in the stomach." For this reason the verse about food was placed before the verse about drink.
+~ Allah, not people, sends down sweet drinking water from the clouds, and could make it bitter and undrinkable. Al-Zamakhsharī asks why the emphatic lām appears with the threat to the crops but not to the water: it may have been omitted because it was already understood from the earlier mention, or kept for food to show that food comes before drink and that losing it is the graver threat.
 
 ### 71,72,73,74
 > تُورُونَ تقدحونها وتستخرجونها من الزناد والعرب تقدح بعودين تحك أحدهما على الآخر، ويسمون الأعلى: الزند، والأسفل: الزندة، شبهوهما بالفحل والطروقة شَجَرَتَها التي منها الزناد تَذْكِرَةً تذكيرا لنار جهنم، حيث علقنا بها أسباب المعايش كلها، وعممنا بالحاجة إليها البلوى لتكون حاضرة للناس ينظرون إليها ويذكرون ما أو عدوا به.
+= {(The fire that) you kindle} (tūrūn): you strike and draw it out from fire-sticks. The Arabs kindle fire with two sticks, rubbing one against the other; they call the upper one the zand and the lower the zanda, likening them to the stallion and the mare. {Its tree}: the one from which the fire-sticks come. {A reminder}: a reminder of the fire of Hell, in that We linked to it all the means of livelihood and made the need for it universal, so that it would be present before people, who look at it and remember what they have been threatened with.
 > أو جعلناها تذكرة وأنموذجا من جهنم، لما روى عن رسول الله ﷺ: «ناركم هذه التي يوقد بنو آدم جزء من سبعين جزأ من حرّ جهنم» وَمَتاعاً ومنفعة لِلْمُقْوِينَ للذين ينزلون القواء وهي القفر. أو للذين خلت بطونهم أو مزاودهم من الطعام.
+= Or: We made it a reminder and a sample of Hell, because of what is reported from the Messenger of Allah ﷺ: "This fire of yours that the children of Adam kindle is one part of seventy parts of the heat of Hell." {And a provision}: and a benefit, {for the muqwīn}: for those who stop in the qawāʾ, which is the barren desert; or for those whose bellies or provision bags are empty of food.
 > يقال: أقويت من أيام، أى لم آكل شيئا فَسَبِّحْ بِاسْمِ رَبِّكَ فأحدث التسبيح بذكر اسم ربك، أو أراد بالاسم:
-
+= One says "aqwaytu for some days", meaning I ate nothing. {So glorify the name of your Lord}: so initiate glorification by mentioning the name of your Lord. Or by "name" He meant
 > الذكر، أى: بذكر ربك. والْعَظِيمِ صفة للمضاف أو للمضاف إليه. والمعنى: أنه لما ذكر ما دل على قدرته وإنعامه على عباده قال: فأحدث التسبيح وهو أن يقول: سبحان الله، إمّا تنزيها له عما يقول الظالمون الذين يجحدون وحدانيته ويكفرون نعمته، وإما تعجبا من أمرهم في غمط آلائه وأياديه الظاهرة، وإما شكرا لله على النعم التي عدّها ونبه عليها.
+= the mention, that is: by mentioning your Lord. {The Magnificent} is an adjective of either the annexed noun (the name) or the noun it is annexed to (the Lord). The meaning is: when He had mentioned what indicates His power and His bounty to His servants, He said: so initiate glorification, which is to say "Glory be to Allah", either to declare Him far above what the wrongdoers say, who deny His oneness and are ungrateful for His favour, or out of amazement at their conduct in belittling His evident favours and blessings, or in thanks to Allah for the blessings He enumerated and drew attention to.
+~ The fire that people strike from wood was made by Allah as a reminder of Hell, a small sample of its heat, and a benefit for desert travellers or the hungry. In response to these signs of His power and favour, one is to glorify the name of the magnificent Lord, to declare Him above what deniers say, to express amazement at their ingratitude, or to thank Him.
 
 ### 75,76,77,78,79,80
 > فَلا أُقْسِمُ معناه فأقسم. ولا مزيدة مؤكدة مثلها في قوله لِئَلَّا يَعْلَمَ أَهْلُ الْكِتابِ وقرأ الحسن: فلأقسم.
+= {Then I do swear} (fa-lā uqsimu): its meaning is "so I swear". The lā is extra, for emphasis, like the one in His saying {so that the People of the Book may know} [al-Ḥadīd 57:29]. Al-Ḥasan read "fa-la-uqsimu".
 > ومعناه: فلأنا أقسم: اللام لام الابتداء دخلت على جملة من مبتدإ وخبر، وهي: أنا أقسم، كقولك «لزيد منطلق» ثم حذف المبتدأ، ولا يصح أن نكون اللام لام القسم لأمرين، أحدهما: أن حقها أن يقرن بها النون المؤكدة، والإخلال بها ضعيف قبيح.
+= Its meaning is "so indeed I am one who swears": the lām is the lām of commencement, attached to a sentence of subject and predicate, namely "I swear", like your saying "indeed Zayd is setting off"; then the subject was omitted. It cannot be correct for the lām to be the lām of the oath, for two reasons. The first is that it should then be accompanied by the emphatic nūn, and leaving it out is weak and ugly.
 > والثاني: أن «لأفعلن» في جواب القسم للاستقبال، وفعل القسم يجب أن يكون للحال بِمَواقِعِ النُّجُومِ بمساقطها ومغاربها، لعل لله تعالى في آخر الليل إذا انحطت النجوم إلى المغرب أفعالا مخصوصة عظيمة، أو للملائكة عبادات موصوفة، أو لأنه وقت قيام المتهجدين والمبتهلين إليه من عباده الصالحين، ونزول الرحمة والرضوان عليهم، فلذلك أقسم بمواقعها، واستعظم ذلك بقوله وَإِنَّهُ لَقَسَمٌ لَوْ تَعْلَمُونَ عَظِيمٌ أو أراد بمواقعها: منازلها ومسايرها،
+= The second is that "la-afʿalanna" in the answer to an oath refers to the future, whereas the verb of swearing must refer to the present. {By the falling places of the stars}: where they drop and set. Perhaps Allah, Exalted is He, has at the end of the night, when the stars descend to the west, special and mighty acts, or the angels have particular acts of worship; or it is because that is the time when those of His righteous servants who keep night vigil and implore Him rise, and when mercy and good pleasure descend upon them. That is why He swore by their falling places, and He magnified that with His saying {and indeed it is a mighty oath, if you only knew}. Or by their falling places He meant their stations and courses,
 > وله تعالى في ذلك من الدليل على عظيم القدرة والحكمة ما لا يحيط به الوصف.
-
+= and in that Allah, Exalted is He, has evidence of the greatness of His power and wisdom that no description can encompass.
 > وقوله وَإِنَّهُ لَقَسَمٌ لَوْ تَعْلَمُونَ عَظِيمٌ اعتراض في اعتراض، لأنه اعترض به بين المقسم والمقسم عليه، وهو قوله إِنَّهُ لَقُرْآنٌ كَرِيمٌ واعترض ب لَوْ تَعْلَمُونَ بين الموصوف وصفته.
-
+= His saying {and indeed it is a mighty oath, if you only knew} is a parenthesis within a parenthesis, because it is inserted between the oath and what is sworn to, which is His saying {indeed it is a noble Qur'an}; and {if you only knew} is inserted between the noun described and its adjective.
 > وقيل: مواقع النجوم: أوقات وقوع نجوم القرآن، أى: أوقات نزولها كريم حسن مرضى في جنسه من الكتب. أو نفاع جم المنافع.
+= It has also been said that the falling places of the stars are the times when the instalments (nujūm) of the Qur'an came down, that is, the times of its revelation. {Noble} (karīm): excellent and pleasing among books of its kind; or highly beneficial, rich in benefits;
 > أو كريم على الله فِي كِتابٍ مَكْنُونٍ مصون من غير المقربين من الملائكة، لا يطلع عليه من سواهم، وهم المطهرون من جميع الأدناس أدناس الذنوب وما سواها: إن جعلت الجملة صفه لكتاب مكنون وهو اللوح.
+= or noble in the sight of Allah. {In a hidden Book}: guarded from all but the angels brought near, so that none but they has sight of it; and they are the ones purified from all defilements, the defilements of sins and others, if you take the sentence (none touches it but the purified) to be an adjective of "a hidden Book", which is the Tablet.
 > وإن جعلتها صفة للقرآن، فالمعنى لا ينبغي أن يمسه إلا من هو على الطهارة من الناس، يعنى مس المكتوب منه.
+= If you take it to be an adjective of the Qur'an, then the meaning is that no people should touch it except one who is in a state of purity, meaning touching what is written of it.
 > ومن الناس من حمله على القراءة أيضا، وعن ابن عمر أحب إلىّ أن لا يقرأ إلا وهو طاهر، وعن ابن عباس في رواية أنه كان يبيح القراءة للجنب، ونحوه قول رسول الله ﷺ: «المسلم أخو المسلم لا يظلمه ولا يسلمه» أى لا ينبغي له أن يظلمه أو يسلمه.
-
+= Some people applied it to recitation as well. From Ibn ʿUmar: "I prefer that one not recite it except while pure." From Ibn ʿAbbās, according to one report, that he permitted recitation for one in a state of major ritual impurity. Similar (in form) is the saying of the Messenger of Allah ﷺ: "The Muslim is the brother of the Muslim; he does not wrong him or forsake him," that is, he ought not to wrong him or forsake him.
 > وقرئ: المتطهرون، والمطهرون بالإدغام. والمطهرون، من اطهره بمعنى طهره.
+= It was also read "al-mutaṭahhirūn", and "al-muṭṭahhirūn" with assimilation, and "al-muṭahharūn", from aṭharahu in the sense of ṭahharahu (to purify him).
 > والمطهرون بمعنى: يطهرون أنفسهم أو غيرهم بالاستغفار لهم والوحى الذي ينزلونه تَنْزِيلٌ صفة رابعة للقرآن، اى: منزل من رب العالمين.
+= "Al-muṭṭahhirūn" means those who purify themselves, or others by seeking forgiveness for them and by the revelation that they bring down. {A sending down} is a fourth description of the Qur'an, that is, sent down from the Lord of the worlds.
 > أو وصف بالمصدر، لأنه نزل نجوما من بين سائر كتب الله تعالى، فكأنه في نفسه تنزيل، ولذلك جرى مجرى بعض أسمائه، فقيل: جاء في التنزيل كذا، ونطق به التنزيل. أو هو تنزيل على حذف المبتدإ. وقرئ: تنزيلا، على: نزل تنزيلا،
+= Or it is described by the verbal noun because, among all the Books of Allah, Exalted is He, it was sent down in instalments, so it is as though it were in itself a "sending down". That is why it is treated as one of its names, so that it is said: "such and such has come in the Tanzīl" and "the Tanzīl has stated it". Or it is "it is a sending down", with the subject omitted. It was also read "tanzīlan", on the sense "it was sent down as a sending down".
+~ Al-Zamakhsharī explains "I do swear" as an oath with an emphatic lā, and discusses al-Ḥasan's variant reading. The falling places of the stars may be their settings at the end of the night, their courses, or the times the Qur'an's instalments were revealed. The Qur'an is noble, preserved in a hidden Book; "none touches it but the purified" refers either to the angels and the Tablet, or to a ruling that people should touch the written Qur'an only in a state of purity. Finally, it is a revelation sent down from the Lord of the worlds.
 
 ### 81,82
 > أَفَبِهذَا الْحَدِيثِ يعنى القرآن أَنْتُمْ مُدْهِنُونَ اى: متهاونون به، كمن يدهن في الأمر، أى يلين جانبه ولا يتصلب فيه تهاونا به وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ على حذف المضاف، يعنى: وتجعلون شكر رزقكم التكذيب، أى: وضعتم التكذيب موضع الشكر.
-
+= {Is it then with this discourse}, meaning the Qur'an, {that you are dissemblers} (mudhinūn)? That is: you treat it lightly, like one who is pliant in a matter, meaning he softens his stance and is not firm about it, out of disregard for it. {And you make your provision that you deny} is with omission of an annexed noun, meaning: and you make your thanks for your provision denial, that is, you have put denial in the place of thanks.
 > وقرأ على رضى الله عنه: وتجعلون شكركم أنكم تكذبون. وقيل: هي قراءة رسول الله ﷺ. والمعنى وتجعلون شكركم لنعمة القرآن أنكم تكذبون به. وقيل: نزلت في الأنواء ونسبتهم السقيا إليها.
+= ʿAlī, may Allah be pleased with him, read: "and you make your thanks that you deny". It has been said that this was the reading of the Messenger of Allah ﷺ. The meaning is: and you make your thanks for the blessing of the Qur'an your denying it. It has also been said that it was revealed about the rain stars (anwāʾ) and their attributing rainfall to them.
 > والرزق: المطر، يعنى: وتجعلون شكر ما يرزقكم الله من الغيث أنكم تكذبون بكونه من الله، حيث تنسبونه إلى النجوم. وقرئ: تكذبون وهو قولهم في القرآن: شعر وسحر وافتراء. وفي المطر: وهو من الأنواء، ولأنّ كل مكذب بالحق كاذب.
+= The provision is the rain, meaning: and you make your thanks for the rain that Allah provides you your denial that it is from Allah, in that you attribute it to the stars. It was also read "takdhibūn" (you lie), which refers to their saying about the Qur'an that it is poetry, sorcery and fabrication, and about the rain that it is from the rain stars; and because everyone who denies the truth is a liar.
+~ The disbelievers treat the Qur'an lightly, and instead of giving thanks for their provision they respond with denial: either denying the Qur'an itself, or attributing Allah's rain to the stars.
 
 ### 83,84,85,86,87,88,89,90,91,92,93,94,95,96
 > ترتيب الآية: فلولا ترجعونها إذا بلغت الحلقوم إن كنتم غير مدينين.
+= The order of the verse is: "Why then do you not return it, when it reaches the throat, if you are not to be held to account?"
 > وفَلَوْ لا الثانية مكررة للتوكيد، والضمير في تَرْجِعُونَها للنفس وهي الروح، وفي أَقْرَبُ إِلَيْهِ للمحتضر غَيْرَ مَدِينِينَ غير مربوبين، من دان السلطان الرعية إذا ساسهم.
+= The second {why then not} is repeated for emphasis. The pronoun in {you return it} refers to the soul (nafs), which is the spirit, and that in {nearer to him} refers to the dying person. {Not held in subjection} (ghayr madīnīn): not under a master, from "the ruler dāna his subjects", when he governs them.
 > وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْكُمْ يا أهل الميت بقدرتنا وعلمنا، أو بملائكة الموت.
+= {And We are nearer to him than you}, O family of the dying one, by Our power and knowledge, or by the angels of death.
 > والمعنى: إنكم في جحودكم أفعال الله تعالى وآياته في كل شيء إن أنزل عليكم كتابا معجزا قلتم: سحر وافتراء.
+= The meaning is: in your denial of the acts of Allah, Exalted is He, and His signs in everything: if He sends down to you an inimitable Book, you say "sorcery and fabrication";
 > وإن أرسل إليكم رسولا قلم: ساحر كذاب، وإن رزقكم مطرا يحييكم به قلتم: صدق نوء كذا، على مذهب يؤدى إلى الإهمال والتعطيل فما لكم لا ترجعون الروح إلى البدن بعد بلوغه الحلقوم إن لم يكن ثم قابض وكنتم صادقين في تعطيلكم وكفركم بالمحيى المميت المبدئ المعيد فَأَمَّا إِنْ كانَ المتوفى مِنَ الْمُقَرَّبِينَ من السابقين من الأزواج الثلاثة المذكورة في أوّل السورة فَرَوْحٌ فله استراحة. وروت عائشة رضى الله عنها عن رسول الله ﷺ: فروح، بالضم. وقرأ به الحسن وقال:
-
+= if He sends you a messenger, you say "a lying sorcerer"; and if He provides you with rain by which He gives you life, you say "such-and-such a rain star has been true", following a doctrine that leads to leaving things without a governor and denying the Creator (taʿṭīl). So why do you not return the spirit to the body after it reaches the throat, if there is no one taking it and you are truthful in your denial and your disbelief in the Giver of life and death, the Originator, the Restorer? {So if} the one who dies {is of those brought near}, of the foremost among the three classes mentioned at the beginning of the sūra, {then rest} (rawḥ): he has repose. ʿĀʾisha, may Allah be pleased with her, narrated from the Messenger of Allah ﷺ "fa-rūḥun", with a ḍamma. Al-Ḥasan read it so and said:
 > الروح الرحمة، لأنها كالحياة للمرحوم. وقيل: البقاء، أى: فهذان له معا، وهو الخلود مع الرزق والنعيم.
+= "Al-rūḥ is mercy, because it is like life for the one shown mercy." It has also been said: (it means) continuance, that is: these two are his together, which is eternity along with sustenance and bliss.
 > والريحان: الرزق فَسَلامٌ لَكَ مِنْ أَصْحابِ الْيَمِينِ أى: فسلام لك يا صاحب اليمين من إخوانك أصحاب اليمين، أى: يسلمون عليك، كقوله تعالى إِلَّا قِيلًا سَلاماً سَلاماً.
-
+= Rayḥān is sustenance. {Then "Peace to you" from the companions of the right}, that is: peace to you, O companion of the right, from your brothers the companions of the right, meaning: they greet you with peace, like His saying, Exalted is He, {only the saying "Peace, peace"}.
 > فَنُزُلٌ مِنْ حَمِيمٍ كقوله تعالى هذا نُزُلُهُمْ يَوْمَ الدِّينِ وقرئ بالتخفيف وَتَصْلِيَةُ جَحِيمٍ قرئت بالرفع والجر عطفا على نزل وحميم إِنَّ هذا الذي أنزل في هذه السورة لَهُوَ حَقُّ الْيَقِينِ أى الحق الثابت من اليقين.
-
+= {Then a welcome of boiling water}, like His saying, Exalted is He, {This is their welcome on the Day of Recompense}; it was also read with the lighter form. {And burning in Hellfire}: it has been read in the nominative and in the genitive, by conjunction with "welcome" and "boiling water". {Indeed this}, which has been sent down in this sūra, {is the truth of certainty}, that is, the established truth of certainty.
 > عن رسول الله صلى الله تعالى عليه وعلى آله وسلم: «من قرأ سورة الواقعة في كل ليلة لم نصبه فاقة أبدا»
+= From the Messenger of Allah, may Allah, Exalted is He, bless him and his family and grant them peace: "Whoever recites Sūrat al-Wāqiʿa every night will never be struck by poverty."
+~ When the soul reaches the throat, those around the dying person cannot send it back, though Allah, by His power or through the angels of death, is nearer to him than they are; this exposes their denial of Allah's revelations, messengers and provision. Those brought near receive rest (or mercy) and sustenance, the companions of the right are greeted with peace, and the deniers who stray are welcomed with boiling water and burning. The sūra closes by affirming that all this is certain truth, and al-Zamakhsharī cites a report on the merit of reciting it every night.
 

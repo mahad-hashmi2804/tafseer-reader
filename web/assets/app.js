@@ -220,10 +220,10 @@ function ownBlock(t) {
 /* ---------- layouts ---------- */
 const gist = s => { const p = s.paras.find(p => p.nat || p.segs.some(x => x[1])); if (!p) return ''; const t = (p.nat || p.segs.map(x => x[1]).filter(Boolean).join(' ')).replace(/[{}]/g, ''); return t.length > 320 ? t.slice(0, t.lastIndexOf(' ', 320)) + '…' : t; };
 function margins(cur) {
-  if (S.layout !== 'folio') return '';
+  if (S.layout !== 'folio' || S.margin === false) return '';
   const ks = [...new Set([...S.cmp, 'jalalayn', 'ibnkathir', 'tabari'])].filter(k => k !== cur.key && REG(k) && REG(k).kind !== 'notes' && hasSec(k, S.ayah)).slice(0, 3);
   if (!ks.length) return '';
-  return `<aside class="margin" aria-label="In the margins">${ks.map(k => { const t = REG(k), secs = taf(M.n, k), s = secs && secFor(secs, S.ayah), g = s ? gist(s) : '';
+  return `<aside class="margin" aria-label="In the margins"><button class="pcol pcol-r" data-o="margin" data-v="" title="Hide the margin" aria-label="Hide the margin">›</button>${ks.map(k => { const t = REG(k), secs = taf(M.n, k), s = secs && secFor(secs, S.ayah), g = s ? gist(s) : '';
     return `<div><h4>${esc(t.name)}</h4><p>${!secs ? 'Loading…' : g ? esc(g) : '<i>English for this passage is in progress.</i>'}</p><button class="lnk" data-t="${k}">Read in full</button></div>`; }).join('')}<p class="sub">Opening lines from other tafaseer. The list follows your Compare picks.</p></aside>`;
 }
 function dock() {
@@ -292,12 +292,20 @@ function phraseView(list) {
 const railOn = () => S.layout === 'desk' && S.rail && S.surah != null && innerWidth >= 1024;
 const dockOn = () => S.layout === 'desk' && S.lecDock && S.surah != null && innerWidth >= 1280;
 const lecMarked = (n, a) => !!(NOTES[`${n}:${a}`] || '').trim() || lec().clips.some(c => c.s === n && c.a === a);
+function edgeTabs() {
+  const wide = S.surah != null && M && M.n === S.surah;
+  const mk = (id, o, side, label, show) => { let t = document.getElementById(id); if (!t) { t = document.createElement('button'); t.id = id; t.className = 'etab etab-' + side; t.dataset.o = o; t.dataset.v = '1'; t.title = t.ariaLabel = label; t.innerHTML = side === 'l' ? '›' : '‹'; document.body.appendChild(t); } t.hidden = !show; };
+  mk('railTab', 'rail', 'l', 'Show the ayah list', wide && S.layout === 'desk' && !S.rail && innerWidth >= 1024);
+  mk('dockTab', 'lecDock', 'r', 'Show the lecture panel', wide && S.layout === 'desk' && !S.lecDock && !S.lecOpen && !S.studyOpen && innerWidth >= 1280);
+  mk('margTab', 'margin', 'r', 'Show the margin notes', wide && S.layout === 'folio' && S.margin === false && S.mode === 'read' && innerWidth > 1100);
+}
 function rail() {
+  edgeTabs();
   const r = $('#rail'), on = railOn() && M && M.n === S.surah;
   r.hidden = !on; document.body.classList.toggle('has-rail', on); if (!on) return;
   if (r.dataset.s !== String(M.n)) {
     const info = surahInfo(M.n);
-    r.innerHTML = `<div class="rhead"><b>${esc(info.name)}</b><span class="sar">${esc(info.ar)}</span><small>${M.ayat.length} ayat</small></div><input class="rfind" id="rfind" type="search" placeholder="Filter by number or words" aria-label="Filter ayat"><ol class="alist">${M.ayat.map(a => `<li><a href="#/${M.n}/${a.n}" data-ra="${a.n}"><span class="rn">${a.n}</span><span class="rt">${esc(aEn(a))}</span><i aria-hidden="true"></i></a></li>`).join('')}</ol>`;
+    r.innerHTML = `<button class="pcol pcol-l" data-o="rail" data-v="" title="Hide the ayah list" aria-label="Hide the ayah list">‹</button><div class="rhead"><b>${esc(info.name)}</b><span class="sar">${esc(info.ar)}</span><small>${M.ayat.length} ayat</small></div><input class="rfind" id="rfind" type="search" placeholder="Filter by number or words" aria-label="Filter ayat"><ol class="alist">${M.ayat.map(a => `<li><a href="#/${M.n}/${a.n}" data-ra="${a.n}"><span class="rn">${a.n}</span><span class="rt">${esc(aEn(a))}</span><i aria-hidden="true"></i></a></li>`).join('')}</ol>`;
     r.dataset.s = M.n;
   }
   r.querySelectorAll('a[data-ra]').forEach(x => { const n = +x.dataset.ra; if (n === S.ayah) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); x.classList.toggle('mk', lecMarked(M.n, n)); x.title = lecMarked(M.n, n) ? 'You have notes or clips here' : ''; });
@@ -348,6 +356,7 @@ function render() {
   if (S.theme === 'light' || S.theme === 'dark') document.documentElement.dataset.theme = S.theme; else delete document.documentElement.dataset.theme;
   if (S.surah != null && (!M || M.n !== S.surah)) { header(); rail(); dock(); $('#view').innerHTML = loading('the surah'); return; }
   header(); rail(); dock();
+  $('#view').dataset.mode = S.surah == null ? 'home' : S.mode;
   $('#view').innerHTML = S.surah == null ? homeView() : S.mode === 'read' ? readView() : S.mode === 'compare' ? cmpView() : topicView();
   save(); flash();
 }
@@ -437,6 +446,9 @@ function studyPanel(A, tabs) {
   if (cur === 'reflect') body = refBlock(key);
   return `<div class="stop"><div class="sttl">Study <span>${esc(surahInfo(M.n).name)} ${key}</span></div><button class="sclose" id="studyClose" aria-label="Close">✕</button></div><div class="stabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-st="${k}" aria-selected="${k === cur}">${l}</button>`).join('')}</div><div class="sbody">${body}</div>`;
 }
+/* items in the Study drawer that can go into a lecture */
+let STUDY = {}, STUDYN = 0;
+const sAdd = c => { const id = 'q' + (++STUDYN); STUDY[id] = {kind: 'study', s: M.n, a: S.ayah, ...c}; return `<button class="sadd" data-sadd="${id}" title="Add to lecture">+ Lecture</button>`; };
 let REFS = null, refsP = null;
 function refs() { if (REFS) return REFS; refsP ||= getJSON('data/refs.json').then(d => { REFS = d; render(); }).catch(() => { REFS = {}; render(); }); return null; }
 function refLink(k) {
@@ -446,7 +458,7 @@ function refLink(k) {
 }
 function refItem(k) {
   const R = refs(), r = R && R[k];
-  return `<li>${refLink(k)}${r ? ` <span class="rar" lang="ar" dir="rtl">${esc(r[0])}</span> <span class="ren">${esc(r[1])}</span>` : ''}</li>`;
+  return `<li>${refLink(k)}${r ? ` <span class="rar" lang="ar" dir="rtl">${esc(r[0])}</span> <span class="ren">${esc(r[1])}</span> ${sAdd({label: 'Related ayah', src: `Qur'an ${k}`, ar: r[0], en: r[1]})}` : ''}</li>`;
 }
 function relBlock(A) {
   const R = A.rel || {}, parts = [], C = CAT.translations.related || {};
@@ -486,7 +498,7 @@ function hadBlock(key) {
   if (first.error) return qfFail('ahadith');
   const pages = [first]; for (let p = 2; p <= (S.hadPages || 1); p++) { const d = qf(`/hadith?key=${key}&page=${p}`); if (!d) { out.push('<p class="loading">Loading…</p>'); break; } if (!d.error) pages.push(d); }
   const items = pages.flatMap(d => d.items || []);
-  out.unshift((items.length ? items.map(h => `<div class="hd"><p class="hd-h"><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.collection)} ${esc(h.number)}</a>${h.grade ? ` <span class="grade">${esc(h.grade)}</span>` : ''}${h.chapter ? ` · <span class="hd-c">${esc(h.chapter)}</span>` : ''}</p><p class="hd-en">${esc(h.en)}</p>${h.ar ? `<details class="hd-ard"><summary>Arabic</summary><p class="hd-ar" lang="ar" dir="rtl">${esc(h.ar)}</p></details>` : ''}</div>`).join('') : '<p>No ahadith are linked to this ayah yet.</p>'));
+  out.unshift((items.length ? items.map(h => `<div class="hd"><p class="hd-h"><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.collection)} ${esc(h.number)}</a>${h.grade ? ` <span class="grade">${esc(h.grade)}</span>` : ''}${h.chapter ? ` · <span class="hd-c">${esc(h.chapter)}</span>` : ''} ${sAdd({label: 'Hadith', src: `${h.collection} ${h.number}${h.grade ? ' (' + h.grade + ')' : ''}, via Sunnah.com`, en: h.en, ar: h.ar || '', url: h.url})}</p><p class="hd-en">${esc(h.en)}</p>${h.ar ? `<details class="hd-ard"><summary>Arabic</summary><p class="hd-ar" lang="ar" dir="rtl">${esc(h.ar)}</p></details>` : ''}</div>`).join('') : '<p>No ahadith are linked to this ayah yet.</p>'));
   const last = pages[pages.length - 1];
   if (last.more) out.push(`<button class="tool" id="hadMore">Show more</button>`);
   out.push(`<p class="srcnote">Hadith texts and grades from Sunnah.com, matched to ayat by Quran.com (Quran Foundation API), loaded live. Grades are as Sunnah.com gives them; a link to an ayah is not a claim about its tafsir.</p>`);
@@ -497,7 +509,7 @@ function refBlock(key) {
   if (!d) return '<p class="loading">Loading lessons and reflections…</p>';
   if (d.error) return qfFail('lessons and reflections');
   const items = d.items || [];
-  return (items.length ? items.map(x => `<div class="hd"><p class="hd-h"><span class="grade">${esc(x.type)}</span> ${esc(x.author)}${x.verified ? ' <span title="Verified author">✓</span>' : ''} · ${esc(x.date)} · <a href="${esc(x.url)}" target="_blank" rel="noopener">open</a></p><p class="hd-en"${x.lang === 'Urdu' ? ' lang="ur" dir="rtl"' : ''}>${esc(x.body.length > 900 ? x.body.slice(0, 900) + '…' : x.body)}</p></div>`).join('') : '<p>No reviewed posts on this ayah yet.</p>') +
+  return (items.length ? items.map(x => `<div class="hd"><p class="hd-h"><span class="grade">${esc(x.type)}</span> ${esc(x.author)}${x.verified ? ' <span title="Verified author">✓</span>' : ''} · ${esc(x.date)} · <a href="${esc(x.url)}" target="_blank" rel="noopener">open</a> ${sAdd({label: 'Reflection', src: `${x.author}, QuranReflect (${x.date})`, en: x.body, url: x.url})}</p><p class="hd-en"${x.lang === 'Urdu' ? ' lang="ur" dir="rtl"' : ''}>${esc(x.body.length > 900 ? x.body.slice(0, 900) + '…' : x.body)}</p></div>`).join('') : '<p>No reviewed posts on this ayah yet.</p>') +
     `<p class="refnav">${p > 1 ? '<button class="tool" data-rp="-1">Newer</button> ' : ''}${d.pages > p ? '<button class="tool" data-rp="1">More</button>' : ''} <small>${d.total || 0} posts</small></p>` +
     `<p class="srcnote">Posts by QuranReflect users, chosen from Quran.com’s reviewed (“QDC”) feed and loaded live. They are personal reflections, not tafsir or rulings.</p>`;
 }
@@ -539,7 +551,7 @@ function asbabBlock(A) {
   const C = (CAT.translations || {}).asbab || {}, E = (M.asbab || []).filter(e => A.n >= e[0] && A.n <= e[1]);
   const ref = e => `${M.n}:${e[0]}${e[1] > e[0] ? '–' + e[1] : ''}`;
   const others = (M.asbab || []).filter(e => !E.includes(e)).map(e => `<a href="#/${M.n}/${e[0]}">${ref(e)}</a>`).join(', ');
-  const body = E.length ? E.map(e => `<div class="hd"><p class="hd-h">On ${ref(e)}</p>${e[2] ? asbParas(e[2]).map(x => `<p class="hd-en ap">${esc(x)}</p>`).join('') : '<p class="hd-en"><i>No English for this entry.</i></p>'}${e[3] ? `<details class="hd-ard"${e[2] ? '' : ' open'}><summary>al-Wāḥidī’s Arabic</summary><p class="hd-ar" lang="ar" dir="rtl">${esc(e[3])}</p></details>` : ''}</div>`).join('')
+  const body = E.length ? E.map(e => `<div class="hd"><p class="hd-h">On ${ref(e)} ${sAdd({label: 'Occasion of revelation', src: `al-Wāḥidī, Asbāb al-Nuzūl, on ${ref(e)}${e[2] ? ' (English: Guezzou)' : ''}`, en: e[2] || '', ar: e[3] || ''})}</p>${e[2] ? asbParas(e[2]).map(x => `<p class="hd-en ap">${esc(x)}</p>`).join('') : '<p class="hd-en"><i>No English for this entry.</i></p>'}${e[3] ? `<details class="hd-ard"${e[2] ? '' : ' open'}><summary>al-Wāḥidī’s Arabic</summary><p class="hd-ar" lang="ar" dir="rtl">${esc(e[3])}</p></details>` : ''}</div>`).join('')
     : `<p>al-Wāḥidī records no occasion of revelation for this ayah.</p>`;
   return `<h4>${esc(C.name || 'Asbāb al-Nuzūl')}</h4>` + body + (others ? `<p class="srcnote">Also in this surah: ${others}.</p>` : '') +
     `<p class="srcnote">Reports as al-Wāḥidī gives them, with their chains. He collects reports; their authenticity varies and he does not grade them. ${esc(C.en || '')}.</p>`;
@@ -570,16 +582,21 @@ function rowClip(row, selText) {
   return clip;
 }
 function ayahTrText(A) { const k = trSel()[0], t = TRC().find(x => x.key === k); if (!t) return aEn(A); return (t.builtin ? A.en : (A.tr || {})[k]) || aEn(A); }
+const cAr = c => c.show === 'en' ? '' : (c.kind === 'ayah' ? c.ayar : c.ar) || '';
+const cEn = c => c.show === 'ar' ? '' : (c.kind === 'ayah' ? c.aytr : c.en) || '';
 function citeLine(c) {
+  if (c.kind === 'study') return c.src || c.label || '';
   const t = REG(c.t);
   if (!t) return `${sName(c.s)} ${c.s}:${c.a}`;
   const tl = t.about && t.about.title ? `, ${t.about.title}` : '';
   return `${t.author || t.name}${tl}, on ${sName(c.s)} ${c.s}:${c.a}` + (c.en && t.kind !== 'notes' ? '. English: Comparative Tafseer (AI-assisted, unverified)' : '');
 }
 function clipText(c, md) {
-  const q = md ? '> ' : '';
-  if (c.kind === 'ayah') return `${q}${c.ayar}\n${q}${c.aytr}\n— ${sName(c.s)} ${c.s}:${c.a}`;
-  return [c.ar && q + c.ar, c.en && `${q}“${c.en}”`, `— ${citeLine(c)}${md ? '' : '\n' + siteURL(c.s, c.a, c.t)}`].filter(Boolean).join('\n');
+  const q = md ? '> ' : '', ar = cAr(c), en = cEn(c);
+  if (c.kind === 'text') return [c.title && (md ? '### ' : '') + c.title, c.body].filter(Boolean).join('\n');
+  if (c.kind === 'space') return md ? '\n\n\n' : '';
+  if (c.kind === 'ayah') return [ar && q + ar, en && q + en, `— ${sName(c.s)} ${c.s}:${c.a}`].filter(Boolean).join('\n');
+  return [ar && q + ar, en && `${q}“${en}”`, `— ${citeLine(c)}${md || c.kind === 'study' ? (c.kind === 'study' && !md && c.url ? '\n' + c.url : '') : '\n' + siteURL(c.s, c.a, c.t)}`].filter(Boolean).join('\n');
 }
 function clipBar(clip, rect) {
   const b = $('#clipbar'); CLIP = clip; if (!clip) { b.hidden = true; return; }
@@ -596,26 +613,41 @@ const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2
 LEC.list.forEach(l => { l.id ||= newId(); l.ts ||= 0; }); LEC.gone ||= {};
 const saveLecRaw = () => store('ct-lectures', LEC);
 const saveLec = () => { const l = lec(); l.ts = Date.now(); SYNC.mark('l', l.id); saveLecRaw(); };   // the current lecture changed
+const lopt = () => { const L = lec(); return L.opt = {cite: true, heads: true, nums: false, foot: true, size: 'm', margin: 0, ...(L.opt || {})}; };
 function addClip(c) { lec().clips.push({...c, id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), note: ''}); saveLec(); render(); toast(`Added to “${lec().title}” (${lec().clips.length})`); }
 function lecPanel() {
   const L = lec(), cs = L.clips;
   const pick = LEC.list.length > 1 ? `<select id="lecSel" aria-label="Choose lecture">${LEC.list.map((l, i) => `<option value="${i}"${i === LEC.cur ? ' selected' : ''}>${esc(l.title)} (${l.clips.length})</option>`).join('')}</select>` : '';
+  const SP = [[0, 'No space'], [3, '3 lines'], [6, '6 lines'], [10, '10 lines'], [20, 'Half page']];
   const items = cs.map((c, i) => {
-    const t = REG(c.t), head = c.kind === 'ayah' ? `Ayah · ${esc(sName(c.s))} ${c.s}:${c.a}` : `${esc(t ? t.name : c.t)} · ${esc(sName(c.s))} ${c.s}:${c.a}`;
-    return `<li class="clip${c.kind === 'ayah' ? ' ay' : ''}"><div class="ch"><a href="#/${c.s}/${c.a}${c.t ? '/' + c.t : ''}">${head}</a><span><button data-cm="${i}:-1" aria-label="Move up"${i ? '' : ' disabled'}>↑</button><button data-cm="${i}:1" aria-label="Move down"${i < cs.length - 1 ? '' : ' disabled'}>↓</button><button data-cm="${i}:x" aria-label="Remove">✕</button></span></div>
-      ${c.kind === 'ayah' ? `<p class="car">${esc(c.ayar)}</p><p class="cen">${esc(c.aytr)}</p>` : `${c.ar ? `<p class="car sm">${esc(c.ar)}</p>` : ''}${c.en ? `<p class="cen">${esc(c.en)}</p>` : ''}`}
-      <textarea class="cnote" data-cn="${i}" rows="2" placeholder="Your point here (optional)">${esc(c.note || '')}</textarea></li>`;
+    const t = REG(c.t), ed = S.lecEdit === c.id, mv = `<span><button data-cm="${i}:-1" aria-label="Move up"${i ? '' : ' disabled'}>↑</button><button data-cm="${i}:1" aria-label="Move down"${i < cs.length - 1 ? '' : ' disabled'}>↓</button><button data-cm="${i}:x" aria-label="Remove">✕</button></span>`;
+    const spSel = `<label class="csp">Writing space after <select data-csp="${i}">${SP.map(([v, l]) => `<option value="${v}"${(c.sp || 0) === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>`;
+    if (c.kind === 'space') return `<li class="clip sp"><div class="ch"><b>Writing space</b>${mv}</div><label class="csp">Lines <select data-cl="${i}">${[3, 6, 10, 15, 20, 30].map(v => `<option${(c.lines || 6) === v ? ' selected' : ''}>${v}</option>`).join('')}</select></label> <label class="csp"><input type="checkbox" data-cru="${i}"${c.ruled === false ? '' : ' checked'}> ruled</label></li>`;
+    if (c.kind === 'text') return `<li class="clip tx"><div class="ch"><b>Your text</b>${mv}</div><input class="ctitle" data-ct="${i}" value="${esc(c.title || '')}" placeholder="Heading (optional)"><textarea class="cnote" data-cb="${i}" rows="3" placeholder="Your words: an introduction, a point, a question for the audience…">${esc(c.body || '')}</textarea>${spSel}</li>`;
+    const head = c.kind === 'ayah' ? `Ayah · ${esc(sName(c.s))} ${c.s}:${c.a}` : c.kind === 'study' ? `${esc(c.label || 'Study')} · ${esc(sName(c.s))} ${c.s}:${c.a}` : `${esc(t ? t.name : c.t)} · ${esc(sName(c.s))} ${c.s}:${c.a}`;
+    const arK = c.kind === 'ayah' ? 'ayar' : 'ar', enK = c.kind === 'ayah' ? 'aytr' : 'en', hasAr = !!c[arK], hasEn = !!c[enK], show = c.show || 'both';
+    const seg = hasAr && hasEn ? `<span class="cseg">${[['both', 'Both'], ['ar', 'Arabic'], ['en', 'English']].map(([v, l]) => `<button data-cs="${i}:${v}" aria-pressed="${show === v}">${l}</button>`).join('')}</span>` : '';
+    const body = ed ? `${hasAr || c.o ? `<textarea class="cedit" lang="ar" dir="rtl" data-ce="${i}:${arK}" rows="4">${esc(c[arK] || '')}</textarea>` : ''}${hasEn || c.o ? `<textarea class="cedit" data-ce="${i}:${enK}" rows="5">${esc(c[enK] || '')}</textarea>` : ''}<p class="chint">Cut it down to the part you need, or reword it. ${c.o ? '<button class="lnk" data-cr="' + i + '">Reset to the original</button>' : ''}</p>`
+      : `${cAr(c) ? `<p class="car${c.kind === 'ayah' ? '' : ' sm'}">${esc(cAr(c))}</p>` : ''}${cEn(c) ? `<p class="cen">${esc(cEn(c))}</p>` : ''}`;
+    return `<li class="clip${c.kind === 'ayah' ? ' ay' : ''}${c.kind === 'study' ? ' st' : ''}"><div class="ch"><a href="#/${c.s}/${c.a}${c.t ? '/' + c.t : ''}">${head}</a>${mv}</div>
+      ${body}<div class="ctools">${seg}<button class="lnk" data-cedt="${c.id}">${ed ? 'Done' : 'Edit text'}</button>${c.o && !ed ? '<span class="cedited">edited</span>' : ''}</div>
+      <textarea class="cnote" data-cn="${i}" rows="2" placeholder="Your point here (optional)">${esc(c.note || '')}</textarea>${spSel}</li>`;
   }).join('');
-  return `<div class="stop"><div class="sttl">Lecture</div><button class="sclose" id="lecClose" aria-label="Close">✕</button></div>
+  return `<div class="stop"><div class="sttl">Lecture</div>${dockOn() ? `<button class="sclose" id="lecClose" aria-label="Collapse the lecture panel" title="Collapse the lecture panel">›</button>` : `<button class="sclose" id="lecClose" aria-label="Close">✕</button>`}</div>
   <div class="lbar">${pick}<input id="lecTitle" value="${esc(L.title)}" aria-label="Lecture title"><div class="lacts">
     <button class="tool2" id="lecPresent">Present</button><button class="tool2" id="lecPrint"${cs.length ? '' : ' disabled'}>Print handout</button><button class="tool2" id="lecCopy"${cs.length ? '' : ' disabled'}>Copy as text</button>
-    <button class="tool2 q" id="lecAyah">+ This ayah</button><button class="tool2 q" id="lecNew">New lecture</button>${LEC.list.length > 1 || cs.length ? `<button class="tool2 q" id="lecDel">Delete</button>` : ''}</div>
-    ${Object.values(NOTES).some(x => x && x.trim()) ? `<label class="chk2"><input type="checkbox" id="lecNotes"${LEC.withNotes ? ' checked' : ''}> Include my ayah notes in the handout</label>` : ''}</div>
-  <div class="sbody">${cs.length ? `<ol class="clips">${items}</ol>` : `<div class="lempty"><p><b>Nothing collected yet.</b></p><p>In any tafsir, tap a sentence or select some words, then choose <b>Add to lecture</b>. Use <b>+ This ayah</b> to add the ayah itself as a heading slide.</p><p>When you're ready, print a handout or present it full screen.</p></div>`}</div>`;
+    <button class="tool2 q" id="lecAyah">+ This ayah</button><button class="tool2 q" id="lecText">+ Text</button><button class="tool2 q" id="lecSpace">+ Writing space</button><button class="tool2 q" id="lecNew">New lecture</button>${LEC.list.length > 1 || cs.length ? `<button class="tool2 q" id="lecDel">Delete</button>` : ''}</div>
+    <details class="hopts"><summary>Handout options</summary>${(() => { const o = lopt(); const ck = (k, l) => `<label class="chk2"><input type="checkbox" data-lo="${k}"${o[k] ? ' checked' : ''}> ${l}</label>`;
+      return ck('cite', 'Show where each quote comes from') + ck('heads', 'Show source headings (tafsir · surah:ayah)') + ck('nums', 'Number the items') + ck('foot', 'Footer note about the English') +
+        `<label class="chk2">Text size <select data-lo="size">${[['s', 'Small'], ['m', 'Normal'], ['l', 'Large']].map(([v, l]) => `<option value="${v}"${o.size === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>` +
+        `<label class="chk2">Margin for handwriting <select data-lo="margin">${[['0', 'None'], ['1', 'Narrow (right)'], ['2', 'Wide (right)']].map(([v, l]) => `<option value="${v}"${String(o.margin) === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>` +
+        (Object.values(NOTES).some(x => x && x.trim()) ? `<label class="chk2"><input type="checkbox" id="lecNotes"${LEC.withNotes ? ' checked' : ''}> Include my ayah notes</label>` : ''); })()}</details></div>
+  <div class="sbody">${cs.length ? `<ol class="clips">${items}</ol>` : `<div class="lempty"><p><b>Nothing collected yet.</b></p><p>In any tafsir, tap a sentence or select some words, then choose <b>Add to lecture</b>. Use <b>+ This ayah</b> to add the ayah itself as a heading slide. Items in the Study drawer (ahadith, reflections, occasions, related ayat) have a <b>+ Lecture</b> button, and you can select any part of them too. <b>+ Text</b> adds your own words; <b>+ Writing space</b> leaves room to write by hand.</p><p>When you're ready, print a handout or present it full screen.</p></div>`}</div>`;
 }
 function lecMarkdown() {
   const L = lec(), out = [`# ${L.title}`, ''], seen = new Set();
   for (const c of L.clips) {
+    if (c.kind === 'space') { out.push('_(space for notes)_', ''); continue; }
     out.push(c.kind === 'ayah' ? `## ${sName(c.s)} ${c.s}:${c.a}\n\n${clipText(c, true)}` : clipText(c, true));
     if (c.note) out.push(`\n${c.note}`);
     const k = `${c.s}:${c.a}`;
@@ -626,22 +658,41 @@ function lecMarkdown() {
 }
 function printLecture() {
   const L = lec(), seen = new Set();
+  const o = lopt(), lines = (n, ruled = true) => n ? `<div class="pspace${ruled ? ' ruled' : ''}">${'<div class="pl"></div>'.repeat(n)}</div>` : '';
+  let num = 0;
+  $('#printArea').className = `sz-${o.size} mg-${o.margin}`;
   $('#printArea').innerHTML = `<h1>${esc(L.title)}</h1>` + L.clips.map(c => {
+    if (c.kind === 'space') return `<section class="pgap">${lines(c.lines || 6, c.ruled !== false)}</section>`;
+    const n = o.nums && c.kind !== 'text' ? `<span class="pnum">${++num}.</span> ` : '';
+    if (c.kind === 'text') return `<section class="ptext">${c.title ? `<h3>${esc(c.title)}</h3>` : ''}${c.body ? c.body.split(/\n{2,}/).map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('') : ''}${lines(c.sp)}</section>`;
     const k = `${c.s}:${c.a}`, nt = LEC.withNotes && !seen.has(k) && NOTES[k] && NOTES[k].trim() ? (seen.add(k), `<div class="pnote"><b>My notes on ${k}:</b> ${esc(NOTES[k].trim())}</div>`) : '';
-    if (c.kind === 'ayah') return `<section class="pay"><h2>${esc(sName(c.s))} ${k}</h2><p class="par">${esc(c.ayar)}</p><p class="pen">${esc(c.aytr)}</p>${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}</section>`;
-    return `<section class="pclip">${c.ar ? `<p class="par sm">${esc(c.ar)}</p>` : ''}${c.en ? `<p class="pen">“${esc(c.en)}”</p>` : ''}<p class="pcite">— ${esc(citeLine(c))}</p>${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}</section>`;
-  }).join('') + `<p class="pfoot">Prepared with Comparative Tafseer. Tafsir English is AI-assisted and unverified; check it against the Arabic.</p>`;
+    const ar = cAr(c), en = cEn(c);
+    if (c.kind === 'ayah') return `<section class="pay"><h2>${n}${esc(sName(c.s))} ${k}</h2>${ar ? `<p class="par">${esc(ar)}</p>` : ''}${en ? `<p class="pen">${esc(en)}</p>` : ''}${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}${lines(c.sp)}</section>`;
+    const t = REG(c.t), hd = o.heads ? `<p class="phd">${n}${esc(c.kind === 'study' ? (c.label || '') : (t ? t.name : ''))} · ${esc(sName(c.s))} ${k}</p>` : (n ? `<p class="phd">${n}</p>` : '');
+    return `<section class="pclip">${hd}${ar ? `<p class="par sm">${esc(ar)}</p>` : ''}${en ? `<p class="pen">“${esc(en)}”</p>` : ''}${o.cite ? `<p class="pcite">— ${esc(citeLine(c))}</p>` : ''}${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}${lines(c.sp)}</section>`;
+  }).join('') + (o.foot ? `<p class="pfoot">Prepared with Comparative Tafseer. Tafsir English is AI-assisted and unverified; check it against the Arabic.</p>` : '');
+  // Print from a separate, plain white page (an iframe) so the layout, theme and side panels of the reader can't leak into
+  // the handout. Some browsers (e.g. app-embedded ones) run print asynchronously, so toggling classes on this page was unreliable.
+  const fonts = document.querySelector('link[href*="fonts.googleapis"]'), css = [...document.styleSheets].map(sh => { try { return [...sh.cssRules].filter(r => r.media && /print/.test(r.media.mediaText)).map(r => [...r.cssRules].filter(x => x.selectorText && x.selectorText.includes('#printArea')).map(x => x.cssText).join('\n')).join('\n'); } catch (e) { return ''; } }).join('\n');
+  const old = document.getElementById('printFrame'); if (old) old.remove();
+  const f = document.createElement('iframe'); f.id = 'printFrame'; f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden';
+  f.srcdoc = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(L.title)}</title>${fonts ? fonts.outerHTML : ''}<style>html,body{background:#fff;color:#000;margin:0}@page{margin:16mm}#printArea{display:block}${css}</style></head><body><div id="printArea" class="${$('#printArea').className}">${$('#printArea').innerHTML}</div></body></html>`;
+  f.onload = () => { const w = f.contentWindow; const go = () => { try { w.focus(); w.print(); } catch (e) { fallbackPrint(); } }; (w.document.fonts && w.document.fonts.ready ? w.document.fonts.ready : Promise.resolve()).then(() => setTimeout(go, 60)); };
+  document.body.appendChild(f);
+
+}
+
+function fallbackPrint() {
   document.body.classList.add('printing');
   const done = () => { document.body.classList.remove('printing'); removeEventListener('afterprint', done); };
-  addEventListener('afterprint', done); setTimeout(() => window.print(), 50);   // give the browser a moment to lay out the handout
-
+  addEventListener('afterprint', done); setTimeout(() => window.print(), 50);
 }
 
 /* ---------- presentation mode ---------- */
 let PRES = null;
 function present() {
   const L = lec(), A = M && M.ayat[S.ayah - 1];
-  const slides = L.clips.length ? [{kind: 'title', title: L.title}, ...L.clips] : A ? [{kind: 'ayah', s: M.n, a: A.n, ayar: A.ar, aytr: ayahTrText(A)}] : [];
+  const slides = L.clips.length ? [{kind: 'title', title: L.title}, ...L.clips.filter(c => c.kind !== 'space')] : A ? [{kind: 'ayah', s: M.n, a: A.n, ayar: A.ar, aytr: ayahTrText(A)}] : [];
   if (!slides.length) return;
   PRES = {slides, i: 0}; $('#present').hidden = false; drawSlide();
   try { $('#present').requestFullscreen && $('#present').requestFullscreen().catch(() => {}); } catch (e) {}
@@ -650,9 +701,10 @@ function drawSlide() {
   const {slides, i} = PRES, c = slides[i];
   let h;
   if (c.kind === 'title') h = `<div class="pt">${esc(c.title)}</div>`;
-  else if (c.kind === 'ayah') h = `<div class="pref">${esc(sName(c.s))} ${c.s}:${c.a}</div><div class="pa">${esc(c.ayar)}</div><div class="pe">${esc(c.aytr)}</div>`;
-  else { const t = REG(c.t), big = (c.en || '').length < 260 && (c.ar || '').length < 260;
-    h = `<div class="pref">${esc(t ? t.name : '')} · ${esc(sName(c.s))} ${c.s}:${c.a}</div>${c.ar ? `<div class="pa sm${big ? '' : ' xs'}">${esc(c.ar)}</div>` : ''}${c.en ? `<div class="pe${big ? '' : ' xs'}">“${esc(c.en)}”</div>` : ''}<div class="pc">— ${esc(t ? (t.author || t.name) : '')}</div>`; }
+  else if (c.kind === 'text') h = `${c.title ? `<div class="pt sm">${esc(c.title)}</div>` : ''}${c.body ? `<div class="pe">${esc(c.body)}</div>` : ''}`;
+  else if (c.kind === 'ayah') h = `<div class="pref">${esc(sName(c.s))} ${c.s}:${c.a}</div>${cAr(c) ? `<div class="pa">${esc(cAr(c))}</div>` : ''}${cEn(c) ? `<div class="pe">${esc(cEn(c))}</div>` : ''}`;
+  else { const t = REG(c.t), ar = cAr(c), en = cEn(c), big = en.length < 260 && ar.length < 260;
+    h = `<div class="pref">${esc(c.kind === 'study' ? c.label || '' : t ? t.name : '')} · ${esc(sName(c.s))} ${c.s}:${c.a}</div>${ar ? `<div class="pa sm${big ? '' : ' xs'}">${esc(ar)}</div>` : ''}${en ? `<div class="pe${big ? '' : ' xs'}">“${esc(en)}”</div>` : ''}<div class="pc">— ${esc(c.kind === 'study' ? c.src || '' : t ? (t.author || t.name) : '')}</div>`; }
   if (c.note) h += `<div class="pn">${esc(c.note)}</div>`;
   $('#present').innerHTML = `<div class="slide">${h}</div><div class="pctl"><button data-pv="-1" aria-label="Previous"${i ? '' : ' disabled'}>←</button><span>${i + 1} / ${slides.length}</span><button data-pv="1" aria-label="Next"${i < slides.length - 1 ? '' : ' disabled'}>→</button><button id="presX">Exit</button></div>`;
 }
@@ -985,6 +1037,13 @@ document.addEventListener('click', e => {
   if (b.id === 'lecAyah' && M) { const A = M.ayat[S.ayah - 1]; return addClip({kind: 'ayah', s: M.n, a: A.n, ayar: A.ar, aytr: ayahTrText(A)}); }
   if (b.id === 'lecNew') { LEC.list.push({id: newId(), ts: 0, title: 'Lecture ' + (LEC.list.length + 1), clips: []}); LEC.cur = LEC.list.length - 1; saveLec(); render(); const t = $('#lecTitle'); if (t) { t.focus(); t.select(); } return; }
   if (b.id === 'lecDel') { if (!confirm(`Delete “${lec().title}” and its ${lec().clips.length} item(s)? This can't be undone.`)) return; const gone = LEC.list.splice(LEC.cur, 1)[0]; LEC.gone[gone.id] = Date.now(); SYNC.mark('l', gone.id); LEC.cur = 0; if (!LEC.list.length) LEC.list.push({id: newId(), ts: 0, title: 'My lecture', clips: []}); saveLecRaw(); return render(); }
+  if ((b.dataset.cs || b.dataset.cedt || b.dataset.cr || b.dataset.cm || b.id === 'lecText' || b.id === 'lecSpace') && document.activeElement && document.activeElement.blur) document.activeElement.blur();
+  if (b.dataset.sadd) { const c = STUDY[b.dataset.sadd]; if (c) addClip({...c}); return; }
+  if (b.id === 'lecText') { addClip({kind: 'text', s: M ? M.n : 1, a: S.ayah, title: '', body: ''}); return; }
+  if (b.id === 'lecSpace') { addClip({kind: 'space', s: M ? M.n : 1, a: S.ayah, lines: 6}); return; }
+  if (b.dataset.cs) { const [i, v] = b.dataset.cs.split(':'); lec().clips[+i].show = v; saveLec(); return render(); }
+  if (b.dataset.cedt) { S.lecEdit = S.lecEdit === b.dataset.cedt ? null : b.dataset.cedt; return render(); }
+  if (b.dataset.cr) { const c = lec().clips[+b.dataset.cr]; if (c.o) { Object.assign(c, c.o); delete c.o; } saveLec(); return render(); }
   if (b.dataset.cm) { const [i, d] = b.dataset.cm.split(':'), cs = lec().clips; if (d === 'x') cs.splice(+i, 1); else { const j = +i + +d; [cs[i], cs[j]] = [cs[j], cs[i]]; } saveLec(); return render(); }
   if (b.id === 'lecCopy') { copyText(lecMarkdown()).then(ok => toast(ok ? 'Lecture copied as text' : 'Copy failed: your browser blocked it')); return; }
   if (b.id === 'lecPrint') return printLecture();
@@ -1001,7 +1060,7 @@ document.addEventListener('click', e => {
   if (b.id === 'studyBtn') { S.studyOpen = !S.studyOpen; return render(); }
   if (b.id === 'studyClose') { S.studyOpen = false; return render(); }
   if (b.dataset.st) { S.study = b.dataset.st; S.hadPages = 1; S.refPage = 1; return render(); }
-  if (b.dataset.o) { S[b.dataset.o] = ['roots', 'rail', 'lecDock'].includes(b.dataset.o) ? !!b.dataset.v : b.dataset.v; if (b.dataset.o === 'layout') $('#rail').dataset.s = ''; return render(); }
+  if (b.dataset.o) { S[b.dataset.o] = ['roots', 'rail', 'lecDock', 'margin'].includes(b.dataset.o) ? !!b.dataset.v : b.dataset.v; if (b.dataset.o === 'layout') $('#rail').dataset.s = ''; return render(); }
   if (b.dataset.trk) { const k = b.dataset.trk, sel = trSel(); S.tr = TRC().map(t => t.key).filter(x => x === k ? !sel.includes(k) : sel.includes(x)); return render(); }
   if (b.dataset.w !== undefined && M) {
     const x = M.ayat[S.ayah - 1].w[+b.dataset.w]; if (!x) return;
@@ -1067,12 +1126,22 @@ let selT = null;
 document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(() => {
   const sel = window.getSelection(); if (!sel || sel.isCollapsed) return; const txt = sel.toString().trim(); if (txt.length < 3) return;
   const n = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement), row = n && n.closest('.row');
+  const sb = n && n.closest('#study .sbody');
+  if (sb && sb.contains(sel.focusNode) && M && !n.closest('textarea,input')) {
+    const hd = n.closest('.hd, li, .sinfo-body'), head = hd && hd.querySelector('.hd-h'), lab = {about: 'About the surah', asbab: 'Occasion of revelation', hadith: 'Hadith', reflect: 'Reflection', related: 'Related ayah', notes: 'My notes'}[S.study] || 'Study';
+    const t = txt.replace(/\s+/g, ' '), inAr = /[\u0600-\u06FF]/.test(t) && !/[a-z]{3}/i.test(t);
+    const src = head ? head.innerText.replace(/\+ Lecture/g, '').replace(/\s*·\s*open\s*$/, '').trim() : lab + ` on ${sName(M.n)} ${M.n}:${S.ayah}`;
+    return clipBar({kind: 'study', s: M.n, a: S.ayah, label: lab, src, ar: inAr ? t : '', en: inAr ? '' : t}, sel.getRangeAt(0).getBoundingClientRect());
+  }
   if (!row || !row.closest('#view') || !row.contains(sel.focusNode)) return;
   const c = rowClip(row, txt.replace(/\s+/g, ' ')); if (c) clipBar(c, sel.getRangeAt(0).getBoundingClientRect());
 }, 350); });
 document.addEventListener('input', e => {
   if (e.target.id === 'noteBox') { const k = e.target.dataset.nk; NOTES[k] = e.target.value; if (!NOTES[k].trim()) delete NOTES[k]; NOTE_TS[k] = Date.now(); store('ct-notes', NOTES); store('ct-notes-ts', NOTE_TS); SYNC.mark('n', k); const sv = $('#noteStat'); if (sv) sv.innerHTML = noteStat(true); $('#studyBtn').classList.toggle('dot', !!(NOTES[noteKey()] || '').trim()); }
   if (e.target.dataset.cn !== undefined) { lec().clips[+e.target.dataset.cn].note = e.target.value; saveLec(); }
+  if (e.target.dataset.ce) { const [i, k] = e.target.dataset.ce.split(':'), c = lec().clips[+i]; if (!c.o) c.o = {[c.kind === 'ayah' ? 'ayar' : 'ar']: c[c.kind === 'ayah' ? 'ayar' : 'ar'] || '', [c.kind === 'ayah' ? 'aytr' : 'en']: c[c.kind === 'ayah' ? 'aytr' : 'en'] || ''}; c[k] = e.target.value; saveLec(); }
+  if (e.target.dataset.ct !== undefined) { lec().clips[+e.target.dataset.ct].title = e.target.value; saveLec(); }
+  if (e.target.dataset.cb !== undefined) { lec().clips[+e.target.dataset.cb].body = e.target.value; saveLec(); }
   if (e.target.id === 'lecTitle') { lec().title = e.target.value || 'Untitled lecture'; saveLec(); }
   if (e.target.id === 'findQ') FIND.q = e.target.value;
 });
@@ -1080,6 +1149,10 @@ document.addEventListener('change', e => {
   if (e.target.id === 'lecSel') { LEC.cur = +e.target.value; saveLecRaw(); render(); }
   if (e.target.id === 'phMerge') { S.phMerge = e.target.checked; return render(); }
   if (e.target.id === 'lecNotes') { LEC.withNotes = e.target.checked; saveLecRaw(); }
+  if (e.target.dataset.csp !== undefined) { lec().clips[+e.target.dataset.csp].sp = +e.target.value; saveLec(); }
+  if (e.target.dataset.cl !== undefined) { lec().clips[+e.target.dataset.cl].lines = +e.target.value; saveLec(); }
+  if (e.target.dataset.cru !== undefined) { lec().clips[+e.target.dataset.cru].ruled = e.target.checked; saveLec(); }
+  if (e.target.dataset.lo) { const o = lopt(), k = e.target.dataset.lo; o[k] = e.target.type === 'checkbox' ? e.target.checked : (k === 'margin' ? +e.target.value : e.target.value); saveLec(); }
   if (e.target.id === 'findT') FIND.taf = e.target.value;
 });
 document.addEventListener('submit', e => { if (e.target.id === 'findForm') { e.preventDefault(); FIND.q = $('#findQ').value; runFind(); } });
