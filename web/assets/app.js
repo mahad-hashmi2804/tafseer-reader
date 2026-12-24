@@ -32,6 +32,8 @@ function taf(n, key) {               // returns sections or null (and starts loa
 }
 const REG = k => CAT.tafsirs.find(t => t.key === k);
 const here = () => CAT.tafsirs.filter(t => M.index[t.key]);   // tafaseer that exist for this surah
+const aEn = a => a.en || (a.tr || {}).sahih || Object.values(a.tr || {})[0] || '';   // the site's own English, or a published one where it has none
+const noTafsir = () => `<div class="empty notaf"><p><b>No commentaries have been added for ${esc(surahInfo(M.n).name)} yet.</b></p><p>The ayah, translations, word by word (tap a word for its meaning and grammar) and the Study panel all work as usual, and you can collect ayat into a lecture.</p></div>`;
 const surahInfo = n => CAT.surahs.find(s => s.n === n);
 
 /* ---------- Arabic/English rendering helpers ---------- */
@@ -118,7 +120,7 @@ function extLinks(full) {
 }
 function readView() {
   const list = here();
-  if (!list.length) return '<div class="empty">No tafaseer have been added for this surah yet.</div>';
+  if (!list.length) return noTafsir();
   const cur = list.find(t => t.key === S.taf) || list[0];
   let lastGroup = null;
   const items = list.map(t => {
@@ -140,7 +142,7 @@ function readView() {
     <div class="shead"><h2>${esc(cur.name)}</h2><span class="arname">${esc(cur.ar)}</span></div>${about(cur)}${main}${S.layout !== 'classic' && S.layout !== 'folio' ? extLinks(false) : ''}</article>${margins(cur)}</div>`;
 }
 function cmpView() {
-  const list = here();
+  const list = here(); if (!list.length) return noTafsir();
   const pick = list.map(t => `<button data-c="${t.key}" aria-pressed="${S.cmp.includes(t.key)}">${esc(t.name)}</button>`).join('');
   const chosen = S.cmp.map(REG).filter(t => t && M.index[t.key]);
   const pv = S.cmpView !== 'cols';
@@ -158,6 +160,7 @@ const reported = p => [...new Set(p.refs.map(r => r[1]))].filter(k => !held(p).i
 const lvl = n => n >= 4 ? ['g', 'Broad agreement'] : n >= 2 ? ['a', 'Shared by some'] : n === 1 ? ['r', 'Single voice'] : ['n', 'Reported, not adopted'];
 function topicView() {
   const ts = M.topics.filter(t => t.ayat.includes(S.ayah));
+  if (!here().length) return noTafsir();
   if (!ts.length) return '<div class="empty">No topics have been mapped for this ayah yet.</div>';
   let ti = ts.includes(M.topics[S.topic]) ? S.topic : M.topics.indexOf(ts[0]); S.topic = ti;
   const t = M.topics[ti];
@@ -184,7 +187,7 @@ function topicView() {
     ${pos}<p class="pend" style="background:var(--paper);color:var(--mute);font-weight:500">Counts are of the ${counted.length} Arabic tafaseer for this surah. "Holds" means the mufassir states or prefers the view; "reports" means he cites it from others without adopting it. The colours count voices, not correctness: a view held by many is not thereby proven, and a single voice is not thereby wrong. The works differ in method and authority; see each one's information panel.</p></article></div>`;
 }
 function homeView() {
-  const av = CAT.surahs.filter(s => s.available);
+  const av = CAT.surahs.filter(s => s.available && s.tafsirs.length);
   const cards = av.map(s => `<a class="card" href="#/${s.n}"><div class="h"><b>${s.n}. ${esc(s.name)}</b><span class="sar">${esc(s.ar)}</span></div>
     <p>${s.ayat} ayat · ${s.tafsirs.length} tafaseer${s.topics ? ` · ${s.topics} topics` : ''}</p><span class="done ${s.complete ? '' : 'part'}">${s.complete ? 'Complete' : 'In progress'}</span></a>`).join('');
   const I = CAT.site.intro || {};
@@ -193,15 +196,15 @@ function homeView() {
   const works = CAT.tafsirs.filter(t => t.about).map(t => `<details class="about"><summary><b>${esc(t.name)}</b> <span class="arname">${esc(t.ar)}</span> <small>${esc(t.about.period)}</small>${t.about.caution ? ' <span class="cflag">Context note</span>' : ''}</summary><dl>
     <div><dt>Work</dt><dd>${esc(t.about.title)}</dd></div><div><dt>Author</dt><dd>${esc(t.about.author)}</dd></div><div><dt>School</dt><dd>${esc(t.about.affiliation)}</dd></div><div><dt>Method</dt><dd>${esc(t.about.method)}</dd></div></dl>
     ${t.about.caution ? `<p class="caution"><b>Context:</b> ${esc(t.about.caution)}</p>` : ''}<p class="srcnote"><b>Source:</b> ${esc(t.about.source)}</p><p class="srcnote">${trLabel(t)}</p></details>`).join('');
-  return `<div class="home">${intro}<h3>Available now</h3><div class="cards">${cards || '<div class="empty">No surahs yet.</div>'}</div>
-    <h3>All surahs</h3><p><input class="search" id="sfind" type="search" placeholder="Find a surah by name or number" aria-label="Find a surah"></p>
+  return `<div class="home">${intro}<h3>With commentaries</h3><div class="cards">${cards || '<div class="empty">No surahs yet.</div>'}</div>
+    <h3>All surahs</h3><p class="sub">Every surah has the Arabic, translations, word by word and the Study panel. Those marked <span class="tfmark" aria-hidden="true"></span> also have the commentaries.</p><p><input class="search" id="sfind" type="search" placeholder="Find a surah by name or number" aria-label="Find a surah"></p>
     <div class="allgrid" id="allgrid">${allGrid('')}</div>
     ${works ? `<h3>The tafaseer</h3><p class="sub">The works below differ in period, method, school and scholarly standing. They are listed for comparison, not ranked or presented as equivalent.</p><div class="works">${works}</div>` : ''}</div>`;
 }
 function allGrid(q) {
   const f = q.trim().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
   return CAT.surahs.filter(s => !f || String(s.n) === f || s.name.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').includes(f) || s.ar.includes(q.trim()))
-    .map(s => s.available ? `<a href="#/${s.n}"><i>${s.n}</i>${esc(s.name)}<em>${esc(s.ar)}</em></a>` : `<span title="Not added yet"><i>${s.n}</i>${esc(s.name)}<em>${esc(s.ar)}</em></span>`).join('');
+    .map(s => s.available ? `<a href="#/${s.n}" class="${s.tafsirs.length ? 'tf' : ''}"${s.tafsirs.length ? ` title="${s.tafsirs.length} commentaries"` : ''}><i>${s.n}</i>${esc(s.name)}<em>${esc(s.ar)}</em>${s.tafsirs.length ? '<span class="tfmark" aria-label="has commentaries"></span>' : ''}</a>` : `<span title="Not added yet"><i>${s.n}</i>${esc(s.name)}<em>${esc(s.ar)}</em></span>`).join('');
 }
 
 /* ---------- own copy (e.g. Tadabbur) ---------- */
@@ -294,7 +297,7 @@ function rail() {
   r.hidden = !on; document.body.classList.toggle('has-rail', on); if (!on) return;
   if (r.dataset.s !== String(M.n)) {
     const info = surahInfo(M.n);
-    r.innerHTML = `<div class="rhead"><b>${esc(info.name)}</b><span class="sar">${esc(info.ar)}</span><small>${M.ayat.length} ayat</small></div><input class="rfind" id="rfind" type="search" placeholder="Filter by number or words" aria-label="Filter ayat"><ol class="alist">${M.ayat.map(a => `<li><a href="#/${M.n}/${a.n}" data-ra="${a.n}"><span class="rn">${a.n}</span><span class="rt">${esc(a.en)}</span><i aria-hidden="true"></i></a></li>`).join('')}</ol>`;
+    r.innerHTML = `<div class="rhead"><b>${esc(info.name)}</b><span class="sar">${esc(info.ar)}</span><small>${M.ayat.length} ayat</small></div><input class="rfind" id="rfind" type="search" placeholder="Filter by number or words" aria-label="Filter ayat"><ol class="alist">${M.ayat.map(a => `<li><a href="#/${M.n}/${a.n}" data-ra="${a.n}"><span class="rn">${a.n}</span><span class="rt">${esc(aEn(a))}</span><i aria-hidden="true"></i></a></li>`).join('')}</ol>`;
     r.dataset.s = M.n;
   }
   r.querySelectorAll('a[data-ra]').forEach(x => { const n = +x.dataset.ra; if (n === S.ayah) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); x.classList.toggle('mk', lecMarked(M.n, n)); x.title = lecMarked(M.n, n) ? 'You have notes or clips here' : ''; });
@@ -319,7 +322,7 @@ function header() {
   if (asel.dataset.s !== String(M.n)) {
     const R = M.ruku && M.ruku.length ? M.ruku : Array.from({length: Math.ceil(M.ayat.length / 10)}, (_, i) => Math.min((i + 1) * 10, M.ayat.length));
     const lab = M.ruku && M.ruku.length ? 'Rukuʿ ' : 'Ayat ';
-    asel.innerHTML = R.map((end, i) => { const st = i ? R[i - 1] + 1 : 1; return `<optgroup label="${lab}${M.ruku && M.ruku.length ? (i + 1) + ' · ayat ' : ''}${st}–${end}">${M.ayat.filter(a => a.n >= st && a.n <= end).map(a => `<option value="${a.n}">${a.n} · ${esc(a.en.replace(/\s+/g, ' ').slice(0, 70))}${a.en.length > 70 ? '…' : ''}</option>`).join('')}</optgroup>`; }).join('');
+    asel.innerHTML = R.map((end, i) => { const st = i ? R[i - 1] + 1 : 1; return `<optgroup label="${lab}${M.ruku && M.ruku.length ? (i + 1) + ' · ayat ' : ''}${st}–${end}">${M.ayat.filter(a => a.n >= st && a.n <= end).map(a => `<option value="${a.n}">${a.n} · ${esc(aEn(a).replace(/\s+/g, ' ').slice(0, 70))}${aEn(a).length > 70 ? '…' : ''}</option>`).join('')}</optgroup>`; }).join('');
     asel.dataset.s = M.n; $('#gotoIn').max = M.ayat.length; $('#gotoIn').placeholder = `1–${M.ayat.length}`;
   }
   asel.value = S.ayah;
@@ -361,6 +364,7 @@ function trBlock(A) {
     const ur = t.lang === 'ur';
     out.push(`<div class="tr"><p class="ayah-en${ur ? ' ur' : ''}"${ur ? ' lang="ur" dir="rtl"' : ''}>${esc(tx)}</p><p class="ayah-tl">${esc(t.short || t.name)}${t.builtin ? ' · unverified' : ''}</p></div>`);
   }
+  if (!out.length && (A.tr || {}).sahih) out.push(`<div class="tr"><p class="ayah-en">${esc(A.tr.sahih)}</p><p class="ayah-tl">Saheeh Intl. · shown because your chosen translation isn’t available for this surah yet</p></div>`);
   return out.join('');
 }
 /* Arabic of the ayah: one line. Words can be tapped for their meaning, or laid out with meanings under each (never both). */
@@ -565,7 +569,7 @@ function rowClip(row, selText) {
   clip.ayar = A.ar; clip.aytr = ayahTrText(A);
   return clip;
 }
-function ayahTrText(A) { const k = trSel()[0], t = TRC().find(x => x.key === k); if (!t) return A.en; return (t.builtin ? A.en : (A.tr || {})[k]) || A.en; }
+function ayahTrText(A) { const k = trSel()[0], t = TRC().find(x => x.key === k); if (!t) return aEn(A); return (t.builtin ? A.en : (A.tr || {})[k]) || aEn(A); }
 function citeLine(c) {
   const t = REG(c.t);
   if (!t) return `${sName(c.s)} ${c.s}:${c.a}`;
@@ -627,7 +631,10 @@ function printLecture() {
     if (c.kind === 'ayah') return `<section class="pay"><h2>${esc(sName(c.s))} ${k}</h2><p class="par">${esc(c.ayar)}</p><p class="pen">${esc(c.aytr)}</p>${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}</section>`;
     return `<section class="pclip">${c.ar ? `<p class="par sm">${esc(c.ar)}</p>` : ''}${c.en ? `<p class="pen">“${esc(c.en)}”</p>` : ''}<p class="pcite">— ${esc(citeLine(c))}</p>${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}</section>`;
   }).join('') + `<p class="pfoot">Prepared with Comparative Tafseer. Tafsir English is AI-assisted and unverified; check it against the Arabic.</p>`;
-  window.print();
+  document.body.classList.add('printing');
+  const done = () => { document.body.classList.remove('printing'); removeEventListener('afterprint', done); };
+  addEventListener('afterprint', done); setTimeout(() => window.print(), 50);   // give the browser a moment to lay out the handout
+
 }
 
 /* ---------- presentation mode ---------- */

@@ -264,6 +264,30 @@ class Shared:
         key = lambda x: tuple(int(i) for i in x.split(':'))
         return {k: [self.script.get(k, ''), d.get(k, '')] for k in sorted(self.refs, key=key)}
 
+QMARK = re.compile(r'^[\u06D6-\u06ED\u0610-\u061A]+$')
+def qul_words(text):
+    """Split Uthmani text into words. Pause marks (ۖ ۚ ۗ …) are separate tokens in this
+    text; they stay visible, joined to the word before them. ۞ joins the word after it."""
+    out, pre = [], ''
+    for x in text.split(' '):
+        if not x: continue
+        if QMARK.match(x):
+            if out and x != '۞': out[-1] += ' ' + x
+            else: pre += x + ' '
+        else: out.append(pre + x); pre = ''
+    return out
+
+def qul_ayat(SH, n, count):
+    """A surah with no folder of its own: Arabic and word by word from the whole-Qur'an data.
+    No site translation ('en' empty: the page falls back to a published one) and no transliteration."""
+    ayat = []
+    for a in range(1, count + 1):
+        k = f'{n}:{a}'
+        if k not in SH.script: err(f'surah {n}', f'whole-Qur\'an text has no {k}'); return None
+        ws = qul_words(SH.script[k])
+        ayat.append({'n': a, 'ar': ' '.join(ws), 'en': '', 'w': [[w, '', SH.wen.get(f'{k}:{i}', '')] for i, w in enumerate(ws, 1)]})
+    return ayat
+
 def parse_topics(path, seccount, known, off=()):
     # refs to tafaseer in `off` (switched off, or no file for this surah) are skipped;
     # a position left with no refs is dropped, and a topic left with no positions too
@@ -324,13 +348,14 @@ def build(write=True):
         n = s['n']; d = os.path.join(CONTENT, f'{n:03d}')
         entry = dict(s, available=False)
         catalog_surahs.append(entry)
-        if not os.path.isdir(d): continue
         meta_path = os.path.join(d, 'surah.json')
         sm = load_json(meta_path) if os.path.exists(meta_path) else {}
-        if not os.path.exists(os.path.join(d, 'ayat.txt')):
-            warn(rel(d), 'no ayat.txt yet, surah not published'); continue
-        ayat = parse_ayat(os.path.join(d, 'ayat.txt'), s['ayat'])
-        parse_wbw(os.path.join(d, 'wbw.txt'), ayat)
+        if os.path.exists(os.path.join(d, 'ayat.txt')):
+            ayat = parse_ayat(os.path.join(d, 'ayat.txt'), s['ayat'])
+            parse_wbw(os.path.join(d, 'wbw.txt'), ayat)
+        else:   # no folder of its own yet: readable from the whole-Qur'an data, without commentaries
+            ayat = qul_ayat(SH, n, s['ayat'])
+            if not ayat: continue
         SH.enrich(n, ayat)
         ruku = sm.get('ruku')
         if ruku and (ruku[-1] != s['ayat'] or ruku != sorted(ruku)):

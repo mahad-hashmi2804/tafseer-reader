@@ -11,7 +11,7 @@ The same code runs two sites:
 
 The page asks `api/config` whether this site has accounts. GitHub Pages has no such address, so it simply runs without them. Nothing in the repository is secret: the secret key lives only in Vercel's settings.
 
-Setting up takes about 20 minutes (sections 1–4, 6 and 7). Section 5, email service and Google sign-in, can wait.
+Setting up takes about 20 minutes (sections 1–4, 6 and 7). Section 5, an email service and Google sign-in, can wait.
 
 ---
 
@@ -36,7 +36,7 @@ Setting up takes about 20 minutes (sections 1–4, 6 and 7). Section 5, email se
    | `SUPABASE_PUBLISHABLE_KEY` | the publishable (or anon) key |
    | `SUPABASE_SECRET_KEY` | the secret (or service_role) key |
 
-4. **Deploy.** Note the address it gives you, e.g. `https://comparative-tafseer.vercel.app`. From now on every push to `main` updates both this site and GitHub Pages.
+4. **Deploy.** Note the address it gives you, e.g. `https://comparative-tafseer.vercel.app`. From now on every push to `master` updates both this site and GitHub Pages (Vercel follows the repository's default branch: check Vercel → Settings → Git → Production Branch says `master`).
 
 ## 3. Tell Supabase where the site lives (2 minutes)
 
@@ -47,14 +47,16 @@ Supabase → **Authentication → URL Configuration**:
 
 Without this, sign-in links and Google sign-in send people to the wrong place.
 
-## 4. Email confirmation: decide now (1 minute)
+## 4. Email: check whether it already works (2 minutes)
 
-Supabase's built-in email only delivers to members of your Supabase team (you), a few messages an hour. So:
+Supabase's documentation says its built-in email only reaches members of your Supabase team, but some projects deliver to any address (for example if the project or organisation already has custom SMTP). Test yours:
 
-- **Just you for now:** leave **Authentication → Sign In / Providers → Email → Confirm email** on. Your own confirmation email arrives normally.
-- **Letting other people sign up before you set up an email service:** turn **Confirm email off**. Accounts then work immediately with email and password; addresses aren't verified.
+1. Leave **Authentication → Sign In / Providers → Email → Confirm email** on.
+2. On the Vercel site, create an account with an address that is **not** on your Supabase team.
+3. **If the confirmation email arrives**, email works: add the Vercel variable `AUTH_EMAIL` = `on` and redeploy, so the sign-in panel also offers "Email me a sign-in link" and "Forgot password?". Keep an eye on Authentication → Rate Limits if many people sign up at once.
+4. **If it doesn't arrive**, either set up an email service (section 5) or turn **Confirm email** off so password accounts work without it.
 
-Either way the site offers **email and password** only, plus **Change password** once signed in. Google sign-in, email sign-in links and "Forgot password?" stay hidden until you switch them on (section 5). With no email service there is no password reset by email, which is why the sign-in panel suggests keeping a backup (Settings → Export).
+Without `AUTH_EMAIL`, the site offers **email and password** only, plus **Change password** once signed in.
 
 ## 5. Later: email service and Google sign-in (optional)
 

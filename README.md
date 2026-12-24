@@ -59,7 +59,7 @@ It is a plain static site: whatever is in `site/` after a build can go on any st
 
 1. Create a GitHub repository and upload this folder to it (or `git push` it).
 2. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. That's it. The included workflow (`.github/workflows/deploy.yml`) builds and publishes on every push to `main`. The site appears at `https://<your-name>.github.io/<repo-name>/`.
+3. That's it. The included workflow (`.github/workflows/deploy.yml`) builds and publishes on every push to `master` (or `main`). The site appears at `https://<your-name>.github.io/<repo-name>/`.
 
 Edits made in GitHub's web editor go live a minute or two after you commit them, with no software on your computer at all. If the build finds an error, the old version stays up and the Actions tab shows the file and line to fix.
 

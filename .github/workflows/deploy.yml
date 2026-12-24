@@ -1,9 +1,9 @@
-# Builds the site and publishes it to GitHub Pages on every push to main.
+# Builds the site and publishes it to GitHub Pages on every push to master (or main).
 # One-time setup: repo Settings → Pages → Source: "GitHub Actions".
 name: Deploy to GitHub Pages
 on:
   push:
-    branches: [master]
+    branches: [master, main]
   workflow_dispatch:
 permissions:
   contents: read

@@ -3,7 +3,7 @@
 import json, re, os, sys, html as H
 sys.path.insert(0, '/home/claude/work')
 ROOT = '/home/claude/tafsir-reader/content/surahs'
-S = [1, 18, 93, 103, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114]
+S = [1, 18, 93, 103, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114]   # default; --surahs 67,17,… overrides
 
 def norm(t):
     t = t.replace('\r', '\n')
@@ -95,4 +95,6 @@ def write(key, kind, path, force=False):
 
 if __name__ == '__main__':
     key, kind, path = sys.argv[1:4]
+    for a in sys.argv[4:]:
+        if a.startswith('--surahs='): S[:] = [int(x) for x in a.split('=', 1)[1].split(',')]
     write(key, kind, path, '--force' in sys.argv)

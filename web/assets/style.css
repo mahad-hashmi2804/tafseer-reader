@@ -392,8 +392,11 @@ dialog.finddlg[open]{display:flex}
 /* ---------- printed handout ---------- */
 #printArea{display:none}
 @media print{
-  body>*:not(#printArea){display:none!important}
-  #printArea{display:block;color:#000;font:11.5pt/1.55 "Source Serif 4",Georgia,serif}
+  /* the handout: only while printLecture() has set body.printing; Ctrl+P elsewhere prints the page as it is */
+  body.printing{padding:0!important;margin:0!important;background:#fff!important}
+  body.printing>*:not(#printArea){display:none!important}
+  body.printing #printArea{display:block;width:auto!important;max-width:none!important;position:static!important}
+  #printArea{color:#000;font:11.5pt/1.55 "Source Serif 4",Georgia,serif}
   #printArea h1{font:700 20pt "Figtree",sans-serif;margin:0 0 14pt}
   #printArea h2{font:700 13pt "Figtree",sans-serif;margin:18pt 0 4pt}
   #printArea section{break-inside:avoid;margin:0 0 12pt}
@@ -403,6 +406,9 @@ dialog.finddlg[open]{display:flex}
   #printArea .pen{margin:0 0 3pt}
   #printArea .pcite{font:9.5pt "Figtree",sans-serif;color:#444;margin:0}
   #printArea .pmy,#printArea .pnote{font:10.5pt "Figtree",sans-serif;background:#f3f3f3;padding:5pt 8pt;margin:5pt 0 0;border-radius:4pt}
+  body:not(.printing){padding:0!important}
+  body:not(.printing) header{background:#fff!important;color:#000!important}body:not(.printing) header *{color:inherit}
+  body:not(.printing) .rail,body:not(.printing) .sdrawer,body:not(.printing) .dock,body:not(.printing) .strip,body:not(.printing) .bar,body:not(.printing) .pop{display:none!important}
   #printArea .pfoot{font:8.5pt "Figtree",sans-serif;color:#666;margin-top:20pt}
 }
 
@@ -603,3 +609,10 @@ dialog.acctdlg{width:min(460px,calc(100% - 24px))}
 .abody .tool2{min-height:40px}
 label.tool2{display:inline-flex;align-items:center;cursor:pointer}
 :root:not([data-layout=classic]) .tool2.q{color:var(--link,var(--lapis2));border-color:var(--link,var(--lapis2))}
+/* all surahs: every one opens; a dot marks those with commentaries */
+.allgrid a{background:var(--paper);font-weight:500;position:relative}
+.allgrid a.tf{background:var(--sel);font-weight:600}
+.tfmark{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc,var(--lapis2));margin-left:auto;align-self:center;flex:none}
+.sub .tfmark{margin:0 2px;vertical-align:middle}
+.empty.notaf{text-align:left;max-width:68ch}
+.empty.notaf p{margin:0 0 8px}

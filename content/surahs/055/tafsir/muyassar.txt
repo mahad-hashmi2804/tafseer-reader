@@ -1,0 +1,416 @@
+### 1
+> {الرحمن}: الرحمن مبتدأ، وقيل: الرحمن خبر لمبتدأ محذوف، أي: الله الرحمن، أو مبتدأ خبره محذوف، أي: الرحمن ربنا.
+= {Al-Raḥmān}: al-raḥmān is the subject (with the predicate following); it has been said: al-raḥmān is the predicate of an omitted subject, that is, "Allah is al-Raḥmān", or a subject whose predicate is omitted, that is, "al-Raḥmān is our Lord".
+~ {Al-Raḥmān} ("The Most Merciful") is the subject of what follows ("taught the Qur'an"), or the predicate of an unstated "Allah is", or a subject whose predicate ("is our Lord") is unstated.
+
+### 2
+> {علم القرآن}: جملة علم القرآن خبر، وعلم يتعدى إلى مفعولين حذف أولهما لشموله، أي: علم من يتعلم، وهذا أولى من تخصيص المفعول الأول المحذوف بواحد معين.
+= {Taught the Qur'an}: the clause ʿallama l-qurʾāna is the predicate. ʿAllama takes two objects, the first of which is omitted to make it general, that is, "taught whoever learns"; this is better than restricting the omitted first object to one particular person.
+~ {ʿAllama l-qurʾān} ("taught the Qur'an") is the predicate of "the Most Merciful". "Taught" takes two objects, and the first ("whoever learns") is left out so that it covers everyone, rather than one particular person.
+
+### 3
+> {خلق الإنسان}: فعل ماضٍ، وفاعل مستتر، ومفعول به والألف واللام في الإنسان للجنس.
+= {Created man}: a past-tense verb, a hidden subject and an object; the al- in al-insān is for the genus.
+~ {Khalaqa l-insān} ("He created man"): al-insān means humankind as a whole.
+
+### 4
+> {علمه البيان}: فعل ماضٍ، وفاعل مستتر، ومفعولاه.
+= {Taught him al-bayān}: a past-tense verb, a hidden subject and its two objects.
+~ {ʿAllamahu l-bayān} ("He taught him clear speech"): "him" and "clear speech" are the two objects.
+
+### 5
+> {الشمس والقمر بحسبان}: الشمس مبتدأ، والقمر عطف عليه، وبحسبان خبر الشمس.
+= {The sun and the moon by calculation}: al-shams is the subject, al-qamar joined to it, and bi-ḥusbānin the predicate of al-shams.
+~ {Al-shamsu wa-l-qamaru bi-ḥusbān} ("the sun and the moon by reckoning"): a nominal sentence; "by reckoning" is the predicate.
+
+### 6
+> {والنجم والشجر يسجدان}: عطف على ما تقدم، وجملة يسجدان خبر النجم.
+= {And the plants and the trees prostrate}: joined to what came before; the clause yasjudāni is the predicate of al-najm.
+~ {Wa-l-najmu wa-l-shajaru yasjudān} ("and the plants and the trees prostrate"): "they prostrate" (dual) is the predicate.
+
+### 7
+> {والسماء رفعها ووضع الميزان}: الواو عاطفة، والسماء مفعول به بفعل محذوف يدل عليه المذكور. وجملة رفعها تفسيرية لا محل لها من الإعراب. {ووضع الميزان}: فعل، وفاعل مستتر، ومفعول به.
+= {And the sky He raised and set up the balance}: the wāw is a conjunction, and al-samāʾ is the object of an omitted verb indicated by the one mentioned; the clause rafaʿahā explains, with no position. {Wa-waḍaʿa l-mīzāna}: a verb, a hidden subject and an object.
+~ {Wa-l-samāʾa rafaʿahā} ("and the sky, He raised it"): "the sky" is accusative by an understood verb that "He raised it" explains. {Wa-waḍaʿa l-mīzān} ("and He set the balance").
+
+### 8
+> {ألا تطغوا في الميزان}: {أن} مصدرية، ولا نافية، وتطغوا فعل مضارع منصوب بأن المصدرية، وأن وما بعدها في تأويل منصوب بلام العلة مقدرة، والجار والمجرور متعلقان بـ{وضع}.
+= {That you not transgress in the balance}: {an} is a verbal-noun particle and lā a particle of negation; taṭghaw is an imperfect verb, subjunctive by the verbal-noun an; an with what follows is equivalent to (a verbal noun) governed by an understood lām of reason, and the preposition and its noun attach to {waḍaʿa}.
+> وجملة {لا تطغوا} صلة {أن} المصدرية لا محل لها من الإعراب.
+= And the clause {lā taṭghaw} is the relative clause of the verbal-noun {an}, with no position.
+> أو {أن} تفسيرية، والجملة بعدها تفسيرية لا محل لها من الإعراب. ولا ناهية. وتطغوا مجزوم بـ{لا}.
+= Or {an} is explanatory, and the clause after it explains, with no position; then lā is a particle of prohibition and taṭghaw is jussive by {lā}.
+~ {Allā taṭghaw fī l-mīzān} ("that you not transgress in the balance"): either "(He set it) so that you would not transgress", with an as a verbal-noun particle and lā negative, or an explains and lā forbids: "namely, do not transgress".
+
+### 9
+> {وأقيموا الوزن بالقسط ولا تخسروا الميزان}: الواو حرف عطف، وأقيموا فعل أمر مبني على حذف النون، والواو فاعل، والوزن مفعول به، وبالقسط حال، أي: افعلوه مستقيمًا بالعدل، والواو حرف عطف، ولا ناهية، وتخسروا فعل مضارع مجزوم بلا، والواو فاعل، والميزان مفعول به.
+= {And establish the weight with justice and do not make the balance deficient}: the wāw is a conjunction; aqīmū an imperative verb built on dropping the nūn, the wāw its subject, and al-wazn the object; bi-l-qisṭi a circumstantial phrase, that is, "do it straight, with justice"; the wāw a conjunction, lā a particle of prohibition, tukhsirū an imperfect verb, jussive by lā, the wāw its subject, and al-mīzān the object.
+~ {Wa-aqīmū l-wazna bi-l-qisṭi wa-lā tukhsirū l-mīzān} ("establish the weight with justice and do not skimp the balance"): a command and a prohibition; "with justice" describes how it is done.
+
+### 10
+> {والأرض وضعها للأنام}: الواو حرف عطف. والأرض: مفعول به لفعل محذوف يدل عليه الفعل المذكور بعده. وجملة {وضعها} تفسيرية لا محل لها من الإعراب. وللأنام: جار ومجرور متعلقان بـ{وضعها}.
+= {And the earth He has laid for creatures}: the wāw is a conjunction. Al-arḍ is the object of an omitted verb indicated by the verb mentioned after it; the clause {waḍaʿahā} explains, with no position; and li-l-anām is a preposition and its noun attached to {waḍaʿahā}.
+~ {Wa-l-arḍa waḍaʿahā li-l-anām} ("and the earth, He laid it down for creatures"): like ayah 7, "the earth" is accusative by an understood verb.
+
+### 11
+> {فيها فاكهة والنخل ذات الأكمام}: فيها خبر مقدم، وفاكهة مبتدأ مؤخر، والنخل عطف على فاكهة، وذات الأكمام صفة للنخل، والجملة في محل نصب على الحال من الأرض.
+= {In it are fruit and palms with sheaths}: fīhā is the predicate placed first and fākihatun the subject placed after; al-nakhl is joined to fākiha, and dhātu l-akmām an adjective of al-nakhl; the clause is in the accusative position as a circumstantial clause from al-arḍ.
+~ {Fīhā fākihatun wa-l-nakhlu dhātu l-akmām} ("in it are fruit and palms with sheaths"): "in it" is the predicate placed first; the sentence describes the earth.
+
+### 12
+> {والحب ذو العصف والريحان}: الحب معطوف على فاكهة مرفوع، وذو نعت للحب مرفوع بالواو، لأنه من الأسماء الستة، والعصف مضاف إليه، والريحان معطوف على فاكهة مرفوع.
+= {And grain with husks, and fragrant plants}: al-ḥabb is joined to fākiha, nominative; dhū is an adjective of al-ḥabb, nominative with wāw because it is one of the six nouns; al-ʿaṣf is the second term of the iḍāfa; and al-rayḥān is joined to fākiha, nominative.
+~ {Wa-l-ḥabbu dhū l-ʿaṣfi wa-l-rayḥān} ("and grain with husks, and fragrant plants") are joined to "fruit"; dhū takes wāw as one of the "six nouns".
+
+### 13
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 14
+> {خلق الإنسان من صلصال كالفخار}: كلام مستأنف لا محل له من الإعراب، وخلق فعل ماضٍ، وفاعله مستتر يعود على الله تعالى، والإنسان مفعول به، ومن صلصال جار ومجرور متعلقان بخلق، و{كالفخار} الكاف اسم بمعنى مثل مبني على الفتح في محل جر صفة لصلصال، و{الفخار} مضاف إليه.
+= {He created man from clay like pottery}: a fresh statement with no position. Khalaqa is a past-tense verb, its subject hidden, referring to Allah, exalted is He; al-insān the object; min ṣalṣālin a preposition and its noun attached to khalaqa. In {ka-l-fakhkhāri} the kāf is a noun meaning "like", built on fatḥa, in the genitive position as an adjective of ṣalṣāl, and {al-fakhkhār} the second term of the iḍāfa.
+~ {Khalaqa l-insāna min ṣalṣālin ka-l-fakhkhār} ("He created man from ringing clay like pottery"): ka-l-fakhkhār ("like pottery") describes the clay.
+
+### 15
+> {وخلق الجان من مارج من نار}: عطف على ما تقدم، ومن مارج جار ومجرور متعلقان بخلق، ومن لابتداء الغاية، ومن نار صفة لمارج، ومن للبيان، أو للتبعيض.
+= {And He created the jinn from a smokeless flame of fire}: joined to what came before; min mārijin is a preposition and its noun attached to khalaqa, min marking the starting point; min nārin is an adjective of mārij, min being explanatory, or indicating "some of".
+~ {Wa-khalaqa l-jānna min mārijin min nār} ("and He created the jinn from a flame of fire"): the first min marks the source, the second explains what the flame is (or means "part of" the fire).
+
+### 16
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 17
+> {رب المشرقين ورب المغربين}: رب المشرقين خبر لمبتدأ محذوف، أي: هو رب المشرقين، ورب المغربين عطف عليه.
+= {Lord of the two easts and Lord of the two wests}: rabbu l-mashriqayni is the predicate of an omitted subject, that is, "He is Lord of the two easts", and rabbu l-maghribayni is joined to it.
+~ {Rabbu l-mashriqayni wa-rabbu l-maghribayn} ("Lord of the two easts and Lord of the two wests"): "He is" is understood.
+
+### 18
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 19
+> {مرج البحرين يلتقيان}: مرج البحرين فعل ماضٍ، وفاعل مستتر، ومفعول به، وجملة يلتقيان في محل نصب على الحال.
+= {He released the two seas, meeting}: maraja l-baḥrayni is a past-tense verb, a hidden subject and an object; and the clause yaltaqiyāni is in the accusative position as a circumstantial clause.
+~ {Maraja l-baḥrayni yaltaqiyān} ("He let the two seas flow, meeting"): "meeting" describes their state.
+
+### 20
+> {بينهما برزخ لا يبغيان}: الظرف متعلق بمحذوف خبر مقدم، وبرزخ مبتدأ مؤخر، ولا نافية، ويبغيان فعل مضارع مرفوع، والجملة صفة لبرزخ، والجملة كلها مستأنفة لا محل لها من الإعراب، أو حال من الضمير في يلتقيان.
+= {Between them is a barrier; they do not transgress}: the adverb attaches to an omitted predicate placed first and barzakhun is the subject placed after; lā is a particle of negation and yabghiyāni an imperfect verb, nominative, the clause being an adjective of barzakh; the whole sentence is a fresh start with no position, or circumstantial from the pronoun in yaltaqiyāni.
+~ {Baynahumā barzakhun lā yabghiyān} ("between them is a barrier they do not overstep"): "they do not overstep" describes the barrier; the sentence stands alone or describes the meeting seas.
+
+### 21
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 22
+> {يخرج منهما اللؤلؤ والمرجان}: الجملة مستأنفة لا محل لها من الإعراب، أو حال ثانية من الضمير في يلتقيان، ومنهما جار ومجرور متعلقان بيخرج، واللؤلؤ فاعل يخرج، والمرجان عطف على اللؤلؤ.
+= {From both come out pearls and coral}: the clause is a fresh start with no position, or a second circumstantial clause from the pronoun in yaltaqiyāni; minhumā is a preposition and its noun attached to yakhruju; al-luʾluʾ is the subject of yakhruju, and al-marjān joined to al-luʾluʾ.
+~ {Yakhruju minhumā l-luʾluʾu wa-l-marjān} ("from both come pearls and coral"): an independent sentence or a further description of the seas.
+
+### 23
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 24
+> {وله الجوار المنشآت في البحر كالأعلام}: الواو استئنافية، والجملة بعدها مستأنفة لا محل لها من الإعراب، وله جار ومجرور متعلقان بمحذوف خبر مقدم، والجوار مبتدأ مؤخر، والمنشآت نعت للجوار، وفي البحر جار ومجرور متعلقان بالمنشآت، و{كالأعلام} الكاف اسم بمعنى مثل مبني على الفتح في محل نصب حال من الجوار، أو من الضمير في المنشآت، و{الأعلام} مضاف إليه.
+= {And His are the ships raised up in the sea like landmarks}: the wāw marks a fresh start, and the sentence after it is a fresh start with no position; lahu is a preposition and its noun attached to an omitted predicate placed first, al-jawārī the subject placed after, and al-munshaʾātu an adjective of al-jawārī; fī l-baḥri is a preposition and its noun attached to al-munshaʾāt. In {ka-l-aʿlāmi} the kāf is a noun meaning "like", built on fatḥa, in the accusative position as a circumstantial word from al-jawārī, or from the pronoun in al-munshaʾāt, and {al-aʿlām} the second term of the iḍāfa.
+~ {Wa-lahu l-jawāri l-munshaʾātu fī l-baḥri ka-l-aʿlām} ("His are the ships raised up on the sea like mountains"): "His" is the predicate placed first; "like mountains" describes the ships.
+
+### 25
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بـ{تكذبان}، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 26
+> {كل من عليها فان}: كل مبتدأ، ومن اسم موصول في محل جر بالإضافة لكل، وعليها جار ومجرور متعلقان بمحذوف صلة الموصول، وجملة الصلة لا محل لها من الإعراب. وفان خبر كل، وحذفت الياء لالتقاء الساكنين.
+= {Everyone upon it will perish}: kullu is the subject; man a relative noun in the genitive position, governed by kull; ʿalayhā a preposition and its noun attached to the omitted relative clause, the relative clause having no position. Fānin is the predicate of kull, the yāʾ dropped because two quiescent letters met.
+~ {Kullu man ʿalayhā fān} ("all who are on it perish"): fānin ("perishing") is the predicate, its final yāʾ dropped.
+
+### 27
+> {ويبقى وجه ربك ذو الجلال والإكرام}: الواو عاطفة، ويبقى فعل مضارع مرفوع، ووجه ربك فاعله، وذو الجلال صفة لوجه، والإكرام عطف على الجلال.
+= {And there remains the Face of your Lord, Owner of majesty and honour}: the wāw is a conjunction; yabqā an imperfect verb, nominative, and wajhu rabbika its subject; dhū l-jalāli an adjective of wajh, and al-ikrām joined to al-jalāl.
+~ {Wa-yabqā wajhu rabbika dhū l-jalāli wa-l-ikrām} ("and your Lord's Face remains, Owner of majesty and honour"): dhū ("Owner"), nominative, describes the Face.
+
+### 28
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 29
+> {يسأله من في السماوات والأرض كل يوم هو في شأن}: كلام مستأنف لا محل له من الإعراب، ولك أن تجعل الجملة حالًا من وجه، والعامل فيه يبقى، أي: يبقى حال كونه مسؤولًا من أهل السماوات والأرض، ويسأله فعل مضارع ومفعوله المقدم، ومن موصول فاعل يسأله، وفي السماوات: جار ومجرور متعلقان بمحذوف صلة {من}، وجملة الصلة لا محل لها من الإعراب.
+= {Whoever is in the heavens and the earth asks Him; every day He is in an affair}: a fresh statement with no position. You may also make the clause circumstantial from wajh, governed by yabqā, that is, "remains while being asked by the people of the heavens and the earth". Yasʾaluhu is an imperfect verb with its object placed first; man a relative noun, the subject of yasʾaluhu; fī l-samāwāti a preposition and its noun attached to the omitted relative clause of {man}, the relative clause having no position.
+> ومتعلق السؤال محذوف، فأهل السماوات يسألونه المغفرة، وأهل الأرض يسألونه المغفرة والرزق، وكل يوم ظرف متعلق بالاستقرار الذي تعلق به خبر هو، وهو مبتدأ، وفي شأن خبر.
+= What is asked for is omitted: the people of the heavens ask Him for forgiveness, and the people of the earth ask Him for forgiveness and provision. Kulla yawmin is an adverb attached to the "being" to which the predicate of huwa attaches; huwa is the subject and fī shaʾnin the predicate.
+~ {Yasʾaluhu man fī l-samāwāti wa-l-arḍi kulla yawmin huwa fī shaʾn} ("all in the heavens and earth ask of Him; every day He is in some affair"): "Him" is the object placed first; what they ask for is understood (forgiveness, and on earth provision too). The clause may also describe the Face that remains, being asked of. "Every day" goes with "He is in an affair".
+
+### 30
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 31
+> {سنفرغ لكم أيها الثقلان}: كلام مستأنف لا محل له من الإعراب، والسين حرف استقبال، ونفرغ فعل مضارع مرفوع، وفاعله مستتر تقديره نحن، ولكم جار ومجرور متعلقان بنفرغ، و{أي} الثقلان منادى نكرة مقصودة حذف منه حرف النداء، والثقلان صفة لـ{أي}.
+= {We will attend to you, O you two weighty ones}: a fresh statement with no position. The sīn is a particle of the future; nafrughu an imperfect verb, nominative, its subject hidden, understood as "We"; lakum a preposition and its noun attached to nafrughu; {ayyu} (al-thaqalān) is a vocative, a definite intended indefinite, with the vocative particle omitted, and al-thaqalān an adjective of {ayy}.
+~ {Sa-nafrughu lakum ayyuha l-thaqalān} ("We will soon attend to you, O two weighty ones"): ayyuha is a vocative with "O" omitted.
+
+### 32
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 33
+> {يا معشر الجن والإنس إن استطعتم أن تنفذوا من أقطار السماوات والأرض فانفذوا}: يا حرف نداء، ومعشر الجن منادى مضاف، والإنس عطف على الجن، وإن شرطية، واستطعتم فعل ماضٍ في محل جزم فعل الشرط، وأن حرف مصدري ونصب، وتنفذوا فعل مضارع منصوب بأن، وأن وما في حيزها في موضع نصب مفعول استطعتم، ومن أقطار السماوات والأرض جار ومجرور متعلقان بـ{تنفذوا}، فانفذوا: الفاء رابطة لجواب الشرط، لأن الجواب طلب، وانفذوا فعل أمر، والواو فاعل.
+= {O company of jinn and mankind, if you are able to pass beyond the regions of the heavens and the earth, then pass}: yā is a vocative particle, maʿshara l-jinni a vocative governing an iḍāfa, and al-ins joined to al-jinn; in is conditional, istaṭaʿtum a past-tense verb in the jussive position as the verb of the condition; an is a particle of the verbal noun and the subjunctive, tanfudhū an imperfect verb, subjunctive by an, and an with what it governs is in the accusative position as the object of istaṭaʿtum; min aqṭāri l-samāwāti wa-l-arḍi is a preposition and its noun attached to {tanfudhū}. In fa-nfudhū the fāʾ links the answer of the condition, because the answer is a request, and unfudhū is an imperative verb with the wāw as subject.
+> {لا تنفذون إلا بسلطان}: لا نافية، وتنفذون فعل مضارع مرفوع، والواو فاعل، وإلا أداة حصر، وبسلطان جار ومجرور متعلقان بـ{تنفذون}.
+= {You will not pass except with authority}: lā is a particle of negation, tanfudhūna an imperfect verb, nominative, the wāw its subject; illā a particle of restriction; and bi-sulṭānin a preposition and its noun attached to {tanfudhūna}.
+~ {Yā maʿshara l-jinni wa-l-insi ini staṭaʿtum an tanfudhū min aqṭāri l-samāwāti wa-l-arḍi fa-nfudhū} ("O company of jinn and men, if you can pass beyond the regions of the heavens and earth, then pass"): the answer is a command, so it takes the fāʾ. {Lā tanfudhūna illā bi-sulṭān} ("you cannot pass except with authority").
+
+### 34
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 35
+> {يرسل عليكما شواظ من نار ونحاس}: الجملة مستأنفة لا محل لها من الإعراب، ويرسل فعل مضارع مبني لما لم يسمَّ فاعله، وعليكما جار ومجرور متعلقان بيرسل، وشواظ نائب فاعل، ومن نار نعت لشواظ، ونحاس عطف على شواظ، وقرئ بالجر عطفًا على نار.
+= {There will be sent against you a flame of fire and smoke}: the clause is a fresh start with no position; yursalu is an imperfect verb in the passive; ʿalaykumā a preposition and its noun attached to yursalu; shuwāẓun stands for the subject; min nārin an adjective of shuwāẓ; and nuḥāsun joined to shuwāẓ. It is also read in the genitive (nuḥāsin), joined to nār.
+> {فلا تنتصران}: الفاء عاطفة، ولا نافية، وتنتصران فعل مضارع مرفوع، والألف فاعل.
+= {And you will not defend yourselves}: the fāʾ is a conjunction, lā a particle of negation, tantaṣirāni an imperfect verb, nominative, and the alif its subject.
+~ {Yursalu ʿalaykumā shuwāẓun min nārin wa-nuḥās} ("a flame of fire and smoke will be sent against you"): a passive verb; nuḥās is joined to "flame", or in another reading to "fire" ("a flame of fire and of smoke"). {Fa-lā tantaṣirān} ("and you will not be helped").
+
+### 36
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 37
+> {فإذا انشقت السماء فكانت وردة كالدهان}: الفاء استئنافية، والجملة بعدها مستأنفة لا محل لها من الإعراب، وإذا ظرف لما يستقبل من الزمن متضمن معنى الشرط متعلق بجوابه، و{انشقت السماء} فعل وفاعل، والجملة في محل جر بإضافة الظرف إليها، فكانت عطف على انشقت، واسم كانت مستتر يعود على السماء، ووردة خبرها، وكالدهان جار ومجرور متعلقان بنعت لوردة، أو خبر ثانٍ لكانت، أو حال من اسم كانت.
+= {Then when the sky is split open and becomes rose-red like oil}: the fāʾ marks a fresh start, and the sentence after it is a fresh start with no position; idhā is an adverb of future time containing the sense of condition, attached to its answer; {inshaqqati l-samāʾu} is a verb and its subject, the clause being in the genitive position, governed by the adverb; fa-kānat is joined to inshaqqat, the noun of kānat hidden, referring to the sky, and wardatan its predicate; ka-l-dihāni is a preposition and its noun attached to an adjective of warda, or a second predicate of kānat, or a circumstantial phrase from the noun of kānat.
+~ {Fa-idhā nshaqqati l-samāʾu fa-kānat wardatan ka-l-dihān} ("when the sky splits and turns rose-red like oil"): idhā has a conditional sense; "like oil" describes the red, or is a second predicate, or describes the sky.
+
+### 38
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 39
+> {فيومئذ لا يسأل عن ذنبه إنس ولا جان}: الفاء رابطة لجواب إذا، وقيل: جواب إذا محذوف، أي: فإذا انشقت السماء رأيت أمرًا عظيمًا، والفاء عاطفة عليه، ولا داعي لهذا التكلف، و{يومئذ} يوم: ظرف زمان متعلق بالفعل المنفي {يسأل}، وإذٍ: اسم مبني على السكون المقدر لاشتغال المحل بتنوين العوض في محل جر مضاف إليه، والتنوين عوض عن جملة محذوفة والتقدير: يوم إذ انشقت السماء، ولا نافية، ويسأل فعل مضارع مبني لما لم يسمَّ فاعله، وعن ذنبه جار ومجرور متعلقان بيسأل،
+= {Then on that Day no man or jinn will be asked about his sin}: the fāʾ links the answer of idhā. It has been said: the answer of idhā is omitted, that is, "when the sky splits, you will see something tremendous", and the fāʾ joins to it; but there is no need for this strained explanation. In {yawmaʾidhin}, yawm is an adverb of time attached to the negated verb {yusʾalu}, and idh a noun built on a sukūn understood (because the place is occupied by the nunation of compensation), in the genitive position as the second term of the iḍāfa; the nunation compensates for an omitted clause, the meaning being "on the day when the sky splits". Lā is a particle of negation; yusʾalu an imperfect verb in the passive; ʿan dhanbihi a preposition and its noun attached to yusʾalu;
+> وإنس نائب فاعل، ولا جان عطف على إنس، والجان والإنس كل منهما اسم جنس.
+= insun stands for the subject, and wa-lā jānnun is joined to ins; al-jānn and al-ins are each a generic noun.
+~ {Fa-yawmaʾidhin lā yusʾalu ʿan dhanbihi insun wa-lā jānn} ("on that Day no man or jinn will be asked about his sin") answers "when" with the fāʾ, rather than an unstated answer. In yawmaʾidhin ("on that Day") the nunation stands for an omitted clause, "the day when the sky splits".
+
+### 40
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 41
+> {يعرف المجرمون بسيماهم}: يعرف فعل مضارع مبني لما لم يسمَّ فاعله، والمجرمون نائب فاعل، وبسيماهم جار ومجرور متعلقان بـ{يعرف}.
+= {The criminals will be known by their marks}: yuʿrafu is an imperfect verb in the passive, al-mujrimūna stands for the subject, and bi-sīmāhum a preposition and its noun attached to {yuʿrafu}.
+> {فيؤخذ بالنواصي والأقدام}: الفاء عاطفة، ويؤخذ فعل مضارع مبني لما لم يسمَّ فاعله، وبالنواصي هو نائب الفاعل، ويؤخذ متعد، ومع ذلك تعدى بالباء، لأنه ضمن معنى يُسحب.
+= {And they will be seized by the forelocks and the feet}: the fāʾ is a conjunction; yuʾkhadhu an imperfect verb in the passive, and bi-l-nawāṣī stands for the subject. Yuʾkhadhu is transitive, yet it takes bāʾ because it includes the meaning of "dragged".
+~ {Yuʿrafu l-mujrimūna bi-sīmāhum} ("the criminals will be known by their marks"). {Fa-yuʾkhadhu bi-l-nawāṣī wa-l-aqdām} ("and seized by forelocks and feet"): "seized" takes bi because it implies "dragged by".
+
+### 42
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 43
+> {هذه جهنم التي يكذب بها المجرمون}: هذه مبتدأ، وجهنم خبر، والتي صفة، وجملة يكذب بها المجرمون صلة الموصول لا محل لها من الإعراب.
+= {This is Hell, which the criminals deny}: hādhihi is the subject, jahannamu the predicate and allatī an adjective; the clause yukadhdhibu bihā l-mujrimūna is the relative clause, with no position.
+~ {Hādhihi jahannamu llatī yukadhdhibu bihā l-mujrimūn} ("this is the Hell the criminals deny").
+
+### 44
+> {يطوفون بينها وبين حميم آن}: الجملة حال من المجرمين، أو مستأنفة لا محل لها من الإعراب، ويطوفون فعل مضارع مرفوع، والواو فاعل، والظرف متعلق بـ{يطوفون}، وبين عطف على الظرف الأول، وآنٍ نعت لـ{حميم}، وهو منقوص، فالكسرة مقدرة على الياء المحذوفة لالتقاء الساكنين.
+= {They will go round between it and scalding boiling water}: the clause is circumstantial from al-mujrimūn, or a fresh start with no position; yaṭūfūna is an imperfect verb, nominative, the wāw its subject; the adverb attaches to {yaṭūfūna}, and bayna is joined to the first adverb; ānin is an adjective of {ḥamīm}, and it is defective, the kasra being understood on the yāʾ dropped because two quiescent letters met.
+~ {Yaṭūfūna baynahā wa-bayna ḥamīmin ān} ("they go round between it and scalding water"): ānin ("boiling") loses its final yāʾ.
+
+### 45
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 46
+> {ولمن خاف مقام ربه جنتان}: الواو عاطفة، ولمن خبر مقدم، وجملة خاف صلة {من} لا محل لها من الإعراب.
+= {And for whoever fears the standing before his Lord are two gardens}: the wāw is a conjunction; li-man is the predicate placed first, and the clause khāfa the relative clause of {man}, with no position.
+> ومقام مفعول به، وهو اسم مكان، أو مصدر ميميّ، وربه مضاف إليه وهو مضاف، والهاء ضمير مبني في محل جر مضاف إليه، وجنتان مبتدأ مؤخر.
+= Maqāma is the object, a noun of place or a mīm-verbal noun; rabbihi is the second term of the iḍāfa and is itself first term, the hāʾ being a built pronoun in the genitive position as second term; and jannatāni is the subject placed after.
+~ {Wa-li-man khāfa maqāma rabbihi jannatān} ("for whoever fears standing before his Lord are two gardens"): "for whoever" is the predicate placed first; maqām is either the place of standing or the act of standing.
+
+### 47
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 48
+> {ذواتا أفنان}: ذواتا صفة لـ{جنتان}، وأفنان مضاف إليه.
+= {Having branches}: dhawātā is an adjective of {jannatān}, and afnān the second term of the iḍāfa.
+~ {Dhawātā afnān} ("both with spreading branches") describes the two gardens.
+
+### 49
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 50
+> {فيهما عينان تجريان}: فيهما خبر مقدم، وعينان مبتدأ مؤخر، وجملة تجريان نعت عينان.
+= {In both are two springs flowing}: fīhimā is the predicate placed first, ʿaynāni the subject placed after, and the clause tajriyāni an adjective of ʿaynān.
+~ {Fīhimā ʿaynāni tajriyān} ("in both are two flowing springs").
+
+### 51
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 52
+> {فيهما من كل فاكهة زوجان}: فيهما خبر مقدم، ومن كل فاكهة حال، لأنه كان في الأصل صفة لزوجان، وزوجان مبتدأ مؤخر.
+= {In both, of every fruit, are two kinds}: fīhimā is the predicate placed first; min kulli fākihatin a circumstantial phrase, because it was originally an adjective of zawjān; and zawjāni the subject placed after.
+~ {Fīhimā min kulli fākihatin zawjān} ("in both are two kinds of every fruit"): "of every fruit", placed first, describes the two kinds.
+
+### 53
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 54
+> {متكئين على فرش بطائنها من إستبرق وجنى الجنتين دان}: متكئين منصوب على المدح بفعل محذوف، أو حال من قوله: ولمن خاف، وقيل: العامل محذوف، أي: يتنعمون متكئين، وعلى فرش جار ومجرور متعلقان بـ{متكئين}، وبطائنها مبتدأ، ومن إستبرق خبر، والجملة صفة لـ{فرش}، والواو حالية، أو عاطفة، وجنى مبتدأ والجنتين مضاف إليه، ودانٍ خبر، وعلامة رفعه الضمة المقدرة على الياء المحذوفة لالتقاء الساكنين.
+= {Reclining on couches whose linings are of brocade, and the fruit of the two gardens is near}: muttakiʾīna is accusative as praise by an omitted verb, or a circumstantial word from His words "and for whoever fears"; it has been said: the governor is omitted, that is, "they enjoy themselves, reclining". ʿAlā furushin is a preposition and its noun attached to {muttakiʾīna}; baṭāʾinuhā a subject and min istabraqin its predicate, the clause being an adjective of {furush}; the wāw is circumstantial or a conjunction; janā is a subject and al-jannatayni the second term of the iḍāfa; and dānin the predicate, marked as nominative by a ḍamma understood on the yāʾ dropped because two quiescent letters met.
+~ {Muttakiʾīna ʿalā furushin baṭāʾinuhā min istabraqin wa-janā l-jannatayni dān} ("reclining on couches lined with brocade, the gardens' fruit hanging near"): "reclining" is accusative as praise, or describes "whoever fears", or depends on an understood "they enjoy themselves". "Whose linings are of brocade" describes the couches.
+
+### 55
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 56
+> {فيهن قاصرات الطرف لم يطمثهن إنس قبلهم ولا جان}: فيهن خبر مقدم، وقاصرات الطرف مبتدأ مؤخر ولم حرف نفي وقلب وجزم، ويطمثهن فعل مضارع مجزوم بلم، وجملة {يطمثهن} صفة لـ{قاصرات الطرف}، لأن الإضافة لفظية فلا تتعرف، أو حالية، لأن النكرة قد تخصصت بالإضافة، وإنس فاعل، وقبلهم ظرف زمان متعلق بـ{يطمثهن}، ولا جان: عطف على إنس.
+= {In them are those who restrain their glances, whom no man before them has touched, nor jinn}: fīhinna is the predicate placed first and qāṣirātu l-ṭarfi the subject placed after; lam is a particle of negation, of turning to the past and of the jussive, and yaṭmithhunna an imperfect verb, jussive by lam; the clause {yaṭmithhunna} is an adjective of {qāṣirāt al-ṭarf}, because the iḍāfa is verbal and does not make it definite, or circumstantial, because the indefinite has been specified by the iḍāfa; insun is the subject; qablahum an adverb of time attached to {yaṭmithhunna}; and wa-lā jānnun is joined to ins.
+~ {Fīhinna qāṣirātu l-ṭarfi lam yaṭmithhunna insun qablahum wa-lā jānn} ("in them are maidens of restrained gaze, untouched before them by man or jinn"): "untouched" describes the maidens, either as an adjective (the iḍāfa being indefinite) or as a state.
+
+### 57
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 58
+> {كأنهن الياقوت والمرجان}: الجملة نعت لـ{قاصرات الطرف}، أو حال منها، وكأن حرف ناسخ، و{هن} اسمها، والياقوت خبرها، والمرجان عطف على الياقوت.
+= {As though they were rubies and coral}: the clause is an adjective of {qāṣirāt al-ṭarf}, or circumstantial from it; kaʾanna is a particle that changes the case, {hunna} its noun, al-yāqūt its predicate, and al-marjān joined to al-yāqūt.
+~ {Kaʾannahunna l-yāqūtu wa-l-marjān} ("as though they were rubies and coral") describes the maidens.
+
+### 59
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 60
+> {هل جزاء الإحسان إلا الإحسان}: هل حرف استفهام معناه: الجحد والنفي، وجزاء مبتدأ، والإحسان مضاف إليه، وإلا أداة حصر، والإحسان خبر جزاء.
+= {Is the reward of excellence anything but excellence?}: hal is a particle of question meaning denial and negation; jazāʾu is the subject and al-iḥsān the second term of the iḍāfa; illā a particle of restriction; and al-iḥsān the predicate of jazāʾ.
+~ {Hal jazāʾu l-iḥsāni illa l-iḥsān} ("is the reward of goodness anything but goodness?"): hal here means "not".
+
+### 61
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 62
+> {ومن دونهما جنتان}: من دونهما خبر مقدم، وجنتان مبتدأ مؤخر.
+= {And besides them are two gardens}: min dūnihimā is the predicate placed first, and jannatāni the subject placed after.
+~ {Wa-min dūnihimā jannatān} ("and below them are two gardens").
+
+### 63
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 64
+> {مدهامتان}: نعت جنتان.
+= {Dark green}: an adjective of jannatān.
+~ {Mudhāmmatān} ("deep green, almost black") describes the gardens.
+
+### 65
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 66
+> {فيهما عينان نضاختان}: الجملة نعت ثانٍ لـ{جنتان}، وفيهما خبر مقدم، وعينان مبتدأ مؤخر، ونضاختان نعت {عينان}.
+= {In both are two springs gushing}: the clause is a second adjective of {jannatān}; fīhimā is the predicate placed first, ʿaynāni the subject placed after, and naḍḍākhatāni an adjective of {ʿaynān}.
+~ {Fīhimā ʿaynāni naḍḍākhatān} ("in both are two gushing springs") further describes the gardens.
+
+### 67
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 68
+> {فيهما فاكهة ونخل ورمان}: فيهما خبر مقدم، وفاكهة مبتدأ مؤخر، ونخل عطف على فاكهة، ورمان عطف على نخل.
+= {In both are fruit, palms and pomegranates}: fīhimā is the predicate placed first, fākihatun the subject placed after, nakhlun joined to fākiha, and rummānun joined to nakhl.
+~ {Fīhimā fākihatun wa-nakhlun wa-rummān} ("in both are fruit, palms and pomegranates").
+
+### 69
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 70
+> {فيهن خيرات حسان}: فيهن خبر مقدم، وخيرات مبتدأ مؤخر، وحسان صفة.
+= {In them are good and beautiful ones}: fīhinna is the predicate placed first, khayrātun the subject placed after, and ḥisānun an adjective.
+~ {Fīhinna khayrātun ḥisān} ("in them are good and beautiful women").
+
+### 71
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 72
+> {حور مقصورات في الخيام}: حور بدل من خيرات، أو خبر لمبتدأ مضمر، أي: هن حور، أو مبتدأ حذف خبره، أي: فهن حور، ومقصورات نعت لحور، وفي الخيام جار ومجرور متعلقان بـ{مقصورات}.
+= {Ḥūr, secluded in pavilions}: ḥūrun is in apposition to khayrāt, or the predicate of an understood subject, that is, "they are ḥūr", or a subject whose predicate is omitted, that is, "and (among) them are ḥūr"; maqṣūrātun an adjective of ḥūr; and fī l-khiyāmi a preposition and its noun attached to {maqṣūrāt}.
+~ {Ḥūrun maqṣūrātun fī l-khiyām} ("ḥūr secluded in pavilions"): in apposition to "good ones", or with "they are" understood.
+
+### 73
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 74
+> {لم يطمثهن إنس قبلهم ولا جان}: لم حرف نفي وقلب وجزم، ويطمثهن فعل مضارع مجزوم بلم، وإنس فاعل، وقبلهم ظرف زمان متعلق بـ{يطمثهن}، ولا جان: عطف على إنس.
+= {Whom no man before them has touched, nor jinn}: lam is a particle of negation, of turning to the past and of the jussive; yaṭmithhunna an imperfect verb, jussive by lam; insun its subject; qablahum an adverb of time attached to {yaṭmithhunna}; and wa-lā jānnun joined to ins.
+~ {Lam yaṭmithhunna insun qablahum wa-lā jānn} ("untouched before them by man or jinn"), as in ayah 56.
+
+### 75
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 76
+> {متكئين على رفرف خضر وعبقري حسان}: حال حذف عامله، أي: يتنعمون، أو نصب على المدح، وعلى رفرف جار ومجرور متعلقان بـ{متكئين}، وخضر نعت، وعبقري عطف على رفرف، وحسان نعت لرفرف خضر وعبقري.
+= {Reclining on green cushions and beautiful carpets}: a circumstantial word whose governor is omitted, that is, "they enjoy themselves", or accusative as praise; ʿalā rafrafin a preposition and its noun attached to {muttakiʾīna}; khuḍrin an adjective; ʿabqariyyin joined to rafraf; and ḥisānin an adjective of rafrafin khuḍrin and ʿabqariyy.
+~ {Muttakiʾīna ʿalā rafrafin khuḍrin wa-ʿabqariyyin ḥisān} ("reclining on green cushions and beautiful carpets"): as in ayah 54; "beautiful" describes both the cushions and the carpets.
+
+### 77
+> {فبأي آلاء ربكما تكذبان}: الفاء الفصيحة، وبأي جار ومجرور متعلقان بتكذبان، وآلاء مضاف إليه، وربكما مضاف إليه، وتكذبان فعل مضارع مرفوع بثبوت النون، وألف التثنية فاعل، والخطاب للثقلين الإنس والجن.
+= {So which of the favours of your Lord would you deny?}: the fāʾ is explanatory (faṣīḥa); bi-ayyi is a preposition and its noun attached to tukadhdhibāni; ālāʾi is the second term of the iḍāfa, and rabbikumā a further second term; tukadhdhibāni is an imperfect verb, nominative, marked by the retained nūn, and the alif of the dual is its subject. The address is to the two weighty kinds, mankind and jinn.
+~ {Fa-bi-ayyi ālāʾi rabbikumā tukadhdhibān} ("so which of your Lord's favours would you two deny?"): the fāʾ links it to the blessings just listed, "which of the favours" is the object of "deny", placed first, and the dual verb addresses humans and jinn.
+
+### 78
+> {تبارك}: فعل ماضٍ.
+= {Tabāraka}: a past-tense verb.
+> {اسم}: فاعل مرفوع.
+= {Ismu}: the subject, nominative.
+> {ربك}: مضاف إليه.
+= {Rabbika}: the second term of the iḍāfa.
+> {ذي}: صفة لرب.
+= {Dhī}: an adjective of rabb.
+> {الجلال}: مضاف إليه.
+= {Al-jalāli}: the second term of the iḍāfa.
+> {والإكرام}: عطف على الجلال.
+= {Wa-l-ikrām}: joined to al-jalāl.
+~ {Tabāraka smu rabbika dhī l-jalāli wa-l-ikrām} ("blessed is the name of your Lord, Owner of majesty and honour"): "the name" is the subject of "blessed is", and dhī ("Owner"), genitive, describes "your Lord".
+

@@ -1,0 +1,700 @@
+### 1
+> {تبارك}: فعل ماضٍ مبني على الفتح.
+= {Tabāraka}: a past-tense verb, built on fatḥa.
+> {الذي}: فاعل، وجملة تبارك ابتدائية لا محل لها من الإعراب.
+= {Alladhī}: the subject; the clause {tabāraka} is an opening clause with no grammatical position.
+> {بيده}: جار ومجرور متعلقان بمحذوف خبر مقدم للمبتدأ المؤخر.
+= {Bi-yadihi}: a preposition and its noun, attached to an omitted fronted predicate of a delayed subject.
+> {الملك}: مبتدأ مؤخر، وجملة {بيده الملك} لا محل لها من الإعراب، لأنها صلة الموصول.
+= {Al-mulku}: the delayed subject. The clause {bi-yadihi l-mulku} has no grammatical position, because it is the relative clause.
+> {وهو}: الواو عاطفة وهو مبتدأ.
+= {Wa-huwa}: the wāw is a conjunction, and huwa is a subject.
+> {على كل شيء}: جار ومجرور متعلقان بـ{قدير}، و{كل} مضاف، و{شيء} مضاف إليه مجرور.
+= {ʿAlā kulli shayʾin}: a preposition and its noun, attached to {qadīr}; kull is the first term of an iḍāfa, and shayʾ the second, genitive.
+> {قدير}: خبر هو، وجملة {هو على كل شيء قدير} لا محل لها من الإعراب معطوفة على الصلة.
+= {Qadīrun}: the predicate of huwa. The clause {huwa ʿalā kulli shayʾin qadīr} has no grammatical position, joined to the relative clause.
+~ {Tabāraka} ("Blessed is") is a past-tense verb and {alladhī} ("He who") its subject; the sentence opens the surah and has no grammatical position. In {bi-yadihi l-mulku} ("in whose hand is the dominion") the phrase "in His hand" is a predicate placed before its subject, "the dominion", and the clause is the relative clause of "who". {Wa-huwa ʿalā kulli shayʾin qadīr} ("and He is over all things capable") is joined to that relative clause: huwa is the subject, qadīr the predicate, and "over all things" attaches to qadīr.
+
+### 2
+> {الذي}: بدل من الاسم الموصول الأول في محل رفع، أو خبر لمبتدأ محذوف والتقدير: هو الذي، أو منصوب على المدح.
+= {Alladhī}: in apposition to the first relative noun, in the nominative position; or the predicate of an omitted subject, understood as "He is the one who"; or accusative as praise.
+> {خلق}: فعل ماضٍ مبني على الفتح وفاعله ضمير مستتر تقديره: هو.
+= {Khalaqa}: a past-tense verb built on fatḥa; its subject is a hidden pronoun, understood as "He".
+> {الموت}: مفعول به منصوب.
+= {Al-mawta}: direct object, accusative.
+> {والحياة}: معطوف على الموت منصوب، وجملة {خلق الموت والحياة} لا محل لها من الإعراب، لأنها صلة الموصول.
+= {Wa-l-ḥayāta}: joined to al-mawt, accusative. The clause {khalaqa l-mawta wa-l-ḥayāta} has no grammatical position, because it is the relative clause.
+> {ليبلوكم}: اللام للتعليل، ويبلو فعل مضارع منصوب بأن مضمرة بعد اللام، والفاعل مستتر تقديره: هو، والكاف مفعول به، والمصدر المؤول من {أن يبلوكم} مجرور بلام التعليل، والجار والمجرور متعلقان بخلق.
+= {Li-yabluwakum}: the lām gives the reason; yablū is an imperfect verb, subjunctive by an understood an after the lām; the subject is hidden, understood as "He"; the kāf is the object. The verbal noun formed from {an yabluwakum} is genitive by the lām of reason, and the preposition and its noun attach to khalaqa.
+> {أيكم}: مبتدأ.
+= {Ayyukum}: a subject.
+> {أحسن}: خبر.
+= {Aḥsanu}: the predicate.
+> {عملا}: تمييز، والجملة الاسمية في محل نصب مفعول ثانٍ ليبلوكم.
+= {ʿAmalan}: a specifying accusative (tamyīz); the nominal sentence is in the position of the accusative as the second object of yabluwakum.
+> {وهو}: الواو حالية أو عاطفة، وهو مبتدأ.
+= {Wa-huwa}: the wāw is circumstantial or a conjunction, and huwa is a subject.
+> {العزيز}: خبر أول.
+= {Al-ʿazīzu}: first predicate.
+> {الغفور}: خبر ثانٍ، والجملة إما في محل نصب حال من فاعل خلق، أو معطوفة على جملة {خلق} لا محل لها من الإعراب.
+= {Al-ghafūru}: second predicate. The sentence is either in the accusative position as a circumstantial clause on the subject of khalaqa, or joined to the clause {khalaqa}, with no grammatical position.
+~ The second {alladhī} ("who") can stand in apposition to the first, be the predicate of an unstated "He is", or be accusative of praise. {Khalaqa l-mawta wa-l-ḥayāta} ("created death and life") is its relative clause, with death and life as joined objects. {Li-yabluwakum} ("to test you") gives the purpose: the verb is subjunctive after an understood an, and the whole phrase attaches to "created". {Ayyukum aḥsanu ʿamalan} ("which of you is best in deed") is a nominal sentence, "which of you" the subject and "best" the predicate, with ʿamalan specifying it; the sentence serves as the second object of "test". {Wa-huwa l-ʿazīzu l-ghafūr} has two predicates, "the Almighty" and "the Forgiving", and is either a circumstantial clause or joined to "created".
+
+### 3
+> {الذي}: بدل ثانٍ من اسم الموصول، أو من العزيز الغفور، أو نعت لهما، أو في محل رفع خبر لمبتدأ محذوف والتقدير: هو الذي، أو منصوب على المدح.
+= {Alladhī}: a second apposition to the relative noun, or to al-ʿazīz al-ghafūr, or an adjective of them, or in the nominative position as the predicate of an omitted subject, understood as "He is the one who", or accusative as praise.
+> {خلق}: فعل ماض مبني على الفتح، وفاعله ضمير مستتر تقديره: هو. وجملة {خلق} صلة الموصول لا محل لها من الإعراب.
+= {Khalaqa}: a past-tense verb built on fatḥa; its subject is a hidden pronoun, understood as "He". The clause {khalaqa} is the relative clause, with no grammatical position.
+> {سبع}: مفعول به منصوب بالفتحة، وهو مضاف.
+= {Sabʿa}: direct object, accusative with fatḥa; it is the first term of an iḍāfa.
+> {سماوات}: مضاف إليه مجرور.
+= {Samāwātin}: second term of the iḍāfa, genitive.
+> {طباقا}: صفة لـ{سبع} منصوبة بالفتحة، أو على حذف مضاف، والتقدير: ذات طباق، أو حال من سماوات، أو مفعول مطلق لفعل محذوف أي: طوبقت طباقًا، وجملة {طوبقت طباقا} في محل نعت.
+= {Ṭibāqan}: an adjective of {sabʿ}, accusative with fatḥa; or with a first term omitted, understood as "having layers"; or a circumstantial accusative from samāwāt; or a cognate accusative of an omitted verb, that is, "made to correspond in layers", and the clause {ṭūbiqat ṭibāqan} is in the position of an adjective.
+> {ما ترى}: كلام مستأنف لا محل له من الإعراب، و{ما} نافية، و{ترى} فعل مضارع وفاعل مستتر.
+= {Mā tarā}: a fresh statement with no grammatical position; {mā} is a particle of negation, and {tarā} an imperfect verb with a hidden subject.
+> {في خلق الرحمن}: جار ومجرور متعلقان بحال من {تفاوت}.
+= {Fī khalqi l-raḥmāni}: a preposition and its noun, attached to a circumstantial phrase from {tafāwut}.
+> {من تفاوت}: {من} حرف صلة، و{تفاوت} مجرور لفظًا منصوب محلا على أنه مفعول ترى.
+= {Min tafāwutin}: {min} is an extra particle, and {tafāwut} is genitive in form and accusative in position as the object of tarā.
+> {فارجع}: الفاء رابطة للتعليل، وارجع فعل أمر، وفاعله مستتر وجوبًا.
+= {Fa-rjiʿi}: the fāʾ links, giving the reason; irjiʿ is an imperative verb, its subject necessarily hidden.
+> {البصر}: مفعول به منصوب.
+= {Al-baṣara}: direct object, accusative.
+> {هل}: حرف استفهام مبني على السكون لا محل له من الإعراب.
+= {Hal}: an interrogative particle, built on sukūn, with no grammatical position.
+> {ترى}: فعل مضارع مرفوع.
+= {Tarā}: an imperfect verb, nominative.
+> {من}: حرف جر صلة.
+= {Min}: an extra preposition.
+> {فطور}: مجرور لفظًا منصوب محلا على أنه مفعول به، والجملة الاستفهامية في موضع نصب بفعل محذوف معلَّق بالاستفهام، أي: انظر هل ترى من فطور؟
+= {Fuṭūrin}: genitive in form and accusative in position as the direct object. The interrogative clause is in the accusative position governed by an omitted verb suspended by the question, that is: look, do you see any rifts?
+~ The third {alladhī} again stands in apposition, or describes the preceding names, or is the predicate of an unstated "He is", or is accusative of praise. {Khalaqa sabʿa samāwātin ṭibāqan} ("created seven heavens in layers"): "seven" is the object, joined to "heavens", and {ṭibāqan} describes them (or means "having layers", or is circumstantial, or is the cognate accusative of an unstated "made to correspond"). {Mā tarā fī khalqi l-raḥmāni min tafāwut} ("you do not see in the Most Merciful's creation any disparity") is a fresh statement; the min is extra, so tafāwut, genitive in form, is really the object of "see". In {fa-rjiʿi l-baṣara hal tarā min fuṭūr} ("so turn your sight back: do you see any rifts?") the question depends on an unstated "look": look, and see whether you find any rift.
+
+### 4
+> {ثم}: حرف عطف.
+= {Thumma}: a conjunction.
+> {ارجع}: فعل أمر، وفاعله مستتر وجوبًا.
+= {Irjiʿi}: an imperative verb, its subject necessarily hidden.
+> {البصر}: مفعول به منصوب، وجملة {ارجع} في محل جزم، لعطفها على {ارجع}.
+= {Al-baṣara}: direct object, accusative. The clause {irjiʿ} is in the jussive position, being joined to {irjiʿ}.
+> {كرتين}: نائب عن المفعول المطلق، لأنه عدده منصوب بالياء لأنه مثنى، وهو مثنى يراد به التكثير.
+= {Karratayni}: stands in for the cognate accusative, since it gives its number; accusative with yāʾ because it is a dual, a dual meant to express many times.
+> {ينقلب}: فعل مضارع مجزوم، لأنه وقع جوابًا للطلب.
+= {Yanqalib}: an imperfect verb, jussive, because it is the answer to the command.
+> {إليك}: جار ومجرور متعلقان بـ{ينقلب}.
+= {Ilayka}: a preposition and its noun, attached to {yanqalib}.
+> {البصر}: فاعل مرفوع.
+= {Al-baṣaru}: the subject, nominative.
+> {خاسئا}: حال من البصر.
+= {Khāsiʾan}: a circumstantial accusative from al-baṣar.
+> {وهو}: الواو حالية، وهو مبتدأ.
+= {Wa-huwa}: the wāw is circumstantial, and huwa is a subject.
+> {حسير}: خبر، والجملة حال من البصر، أو من الضمير المستكن في الحال قبلها، فتكون حالا متداخلة.
+= {Ḥasīrun}: the predicate. The clause is circumstantial from al-baṣar, or from the pronoun hidden in the circumstantial word before it, making nested circumstantials.
+~ {Thumma rjiʿi l-baṣara karratayni} ("then turn your sight back twice more"): "twice" counts the action, and though it is a dual it means "again and again". {Yanqalib} ("will return") is jussive as the answer to the command, with "sight" as its subject. {Khāsiʾan} ("humbled") describes the sight's state, and {wa-huwa ḥasīr} ("and wearied") adds a further circumstantial clause.
+
+### 5
+> {ولقد}: الواو استئنافية، والجملة بعدها مستأنفة لا محل لها من الإعراب، واللام جواب للقسم المحذوف، وقد حرف تحقيق.
+= {Wa-la-qad}: the wāw marks a fresh start, and the sentence after it has no grammatical position; the lām answers an omitted oath, and qad is a particle of certainty.
+> {زينا}: {زين} فعل ماضٍ مبني على السكون و{نا} فاعل، وجملة {زينا} لا محل لها من الإعراب، لأنها جواب لقسم مقدر، وجملة القسم المقدرة استئنافية لا محل لها من الإعراب.
+= {Zayyannā}: zayyana is a past-tense verb built on sukūn, and nā is the subject. The clause {zayyannā} has no grammatical position, because it answers an understood oath, and the understood oath clause is a fresh start with no position.
+> {السماء}: مفعول به منصوب.
+= {Al-samāʾa}: direct object, accusative.
+> {الدنيا}: نعت.
+= {Al-dunyā}: an adjective.
+> {بمصابيح}: جار ومجرور بالفتحة لكونه ممنوعًا من الصرف لمجيئه على صيغة منتهى الجموع، وهما متعلقان بـ{زينا}.
+= {Bi-maṣābīḥa}: a preposition and its noun, genitive with fatḥa because the noun is diptote, on the pattern of the "ultimate plural"; they attach to {zayyannā}.
+> {وجعلناها}: الواو عاطفة على {زينا}، و{جعل} فعل ماضٍ مبني على السكون، و{نا} فاعل، و{ها} ضمير مبني في محل نصب مفعول به، وجملة {جعلناها} معطوفة على {زينا} لا محل لها من الإعراب.
+= {Wa-jaʿalnāhā}: the wāw joins it to {zayyannā}; jaʿala is a past-tense verb built on sukūn, nā the subject, and hā a pronoun in the accusative position as object. The clause {jaʿalnāhā} is joined to {zayyannā}, with no position.
+> {رجوما}: مفعول به ثانٍ لجعل.
+= {Rujūman}: second object of jaʿala.
+> {للشياطين}: جار ومجرور بالياء لأنه جمع مذكر سالم، وهما متعلقان بـ{رجومًا}.
+= {Li-l-shayāṭīni}: a preposition and its noun, genitive with yāʾ because it is a sound masculine plural; they attach to {rujūman}.
+> {وأعتدنا}: الواو عاطفة على {زينا}، وأعتدنا فعل ماضٍ مبني على السكون، ونا فاعل، وجملة أعتدنا معطوفة على زينا لا محل لها من الإعراب.
+= {Wa-aʿtadnā}: the wāw joins it to {zayyannā}; aʿtadnā is a past-tense verb built on sukūn, nā the subject; the clause is joined to zayyannā, with no position.
+> {لهم}: جار ومجرور متعلقان بـ{أعتدنا}.
+= {Lahum}: a preposition and its noun, attached to {aʿtadnā}.
+> {عذاب}: مفعول به منصوب، وهو مضاف.
+= {ʿAdhāba}: direct object, accusative; it is the first term of an iḍāfa.
+> {السعير}: مضاف إليه مجرور بالكسرة.
+= {Al-saʿīri}: second term of the iḍāfa, genitive with kasra.
+~ {Wa-la-qad zayyannā} ("and We have certainly adorned") answers an oath left unspoken, with the lām and qad adding emphasis. "The nearest heaven" is the object, and {bi-maṣābīḥa} ("with lamps") attaches to the verb; maṣābīḥ takes fatḥa in the genitive because it is diptote. {Wa-jaʿalnāhā rujūman li-l-shayāṭīn} ("and made them missiles for the devils") has two objects, "them" and "missiles". {Wa-aʿtadnā lahum ʿadhāba l-saʿīr} ("and We have prepared for them the punishment of the Blaze") is joined to "adorned".
+
+### 6
+> {وللذين}: الواو استئنافية أو عاطفة، وللذين خبر مقدم، والجملة استئنافية لا محل لها من الإعراب، أو معطوفة على {زينا} لا محل لها من الإعراب.
+= {Wa-li-lladhīna}: the wāw marks a fresh start or is a conjunction; li-lladhīna is a fronted predicate, and the sentence is a fresh start with no position, or joined to {zayyannā} with no position.
+> {كفروا}: فعل ماضٍ مبني على الضم، وواو الجماعة فاعل، وجملة {كفروا} صلة الموصول لا محل لها من الإعراب.
+= {Kafarū}: a past-tense verb built on ḍamma; the wāw of the group is the subject. The clause {kafarū} is the relative clause, with no position.
+> {بربهم}: جار ومجرور متعلقان بـ{كفروا}.
+= {Bi-rabbihim}: a preposition and its noun, attached to {kafarū}.
+> {عذاب}: مبتدأ مؤخر، وهو مضاف.
+= {ʿAdhābu}: the delayed subject; it is the first term of an iḍāfa.
+> {جهنم}: مضاف إليه مجرور بالفتحة، لكونه ممنوعًا من الصرف للعلمية والتأنيث.
+= {Jahannama}: second term of the iḍāfa, genitive with fatḥa, being diptote as a feminine proper name.
+> {وبئس}: الواو استئنافية، وبئس فعل جامد لإنشاء الذم.
+= {Wa-biʾsa}: the wāw marks a fresh start; biʾsa is an invariable verb used to express blame.
+> {المصير}: فاعل مرفوع، والجملة من الفعل والفاعل في محل رفع خبر مقدم لمبتدأ مؤخر محذوف هو المخصوص بالذم وتقديره: جهنم. والجملة استئنافية لا محل لها من الإعراب.
+= {Al-maṣīru}: the subject, nominative. The verb and subject are in the nominative position as the fronted predicate of a delayed, omitted subject, which is the thing specifically blamed, understood as "Jahannam". The sentence is a fresh start with no position.
+~ In {wa-li-lladhīna kafarū bi-rabbihim ʿadhābu jahannam} ("and for those who disbelieved in their Lord is the punishment of Hell") the phrase "for those who disbelieved" is a predicate placed before its subject, "the punishment of Hell"; jahannam is diptote as a feminine proper name. {Wa-biʾsa l-maṣīr} ("and wretched is the destination") uses the verb of blame biʾsa, and the thing blamed, Hell, is understood.
+
+### 7
+> {إذا}: ظرف زمان مستقبل متضمن معنى الشرط متعلق بـ{سمعوا}، مضاف.
+= {Idhā}: an adverb of future time containing the sense of condition, attached to {samiʿū}; it governs the following clause in an iḍāfa.
+> {ألقوا}: ماض مبني لما لم يسمَّ فاعله بني على الضم وواو الجماعة نائب فاعل، وجملة ألقوا في محل جر بإضافة الظرف إليها.
+= {Ulqū}: a past-tense verb in the passive, built on ḍamma; the wāw of the group stands for the subject. The clause {ulqū} is genitive, the adverb being joined to it.
+> {فيها}: جار ومجرور متعلقان بـ{ألقوا}، والجملة مستأنفة لا محل لها من الإعراب.
+= {Fīhā}: a preposition and its noun, attached to {ulqū}; the sentence is a fresh start with no position.
+> {سمعوا}: فعل ماضٍ مبني على الضم، وواو الجماعة فاعل، وجملة سمعوا لا محل لها من الإعراب، لأنها جواب شرط غير جازم.
+= {Samiʿū}: a past-tense verb built on ḍamma, with the wāw of the group as subject. The clause {samiʿū} has no position, because it answers a non-jussive condition.
+> {لها}: جار ومجرور متعلقان بمحذوف حال من {شهيقًا}.
+= {Lahā}: a preposition and its noun, attached to an omitted circumstantial phrase from {shahīqan}.
+> {شهيقا}: مفعول سمعوا.
+= {Shahīqan}: the object of samiʿū.
+> {وهي}: الواو حالية، وهي مبتدأ.
+= {Wa-hiya}: the wāw is circumstantial, and hiya is a subject.
+> {تفور}: فعل مضارع مرفوع، وفاعله مستتر تقديره هي، وجملة تفور خبر، وجملة وهي تفور حالية من الها في: لها.
+= {Tafūru}: an imperfect verb, nominative, its subject hidden, understood as "it". The clause {tafūru} is the predicate, and the clause {wa-hiya tafūru} is circumstantial from the hā in lahā.
+~ {Idhā ulqū fīhā samiʿū lahā shahīqan} ("when they are thrown into it, they hear from it a gasping"): idhā is a future time-word with conditional sense, the passive "they are thrown" is joined to it, and "they hear" answers it. "Gasping" is the object, and "from it" describes it. {Wa-hiya tafūr} ("while it boils") is a circumstantial clause describing Hell.
+
+### 8
+> {تكاد}: فعل مضارع مرفوع، من أفعال المقاربة، واسمه مستتر تقديره: هي، وجملة تكاد حال من الضمير في تفور، أو خبر ثانٍ للضمير هي من قوله: وهي تفور، أو مستأنفة استئنافًا بيانيًّا لا محل لها من الإعراب، كأنها وقعت جوابًا لسؤال سائل.
+= {Takādu}: an imperfect verb, nominative, one of the verbs of nearness; its subject is hidden, understood as "it". The clause {takādu} is circumstantial from the pronoun in tafūr, or a second predicate of hiya in {wa-hiya tafūr}, or an explanatory fresh statement with no position, as if answering someone's question.
+> {تميز}: مضارع مرفوع وفاعله ضمير مستتر تقديره: هي، وجملة {تميز} في محل نصب خبر تكاد.
+= {Tamayyazu}: an imperfect verb, nominative, its subject a hidden pronoun, understood as "it". The clause {tamayyazu} is in the accusative position as the predicate of takād.
+> {من الغيظ}: جار ومجرور متعلقان بمحذوف تمييز، أي: غيظًا.
+= {Mina l-ghayẓi}: a preposition and its noun, attached to an omitted specifying word, that is, "in rage".
+> {كلما}: {كلَّ} نائب ظرف زمان متعلق بـ{سألهم} متضمن معنى الشرط، و{ما} مصدرية زمانية، وجملة {أُلقيَ} لا محل لها من الإعراب لأنها صلة الموصول الحرفي {ما}، و{ما} مع مدخولها في تأويل مصدر مجرور بالإضافة والتقدير: كلَّ إلقاءِ، والكلام على حذف مضاف، أي: كلَّ وقتِ إلقاءِ فوجٍ فيها.
+= {Kullamā}: kulla stands in for an adverb of time, attached to {saʾalahum}, containing the sense of condition; mā is a temporal verbal-noun particle. The clause {ulqiya} has no position because it is the relative clause of the particle {mā}; mā with what follows is equivalent to a verbal noun, genitive by the iḍāfa, understood as "every throwing", with a first term omitted: every time a group is thrown in.
+> أو {ما} نكرة موصوفة بمعنى {وقت} والعائد محذوف والتقدير: كلَّ وقتٍ أُلقيَ فيه فوج في النار، فتكون جملة {أُلقيَ} في محل جر صفة لـ{ما}.
+= Or {mā} is an indefinite noun described, meaning "time", with the returning pronoun omitted, understood as "every time in which a group is thrown into the Fire"; then the clause {ulqiya} is in the genitive position as an adjective of {mā}.
+> {ألقي}: فعل ماضٍ مبني لما لم يسمَّ فاعله مبني على الفتح.
+= {Ulqiya}: a past-tense verb in the passive, built on fatḥa.
+> {فيها}: جار ومجرور متعلقان بـ{ألقي}.
+= {Fīhā}: a preposition and its noun, attached to {ulqiya}.
+> {فوج}: نائب فاعل.
+= {Fawjun}: stands for the subject.
+> {سألهم}: فعل ماضٍ مبني على الفتح، وهم مفعول به، وجملة سألهم لا محل لها من الإعراب، لأنها جواب شرط غير جازم.
+= {Saʾalahum}: a past-tense verb built on fatḥa, and hum is the object. The clause saʾalahum has no position, because it answers a non-jussive condition.
+> {خزنتها}: فاعل سألهم مرفوع.
+= {Khazanatuhā}: the subject of saʾalahum, nominative.
+> {ألم}: الهمزة للاستفهام التقريري التوبيخي حرف مبني على الفتح لا محل له من الإعراب، ولم حرف نفي وقلب وجزم لا محل له من الإعراب.
+= {A-lam}: the hamza is for a question of affirmation and rebuke, a particle built on fatḥa with no position; lam is a particle of negation, of turning to the past and of the jussive, with no position.
+> {يأتكم}: فعل مضارع مجزوم بـ{لم}، والكاف مفعول به.
+= {Yaʾtikum}: an imperfect verb, jussive by {lam}, and the kāf is the object.
+> {نذير}: فاعل مرفوع، وجملة الاستفهام مفعول به ثانٍ لـ{سأل}.
+= {Nadhīrun}: the subject, nominative. The question clause is the second object of {saʾala}.
+~ {Takādu tamayyazu mina l-ghayẓ} ("it almost bursts with rage"): takād, a verb of nearness, has "it" as its subject and "bursts" as its predicate; "with rage" specifies the cause. The clause can describe Hell, add a second predicate, or answer an implied question. In {kullamā ulqiya fīhā fawj} ("every time a company is thrown into it"), kullamā means "every time"; the mā is either a verbal-noun particle ("every throwing") or a noun meaning "time". {Saʾalahum khazanatuhā} ("its keepers ask them") answers it, and the question {a-lam yaʾtikum nadhīr} ("did no warner come to you?"), a rebuke expecting "yes", is its second object.
+
+### 9
+> {قالوا}: قال فعل ماضٍ مبني على الضم وواو الجماعة فاعل.
+= {Qālū}: qāla is a past-tense verb built on ḍamma, and the wāw of the group is the subject.
+> {بلى}: حرف جواب مبني على السكون لا محل له من الإعراب لإبطال النفي في قوله: {ألم يأتكم}.
+= {Balā}: a particle of answer built on sukūn, with no position, cancelling the negation in {a-lam yaʾtikum}.
+> {قد}: حرف تحقيق مبني على السكون لا محل له من الإعراب.
+= {Qad}: a particle of certainty built on sukūn, with no position.
+> {جاءنا}: فعل ماضٍ مبني على الفتح، ونا مفعول به مقدم.
+= {Jāʾanā}: a past-tense verb built on fatḥa, and nā is the object placed first.
+> {نذير}: فاعل مرفوع مؤخر، وجملة {بلى قد جاءنا نذير} في محل نصب مقول القول، وجملة {قالوا...} مستأنفة استئنافًا بيانيًّا لا محل لها من الإعراب، كأنه قيل: ماذا قالوا؟
+= {Nadhīrun}: the subject, nominative, placed after. The clause {balā qad jāʾanā nadhīr} is in the accusative position as the content of the saying, and the clause {qālū…} is an explanatory fresh statement with no position, as though it were asked: what did they say?
+> {فكذبنا}: الفاء حرف عطف، وكذبنا فعل ماضٍ مبني على السكون، ونا فاعل، وجملة كذبنا معطوفة على مقول القول في محل نصب.
+= {Fa-kadhdhabnā}: the fāʾ is a conjunction; kadhdhabnā is a past-tense verb built on sukūn, and nā is the subject. The clause is joined to the content of the saying, in the accusative position.
+> {وقلنا}: الواو عاطفة على كذبنا، وقلنا فعل ماضٍ مبني على السكون، ونا فاعل.
+= {Wa-qulnā}: the wāw joins it to kadhdhabnā; qulnā is a past-tense verb built on sukūn, and nā is the subject.
+> {ما}: نافية.
+= {Mā}: a particle of negation.
+> {نزل}: فعل ماضٍ مبني على الفتح.
+= {Nazzala}: a past-tense verb built on fatḥa.
+> {الله}: فاعل مرفوع.
+= {Allāhu}: the subject, nominative.
+> {من}: حرف جر صلة.
+= {Min}: an extra preposition.
+> {شيء}: مجرور لفظًا منصوب على أنه مفعول به، والجملة في محل نصب مقول القول.
+= {Shayʾin}: genitive in form, accusative as the direct object; the clause is in the accusative position as the content of the saying.
+> {إن}: إن نافية مبنية على السكون.
+= {In}: in is a particle of negation, built on sukūn.
+> {أنتم}: ضمير مبني في محل رفع مبتدأ.
+= {Antum}: a built pronoun in the nominative position as subject.
+> {إلا}: أداة حصر مبنية على السكون.
+= {Illā}: a particle of restriction built on sukūn.
+> {في ضلال}: جار ومجرور متعلقان بمحذوف خبر أنتم.
+= {Fī ḍalālin}: a preposition and its noun, attached to an omitted predicate of antum.
+> {كبير}: نعت لضلال مجرور، والجملة من تمام مقول القول، أو هي مقول قول محذوف من كلام الرسل لهم، أو هو من تمام قول الخزنة، ألم يأتكم نذير؟ إن أنتم إلا في ضلال مبين، وفصل بينهما جواب الفوج.
+= {Kabīrin}: an adjective of ḍalāl, genitive. The sentence completes the content of the saying; or it is the content of an omitted saying by the messengers to them; or it completes the keepers' words, "Did no warner come to you? You are only in clear error", with the group's answer coming between them.
+~ {Qālū balā qad jāʾanā nadhīr} ("they say: yes, a warner did come to us"): balā cancels the negative question, and the object "us" comes before the subject "a warner". {Fa-kadhdhabnā wa-qulnā mā nazzala llāhu min shayʾ} ("but we denied and said, Allah has sent down nothing") is joined to their words; the min is extra. {In antum illā fī ḍalālin kabīr} ("you are only in great error") uses in as a negative with illā to restrict. It may continue the disbelievers' quotation of what they told the messengers, be the messengers' words to them, or be the keepers' words, interrupted by the group's reply.
+
+### 10
+> {وقالوا}: الواو عاطفة، وقالوا فعل ماضٍ مبني على الضم، وواو الجماعة فاعل، وجملة قالوا معطوفة على قالوا السابقة لا محل لها من الإعراب.
+= {Wa-qālū}: the wāw is a conjunction; qālū is a past-tense verb built on ḍamma, and the wāw of the group is the subject. The clause is joined to the earlier qālū, with no position.
+> {لو}: شرطية مبنية على السكون.
+= {Law}: a conditional particle, built on sukūn.
+> {كنا}: فعل ماضٍ مبني على السكون، ونا اسمها.
+= {Kunnā}: a past-tense verb built on sukūn, and nā is its noun.
+> {نسمع}: فعل مضارع مرفوع، وفاعله ضمير مستتر تقديره نحن، وجملة نسمع خبر كنا.
+= {Nasmaʿu}: an imperfect verb, nominative, its subject a hidden pronoun, understood as "we"; the clause nasmaʿu is the predicate of kunnā.
+> {أو}: حرف عطف مبني على السكون.
+= {Aw}: a conjunction, built on sukūn.
+> {نعقل}: مضارع مرفوع، وفاعله ضمير مستتر، وجملة نعقل معطوفة على نسمع في محل نصب.
+= {Naʿqilu}: an imperfect verb, nominative, with a hidden subject; the clause naʿqilu is joined to nasmaʿu, in the accusative position.
+> {ما}: نافية مبنية عل السكون.
+= {Mā}: a particle of negation, built on sukūn.
+> {كنا}: فعل ماضٍ مبني على السكون، ونا اسمها.
+= {Kunnā}: a past-tense verb built on sukūn, and nā is its noun.
+> {في}: حرف جر مبني على السكون.
+= {Fī}: a preposition, built on sukūn.
+> {أصحاب}: مجرور بالكسرة مضاف.
+= {Aṣḥābi}: genitive with kasra; first term of an iḍāfa.
+> {السعير}: مضاف إليه مجرور، وجملة في أصحاب السعير خبر كنا، وجملة ما كنا في أصحاب السعير جواب شرط غير جازم لا محل لها من الإعراب، وجملة الشرط وجوابه في محل نصب مقول القول.
+= {Al-saʿīri}: second term, genitive. The phrase "among the companions of the Blaze" is the predicate of kunnā; the clause "we would not have been among the companions of the Blaze" answers a non-jussive condition, with no position; and the condition with its answer is in the accusative position as the content of the saying.
+~ {Wa-qālū law kunnā nasmaʿu aw naʿqilu} ("and they say: if only we had listened or reasoned") is a law-condition with kunnā and two joined verbs as its predicate. Its answer, {mā kunnā fī aṣḥābi l-saʿīr} ("we would not have been among the companions of the Blaze"), is negated with mā. The whole condition is what they say.
+
+### 11
+> {فاعترفوا}: الفاء عاطفة، و{اعترفوا} فعل ماضٍ مبني على الضم، وواو الجماعة فاعل، وجملة {اعترفوا} معطوفة على جملة {وقالوا}، أو الفاء استئنافية، وعلى كلا الوجهين فالجملة لا محل لها من الإعراب، أو الفاء فصيحة، والجملة معطوفة على محذوف، أي: إذ قالوا ذلك فقد اعترفوا.
+= {Fa-ʿtarafū}: the fāʾ is a conjunction, and {iʿtarafū} is a past-tense verb built on ḍamma, with the wāw of the group as subject; the clause {iʿtarafū} is joined to the clause {wa-qālū}; or the fāʾ marks a fresh start; either way the clause has no position. Or the fāʾ is explanatory (faṣīḥa), and the clause is joined to something omitted: since they said that, they have confessed.
+> {بذنبهم}: الباء حرف جار، وذنب مجرور مضاف، والضمير مضاف إليه، والجار والمجرور متعلقان بـ{اعترفوا}.
+= {Bi-dhanbihim}: the bāʾ is a preposition; dhanb is genitive and the first term of an iḍāfa, and the pronoun is the second term; the preposition and its noun attach to {iʿtarafū}.
+> {فسحقا}: الفاء استئنافية أو عاطفة، وسحقا منصوب بفعل محذوف، أي: ألزمهم الله سحقًا، أو منصوب على المصدر، أي: سحقهم الله سحقا، وناب المصدر عن عامله في الدعاء.
+= {Fa-suḥqan}: the fāʾ marks a fresh start or is a conjunction; suḥqan is accusative by an omitted verb, that is, "Allah has imposed on them a casting-off"; or accusative as a verbal noun, that is, "Allah has cast them off", the verbal noun standing in for its verb in a curse.
+> {لأصحاب}: جار ومجرور متعلقان بالمصدر، وأصحاب مضاف.
+= {Li-aṣḥābi}: a preposition and its noun, attached to the verbal noun; aṣḥāb is the first term of an iḍāfa.
+> {السعير}: مضاف إليه مجرور بالكسرة، وجملة {فسحقا لأصحاب السعير} استئنافية، أو معطوفة على جملة اعترفوا، وعلى كلا الوجهين فالجملة لا محل لها من الإعراب.
+= {Al-saʿīri}: second term of the iḍāfa, genitive with kasra. The clause {fa-suḥqan li-aṣḥābi l-saʿīr} is a fresh start or joined to the clause iʿtarafū; either way it has no position.
+~ {Fa-ʿtarafū bi-dhanbihim} ("so they confess their sin") is joined to "and they say", begins afresh, or follows from an unstated thought: having said this, they have confessed. {Fa-suḥqan li-aṣḥābi l-saʿīr} ("so away with the companions of the Blaze") is a curse: suḥqan is a verbal noun standing in for its verb, "may Allah cast them far off".
+
+### 12
+> {إن}: حرف ناسخ.
+= {Inna}: a particle that changes the sentence's case.
+> {الذين}: اسم موصول مبني على الفتح في محل نصب اسم إن.
+= {Alladhīna}: a relative noun built on fatḥa, in the accusative position as the noun of inna.
+> {يخشون}: فعل مضارع مرفوع وفاعله ضمير تقديره هم، وجملة يخشون صلة الذين لا محل لها من الإعراب.
+= {Yakhshawna}: an imperfect verb, nominative, its subject a pronoun understood as "they"; the clause yakhshawna is the relative clause of alladhīna, with no position.
+> {ربهم}: لفظ رب مفعول به منصوب بالفتحة مضاف وهم مضاف إليه.
+= {Rabbahum}: rabb is the object, accusative with fatḥa, the first term of an iḍāfa, and hum the second.
+> {بالغيب}: جار ومجرور متعلقان بمحذوف حال من فاعل يخشون.
+= {Bi-l-ghaybi}: a preposition and its noun, attached to an omitted circumstantial phrase from the subject of yakhshawna.
+> {لهم}: جار ومجرور متعلقان بمحذوف خبر مقدم.
+= {Lahum}: a preposition and its noun, attached to an omitted fronted predicate.
+> {مغفرة}: مبتدأ مؤخر.
+= {Maghfiratun}: the delayed subject.
+> {وأجر}: معطوف على مغفرة.
+= {Wa-ajrun}: joined to maghfira.
+> {كبير}: نعت لـ{أجر} مرفوع، والجملة الاسمية في محل رفع خبر إن.
+= {Kabīrun}: an adjective of {ajr}, nominative. The nominal sentence is in the nominative position as the predicate of inna.
+~ {Inna lladhīna yakhshawna rabbahum bi-l-ghayb} ("indeed those who fear their Lord unseen"): "those who" is the noun of inna, "fear their Lord" its relative clause, and "unseen" describes the state of those who fear. The predicate of inna is the nominal sentence {lahum maghfiratun wa-ajrun kabīr} ("for them is forgiveness and a great reward"), with "for them" placed first.
+
+### 13
+> {وأسروا}: الواو استئنافية والجملة بعدها مستأنفة لا محل لها من الإعراب، وأسروا فعل أمر مبني على حذف النون، والواو فاعل.
+= {Wa-asirrū}: the wāw marks a fresh start, and the sentence after it is a fresh start with no position; asirrū is an imperative verb, built on dropping the nūn, and the wāw is the subject.
+> {قولكم}: قول مفعول به مضاف وكم مضاف إليه.
+= {Qawlakum}: qawl is the object, first term of an iḍāfa, and kum the second.
+> {أو}: حرف عطف مبني على السكون وحُرِّك بالكسر لسكون ما بعده.
+= {Aw}: a conjunction, built on sukūn and given kasra because of the quiescent letter after it.
+> {اجهروا}: فعل أمر مبني على حذف النون، والواو فاعل.
+= {Ijharū}: an imperative verb, built on dropping the nūn, and the wāw is the subject.
+> {به}: جار ومجرور متعلقان بـ{اجهروا}.
+= {Bihi}: a preposition and its noun, attached to {ijharū}.
+> {إنه}: إن حرف ناسخ والضمير في محل نصب اسمها.
+= {Innahu}: inna is a particle that changes the case, and the pronoun is in the accusative position as its noun.
+> {عليم}: خبر إن.
+= {ʿAlīmun}: the predicate of inna.
+> {بذات}: جار ومجرور متعلقان بـ{عليم}.
+= {Bi-dhāti}: a preposition and its noun, attached to {ʿalīm}.
+> {الصدرو}: مضاف إليه مجرور، وجملة {إنه عليم بذات الصدور} مستأنفة استئنافًا بيانيًّا لا محل لها من الإعراب.
+= {Al-ṣudūri}: second term of the iḍāfa, genitive. The clause {innahu ʿalīmun bi-dhāti l-ṣudūr} is an explanatory fresh statement with no position.
+~ {Wa-asirrū qawlakum aw ijharū bihi} ("conceal your speech or publicize it") gives two commands; the aw takes kasra to avoid two quiescent letters meeting. {Innahu ʿalīmun bi-dhāti l-ṣudūr} ("He knows what is within the breasts") explains why it makes no difference.
+
+### 14
+> {ألا}: الهمزة للاستفهام مبنية على الفتح لا محل لها من الإعراب، ولا نافية مبنية على السكون.
+= {A-lā}: the hamza is for a question, built on fatḥa, with no position; lā is a particle of negation built on sukūn.
+> {يعلم}: فعل مضارع مرفوع، والفاعل ضمير مستتر تقديره هو يعود على الله تعالى، والجملة استئنافية لا محل لها من الإعراب.
+= {Yaʿlamu}: an imperfect verb, nominative; the subject is a hidden pronoun, understood as "He", referring to Allah, exalted is He; the sentence is a fresh start with no position.
+> {من}: اسم موصول مبني على السكون في محل نصب مفعول به، أو يكون مَن فاعل يعلم، ومفعول يعلم محذوف.
+= {Man}: a relative noun built on sukūn, in the accusative position as object; or man is the subject of yaʿlamu and the object of yaʿlamu is omitted.
+> {خلق}: فعل ماضٍ فاعله ضمير مستتر يعود على فاعل يعلم، ومفعوله محذوف يعود على من، وعند إعراب مَن فاعلا، يكون فاعل خلق عائدًا على من ومفعوله عائدًا على مفعول يعلم، وجملة خلق صلة الموصول لا محل لها من الإعراب.
+= {Khalaqa}: a past-tense verb whose subject is a hidden pronoun referring to the subject of yaʿlamu, and whose object is omitted, referring to man. If man is taken as the subject, the subject of khalaqa refers to man and its object to the object of yaʿlamu. The clause khalaqa is the relative clause, with no position.
+> {وهو}: الواو حالية وهو مبتدأ.
+= {Wa-huwa}: the wāw is circumstantial, and huwa is a subject.
+> {اللطيف}: خبر أول.
+= {Al-laṭīfu}: first predicate.
+> {الخبير}: خبر ثانٍ، والجملة في محل نصب حال.
+= {Al-khabīru}: second predicate; the sentence is in the accusative position as a circumstantial clause.
+~ {A-lā yaʿlamu man khalaq} can be parsed two ways. Either "He" (Allah) is the subject and man ("whom He created") the object: does He not know those He created? Or man ("He who created") is the subject and the object is unstated: does the Creator not know? {Wa-huwa l-laṭīfu l-khabīr} ("and He is the Subtle, the Aware") is a circumstantial clause with two predicates.
+
+### 15
+> {هو}: مبتدأ.
+= {Huwa}: subject.
+> {الذي}: خبر.
+= {Alladhī}: predicate.
+> {جعل}: فعل ماضٍ مبني على الفتح، وفاعله ضمير مستتر، وجملة جعل صلة الموصول لا محل لها من الإعراب.
+= {Jaʿala}: a past-tense verb built on fatḥa, its subject a hidden pronoun; the clause jaʿala is the relative clause, with no position.
+> {لكم}: جار ومجرور متعلقان بـ{ذلولا}، وقيل: متعلقان بـ{جعل}.
+= {Lakum}: a preposition and its noun, attached to {dhalūlan}; it has also been said they attach to {jaʿala}.
+> {الأرض}: مفعول جعل.
+= {Al-arḍa}: object of jaʿala.
+> {ذلولا}: حال إذا كان جعل بمعنى خلق، أو مفعول جعل الثاني إذا كانت بمعنى صير.
+= {Dhalūlan}: a circumstantial accusative if jaʿala means "created", or the second object of jaʿala if it means "made into".
+> {فامشوا}: الفاء الفصيحة، أي: إن عرفتم ذلك فامشوا، وامشوا فعل أمر، والواو فاعله، وجملة امشوا معطوف على محذوف، والمحذوف جملة استئنافية لا محل لها من الإعراب.
+= {Fa-mshū}: the fāʾ is explanatory (faṣīḥa), that is, if you know that, then walk; imshū is an imperative verb and the wāw its subject. The clause imshū is joined to something omitted, and the omitted clause is a fresh start with no position.
+> {في مناكبها}: جار ومجرور متعلقان بـ{امشوا}.
+= {Fī manākibihā}: a preposition and its noun, attached to {imshū}.
+> {وكلوا}: فعل أمر والواو فاعل.
+= {Wa-kulū}: an imperative verb, and the wāw is the subject.
+> {من رزقه}: جار ومجرور متعلقان بـ{كلوا}.
+= {Min rizqihi}: a preposition and its noun, attached to {kulū}.
+> {وإليه}: الواو عاطفة. وإليه: جار ومجرور متعلقان بمحذوف خبر مقدم.
+= {Wa-ilayhi}: the wāw is a conjunction. Ilayhi: a preposition and its noun, attached to an omitted fronted predicate.
+> {النشور}: مبتدأ مؤخر، وجملة {إليه النشور} معطوفة على جملة الصلة لا محل لها من الإعراب.
+= {Al-nushūru}: the delayed subject. The clause {ilayhi l-nushūr} is joined to the relative clause, with no position.
+~ {Huwa lladhī jaʿala lakumu l-arḍa dhalūlan} ("It is He who made the earth tame for you"): "He" is the subject and "who" the predicate. If jaʿala means "created", dhalūlan ("tame") describes the earth's state; if it means "made into", it is a second object. {Fa-mshū fī manākibihā wa-kulū min rizqihi} ("so walk among its slopes and eat of His provision") follows from an unstated "if you know this". {Wa-ilayhi l-nushūr} ("and to Him is the resurrection") places "to Him" first for emphasis.
+
+### 16
+> {أأمنتم}: الهمزة للاستفهام الإنكاري، وأمنتم فعل وفاعل.
+= {A-amintum}: the hamza is a question of disapproval, and amintum is a verb with its subject.
+> {من}: مفعول به.
+= {Man}: direct object.
+> {في السماء}: جار ومجرور متعلقان بمحذوف صلة الموصول، وجملة الصلة لا محل لها من الإعراب.
+= {Fī l-samāʾi}: a preposition and its noun, attached to an omitted relative clause; the relative clause has no position.
+> {أن يخسف}: أن حرف مصدري ونصب، ويخسف فعل مضارع منصوب، والفاعل مستتر تقديره: هو، والمصدر المؤول من {أن يخسف} بدل اشتمال من {مَن} منصوب.
+= {An yakhsifa}: an is a verbal-noun particle making the verb subjunctive, and yakhsifa is an imperfect verb, subjunctive; the subject is hidden, understood as "He". The verbal noun formed from {an yakhsifa} is an inclusive apposition (badal ishtimāl) from {man}, accusative.
+> {بكم}: جار ومجرور متعلقان بـ{يخسف}.
+= {Bikum}: a preposition and its noun, attached to {yakhsifa}.
+> {الأرض}: مفعول به.
+= {Al-arḍa}: direct object.
+> {فإذا}: الفاء عاطفة، وإذا الفجائية.
+= {Fa-idhā}: the fāʾ is a conjunction, and idhā is the idhā of surprise.
+> {هي}: مبتدأ.
+= {Hiya}: subject.
+> {تمور}: فعل مضارع مرفوع والفاعل هي، والجملة في محل رفع خبر هي.
+= {Tamūru}: an imperfect verb, nominative, its subject "it"; the clause is in the nominative position as the predicate of hiya.
+~ {A-amintum man fī l-samāʾ} ("do you feel secure from Him who is in the heaven") is a question of disapproval, with "Him who" as object. {An yakhsifa bikumu l-arḍ} ("that He would cause the earth to swallow you") stands in apposition to "Him": what they feel safe from is His making the earth swallow them. {Fa-idhā hiya tamūr} ("and suddenly it would sway") uses the idhā of surprise.
+
+### 17
+> {أم}: عاطفة بمعنى بل.
+= {Am}: a conjunction meaning "rather".
+> {أمنتم}: فعل وفاعل.
+= {Amintum}: a verb with its subject.
+> {من}: مفعول به.
+= {Man}: direct object.
+> {في السماء}: جار ومجرور متعلقان بمحذوف صلة الموصول، وجملة الصلة لا محل لها من الإعراب.
+= {Fī l-samāʾi}: a preposition and its noun, attached to an omitted relative clause; the relative clause has no position.
+> {أن يرسل}: أن وما فيه حيزها بدل اشتمال من «من».
+= {An yursila}: an with what follows is an inclusive apposition from "man".
+> {عليكم}: جار ومجرور متعلقان بـ{يرسل}.
+= {ʿAlaykum}: a preposition and its noun, attached to {yursila}.
+> {حاصبًا}: مفعول به.
+= {Ḥāṣiban}: direct object.
+> {فستعلمون}: الفاء الفصيحة، والسين حرف استقبال، وتعلمون فعل مضارع مرفوع بثبوت النون.
+= {Fa-sa-taʿlamūna}: the fāʾ is explanatory; the sīn is a particle of the future; and taʿlamūna is an imperfect verb, nominative with the nūn retained.
+> {كيف}: اسم استفهام خبر مقدم.
+= {Kayfa}: an interrogative noun, the fronted predicate.
+> {نذير}: مبتدأ مؤخر، وحذفت ياء المتكلم رسمًا، والجملة المعلقة في محل نصب مفعول تعلمون.
+= {Nadhīri}: the delayed subject; the yāʾ of the first person is dropped in the writing. The suspended clause is in the accusative position as the object of taʿlamūna.
+~ {Am amintum man fī l-samāʾi an yursila ʿalaykum ḥāṣiban} ("or do you feel secure from Him who is in the heaven, that He would send against you a storm of stones?") repeats the pattern of the previous ayah, am meaning "rather". In {fa-sa-taʿlamūna kayfa nadhīr} ("then you would know how was My warning") the question "how" is the object of "you will know"; nadhīr stands for nadhīrī, "My warning", with the yāʾ dropped in the script.
+
+### 18
+> {ولقد}: الواو استئنافية، والجملة بعدها مستأنفة لا محل لها من الإعراب، واللام موطئه للقسم، وقد حرف تحقيق.
+= {Wa-la-qad}: the wāw marks a fresh start, and the sentence after it has no position; the lām prepares for an oath, and qad is a particle of certainty.
+> {كذب}: فعل ماضٍ.
+= {Kadhdhaba}: a past-tense verb.
+> {الذين}: فاعل.
+= {Alladhīna}: the subject.
+> {من قبلهم}: جار ومجرور متعلقان بمحذوف صلة الموصول. وجملة الصلة لا محل لها من الإعراب.
+= {Min qablihim}: a preposition and its noun, attached to an omitted relative clause. The relative clause has no position.
+> {فكيف}: الفاء حرف عطف، وكيف اسم استفهام في محل نصب خبر كان مقدم.
+= {Fa-kayfa}: the fāʾ is a conjunction, and kayfa is an interrogative noun in the accusative position as the fronted predicate of kāna.
+> {كان}: فعل ماضٍ ناقص.
+= {Kāna}: an incomplete past-tense verb.
+> {نكير}: اسمها، وحذفت الياء اتباعًا لرسم المصحف، أي: إنكاري عليهم.
+= {Nakīri}: its noun; the yāʾ is dropped following the script of the Muṣḥaf, that is, My condemnation of them.
+~ {Wa-la-qad kadhdhaba lladhīna min qablihim} ("and already had those before them denied") is an oath-sentence with "those before them" as subject. In {fa-kayfa kāna nakīr} ("then how was My reproach") "how" is the fronted predicate of kāna, and nakīr stands for nakīrī, "My reproach", the yāʾ dropped as in the Muṣḥaf.
+
+### 19
+> {أولم}: الهمزة للاستفهام الإنكاري، والواو عاطفة على مقدر، أي: أغفلوا، ولم حرف نفي وقلب وجزم.
+= {A-wa-lam}: the hamza is a question of disapproval; the wāw joins to something understood, that is, "have they neglected?"; and lam is a particle of negation, of turning to the past and of the jussive.
+> {يروا}: فعل مضارع مجزوم بـ{لم}، والواو فاعل.
+= {Yaraw}: an imperfect verb, jussive by {lam}, and the wāw is the subject.
+> {إلى الطير}: جار ومجرور متعلقان بـ{يروا}.
+= {Ilā l-ṭayri}: a preposition and its noun, attached to {yaraw}.
+> {فوقهم}: ظرف متعلق بصافات.
+= {Fawqahum}: an adverb attached to ṣāffāt.
+> {صافات}: حال.
+= {Ṣāffātin}: a circumstantial accusative.
+> {ويقبضن}: الواو عاطفة، ويقبضن فعل مضارع مبني على السكون لاتصاله بنون النسوة، ونون النسوة فاعل.
+= {Wa-yaqbiḍna}: the wāw is a conjunction; yaqbiḍna is an imperfect verb built on sukūn because the nūn of the feminine plural is attached to it, and that nūn is the subject.
+> {ما يمسكهن}: جملة مستأنفة لا محل لها من الإعراب، وما نافية، ويمسكهن فعل مضارع مرفوع، والهاء مفعول به.
+= {Mā yumsikuhunna}: a fresh sentence with no position; mā is a particle of negation, yumsikuhunna an imperfect verb, nominative, and the pronoun the object.
+> {إلا}: أداة حصر.
+= {Illā}: a particle of restriction.
+> {الرحمن}: فاعل.
+= {Al-raḥmānu}: the subject.
+> {إنه بكل شيء بصير}: إن حرف ناسخ، والهاء اسمها، وبكل شيء جار ومجرور متعلقان بـ{بصير}، وبصير: خبر إن، والجملة تعليلية.
+= {Innahu bi-kulli shayʾin baṣīrun}: inna is a particle that changes the case and the hāʾ is its noun; bi-kulli shayʾin is a preposition and its noun attached to {baṣīr}; baṣīr is the predicate of inna; and the sentence gives the reason.
+~ {A-wa-lam yaraw ilā l-ṭayri fawqahum ṣāffātin wa-yaqbiḍna} ("do they not see the birds above them, spreading and folding?") is a question of disapproval joined to an unstated "have they been heedless?". "Spreading" describes the birds' state, and "folding" (a feminine plural verb) is joined to it. {Mā yumsikuhunna illā l-raḥmān} ("none holds them except the Most Merciful") restricts the holding to Him, and {innahu bi-kulli shayʾin baṣīr} ("He is Seeing of all things") gives the reason.
+
+### 20
+> {أمن}: أم: المنقطعة بمعنى بل، ومن اسم استفهام مبتدأ.
+= {A-mman}: am is the disconnected am meaning "rather", and man is an interrogative noun, the subject.
+> {هذا}: اسم إشارة خبر.
+= {Hādhā}: a demonstrative noun, the predicate.
+> {الذي}: بدل من هذا، أو صفة لاسم الإشارة.
+= {Alladhī}: in apposition to hādhā, or an adjective of the demonstrative.
+> {هو}: مبتدأ.
+= {Huwa}: subject.
+> {جند}: خبر.
+= {Jundun}: predicate.
+> {لكم}: جار ومجرور متعلقان بمحذوف نعت لجند، وجملة {هو جند لكم} لا محل لها من الإعراب، لأنها صلة الموصول.
+= {Lakum}: a preposition and its noun, attached to an omitted adjective of jund. The clause {huwa jundun lakum} has no position, because it is the relative clause.
+> {ينصركم}: نعت ثانٍ، أو حال.
+= {Yanṣurukum}: a second adjective, or a circumstantial clause.
+> {من دون}: جار ومجرور متعلقان بـ{ينصركم}.
+= {Min dūni}: a preposition and its noun, attached to {yanṣurukum}.
+> {الرحمن}: لفظ الرحمن مضاف إليه مجرور.
+= {Al-raḥmāni}: the word al-raḥmān is the second term of the iḍāfa, genitive.
+> {إن}: إن نافية.
+= {In}: in is a particle of negation.
+> {الكافرون}: مبتدأ.
+= {Al-kāfirūna}: subject.
+> {إلا}: أداة حصر.
+= {Illā}: a particle of restriction.
+> {في غرور}: جار ومجرور متعلقان بمحذوف خبر المبتدأ. وجملة {إنِ الكافرون...} اعتراضية، أو استئنافية، وعلى كلا الوجهين لا محل لها من الإعراب.
+= {Fī ghurūrin}: a preposition and its noun, attached to an omitted predicate of the subject. The clause {in al-kāfirūna…} is parenthetical or a fresh start; either way it has no position.
+~ {A-mman hādhā lladhī huwa jundun lakum yanṣurukum min dūni l-raḥmān} ("or who is this that is an army for you to help you besides the Most Merciful?"): am means "rather", "who" is the subject and "this" its predicate, and the relative clause "who is an army for you" follows, with "to help you" describing the army. {In al-kāfirūna illā fī ghurūr} ("the disbelievers are only in delusion") uses in as a negative with illā, as a parenthetical comment.
+
+### 21
+> {أمن}: أم: المنقطعة بمعنى بل، ومن اسم استفهام مبتدأ.
+= {A-mman}: am is the disconnected am meaning "rather", and man is an interrogative noun, the subject.
+> {هذا}: اسم إشارة خبر.
+= {Hādhā}: a demonstrative noun, the predicate.
+> {الذي}: اسم موصول بدل من اسم الإشارة {هذا}، أو صفة لاسم الإشارة.
+= {Alladhī}: a relative noun in apposition to the demonstrative {hādhā}, or an adjective of it.
+> {يرزقكم}: فعل مضارع، والفاعل مستتر، والكاف: ضمير في محل نصب مفعول به، وجملة {يرزقكم} صلة الموصول لا محل لها من الإعراب.
+= {Yarzuqukum}: an imperfect verb, the subject hidden; the kāf is a pronoun in the accusative position as object. The clause {yarzuqukum} is the relative clause, with no position.
+> {إن}: شرطية.
+= {In}: conditional.
+> {أمسك}: فعل ماضٍ في محل جزم فعل الشرط، والجواب محذوف دَلَّ عليه ما تقدم.
+= {Amsaka}: a past-tense verb in the jussive position as the verb of the condition; the answer is omitted, indicated by what precedes.
+> {رزقه}: مفعول به.
+= {Rizqahu}: direct object.
+> {بل}: حرف إضراب.
+= {Bal}: a particle of turning away (iḍrāb).
+> {لجوا}: فعل ماضٍ والواو فاعل.
+= {Lajjū}: a past-tense verb, and the wāw is the subject.
+> {في عتو}: جار ومجرور متعلقان بـ{لجوا}.
+= {Fī ʿutuwwin}: a preposition and its noun, attached to {lajjū}.
+> {ونفور}: عطف على عتو.
+= {Wa-nufūrin}: joined to ʿutuww.
+~ {A-mman hādhā lladhī yarzuqukum} ("or who is this that could provide for you") has the same shape as the previous ayah. {In amsaka rizqahu} ("if He withheld His provision") is a condition whose answer is left unsaid, understood from what came before. {Bal lajjū fī ʿutuwwin wa-nufūr} ("rather, they persist in insolence and aversion") turns from the question to a statement.
+
+### 22
+> {أفمن}: الهمزة للاستفهام التوبيخي، والفاء عاطفة على محذوف مقدر، ومن اسم موصول مبتدأ.
+= {A-fa-man}: the hamza is a question of rebuke, the fāʾ joins to something understood and omitted, and man is a relative noun, the subject.
+> {يمشي}: فعل مضارع، والفاعل مستتر، وجملة {يمشي} صلة الموصول لا محل لها من الإعراب.
+= {Yamshī}: an imperfect verb, the subject hidden; the clause {yamshī} is the relative clause, with no position.
+> {مكبًّا}: حال من فاعل يمشي.
+= {Mukibban}: a circumstantial accusative from the subject of yamshī.
+> {على وجهه}: جار ومجرور متعلقان بـ{مكبًّا}.
+= {ʿAlā wajhihi}: a preposition and its noun, attached to {mukibban}.
+> {أهدى}: خبر.
+= {Ahdā}: the predicate.
+> {أم}: حرف عطف معادل لهمزة الاستفهام.
+= {Am}: a conjunction, matching the interrogative hamza.
+> {من}: عطف على {من} الأولى.
+= {Man}: joined to the first {man}.
+> {يمشي}: فعل مضارع، والفاعل مستتر، وجملة {يمشي} صلة الموصول لا محل لها من الإعراب.
+= {Yamshī}: an imperfect verb, the subject hidden; the clause {yamshī} is the relative clause, with no position.
+> {سويًّا}: حال.
+= {Sawiyyan}: a circumstantial accusative.
+> {على صراط}: متعلقان بـ{يمشي}.
+= {ʿAlā ṣirāṭin}: attached to {yamshī}.
+> {مستقيم}: صفة مجرورة.
+= {Mustaqīmin}: a genitive adjective.
+~ {A-fa-man yamshī mukibban ʿalā wajhihi ahdā} ("is one who walks fallen on his face better guided"): "one who walks" is the subject, "fallen" describes his state, and "better guided" is the predicate. {Am man yamshī sawiyyan ʿalā ṣirāṭin mustaqīm} ("or one who walks upright on a straight path") is joined by am, which pairs with the question's hamza.
+
+### 23
+> {قل}: فعل أمر والفاعل مستتر.
+= {Qul}: an imperative verb, its subject hidden.
+> {هو}: مبتدأ.
+= {Huwa}: subject.
+> {الذي}: خبر.
+= {Alladhī}: predicate.
+> {أنشأكم}: فعل ماض، وفاعل مستتر، ومفعول به، وجملة {أنشأكم} صلة الموصول لا محل لها من الإعراب. والجملة الاسمية مقول القائل.
+= {Anshaʾakum}: a past-tense verb, a hidden subject and an object; the clause {anshaʾakum} is the relative clause, with no position. The nominal sentence is what is said.
+> {وجعل}: عطف على {أنشأكم}.
+= {Wa-jaʿala}: joined to {anshaʾakum}.
+> {لكم}: جار ومجرور متعلقان بـ{جعل}، أو في محل نصب مفعول به لـ{جعلنا}.
+= {Lakum}: a preposition and its noun, attached to {jaʿala}, or in the accusative position as the object of {jaʿalnā}.
+> {السمع}: مفعول به.
+= {Al-samʿa}: direct object.
+> {والأبصار}: عطف على السمع.
+= {Wa-l-abṣāra}: joined to al-samʿ.
+> {والأفئدة}: عطف أيضًا.
+= {Wa-l-afʾidata}: also joined.
+> {قليلا}: نائب عن المفعول المطلق، لأنه صفة المصدر المحذوف، أي: تشكرون شكرا قليلا.
+= {Qalīlan}: stands in for the cognate accusative, because it describes the omitted verbal noun, that is, you are grateful with little gratitude.
+> {ما}: صلة لتأكيد القلة.
+= {Mā}: extra, emphasizing the littleness.
+> {تشكرون}: فعل مضارع مرفوع وعلامة رفعه ثبوت النون، والواو فاعل، وجملة {قليلا ما تشكرون} مستأنفة لا محل لها من الإعراب.
+= {Tashkurūna}: an imperfect verb, nominative, marked by the retained nūn, and the wāw is the subject. The clause {qalīlan mā tashkurūn} is a fresh start with no position.
+~ {Qul huwa lladhī anshaʾakum wa-jaʿala lakumu l-samʿa wa-l-abṣāra wa-l-afʾida} ("Say: It is He who brought you into being and made for you hearing, sight and hearts"): "He" and "who" are subject and predicate, and the three gifts are joined objects of "made". {Qalīlan mā tashkurūn} ("little are you grateful") stands on its own: qalīlan describes an unstated "gratitude", and the mā underlines how little.
+
+### 24
+> {قل}: فعل أمر والفاعل مستتر.
+= {Qul}: an imperative verb, its subject hidden.
+> {هو}: مبتدأ.
+= {Huwa}: subject.
+> {الذي}: خبر.
+= {Alladhī}: predicate.
+> {ذرأكم}: فعل ماض، وفاعل مستتر، ومفعول به، وجملة {ذرأكم} صلة الموصول لا محل لها من الإعراب. والجملة الاسمية مقول القائل.
+= {Dharaʾakum}: a past-tense verb, a hidden subject and an object; the clause {dharaʾakum} is the relative clause, with no position. The nominal sentence is what is said.
+> {في الأرض}: جار ومجرور متعلقان بـ{ذرأكم}.
+= {Fī l-arḍi}: a preposition and its noun, attached to {dharaʾakum}.
+> {وإليه}: الواو عاطفة، وإليه جار ومجرور متعلقان بـ {تحشرون}.
+= {Wa-ilayhi}: the wāw is a conjunction, and ilayhi a preposition and its noun attached to {tuḥsharūn}.
+> {تحشرون}: فعل مضارع مرفوع، والواو نائب فاعل.
+= {Tuḥsharūna}: an imperfect verb, nominative, and the wāw stands for the subject.
+~ {Qul huwa lladhī dharaʾakum fī l-arḍ} ("Say: It is He who spread you through the earth") has the same shape as the ayah before. In {wa-ilayhi tuḥsharūn} ("and to Him you will be gathered") "to Him" comes first for emphasis, and the passive verb leaves the gatherer unnamed.
+
+### 25
+> {ويقولون}: الواو عاطفة، ويقولون فعل مضارع مرفوع بثبوت النون، والواو فاعل.
+= {Wa-yaqūlūna}: the wāw is a conjunction; yaqūlūna is an imperfect verb, nominative with the nūn retained, and the wāw is the subject.
+> {متى}: اسم استفهام في محل نصب ظرف زمان، والظرف متعلق بمحذوف خبر مقدم.
+= {Matā}: an interrogative noun in the accusative position as an adverb of time; the adverb attaches to an omitted fronted predicate.
+> {هذا}: مبتدأ مؤخر.
+= {Hādhā}: the delayed subject.
+> {الوعد}: بدل.
+= {Al-waʿdu}: in apposition.
+> {إن}: شرطية.
+= {In}: conditional.
+> {كنتم}: فعل ماضٍ ناقص في محل جزم فعل الشرط، وكان فعل ماض ناقص، والتاء اسمها.
+= {Kuntum}: an incomplete past-tense verb in the jussive position as the verb of the condition; kāna is an incomplete past-tense verb, and the tāʾ is its noun.
+> {صادقين}: خبرها، وجواب الشرط محذوف، أي: إن كنتم صادقين فيما تخبرون به من أمر القيامة والحشر، فبينوا وقته على وجه التحديد.
+= {Ṣādiqīna}: its predicate. The answer to the condition is omitted, that is: if you are truthful in what you tell us of the Resurrection and the gathering, then state its time precisely.
+~ {Wa-yaqūlūna matā hādhā l-waʿd} ("and they say: when is this promise?"): "when" is the fronted predicate, "this" the subject and "the promise" in apposition. The answer to {in kuntum ṣādiqīn} ("if you are truthful") is left unsaid: then tell us exactly when.
+
+### 26
+> {قل}: فعل أمر مبني والفاعل مستتر.
+= {Qul}: an imperative verb, built, its subject hidden.
+> {إنما}: كافة ومكفوفة.
+= {Innamā}: inna with the mā that cancels its effect.
+> {العلم}: مبتدأ.
+= {Al-ʿilmu}: subject.
+> {عند الله}: ظرف متعلق بمحذوف خبر المبتدأ.
+= {ʿInda llāhi}: an adverb attached to an omitted predicate of the subject.
+> {وإنما}: عطف على إنما الأولى.
+= {Wa-innamā}: joined to the first innamā.
+> {أنا}: مبتدأ.
+= {Anā}: subject.
+> {نذير}: خبر.
+= {Nadhīrun}: predicate.
+> {مبين}: نعت، والجملتان مقول القول.
+= {Mubīnun}: an adjective; the two sentences are what is said.
+~ {Qul innamā l-ʿilmu ʿinda llāh} ("Say: the knowledge is only with Allah"): innamā restricts, and "with Allah" stands for the predicate. {Wa-innamā anā nadhīrun mubīn} ("and I am only a clear warner") is a second restricted sentence joined to it.
+
+### 27
+> {فلما}: الفاء الفصيحة، ولما حينية، أو رابطة متضمنة معنى الشرط.
+= {Fa-lammā}: the fāʾ is explanatory, and lammā is temporal, or a linking word containing the sense of condition.
+> {رأوه}: فعل ماضٍ وفاعل ومفعول به.
+= {Raʾawhu}: a past-tense verb, its subject and its object.
+> {زلفة}: حال من مفعول رأوه، أو ظرف، أي: مكانًا ذا زلفة.
+= {Zulfatan}: a circumstantial accusative from the object of raʾawhu, or an adverb, that is, a place of nearness.
+> {سيئت}: فعل وفاعل والجملة لا محل لها من الإعراب، لأنها جواب لما.
+= {Sīʾat}: a verb with its subject; the clause has no position, because it answers lammā.
+> {وجوه}: نائب فاعل.
+= {Wujūhu}: stands for the subject.
+> {الذين}: اسم موصول مبني في محل جر مضاف إليه.
+= {Alladhīna}: a relative noun, built, in the genitive position as the second term of the iḍāfa.
+> {كفروا}: فعل والواو فاعل، وجملة {كفروا} صلة الموصول لا محل لها من الإعراب.
+= {Kafarū}: a verb, and the wāw is the subject; the clause {kafarū} is the relative clause, with no position.
+> {وقيل}: الواو عاطفة، وقيل: فعل ماضٍ مبني لما لم يسمَّ فاعله، ونائب الفاعل مستتر، أي: قال الخزنة لهم.
+= {Wa-qīla}: the wāw is a conjunction; qīla is a past-tense verb in the passive, and what stands for its subject is hidden, that is: the keepers said to them.
+> {هذا}: مبتدأ.
+= {Hādhā}: subject.
+> {الذي}: اسم موصول في محل رفع صفة للخبر المحذوف، أي: هذا العذاب الذي.
+= {Alladhī}: a relative noun in the nominative position as an adjective of the omitted predicate, that is: this is the punishment which.
+> {كنتم}: وجملة {كنتم} صلة الموصول لا محل لها من الإعراب.
+= {Kuntum}: the clause {kuntum} is the relative clause, with no position.
+> وكان فعل ماض ناقص، والتاء اسمها، وبه جار ومجرور متعلقان بـ{تدعون}.
+= Kāna is an incomplete past-tense verb, the tāʾ is its noun, and bihi is a preposition and its noun attached to {taddaʿūn}.
+> {تدعون}: جملة تدعون خبر {كان}.
+= {Taddaʿūna}: the clause taddaʿūn is the predicate of {kāna}.
+~ {Fa-lammā raʾawhu zulfatan sīʾat wujūhu lladhīna kafarū} ("but when they see it approaching, the faces of those who disbelieve are distressed"): lammā ("when") is answered by "are distressed", and zulfatan ("approaching", near) describes what they see, or names a place of nearness. {Wa-qīla hādhā lladhī kuntum bihi taddaʿūn} ("and it is said: this is what you used to call for"): the keepers are the unnamed speakers, and "the punishment" is the understood predicate described by "which you used to call for".
+
+### 28
+> {قل}: فعل أمر مبني، والفاعل ضمير مستتر.
+= {Qul}: an imperative verb, built, its subject a hidden pronoun.
+> {أرأيتم}: الهمزة للاستفهام الإنكاري، ورأيتم بمعنى أخبروني فعل وفاعل.
+= {A-raʾaytum}: the hamza is a question of disapproval, and raʾaytum, meaning "tell me", is a verb with its subject.
+> {إن}: شرطية.
+= {In}: conditional.
+> {أهلكني الله}: أهلكني فعل ماضٍ في محل جزم فعل الشرط، والنون للوقاية، والياء مفعول به، والله فاعل، وجواب الشرط محذوف تقديره: فلا فائدة لكم، ولا نفع يعود عليكم.
+= {Ahlakaniya llāhu}: ahlakanī is a past-tense verb in the jussive position as the verb of the condition; the nūn is protective, the yāʾ is the object, and Allāh the subject. The answer to the condition is omitted, understood as: then it is of no benefit to you, and no profit returns to you.
+> {ومن}: الواو حرف عطف، ومن عطف على الياء.
+= {Wa-man}: the wāw is a conjunction, and man is joined to the yāʾ.
+> {معي}: ظرف متعلق بمحذوف صلة {من}، وجملة الصلة لا محل لها من الإعراب.
+= {Maʿiya}: an adverb attached to an omitted relative clause of {man}; the relative clause has no position.
+> {أو}: حرف عطف.
+= {Aw}: a conjunction.
+> {رحمنا}: فعل ماضٍ، وفاعل مستتر، ومفعول به.
+= {Raḥimanā}: a past-tense verb, a hidden subject and an object.
+> {فمن}: الفاء تعليلية، ومن اسم استفهام معناه: النفي، أي: لا أحد، في محل رفع فاعل.
+= {Fa-man}: the fāʾ gives the reason; man is an interrogative noun meaning negation, that is, no one, in the nominative position as subject.
+> {يجير}: فعل والفاعل مستتر، والجملة خبر.
+= {Yujīru}: a verb with a hidden subject; the clause is the predicate.
+> {الكافرين}: مفعول.
+= {Al-kāfirīna}: object.
+> {من عذاب}: جار ومجرور متعلقان بـ{يجير}.
+= {Min ʿadhābin}: a preposition and its noun, attached to {yujīru}.
+> {أليم}: صفة مجرورة.
+= {Alīmin}: a genitive adjective.
+~ {Qul a-raʾaytum} ("Say: have you considered?") means "tell me". In {in ahlakaniya llāhu wa-man maʿiya aw raḥimanā} ("if Allah destroys me and those with me, or has mercy on us") "those with me" is joined to "me" as object; the answer is left unsaid: it would do you no good. {Fa-man yujīru l-kāfirīna min ʿadhābin alīm} ("then who will protect the disbelievers from a painful punishment?") is a question meaning "no one will".
+
+### 29
+> {قل}: فعل أمر مبني، والفاعل ضمير مستتر.
+= {Qul}: an imperative verb, built, its subject a hidden pronoun.
+> {هو}: مبتدأ.
+= {Huwa}: subject.
+> {الرحمن}: خبر.
+= {Al-raḥmānu}: predicate.
+> {آمنا}: فعل وفاعل والجملة في محل رفع خبر ثانٍ.
+= {Āmannā}: a verb with its subject; the clause is in the nominative position as a second predicate.
+> {به}: جار ومجرور متعلقان بـ{آمنا}.
+= {Bihi}: a preposition and its noun, attached to {āmannā}.
+> {وعليه}: جار ومجرور متعلقان بـ{توكلنا}.
+= {Wa-ʿalayhi}: a preposition and its noun, attached to {tawakkalnā}.
+> {توكلنا}: فعل وفاعل، والجملة عطف على آمنا به.
+= {Tawakkalnā}: a verb with its subject; the clause is joined to āmannā bihi.
+> {فستعلمون}: الفاء الفصيحة، والسين حرف استقبال، وتعلمون فعل وفاعل.
+= {Fa-sa-taʿlamūna}: the fāʾ is explanatory, the sīn is a particle of the future, and taʿlamūna is a verb with its subject.
+> {من}: اسم استفهام في محل رفع مبتدأ.
+= {Man}: an interrogative noun in the nominative position as subject.
+> {هو}: ضمير فصل.
+= {Huwa}: a separating pronoun.
+> {في ضلال}: خبر من.
+= {Fī ḍalālin}: the predicate of man.
+> {مبين}: صفة مجرورة، والجملة الاستفهامية سادة مسد مفعولي تعلمون المعلقة بالاستفهام.
+= {Mubīnin}: a genitive adjective. The interrogative clause takes the place of the two objects of taʿlamūna, which is suspended by the question.
+~ {Qul huwa l-raḥmānu āmannā bihi wa-ʿalayhi tawakkalnā} ("Say: He is the Most Merciful; we believe in Him and on Him we rely"): "He" is the subject, "the Most Merciful" the predicate, and "we believe in Him" a second predicate, with "on Him" placed before "we rely" for emphasis. In {fa-sa-taʿlamūna man huwa fī ḍalālin mubīn} ("you will know who is in clear error") the question fills both objects of "you will know"; huwa only separates subject from predicate.
+
+### 30
+> {قل}: فعل أمر مبني، والفاعل ضمير مستتر.
+= {Qul}: an imperative verb, built, its subject a hidden pronoun.
+> {أرأيتم}: الهمزة للاستفهام الإنكاري، ورأيتم بمعنى أخبروني فعل وفاعل.
+= {A-raʾaytum}: the hamza is a question of disapproval, and raʾaytum, meaning "tell me", is a verb with its subject.
+> {إن}: شرطية.
+= {In}: conditional.
+> {أصبح}: فعل ماضٍ ناسخ.
+= {Aṣbaḥa}: a past-tense verb that changes the case.
+> {ماؤكم}: اسم أصبح.
+= {Māʾukum}: the noun of aṣbaḥa.
+> {غورًا}: خبر، والجملة الشرطية سدت مسد مفعولي أرأيتم.
+= {Ghawran}: the predicate; the conditional sentence takes the place of the two objects of araʾaytum.
+> {فمن}: الفاء رابطة، ومن اسم استفهام مبتدأ.
+= {Fa-man}: the fāʾ links, and man is an interrogative noun, the subject.
+> {يأتيكم}: فعل وفاعل، والجملة من الفعل والفاعل في محل رفع خبر، وجملة {فمن يأتيكم بماء معين} في محل جزم جواب الشرط.
+= {Yaʾtīkum}: a verb with its subject; the clause of verb and subject is in the nominative position as predicate, and the clause {fa-man yaʾtīkum bi-māʾin maʿīn} is in the jussive position as the answer to the condition.
+> {بماء}: جار ومجرور متعلقان بـ{يأتيكم}.
+= {Bi-māʾin}: a preposition and its noun, attached to {yaʾtīkum}.
+> {معين}: صفة لـ{ماء}.
+= {Maʿīnin}: an adjective of {māʾ}.
+~ {Qul a-raʾaytum in aṣbaḥa māʾukum ghawran} ("Say: have you considered, if your water became sunken?"): aṣbaḥa works like kāna, with "your water" its noun and "sunken" its predicate, and the condition serves as the objects of "tell me". {Fa-man yaʾtīkum bi-māʾin maʿīn} ("then who would bring you flowing water?") answers the condition, with "who" as subject.
+
