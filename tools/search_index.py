@@ -49,7 +49,7 @@ def tokens(ar, en):
         if len(t) >= 2: out.add(t)
     return out
 
-SHARDS = 128
+SHARDS = 48
 def shard_name(tok):
     """Bucket by the first two characters, so every word sharing a prefix is in one file."""
     h = 0
@@ -78,6 +78,6 @@ def build_index(tafsir_files):
         d, prev = [], 0
         for i in ids: d.append(i - prev); prev = i
         shards.setdefault(shard_name(t), {})[t] = d
-    out = {'data/sidx/files.json': {'v': 1, 'docs': doc, 'files': files, 'common': common}}
+    out = {'data/sidx/files.json': {'v': 1, 'shards': SHARDS, 'docs': doc, 'files': files, 'common': common}}
     for name, obj in shards.items(): out[f'data/sidx/s/{name}.json'] = obj
     return out

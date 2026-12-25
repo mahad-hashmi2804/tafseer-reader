@@ -70,5 +70,9 @@
     "notes": "English study notes · AI-written summary · Unverified"
   },
   "qfRelay": "https://comparative-tafseer.mahad-python.workers.dev",
-  "_qfRelayHelp": "URL of the Cloudflare Worker in relay/worker.js (e.g. https://comparative-tafseer.yourname.workers.dev). Leave empty to hide hadith, lessons and Quran.com related verses."
+  "_qfRelayHelp": "URL of the Cloudflare Worker in relay/worker.js (e.g. https://comparative-tafseer.yourname.workers.dev). Leave empty to hide hadith, lessons and Quran.com related verses.",
+  "reportEmail": "",
+  "_reportEmailHelp": "Address for problem reports on sites without accounts (GitHub Pages). Empty hides the \"Send by email\" button.",
+  "routing": "hash",
+  "_routingHelp": "\"hash\" (/#/al-kahf/10, works anywhere) or \"path\" (/al-kahf/10; needs a host that serves index.html for every path). Vercel builds use \"path\" automatically."
 }

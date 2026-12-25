@@ -28,7 +28,13 @@ content/surahs/018/ everything for one surah, in plain text
   topics.txt         topics and positions for the Topics view
   tafsir/KEY.txt     one file per tafsir: Arabic, English, glossary
   notes/KEY.txt      study notes (e.g. Tadabbur)
-web/               the page itself (HTML, CSS, JavaScript)
+  review.json        optional: reviewer status per passage
+content/shared/     data used by every surah
+  sources.json       provenance of each work (edition, digital text, permission)
+  people.json        who's-who notes for names in the English
+  lane/              Lane's Lexicon by root (made by tools/make_lane.py)
+web/               the page itself (HTML, CSS, JavaScript, service worker, manifest)
+tests/ui_test.py   browser tests of the built site
 tools/build.py     checks everything and writes the finished site to site/
 tools/new_surah.py starts the folder for a new surah
 ```
@@ -49,7 +55,21 @@ Then open http://localhost:8000. (Opening `site/index.html` directly from disk w
 
 The build prints the file and line of any problem. Passages that have Arabic but no English yet are warnings, not errors: they appear on the site with their Arabic and an "English in progress" note.
 
-See **EDITING.md** for how to fix a translation, add a tafsir or add a surah.
+See **EDITING.md** for how to fix a translation, add a tafsir or add a surah, and **docs/CONTENT-SCHEMA.md** for the format of every data file.
+
+### Testing
+
+```
+pip install playwright && python3 -m playwright install chromium   # once
+python3 tools/build.py && python3 -m http.server -d site 8000 &
+python3 tests/ui_test.py http://localhost:8000/
+```
+
+It opens every kind of address, goes back and forward, checks that the removed overview feature is gone, creates, fills, moves, copies and renames a collection, adds a passage note and checks it survives a reload, checks the "Used in" backlink, tries the four layouts in light and dark and a phone width, collects a passage into a lecture and presents it, exports a PowerPoint file and saves a surah for offline use. It prints PASS/FAIL per check and exits non-zero on any failure. For a site with real paths (Vercel), add `--path`: `python3 tests/ui_test.py https://your-site.vercel.app/ --path`.
+
+### Addresses
+
+Pages have readable addresses: `/al-kahf/10`, `/al-kahf/10-16`, `/al-kahf/10/ibn-kathir`, `/al-kahf/10/compare/tabari,qurtubi`, `/al-kahf/10/topics`, `/al-kahf/10/words`, `/root/k-h-f`, `/topics`, `/search/<words>`, `/lecture/<title>`, `/present/<title>`, `/collections`, `/collections/<name>`, `/sources`, `/settings`. On Vercel these are real paths (the build switches this on by itself; `vercel.json` sends every path to the page). Elsewhere (GitHub Pages, Netlify, opening a preview) the same addresses work after `#/`, e.g. `…/#/al-kahf/10`; `site/404.html` forwards plain paths there on GitHub Pages. Old links like `#/18/10` still work. To use real paths on another host that can rewrite every path to `index.html`, set `"routing": "path"` in `config/site.json`.
 
 ## Publishing
 

@@ -1,0 +1,304 @@
+{
+ "_help": "One record per work. Maintained by hand: fill unknown fields (null) only from a verifiable source, never by guessing. permission is the site owner's own record. Shipped as data/sources.json, with coverage and review counts added by the build.",
+ "works": {
+  "ibnkathir": {
+   "title_ar": "تفسير القرآن العظيم",
+   "title_tr": "Tafsīr al-Qurʾān al-ʿAẓīm",
+   "author": "ʿImād al-Dīn Ismāʿīl ibn ʿUmar ibn Kathīr",
+   "died_ah": "774",
+   "died_ce": "1373",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "tabari": {
+   "title_ar": "جامع البيان",
+   "title_tr": "Jāmiʿ al-Bayān ʿan Taʾwīl Āy al-Qurʾān",
+   "author": "Abū Jaʿfar Muḥammad ibn Jarīr al-Ṭabarī",
+   "died_ah": "310",
+   "died_ce": "923",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "qurtubi": {
+   "title_ar": "الجامع لأحكام القرآن",
+   "title_tr": "Al-Jāmiʿ li-Aḥkām al-Qurʾān",
+   "author": "Abū ʿAbd Allāh Muḥammad ibn Aḥmad al-Qurṭubī",
+   "died_ah": "671",
+   "died_ce": "1273",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "kashshaf": {
+   "title_ar": "الكشاف",
+   "title_tr": "Al-Kashshāf ʿan Ḥaqāʾiq Ghawāmiḍ al-Tanzīl",
+   "author": "Abū al-Qāsim Maḥmūd ibn ʿUmar al-Zamakhsharī",
+   "died_ah": "538",
+   "died_ce": "1144",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "razi": {
+   "title_ar": "مفاتيح الغيب",
+   "title_tr": "Mafātīḥ al-Ghayb (al-Tafsīr al-Kabīr)",
+   "author": "Fakhr al-Dīn Muḥammad ibn ʿUmar al-Rāzī",
+   "died_ah": "606",
+   "died_ce": "1210",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "jalalayn": {
+   "title_ar": "تفسير الجلالين",
+   "title_tr": "Tafsīr al-Jalālayn",
+   "author": "Jalāl al-Dīn al-Maḥallī and Jalāl al-Dīn al-Suyūṭī",
+   "died_ah": "864 / 911",
+   "died_ce": "1459",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "alusi": {
+   "title_ar": "روح المعاني",
+   "title_tr": "Rūḥ al-Maʿānī fī Tafsīr al-Qurʾān al-ʿAẓīm wa-l-Sabʿ al-Mathānī",
+   "author": "Shihāb al-Dīn Maḥmūd al-Ālūsī",
+   "died_ah": "1270",
+   "died_ce": "1854",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "ibnashur": {
+   "title_ar": "التحرير والتنوير",
+   "title_tr": "Al-Taḥrīr wa-l-Tanwīr",
+   "author": "Muḥammad al-Ṭāhir ibn ʿĀshūr",
+   "died_ah": "1393",
+   "died_ce": "1973",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman)",
+    "url": "https://www.altafsir.com",
+    "note": "Arabic text as published on altafsir.com (Royal Aal al-Bayt Institute for Islamic Thought, Amman). The site does not name the print edition it follows; cite a printed edition for any formal reference."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "zilal": {
+   "title_ar": "في ظلال القرآن",
+   "title_tr": "Fī Ẓilāl al-Qurʾān",
+   "author": "Sayyid Quṭb",
+   "died_ah": "1966 CE",
+   "died_ce": "1966",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "quran-tafsir.net",
+    "url": "https://quran-tafsir.net",
+    "note": "Arabic text as published on quran-tafsir.net. The site does not name the print edition it follows (the standard is Dār al-Shurūq, Cairo)."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "muyassar": {
+   "title_ar": "الإعراب الميسر",
+   "title_tr": "Al-Iʿrāb al-Muyassar",
+   "author": "A modern work; the source does not name its author or edition",
+   "died_ah": "modern",
+   "died_ce": null,
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "Quranic Universal Library (Tarteel)",
+    "url": "https://qul.tarteel.ai/resources/tafsir/iraab-al-muyassar",
+    "note": "Arabic text from the Quranic Universal Library (Tarteel). Used with permission."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "darwish": {
+   "title_ar": "إعراب القرآن وبيانه",
+   "title_tr": "Iʿrāb al-Qurʾān al-Karīm wa-Bayānuh",
+   "author": "Muḥyī al-Dīn ibn Aḥmad Muṣṭafā al-Darwīsh",
+   "died_ah": "1403",
+   "died_ce": "1982",
+   "print": {
+    "edition": "4th edition",
+    "publisher": "Dār al-Irshād, Ḥimṣ; Dār al-Yamāma and Dār Ibn Kathīr",
+    "year": "1412 AH / 1992 CE",
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "Quranpedia.net (data dump of 2026-12-22)",
+    "url": "https://quranpedia.net",
+    "note": "Arabic text from Quranpedia.net (dump 2026-12-22), from the 4th edition (Dār al-Irshād, Ḥimṣ; Dār al-Yamāma and Dār Ibn Kathīr, 1412/1992). Modern work under copyright; used with permission."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "durr": {
+   "title_ar": "الدر المصون",
+   "title_tr": "Al-Durr al-Maṣūn fī ʿUlūm al-Kitāb al-Maknūn",
+   "author": "Abū l-ʿAbbās Shihāb al-Dīn Aḥmad ibn Yūsuf, known as al-Samīn al-Ḥalabī",
+   "died_ah": "756",
+   "died_ce": "1355",
+   "print": {
+    "edition": null,
+    "publisher": "Dār al-Qalam, Damascus",
+    "year": null,
+    "editor": "Aḥmad Muḥammad al-Kharrāṭ",
+    "volumes": null
+   },
+   "digital": {
+    "name": "Quranpedia.net (data dump of 2026-12-22)",
+    "url": "https://quranpedia.net",
+    "note": "Arabic text from Quranpedia.net (dump 2026-12-22), edition of Aḥmad Muḥammad al-Kharrāṭ (Dār al-Qalam, Damascus)."
+   },
+   "pageNumbers": false,
+   "pageNote": "The digital text we used does not carry volume or page numbers.",
+   "permission": "permission recorded by site owner",
+   "translation": "AI translation (Claude), structurally checked"
+  },
+  "tadabbur": {
+   "title_ar": "تدبر قرآن",
+   "title_tr": "Tadabbur-i-Qurʾān (Urdu)",
+   "author": "Amīn Aḥsan Iṣlāḥī",
+   "died_ah": "1997 CE",
+   "died_ce": "1997",
+   "print": {
+    "edition": null,
+    "publisher": null,
+    "year": null,
+    "editor": null,
+    "volumes": null
+   },
+   "digital": {
+    "name": "Summary notes written for this site",
+    "url": null,
+    "note": "Summary notes written for this site. Page references are to Tadabbur-e-Quran (English translation)."
+   },
+   "pageNumbers": true,
+   "pageNote": "Page references are to the English translation of Tadabbur-e-Quran.",
+   "permission": "permission recorded by site owner",
+   "translation": "Study notes written in English for this site (AI-assisted)"
+  }
+ }
+}

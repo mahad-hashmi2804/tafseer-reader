@@ -9,7 +9,8 @@ Every problem is reported with the file and line it comes from. The build
 stops on errors; warnings (e.g. a passage with Arabic but no English yet)
 are allowed, and those passages show their Arabic with an "in progress" note.
 """
-import json, os, re, shutil, sys
+import hashlib, json, os, re, shutil, sys
+from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from search_index import build_index
 
@@ -20,6 +21,10 @@ WEB = os.path.join(ROOT, 'web')
 OUT = os.path.join(ROOT, 'site')
 
 errors, warnings = [], []
+STATUSES = ['ai', 'checked', 'sampled', 'reviewed', 'revised']
+STATUS_LABELS = {'ai': 'AI translation · not yet reviewed', 'checked': 'AI translation · structurally checked', 'sampled': 'AI translation · spot-checked by a person',
+                 'reviewed': 'Reviewed by a person', 'revised': 'Revised after review'}
+REVIEW = {}
 def err(where, msg): errors.append(f'{where}: {msg}')
 def warn(where, msg): warnings.append(f'{where}: {msg}')
 
@@ -362,6 +367,8 @@ def build(write=True):
             err(rel(meta_path), f'ruku must be increasing and end at {s["ayat"]}')
 
         index, seccount, present = {}, {}, []
+        rp = os.path.join(d, 'review.json')
+        review = load_json(rp) if os.path.exists(rp) else {}
         for t in enabled:
             sub = 'notes' if t.get('kind') == 'notes' else 'tafsir'
             p = os.path.join(d, sub, t['key'] + '.txt')
@@ -379,7 +386,17 @@ def build(write=True):
             index[t['key']] = {'secs': [x['ayat'] for x in secs], 'pending': [x['ayat'][0] for x in secs if x.get('pending')],
                                'covered': len(seen), 'translated': done, 'total': len(secs)}
             present.append(t['key'])
-            out_files[f'data/{n:03d}/{t["key"]}.json'] = {'key': t['key'], 'surah': n, 'secs': secs}
+            rv = review.get(t['key'], {})
+            nseg = sum(len(pp['segs']) for x in secs for pp in x['paras'])
+            stat = {}
+            for sk, v in rv.items():
+                st = v.get('status') if isinstance(v, dict) else v
+                if st not in STATUSES: err(rel(os.path.join(d, 'review.json')), f'{t["key"]} {sk}: unknown status "{st}" (use {", ".join(STATUSES)})'); continue
+                stat[st] = stat.get(st, 0) + 1
+            stat['checked'] = stat.get('checked', 0) + nseg - sum(stat.values())
+            for st, c in stat.items(): REVIEW.setdefault(t['key'], {}).setdefault(st, 0); REVIEW[t['key']][st] += c
+            index[t['key']]['status'] = stat
+            out_files[f'data/{n:03d}/{t["key"]}.json'] = {'key': t['key'], 'surah': n, 'secs': secs, **({'rv': {k: (v if isinstance(v, dict) else {'status': v}) for k, v in rv.items()}} if rv else {})}
 
         topics = []
         tp = os.path.join(d, 'topics.txt')
@@ -395,6 +412,24 @@ def build(write=True):
     out_files['data/refs.json'] = SH.ref_file()
     out_files.update(build_index([(v['surah'], v['key'], v['secs']) for k, v in out_files.items() if re.match(r'data/\d{3}/(?!meta)', k)]))
     out_files['data/catalog.json'] = catalog
+    build_roots(out_files)
+    nx = build_xref(out_files)
+    for name in list(out_files):   # cross-references ride inside each surah's meta.json (fewer files to serve)
+        m = re.match(r'data/(\d{3})/xref\.json$', name)
+        if m:
+            e = next((s for s in catalog_surahs if s['n'] == int(m.group(1))), None)
+            mk = f'data/{m.group(1)}/meta.json'
+            if mk in out_files: out_files[mk]['xref'] = out_files.pop(name)
+            if e: e['xref'] = True
+    pp = os.path.join(ROOT, 'content', 'shared', 'people.json')
+    if os.path.exists(pp): out_files['data/people.json'] = load_json(pp)
+    sp = os.path.join(ROOT, 'content', 'shared', 'sources.json')
+    if os.path.exists(sp):
+        works = load_json(sp).get('works', {})
+        for k, w in works.items():
+            w['coverage'] = [s['n'] for s in catalog_surahs if k in s.get('tafsirs', [])]
+            w['status'] = REVIEW.get(k, {})
+        out_files['data/sources.json'] = {'works': works, 'statuses': STATUS_LABELS}
 
     if errors or not write:
         return out_files, site
@@ -410,12 +445,101 @@ def build(write=True):
     html = open(ip, encoding='utf-8').read()
     for k in ('title', 'tagline', 'description', 'baseUrl'):
         html = html.replace('{{' + k + '}}', esc(site.get(k, '')))
+    # readable URLs: real paths only where the host serves index.html for every path (Vercel, see vercel.json)
+    routing = os.environ.get('CT_ROUTING') or ('path' if os.environ.get('VERCEL') else site.get('routing', 'hash'))
+    html = html.replace('{{routing}}', 'path' if routing == 'path' else 'hash').replace('{{basetag}}', '<base href="/">\n' if routing == 'path' else '')
     open(ip, 'w', encoding='utf-8').write(html)
+    # GitHub Pages: an unknown path (e.g. /repo/al-kahf/10) lands on 404.html, which sends it to /repo/#/al-kahf/10
+    base = urlparse(site.get('baseUrl') or '').path.rstrip('/') + '/' if site.get('baseUrl') else ''
+    open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(NOTFOUND.replace('{{base}}', json.dumps(base)))
+    # the service worker: a version from the contents, so each changed build refreshes the cached app
+    h = hashlib.sha1()
+    for root_, _, fs in sorted(os.walk(WEB)):
+        for f in sorted(fs): h.update(open(os.path.join(root_, f), 'rb').read())
+    for name in ('data/catalog.json', 'data/refs.json', 'data/sources.json', 'data/sidx/files.json'):
+        if name in out_files: h.update(json.dumps(out_files[name], sort_keys=True, ensure_ascii=False).encode())
+    swp = os.path.join(OUT, 'sw.js')
+    if os.path.exists(swp):
+        sw = open(swp, encoding='utf-8').read().replace('{{version}}', h.hexdigest()[:12])
+        with open(swp, 'w', encoding='utf-8') as f: f.write(sw)
+    lane = os.path.join(ROOT, 'content', 'shared', 'lane')
+    if os.path.isdir(lane): shutil.copytree(lane, os.path.join(OUT, 'data', 'lane'))
     for name, obj in out_files.items():
         p = os.path.join(OUT, name); os.makedirs(os.path.dirname(p), exist_ok=True)
         with open(p, 'w', encoding='utf-8') as f:
             json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
     return out_files, site
+
+NOTFOUND = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Comparative Tafseer</title><script>
+// GitHub Pages has no rewrites: send /repo/al-kahf/10 to /repo/#/al-kahf/10, which the app understands
+(function () { var base = {{base}}, p = location.pathname;
+  if (!base) { var seg = p.split('/'); base = /\\.github\\.io$/.test(location.hostname) && seg.length > 2 ? '/' + seg[1] + '/' : '/'; }
+  var rest = p.indexOf(base) === 0 ? p.slice(base.length) : p.replace(/^\\//, '');
+  location.replace(base + (rest ? '#/' + rest + location.search : '') + (rest ? '' : location.hash)); })();
+</script></head><body><p>Redirecting…</p></body></html>'''
+
+# ---------------------------------------------------------------- roots, cross-references, lexicon
+ARD = re.compile(r'[\u064b-\u065f\u0670\u0640\u06d6-\u06ed]')
+def norm_root(r):   # same as the page: every hamza form and alif -> ء, alif maqsura -> ي
+    return re.sub('[اأإآٱءؤئ]', 'ء', ARD.sub('', r)).replace('ى', 'ي')
+def rshard(k, n): return sum(ord(c) * (31 ** i) for i, c in enumerate(k)) % n   # same as the page
+
+def build_roots(out_files):
+    """Every occurrence of each root in the Qurʾan (Quranic Arabic Corpus morphology): data/roots/index.json + shards."""
+    gp = os.path.join(ROOT, 'content', 'shared', 'qac', 'quran-morphology.txt')
+    if not os.path.exists(gp): return
+    R = {}
+    for line in open(gp, encoding='utf-8'):
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) < 4 or 'ROOT:' not in parts[3]: continue
+        s, a, w, _ = parts[0].split(':'); f = dict(x.split(':', 1) for x in parts[3].split('|') if ':' in x)
+        k = norm_root(f['ROOT']); r = R.setdefault(k, {'r': f['ROOT'], 'lem': [], 'occ': []})
+        lem = f.get('LEM', '')
+        if lem not in r['lem']: r['lem'].append(lem)
+        loc = [int(s), int(a), int(w), r['lem'].index(lem)]
+        if not r['occ'] or r['occ'][-1][:3] != loc[:3]: r['occ'].append(loc)
+    N = 16; idx = {}
+    for k, r in R.items():
+        out_files.setdefault(f'data/roots/s/{rshard(k, N)}.json', {})[k] = r
+        idx[k] = [len(r['occ']), r['r']]
+    out_files['data/roots/index.json'] = {'shards': N, 'roots': idx, 'source': 'Quranic Arabic Corpus v0.4 (corrected edition), GNU GPL'}
+
+QD = re.compile(r'[\u064b-\u065f\u0670\u0640\u06d6-\u06ed]')
+def rasm(w):   # loose spelling key so Uthmani and ordinary spelling meet: no vowels, no long-vowel letters or hamza seats
+    w = QD.sub('', w); w = re.sub('[اأإآٱىيوؤئءٰ]', '', w).replace('ة', 'ه'); return re.sub(r'[^\u0621-\u064a]', '', w)
+
+def build_xref(out_files):
+    """Find Qurʾan quotations ({…} in the tafsir Arabic), match them to one ayah (>= 3 words, unambiguous only)."""
+    ay, tri = {}, {}
+    for name, m in out_files.items():
+        if not re.match(r'data/\d{3}/meta\.json$', name): continue
+        for a in m['ayat']: ay[(m['n'], a['n'])] = [x for x in map(rasm, a['ar'].split()) if x]
+    for k, ws in ay.items():
+        for i in range(len(ws) - 2): tri.setdefault(tuple(ws[i:i + 3]), set()).add((k, i))
+    X, cited, n_ok = {}, {}, 0
+    for name, d in list(out_files.items()):
+        m = re.match(r'data/(\d{3})/([a-z_0-9]+)\.json$', name)
+        if not m or m.group(2) == 'meta' or 'secs' not in d: continue
+        n, key = int(m.group(1)), m.group(2)
+        for s in d['secs']:
+            k = 0
+            for p in s['paras']:
+                for x in p['segs']:
+                    hits = []
+                    for q in re.findall(r'\{([^}]*)\}', x[0] or ''):
+                        ws = [y for y in map(rasm, q.split()) if y]
+                        if len(ws) < 3: continue
+                        c = {kk for kk, i in tri.get(tuple(ws[:3]), ()) if ay[kk][i:i + len(ws)] == ws}
+                        if len(c) != 1: continue
+                        (ts, ta), = c
+                        if ts == n and ta in s['ayat']: continue   # the ayah under comment itself
+                        hits.append([ts, ta]); n_ok += 1
+                        cited.setdefault(ts, {}).setdefault(ta, []).append([n, s['ayat'][0], key, k])
+                    if hits: X.setdefault(n, {}).setdefault(key, {})[f"{s['ayat'][0]}:{k}"] = hits
+                    k += 1
+    for n in set(X) | set(cited):
+        out_files[f'data/{n:03d}/xref.json'] = {'q': X.get(n, {}), 'cited': {str(a): v[:60] for a, v in cited.get(n, {}).items()}}
+    return n_ok
 
 def esc(s): return str(s).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
 

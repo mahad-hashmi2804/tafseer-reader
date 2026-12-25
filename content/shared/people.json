@@ -1,0 +1,2324 @@
+{
+ "_note": "Brief notes, to be checked. Death dates are the commonly given ones; where sources differ we say so. Reliability notes only where they are well established. Edit freely.",
+ "people": [
+  {
+   "id": "ibn-abbas",
+   "name": "ʿAbd Allāh ibn ʿAbbās",
+   "aliases": [
+    "Ibn ʿAbbās",
+    "ʿAbd Allāh ibn ʿAbbās"
+   ],
+   "died_ah": "68",
+   "died_ce": "687",
+   "role": "Companion; cousin of the Prophet ﷺ, the leading early exegete",
+   "gen": "Companion"
+  },
+  {
+   "id": "ibn-masud",
+   "name": "ʿAbd Allāh ibn Masʿūd",
+   "aliases": [
+    "Ibn Masʿūd",
+    "ʿAbd Allāh ibn Masʿūd"
+   ],
+   "died_ah": "32",
+   "died_ce": "653",
+   "role": "Companion; early reciter and teacher of the Qurʾan at Kufa",
+   "gen": "Companion"
+  },
+  {
+   "id": "ubayy",
+   "name": "Ubayy ibn Kaʿb",
+   "aliases": [
+    "Ubayy ibn Kaʿb",
+    "Ubayy"
+   ],
+   "died_ah": "c. 30",
+   "died_ce": "c. 650",
+   "role": "Companion; one of the scribes and chief reciters of the Qurʾan",
+   "gen": "Companion",
+   "note": "Reports of his death date differ."
+  },
+  {
+   "id": "ali",
+   "name": "ʿAlī ibn Abī Ṭālib",
+   "aliases": [
+    "ʿAlī ibn Abī Ṭālib"
+   ],
+   "died_ah": "40",
+   "died_ce": "661",
+   "role": "Companion; cousin and son-in-law of the Prophet ﷺ, fourth caliph",
+   "gen": "Companion"
+  },
+  {
+   "id": "abu-bakr",
+   "name": "Abū Bakr al-Ṣiddīq",
+   "aliases": [
+    "Abū Bakr al-Ṣiddīq"
+   ],
+   "died_ah": "13",
+   "died_ce": "634",
+   "role": "Companion; first caliph",
+   "gen": "Companion"
+  },
+  {
+   "id": "umar",
+   "name": "ʿUmar ibn al-Khaṭṭāb",
+   "aliases": [
+    "ʿUmar ibn al-Khaṭṭāb"
+   ],
+   "died_ah": "23",
+   "died_ce": "644",
+   "role": "Companion; second caliph",
+   "gen": "Companion"
+  },
+  {
+   "id": "uthman",
+   "name": "ʿUthmān ibn ʿAffān",
+   "aliases": [
+    "ʿUthmān ibn ʿAffān"
+   ],
+   "died_ah": "35",
+   "died_ce": "656",
+   "role": "Companion; third caliph, under whom the standard copies of the Qurʾan were sent out",
+   "gen": "Companion"
+  },
+  {
+   "id": "aisha",
+   "name": "ʿĀʾisha bint Abī Bakr",
+   "aliases": [
+    "ʿĀʾisha"
+   ],
+   "died_ah": "58",
+   "died_ce": "678",
+   "role": "Companion; wife of the Prophet ﷺ, major transmitter of hadith",
+   "gen": "Companion"
+  },
+  {
+   "id": "abu-hurayra",
+   "name": "Abū Hurayra",
+   "aliases": [
+    "Abū Hurayra"
+   ],
+   "died_ah": "c. 58",
+   "died_ce": "c. 678",
+   "role": "Companion; the most prolific narrator of hadith",
+   "gen": "Companion"
+  },
+  {
+   "id": "anas",
+   "name": "Anas ibn Mālik",
+   "aliases": [
+    "Anas ibn Mālik"
+   ],
+   "died_ah": "93",
+   "died_ce": "712",
+   "role": "Companion; servant of the Prophet ﷺ in Medina, prolific narrator",
+   "gen": "Companion"
+  },
+  {
+   "id": "jabir",
+   "name": "Jābir ibn ʿAbd Allāh",
+   "aliases": [
+    "Jābir ibn ʿAbd Allāh"
+   ],
+   "died_ah": "78",
+   "died_ce": "697",
+   "role": "Companion; Medinan narrator of hadith",
+   "gen": "Companion"
+  },
+  {
+   "id": "zayd-thabit",
+   "name": "Zayd ibn Thābit",
+   "aliases": [
+    "Zayd ibn Thābit"
+   ],
+   "died_ah": "45",
+   "died_ce": "665",
+   "role": "Companion; scribe of the revelation, led the collection of the Qurʾan",
+   "gen": "Companion"
+  },
+  {
+   "id": "muadh",
+   "name": "Muʿādh ibn Jabal",
+   "aliases": [
+    "Muʿādh ibn Jabal"
+   ],
+   "died_ah": "18",
+   "died_ce": "639",
+   "role": "Companion; known for knowledge of the lawful and unlawful",
+   "gen": "Companion"
+  },
+  {
+   "id": "khudri",
+   "name": "Abū Saʿīd al-Khudrī",
+   "aliases": [
+    "Abū Saʿīd al-Khudrī"
+   ],
+   "died_ah": "74",
+   "died_ce": "693",
+   "role": "Companion; Medinan narrator of hadith",
+   "gen": "Companion"
+  },
+  {
+   "id": "ibn-umar",
+   "name": "ʿAbd Allāh ibn ʿUmar",
+   "aliases": [
+    "Ibn ʿUmar",
+    "ʿAbd Allāh ibn ʿUmar"
+   ],
+   "died_ah": "73",
+   "died_ce": "693",
+   "role": "Companion; son of ʿUmar, noted for following the Sunna closely",
+   "gen": "Companion"
+  },
+  {
+   "id": "ibn-amr",
+   "name": "ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ",
+   "aliases": [
+    "ʿAbd Allāh ibn ʿAmr"
+   ],
+   "died_ah": "65",
+   "died_ce": "684",
+   "role": "Companion; known for writing down hadith",
+   "gen": "Companion"
+  },
+  {
+   "id": "abu-darda",
+   "name": "Abū al-Dardāʾ",
+   "aliases": [
+    "Abū al-Dardāʾ"
+   ],
+   "died_ah": "32",
+   "died_ce": "652",
+   "role": "Companion; Qurʾan teacher in Damascus",
+   "gen": "Companion"
+  },
+  {
+   "id": "ashari-abu-musa",
+   "name": "Abū Mūsā al-Ashʿarī",
+   "aliases": [
+    "Abū Mūsā al-Ashʿarī",
+    "Abū Mūsā"
+   ],
+   "died_ah": "c. 42",
+   "died_ce": "c. 662",
+   "role": "Companion; reciter and governor of Basra and Kufa",
+   "gen": "Companion"
+  },
+  {
+   "id": "ibn-zubayr",
+   "name": "ʿAbd Allāh ibn al-Zubayr",
+   "aliases": [
+    "Ibn al-Zubayr",
+    "ʿAbd Allāh ibn al-Zubayr"
+   ],
+   "died_ah": "73",
+   "died_ce": "692",
+   "role": "Companion; claimed the caliphate in Mecca",
+   "gen": "Companion"
+  },
+  {
+   "id": "bara",
+   "name": "al-Barāʾ ibn ʿĀzib",
+   "aliases": [
+    "al-Barāʾ ibn ʿĀzib"
+   ],
+   "died_ah": "72",
+   "died_ce": "691",
+   "role": "Companion; Medinan narrator of hadith",
+   "gen": "Companion"
+  },
+  {
+   "id": "abu-dharr",
+   "name": "Abū Dharr al-Ghifārī",
+   "aliases": [
+    "Abū Dharr"
+   ],
+   "died_ah": "32",
+   "died_ce": "652",
+   "role": "Companion; known for his asceticism",
+   "gen": "Companion"
+  },
+  {
+   "id": "usama",
+   "name": "Usāma ibn Zayd",
+   "aliases": [
+    "Usāma ibn Zayd"
+   ],
+   "died_ah": "54",
+   "died_ce": "674",
+   "role": "Companion; son of the Prophet's freedman Zayd",
+   "gen": "Companion"
+  },
+  {
+   "id": "ibn-salam",
+   "name": "ʿAbd Allāh ibn Salām",
+   "aliases": [
+    "ʿAbd Allāh ibn Salām"
+   ],
+   "died_ah": "43",
+   "died_ce": "663",
+   "role": "Companion; a learned Jew of Medina who became Muslim",
+   "gen": "Companion"
+  },
+  {
+   "id": "salman",
+   "name": "Salmān al-Fārisī",
+   "aliases": [
+    "Salmān al-Fārisī",
+    "Salmān"
+   ],
+   "died_ah": "c. 36",
+   "died_ce": "c. 656",
+   "role": "Companion of Persian origin",
+   "gen": "Companion"
+  },
+  {
+   "id": "uqba",
+   "name": "ʿUqba ibn ʿĀmir",
+   "aliases": [
+    "ʿUqba ibn ʿĀmir"
+   ],
+   "died_ah": "58",
+   "died_ce": "678",
+   "role": "Companion; reciter, governor of Egypt",
+   "gen": "Companion"
+  },
+  {
+   "id": "hudhayfa",
+   "name": "Ḥudhayfa ibn al-Yamān",
+   "aliases": [
+    "Ḥudhayfa ibn al-Yamān",
+    "Ḥudhayfa"
+   ],
+   "died_ah": "36",
+   "died_ce": "656",
+   "role": "Companion; known as the keeper of the Prophet's secrets",
+   "gen": "Companion"
+  },
+  {
+   "id": "abu-umama",
+   "name": "Abū Umāma al-Bāhilī",
+   "aliases": [
+    "Abū Umāma al-Bāhilī",
+    "Abū Umāma"
+   ],
+   "died_ah": "86",
+   "died_ce": "705",
+   "role": "Companion; narrator, settled in Syria",
+   "gen": "Companion"
+  },
+  {
+   "id": "umm-salama",
+   "name": "Umm Salama",
+   "aliases": [
+    "Umm Salama"
+   ],
+   "died_ah": "c. 61",
+   "died_ce": "c. 680",
+   "role": "Companion; wife of the Prophet ﷺ",
+   "gen": "Companion"
+  },
+  {
+   "id": "saad",
+   "name": "Saʿd ibn Abī Waqqāṣ",
+   "aliases": [
+    "Saʿd ibn Abī Waqqāṣ"
+   ],
+   "died_ah": "55",
+   "died_ce": "675",
+   "role": "Companion; early convert and commander",
+   "gen": "Companion"
+  },
+  {
+   "id": "ibn-awf",
+   "name": "ʿAbd al-Raḥmān ibn ʿAwf",
+   "aliases": [
+    "ʿAbd al-Raḥmān ibn ʿAwf"
+   ],
+   "died_ah": "32",
+   "died_ce": "652",
+   "role": "Companion; early convert",
+   "gen": "Companion"
+  },
+  {
+   "id": "muawiya",
+   "name": "Muʿāwiya ibn Abī Sufyān",
+   "aliases": [
+    "Muʿāwiya"
+   ],
+   "died_ah": "60",
+   "died_ce": "680",
+   "role": "Companion; founder of the Umayyad caliphate",
+   "gen": "Companion"
+  },
+  {
+   "id": "amr-as",
+   "name": "ʿAmr ibn al-ʿĀṣ",
+   "aliases": [
+    "ʿAmr ibn al-ʿĀṣ"
+   ],
+   "died_ah": "43",
+   "died_ce": "664",
+   "role": "Companion; conqueror of Egypt",
+   "gen": "Companion"
+  },
+  {
+   "id": "mujahid",
+   "name": "Mujāhid ibn Jabr",
+   "aliases": [
+    "Mujāhid"
+   ],
+   "died_ah": "c. 104",
+   "died_ce": "c. 722",
+   "role": "Follower; Meccan exegete, student of Ibn ʿAbbās",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "qatada",
+   "name": "Qatāda ibn Diʿāma",
+   "aliases": [
+    "Qatāda"
+   ],
+   "died_ah": "117",
+   "died_ce": "735",
+   "role": "Follower; Basran exegete and hadith scholar",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "ikrima",
+   "name": "ʿIkrima",
+   "aliases": [
+    "ʿIkrima"
+   ],
+   "died_ah": "105",
+   "died_ce": "723",
+   "role": "Follower; freedman and student of Ibn ʿAbbās",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "ibn-jubayr",
+   "name": "Saʿīd ibn Jubayr",
+   "aliases": [
+    "Saʿīd ibn Jubayr"
+   ],
+   "died_ah": "95",
+   "died_ce": "714",
+   "role": "Follower; Kufan exegete, student of Ibn ʿAbbās",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "dahhak",
+   "name": "al-Ḍaḥḥāk ibn Muzāḥim",
+   "aliases": [
+    "al-Ḍaḥḥāk ibn Muzāḥim",
+    "al-Ḍaḥḥāk"
+   ],
+   "died_ah": "105",
+   "died_ce": "723",
+   "role": "Follower; Khurasani exegete",
+   "gen": "Follower (Tābiʿī)",
+   "note": "His reports from Ibn ʿAbbās are widely held to be indirect (he is said not to have met him)."
+  },
+  {
+   "id": "hasan-basri",
+   "name": "al-Ḥasan al-Baṣrī",
+   "aliases": [
+    "al-Ḥasan al-Baṣrī",
+    "al-Ḥasan"
+   ],
+   "died_ah": "110",
+   "died_ce": "728",
+   "role": "Follower; preacher and scholar of Basra",
+   "gen": "Follower (Tābiʿī)",
+   "note": "In tafsir, plain “al-Ḥasan” usually means him; in chains of narrators it can be someone else."
+  },
+  {
+   "id": "suddi",
+   "name": "al-Suddī",
+   "aliases": [
+    "al-Suddī"
+   ],
+   "died_ah": "127",
+   "died_ce": "745",
+   "role": "Follower; Kufan exegete (al-Suddī “the elder”)",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "ata",
+   "name": "ʿAṭāʾ ibn Abī Rabāḥ",
+   "aliases": [
+    "ʿAṭāʾ ibn Abī Rabāḥ"
+   ],
+   "died_ah": "114",
+   "died_ce": "732",
+   "role": "Follower; jurist of Mecca",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "abu-aliya",
+   "name": "Abū al-ʿĀliya",
+   "aliases": [
+    "Abū al-ʿĀliya"
+   ],
+   "died_ah": "c. 90",
+   "died_ce": "c. 709",
+   "role": "Follower; Basran reciter and exegete",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "rabi-anas",
+   "name": "al-Rabīʿ ibn Anas",
+   "aliases": [
+    "al-Rabīʿ ibn Anas"
+   ],
+   "died_ah": "139",
+   "died_ce": "756",
+   "role": "Follower; Basran exegete",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "zayd-aslam",
+   "name": "Zayd ibn Aslam",
+   "aliases": [
+    "Zayd ibn Aslam"
+   ],
+   "died_ah": "136",
+   "died_ce": "754",
+   "role": "Follower; Medinan scholar",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "ibn-zayd",
+   "name": "ʿAbd al-Raḥmān ibn Zayd ibn Aslam",
+   "aliases": [
+    "Ibn Zayd",
+    "ʿAbd al-Raḥmān ibn Zayd ibn Aslam",
+    "ʿAbd al-Raḥmān ibn Zayd"
+   ],
+   "died_ah": "182",
+   "died_ce": "798",
+   "role": "Exegete of Medina, son of Zayd ibn Aslam",
+   "gen": "Successor's follower",
+   "note": "Considered weak as a narrator of hadith."
+  },
+  {
+   "id": "qurazi",
+   "name": "Muḥammad ibn Kaʿb al-Quraẓī",
+   "aliases": [
+    "Muḥammad ibn Kaʿb al-Quraẓī",
+    "Muḥammad ibn Kaʿb",
+    "al-Quraẓī"
+   ],
+   "died_ah": "c. 108–120",
+   "died_ce": "c. 726–738",
+   "role": "Follower; Medinan exegete",
+   "gen": "Follower (Tābiʿī)",
+   "note": "Reports of his death date differ."
+  },
+  {
+   "id": "shabi",
+   "name": "ʿĀmir al-Shaʿbī",
+   "aliases": [
+    "al-Shaʿbī"
+   ],
+   "died_ah": "c. 103",
+   "died_ce": "c. 721",
+   "role": "Follower; Kufan jurist and narrator",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "nakhai",
+   "name": "Ibrāhīm al-Nakhaʿī",
+   "aliases": [
+    "Ibrāhīm al-Nakhaʿī",
+    "al-Nakhaʿī"
+   ],
+   "died_ah": "96",
+   "died_ce": "714",
+   "role": "Follower; Kufan jurist",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "ibn-musayyab",
+   "name": "Saʿīd ibn al-Musayyab",
+   "aliases": [
+    "Saʿīd ibn al-Musayyab",
+    "Ibn al-Musayyab",
+    "Saʿīd ibn al-Musayyib"
+   ],
+   "died_ah": "94",
+   "died_ce": "713",
+   "role": "Follower; leading jurist of Medina",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "zuhri",
+   "name": "Ibn Shihāb al-Zuhrī",
+   "aliases": [
+    "al-Zuhrī",
+    "Ibn Shihāb"
+   ],
+   "died_ah": "124",
+   "died_ce": "742",
+   "role": "Follower; Medinan hadith scholar and historian",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "ata-khurasani",
+   "name": "ʿAṭāʾ al-Khurāsānī",
+   "aliases": [
+    "ʿAṭāʾ al-Khurāsānī"
+   ],
+   "died_ah": "135",
+   "died_ce": "752",
+   "role": "Follower; exegete",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "wahb",
+   "name": "Wahb ibn Munabbih",
+   "aliases": [
+    "Wahb ibn Munabbih"
+   ],
+   "died_ah": "c. 110",
+   "died_ce": "c. 728",
+   "role": "Follower from Yemen; transmitter of stories of earlier prophets",
+   "gen": "Follower (Tābiʿī)",
+   "note": "Much of what he relates comes from Jewish and Christian sources (Isrāʾīliyyāt)."
+  },
+  {
+   "id": "kab",
+   "name": "Kaʿb al-Aḥbār",
+   "aliases": [
+    "Kaʿb al-Aḥbār"
+   ],
+   "died_ah": "c. 32",
+   "died_ce": "c. 652",
+   "role": "Follower; Yemeni Jewish scholar who became Muslim",
+   "gen": "Follower (Tābiʿī)",
+   "note": "His reports are a main channel of Isrāʾīliyyāt."
+  },
+  {
+   "id": "tawus",
+   "name": "Ṭāwūs ibn Kaysān",
+   "aliases": [
+    "Ṭāwūs"
+   ],
+   "died_ah": "106",
+   "died_ce": "724",
+   "role": "Follower; Yemeni jurist, student of Ibn ʿAbbās",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "masruq",
+   "name": "Masrūq ibn al-Ajdaʿ",
+   "aliases": [
+    "Masrūq"
+   ],
+   "died_ah": "63",
+   "died_ce": "683",
+   "role": "Follower; Kufan jurist, student of Ibn Masʿūd",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "alqama",
+   "name": "ʿAlqama ibn Qays",
+   "aliases": [
+    "ʿAlqama"
+   ],
+   "died_ah": "62",
+   "died_ce": "681",
+   "role": "Follower; Kufan scholar, student of Ibn Masʿūd",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "muqatil",
+   "name": "Muqātil",
+   "aliases": [
+    "Muqātil"
+   ],
+   "role": "Two exegetes of this name: Muqātil ibn Sulaymān (d. 150/767), author of an early complete tafsir, and Muqātil ibn Ḥayyān (d. c. 150/767)",
+   "gen": "Later scholar",
+   "note": "Muqātil ibn Sulaymān is widely considered unreliable in hadith; Muqātil ibn Ḥayyān is regarded more favourably."
+  },
+  {
+   "id": "muqatil-sulayman",
+   "name": "Muqātil ibn Sulaymān",
+   "aliases": [
+    "Muqātil ibn Sulaymān"
+   ],
+   "died_ah": "150",
+   "died_ce": "767",
+   "role": "Exegete; author of one of the earliest complete tafsirs",
+   "gen": "Successor's follower",
+   "note": "Widely considered unreliable as a narrator of hadith."
+  },
+  {
+   "id": "muqatil-hayyan",
+   "name": "Muqātil ibn Ḥayyān",
+   "aliases": [
+    "Muqātil ibn Ḥayyān"
+   ],
+   "died_ah": "c. 150",
+   "died_ce": "c. 767",
+   "role": "Exegete of Balkh",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "kalbi",
+   "name": "Muḥammad ibn al-Sāʾib al-Kalbī",
+   "aliases": [
+    "al-Kalbī",
+    "Muḥammad ibn al-Sāʾib"
+   ],
+   "died_ah": "146",
+   "died_ce": "763",
+   "role": "Kufan exegete and genealogist",
+   "gen": "Successor's follower",
+   "note": "Widely considered very weak (abandoned) by hadith critics."
+  },
+  {
+   "id": "amash",
+   "name": "al-Aʿmash",
+   "aliases": [
+    "al-Aʿmash"
+   ],
+   "died_ah": "148",
+   "died_ce": "765",
+   "role": "Follower; Kufan reciter and hadith scholar",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "thawri",
+   "name": "Sufyān al-Thawrī",
+   "aliases": [
+    "Sufyān al-Thawrī",
+    "al-Thawrī"
+   ],
+   "died_ah": "161",
+   "died_ce": "778",
+   "role": "Kufan jurist and hadith scholar",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-uyayna",
+   "name": "Sufyān ibn ʿUyayna",
+   "aliases": [
+    "Sufyān ibn ʿUyayna",
+    "Ibn ʿUyayna"
+   ],
+   "died_ah": "198",
+   "died_ce": "814",
+   "role": "Meccan hadith scholar",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-jurayj",
+   "name": "Ibn Jurayj",
+   "aliases": [
+    "Ibn Jurayj"
+   ],
+   "died_ah": "150",
+   "died_ce": "767",
+   "role": "Meccan scholar, among the first to compile books",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-ishaq",
+   "name": "Muḥammad ibn Isḥāq",
+   "aliases": [
+    "Muḥammad ibn Isḥāq",
+    "Ibn Isḥāq"
+   ],
+   "died_ah": "c. 150",
+   "died_ce": "c. 767",
+   "role": "Author of the earliest major biography of the Prophet ﷺ",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "malik",
+   "name": "Mālik ibn Anas",
+   "aliases": [
+    "Mālik ibn Anas"
+   ],
+   "died_ah": "179",
+   "died_ce": "795",
+   "role": "Imam of Medina, founder of the Mālikī school, author of al-Muwaṭṭaʾ",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "awzai",
+   "name": "al-Awzāʿī",
+   "aliases": [
+    "al-Awzāʿī"
+   ],
+   "died_ah": "157",
+   "died_ce": "774",
+   "role": "Jurist of Syria",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "layth",
+   "name": "al-Layth ibn Saʿd",
+   "aliases": [
+    "al-Layth ibn Saʿd"
+   ],
+   "died_ah": "175",
+   "died_ce": "791",
+   "role": "Jurist of Egypt",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "abd-razzaq",
+   "name": "ʿAbd al-Razzāq al-Ṣanʿānī",
+   "aliases": [
+    "ʿAbd al-Razzāq"
+   ],
+   "died_ah": "211",
+   "died_ce": "827",
+   "role": "Yemeni hadith scholar, compiler of a Muṣannaf and a tafsir",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "waki",
+   "name": "Wakīʿ ibn al-Jarrāḥ",
+   "aliases": [
+    "Wakīʿ"
+   ],
+   "died_ah": "197",
+   "died_ce": "812",
+   "role": "Kufan hadith scholar",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-mubarak",
+   "name": "ʿAbd Allāh ibn al-Mubārak",
+   "aliases": [
+    "Ibn al-Mubārak",
+    "ʿAbd Allāh ibn al-Mubārak"
+   ],
+   "died_ah": "181",
+   "died_ce": "797",
+   "role": "Hadith scholar and ascetic of Khurasan",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "shuba",
+   "name": "Shuʿba ibn al-Ḥajjāj",
+   "aliases": [
+    "Shuʿba ibn al-Ḥajjāj"
+   ],
+   "died_ah": "160",
+   "died_ce": "776",
+   "role": "Basran hadith critic",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "mamar",
+   "name": "Maʿmar ibn Rāshid",
+   "aliases": [
+    "Maʿmar ibn Rāshid",
+    "Maʿmar"
+   ],
+   "died_ah": "153",
+   "died_ce": "770",
+   "role": "Basran-Yemeni hadith scholar, teacher of ʿAbd al-Razzāq",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-abi-najih",
+   "name": "Ibn Abī Najīḥ",
+   "aliases": [
+    "Ibn Abī Najīḥ"
+   ],
+   "died_ah": "131",
+   "died_ce": "748",
+   "role": "Meccan transmitter of Mujāhid's tafsir",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "hisham-urwa",
+   "name": "Hishām ibn ʿUrwa",
+   "aliases": [
+    "Hishām ibn ʿUrwa"
+   ],
+   "died_ah": "146",
+   "died_ce": "763",
+   "role": "Medinan hadith scholar",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "urwa",
+   "name": "ʿUrwa ibn al-Zubayr",
+   "aliases": [
+    "ʿUrwa ibn al-Zubayr",
+    "ʿUrwa"
+   ],
+   "died_ah": "c. 94",
+   "died_ce": "c. 713",
+   "role": "Follower; Medinan jurist and early historian",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "jafar-sadiq",
+   "name": "Jaʿfar al-Ṣādiq",
+   "aliases": [
+    "Jaʿfar al-Ṣādiq",
+    "Jaʿfar ibn Muḥammad"
+   ],
+   "died_ah": "148",
+   "died_ce": "765",
+   "role": "Scholar of Medina, great-grandson of ʿAlī",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-sirin",
+   "name": "Muḥammad ibn Sīrīn",
+   "aliases": [
+    "Muḥammad ibn Sīrīn",
+    "Ibn Sīrīn"
+   ],
+   "died_ah": "110",
+   "died_ce": "729",
+   "role": "Follower; Basran scholar",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "amr-dinar",
+   "name": "ʿAmr ibn Dīnār",
+   "aliases": [
+    "ʿAmr ibn Dīnār"
+   ],
+   "died_ah": "126",
+   "died_ce": "743",
+   "role": "Follower; Meccan jurist",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "ali-talha",
+   "name": "ʿAlī ibn Abī Ṭalḥa",
+   "aliases": [
+    "ʿAlī ibn Abī Ṭalḥa"
+   ],
+   "died_ah": "143",
+   "died_ce": "760",
+   "role": "Transmitter of a large body of Ibn ʿAbbās's tafsir",
+   "gen": "Successor's follower",
+   "note": "He did not meet Ibn ʿAbbās; his transmission is held to be through intermediaries."
+  },
+  {
+   "id": "awfi",
+   "name": "ʿAṭiyya al-ʿAwfī",
+   "aliases": [
+    "ʿAṭiyya al-ʿAwfī",
+    "al-ʿAwfī"
+   ],
+   "died_ah": "111",
+   "died_ce": "729",
+   "role": "Kufan transmitter of tafsir from Ibn ʿAbbās",
+   "gen": "Follower (Tābiʿī)",
+   "note": "Considered weak as a narrator of hadith."
+  },
+  {
+   "id": "sibawayh",
+   "name": "Sībawayh",
+   "aliases": [
+    "Sībawayh"
+   ],
+   "died_ah": "c. 180",
+   "died_ce": "c. 796",
+   "role": "Grammarian of Basra, author of al-Kitāb",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "khalil",
+   "name": "al-Khalīl ibn Aḥmad",
+   "aliases": [
+    "al-Khalīl ibn Aḥmad",
+    "al-Khalīl"
+   ],
+   "died_ah": "c. 170",
+   "died_ce": "c. 786",
+   "role": "Grammarian and lexicographer of Basra, author of Kitāb al-ʿAyn",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "kisai",
+   "name": "al-Kisāʾī",
+   "aliases": [
+    "al-Kisāʾī"
+   ],
+   "died_ah": "189",
+   "died_ce": "805",
+   "role": "Reciter (one of the Seven) and Kufan grammarian",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "farra",
+   "name": "al-Farrāʾ",
+   "aliases": [
+    "al-Farrāʾ"
+   ],
+   "died_ah": "207",
+   "died_ce": "822",
+   "role": "Kufan grammarian, author of Maʿānī al-Qurʾān",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "zajjaj",
+   "name": "al-Zajjāj",
+   "aliases": [
+    "al-Zajjāj"
+   ],
+   "died_ah": "311",
+   "died_ce": "923",
+   "role": "Grammarian, author of Maʿānī al-Qurʾān wa-Iʿrābuh",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "akhfash",
+   "name": "al-Akhfash al-Awsaṭ",
+   "aliases": [
+    "al-Akhfash"
+   ],
+   "died_ah": "215",
+   "died_ce": "830",
+   "role": "Basran grammarian, author of Maʿānī al-Qurʾān",
+   "gen": "Later scholar",
+   "note": "Several grammarians are called al-Akhfash; in tafsir it is usually this one."
+  },
+  {
+   "id": "abu-ubayda",
+   "name": "Abū ʿUbayda Maʿmar ibn al-Muthannā",
+   "aliases": [
+    "Abū ʿUbayda"
+   ],
+   "died_ah": "209",
+   "died_ce": "824",
+   "role": "Philologist of Basra, author of Majāz al-Qurʾān",
+   "gen": "Later scholar",
+   "note": "Not to be confused with the Companion Abū ʿUbayda ibn al-Jarrāḥ."
+  },
+  {
+   "id": "mubarrad",
+   "name": "al-Mubarrad",
+   "aliases": [
+    "al-Mubarrad"
+   ],
+   "died_ah": "286",
+   "died_ce": "898",
+   "role": "Basran grammarian",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "thalab",
+   "name": "Thaʿlab",
+   "aliases": [
+    "Thaʿlab"
+   ],
+   "died_ah": "291",
+   "died_ce": "904",
+   "role": "Kufan grammarian",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "asmai",
+   "name": "al-Aṣmaʿī",
+   "aliases": [
+    "al-Aṣmaʿī"
+   ],
+   "died_ah": "c. 213",
+   "died_ce": "c. 828",
+   "role": "Philologist of Basra",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abu-zayd",
+   "name": "Abū Zayd al-Anṣārī",
+   "aliases": [
+    "Abū Zayd"
+   ],
+   "died_ah": "215",
+   "died_ce": "830",
+   "role": "Philologist of Basra",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-arabi-lex",
+   "name": "Ibn al-Aʿrābī",
+   "aliases": [
+    "Ibn al-Aʿrābī"
+   ],
+   "died_ah": "231",
+   "died_ce": "846",
+   "role": "Kufan philologist",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "nahhas",
+   "name": "Abū Jaʿfar al-Naḥḥās",
+   "aliases": [
+    "al-Naḥḥās"
+   ],
+   "died_ah": "338",
+   "died_ce": "950",
+   "role": "Egyptian grammarian, author of Iʿrāb al-Qurʾān",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "farisi",
+   "name": "Abū ʿAlī al-Fārisī",
+   "aliases": [
+    "Abū ʿAlī al-Fārisī",
+    "al-Fārisī"
+   ],
+   "died_ah": "377",
+   "died_ce": "987",
+   "role": "Grammarian, author of al-Ḥujja on the readings",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-jinni",
+   "name": "Ibn Jinnī",
+   "aliases": [
+    "Ibn Jinnī"
+   ],
+   "died_ah": "392",
+   "died_ce": "1002",
+   "role": "Grammarian, author of al-Muḥtasab on irregular readings",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "jawhari",
+   "name": "al-Jawharī",
+   "aliases": [
+    "al-Jawharī"
+   ],
+   "died_ah": "c. 393",
+   "died_ce": "c. 1003",
+   "role": "Lexicographer, author of al-Ṣiḥāḥ",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "azhari",
+   "name": "al-Azharī",
+   "aliases": [
+    "al-Azharī"
+   ],
+   "died_ah": "370",
+   "died_ce": "980",
+   "role": "Lexicographer, author of Tahdhīb al-Lugha",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-faris",
+   "name": "Ibn Fāris",
+   "aliases": [
+    "Ibn Fāris"
+   ],
+   "died_ah": "395",
+   "died_ce": "1004",
+   "role": "Lexicographer, author of Maqāyīs al-Lugha",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "raghib",
+   "name": "al-Rāghib al-Iṣfahānī",
+   "aliases": [
+    "al-Rāghib al-Iṣfahānī",
+    "al-Rāghib"
+   ],
+   "died_ah": "c. 502",
+   "died_ce": "c. 1108",
+   "role": "Author of al-Mufradāt, a dictionary of Qurʾanic vocabulary",
+   "gen": "Later scholar",
+   "note": "His death date is debated."
+  },
+  {
+   "id": "abu-amr",
+   "name": "Abū ʿAmr ibn al-ʿAlāʾ",
+   "aliases": [
+    "Abū ʿAmr ibn al-ʿAlāʾ"
+   ],
+   "died_ah": "154",
+   "died_ce": "771",
+   "role": "Reciter of Basra (one of the Seven) and grammarian",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "nafi",
+   "name": "Nāfiʿ",
+   "aliases": [
+    "Nāfiʿ"
+   ],
+   "died_ah": "169",
+   "died_ce": "785",
+   "role": "Reciter of Medina (one of the Seven)",
+   "gen": "Successor's follower",
+   "note": "Not to be confused with Nāfiʿ the freedman of Ibn ʿUmar (d. 117/735), a hadith narrator."
+  },
+  {
+   "id": "ibn-kathir-name",
+   "name": "Ibn Kathīr",
+   "aliases": [
+    "Ibn Kathīr"
+   ],
+   "role": "Two people: the Meccan reciter ʿAbd Allāh ibn Kathīr (d. 120/738), one of the Seven, named in discussions of readings; and the exegete Ismāʿīl ibn Kathīr (d. 774/1373), author of the tafsir on this site",
+   "gen": "Later scholar",
+   "note": "When the text is about how a word is read, it means the reciter."
+  },
+  {
+   "id": "asim",
+   "name": "ʿĀṣim",
+   "aliases": [
+    "ʿĀṣim"
+   ],
+   "died_ah": "127",
+   "died_ce": "745",
+   "role": "Reciter of Kufa (one of the Seven); the common Ḥafṣ reading is from him",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "hamza",
+   "name": "Ḥamza al-Zayyāt",
+   "aliases": [
+    "Ḥamza al-Zayyāt"
+   ],
+   "died_ah": "156",
+   "died_ce": "773",
+   "role": "Reciter of Kufa (one of the Seven)",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-amir",
+   "name": "Ibn ʿĀmir",
+   "aliases": [
+    "Ibn ʿĀmir"
+   ],
+   "died_ah": "118",
+   "died_ce": "736",
+   "role": "Reciter of Damascus (one of the Seven)",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "yaqub",
+   "name": "Yaʿqūb al-Ḥaḍramī",
+   "aliases": [
+    "Yaʿqūb al-Ḥaḍramī"
+   ],
+   "died_ah": "205",
+   "died_ce": "821",
+   "role": "Reciter of Basra (one of the Ten)",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abu-jafar-qari",
+   "name": "Abū Jaʿfar Yazīd ibn al-Qaʿqāʿ",
+   "aliases": [
+    "Abū Jaʿfar al-Madanī",
+    "Yazīd ibn al-Qaʿqāʿ"
+   ],
+   "died_ah": "130",
+   "died_ce": "747",
+   "role": "Reciter of Medina (one of the Ten)",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "khalaf",
+   "name": "Khalaf al-Bazzār",
+   "aliases": [
+    "Khalaf al-Bazzār"
+   ],
+   "died_ah": "229",
+   "died_ce": "844",
+   "role": "Reciter (one of the Ten)",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "hafs",
+   "name": "Ḥafṣ ibn Sulaymān",
+   "aliases": [
+    "Ḥafṣ ibn Sulaymān"
+   ],
+   "died_ah": "180",
+   "died_ce": "796",
+   "role": "Transmitter of ʿĀṣim's reading, the most widely recited today",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "warsh",
+   "name": "Warsh",
+   "aliases": [
+    "Warsh"
+   ],
+   "died_ah": "197",
+   "died_ce": "812",
+   "role": "Transmitter of Nāfiʿ's reading",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "qalun",
+   "name": "Qālūn",
+   "aliases": [
+    "Qālūn"
+   ],
+   "died_ah": "220",
+   "died_ce": "835",
+   "role": "Transmitter of Nāfiʿ's reading",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "shuba-qari",
+   "name": "Abū Bakr ibn ʿAyyāsh (Shuʿba)",
+   "aliases": [
+    "Abū Bakr ibn ʿAyyāsh"
+   ],
+   "died_ah": "193",
+   "died_ce": "809",
+   "role": "Transmitter of ʿĀṣim's reading",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-muhaysin",
+   "name": "Ibn Muḥayṣin",
+   "aliases": [
+    "Ibn Muḥayṣin"
+   ],
+   "died_ah": "123",
+   "died_ce": "740",
+   "role": "Meccan reciter (among the Fourteen)",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "aaraj",
+   "name": "al-Aʿraj",
+   "aliases": [
+    "al-Aʿraj"
+   ],
+   "died_ah": "117",
+   "died_ce": "735",
+   "role": "Follower; Medinan reciter and narrator",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "jahdari",
+   "name": "ʿĀṣim al-Jaḥdarī",
+   "aliases": [
+    "al-Jaḥdarī"
+   ],
+   "died_ah": "128",
+   "died_ce": "746",
+   "role": "Basran reciter known for uncommon readings",
+   "gen": "Follower (Tābiʿī)"
+  },
+  {
+   "id": "bukhari",
+   "name": "al-Bukhārī",
+   "aliases": [
+    "al-Bukhārī"
+   ],
+   "died_ah": "256",
+   "died_ce": "870",
+   "role": "Compiler of al-Jāmiʿ al-Ṣaḥīḥ",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "muslim",
+   "name": "Muslim ibn al-Ḥajjāj",
+   "aliases": [
+    "Muslim ibn al-Ḥajjāj"
+   ],
+   "died_ah": "261",
+   "died_ce": "875",
+   "role": "Compiler of al-Ṣaḥīḥ",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abu-dawud",
+   "name": "Abū Dāwūd al-Sijistānī",
+   "aliases": [
+    "Abū Dāwūd"
+   ],
+   "died_ah": "275",
+   "died_ce": "889",
+   "role": "Compiler of al-Sunan",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "tirmidhi",
+   "name": "al-Tirmidhī",
+   "aliases": [
+    "al-Tirmidhī"
+   ],
+   "died_ah": "279",
+   "died_ce": "892",
+   "role": "Compiler of al-Jāmiʿ (Sunan)",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "nasai",
+   "name": "al-Nasāʾī",
+   "aliases": [
+    "al-Nasāʾī"
+   ],
+   "died_ah": "303",
+   "died_ce": "915",
+   "role": "Compiler of al-Sunan",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-maja",
+   "name": "Ibn Māja",
+   "aliases": [
+    "Ibn Māja",
+    "Ibn Mājah"
+   ],
+   "died_ah": "273",
+   "died_ce": "887",
+   "role": "Compiler of al-Sunan",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ahmad",
+   "name": "Aḥmad ibn Ḥanbal",
+   "aliases": [
+    "Aḥmad ibn Ḥanbal",
+    "Imam Aḥmad"
+   ],
+   "died_ah": "241",
+   "died_ce": "855",
+   "role": "Founder of the Ḥanbalī school, compiler of al-Musnad",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "daraqutni",
+   "name": "al-Dāraquṭnī",
+   "aliases": [
+    "al-Dāraquṭnī"
+   ],
+   "died_ah": "385",
+   "died_ce": "995",
+   "role": "Hadith critic of Baghdad",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "hakim",
+   "name": "al-Ḥākim al-Naysābūrī",
+   "aliases": [
+    "al-Ḥākim"
+   ],
+   "died_ah": "405",
+   "died_ce": "1014",
+   "role": "Compiler of al-Mustadrak",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "bayhaqi",
+   "name": "al-Bayhaqī",
+   "aliases": [
+    "al-Bayhaqī"
+   ],
+   "died_ah": "458",
+   "died_ce": "1066",
+   "role": "Hadith scholar, compiler of al-Sunan al-Kubrā",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "tabarani",
+   "name": "al-Ṭabarānī",
+   "aliases": [
+    "al-Ṭabarānī"
+   ],
+   "died_ah": "360",
+   "died_ce": "971",
+   "role": "Compiler of the Muʿjam collections",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "bazzar",
+   "name": "al-Bazzār",
+   "aliases": [
+    "al-Bazzār"
+   ],
+   "died_ah": "292",
+   "died_ce": "905",
+   "role": "Compiler of a Musnad",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abu-yala",
+   "name": "Abū Yaʿlā al-Mawṣilī",
+   "aliases": [
+    "Abū Yaʿlā"
+   ],
+   "died_ah": "307",
+   "died_ce": "919",
+   "role": "Compiler of a Musnad",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-hibban",
+   "name": "Ibn Ḥibbān",
+   "aliases": [
+    "Ibn Ḥibbān"
+   ],
+   "died_ah": "354",
+   "died_ce": "965",
+   "role": "Compiler of al-Ṣaḥīḥ",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-khuzayma",
+   "name": "Ibn Khuzayma",
+   "aliases": [
+    "Ibn Khuzayma"
+   ],
+   "died_ah": "311",
+   "died_ce": "924",
+   "role": "Compiler of al-Ṣaḥīḥ",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-abi-shayba",
+   "name": "Ibn Abī Shayba",
+   "aliases": [
+    "Ibn Abī Shayba"
+   ],
+   "died_ah": "235",
+   "died_ce": "849",
+   "role": "Compiler of al-Muṣannaf",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "darimi",
+   "name": "al-Dārimī",
+   "aliases": [
+    "al-Dārimī"
+   ],
+   "died_ah": "255",
+   "died_ce": "869",
+   "role": "Compiler of al-Sunan (al-Musnad)",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-abi-hatim",
+   "name": "Ibn Abī Ḥātim",
+   "aliases": [
+    "Ibn Abī Ḥātim"
+   ],
+   "died_ah": "327",
+   "died_ce": "938",
+   "role": "Hadith critic, author of a tafsir of reports",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-mardawayh",
+   "name": "Ibn Mardawayh",
+   "aliases": [
+    "Ibn Mardawayh"
+   ],
+   "died_ah": "410",
+   "died_ce": "1019",
+   "role": "Hadith scholar of Isfahan, author of a tafsir of reports",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-mundhir",
+   "name": "Ibn al-Mundhir",
+   "aliases": [
+    "Ibn al-Mundhir"
+   ],
+   "died_ah": "318",
+   "died_ce": "930",
+   "role": "Jurist, author of a tafsir of reports",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abd-humayd",
+   "name": "ʿAbd ibn Ḥumayd",
+   "aliases": [
+    "ʿAbd ibn Ḥumayd"
+   ],
+   "died_ah": "249",
+   "died_ce": "863",
+   "role": "Hadith scholar, compiler of a Musnad and a tafsir",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "tayalisi",
+   "name": "Abū Dāwūd al-Ṭayālisī",
+   "aliases": [
+    "al-Ṭayālisī"
+   ],
+   "died_ah": "204",
+   "died_ce": "819",
+   "role": "Compiler of a Musnad",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "said-mansur",
+   "name": "Saʿīd ibn Manṣūr",
+   "aliases": [
+    "Saʿīd ibn Manṣūr"
+   ],
+   "died_ah": "227",
+   "died_ce": "842",
+   "role": "Compiler of al-Sunan",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-saad",
+   "name": "Ibn Saʿd",
+   "aliases": [
+    "Ibn Saʿd"
+   ],
+   "died_ah": "230",
+   "died_ce": "845",
+   "role": "Author of al-Ṭabaqāt al-Kubrā",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "tahawi",
+   "name": "al-Ṭaḥāwī",
+   "aliases": [
+    "al-Ṭaḥāwī"
+   ],
+   "died_ah": "321",
+   "died_ce": "933",
+   "role": "Ḥanafī jurist and hadith scholar",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "bishr-muadh",
+   "name": "Bishr ibn Muʿādh",
+   "aliases": [
+    "Bishr ibn Muʿādh"
+   ],
+   "died_ah": "c. 245",
+   "died_ce": "c. 859",
+   "role": "Basran narrator in al-Ṭabarī's chains (via Qatāda)",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "bundar",
+   "name": "Muḥammad ibn Bashshār (Bundār)",
+   "aliases": [
+    "Muḥammad ibn Bashshār",
+    "Ibn Bashshār"
+   ],
+   "died_ah": "252",
+   "died_ce": "866",
+   "role": "Basran hadith scholar, teacher of al-Bukhārī and al-Ṭabarī",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "yunus-abd-ala",
+   "name": "Yūnus ibn ʿAbd al-Aʿlā",
+   "aliases": [
+    "Yūnus ibn ʿAbd al-Aʿlā"
+   ],
+   "died_ah": "264",
+   "died_ce": "877",
+   "role": "Egyptian narrator, transmits Ibn Zayd's tafsir to al-Ṭabarī",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-humayd",
+   "name": "Muḥammad ibn Ḥumayd al-Rāzī",
+   "aliases": [
+    "Ibn Ḥumayd",
+    "Muḥammad ibn Ḥumayd"
+   ],
+   "died_ah": "248",
+   "died_ce": "862",
+   "role": "Narrator in al-Ṭabarī's chains",
+   "gen": "Later scholar",
+   "note": "Considered weak by most hadith critics."
+  },
+  {
+   "id": "ibn-waki",
+   "name": "Sufyān ibn Wakīʿ",
+   "aliases": [
+    "Ibn Wakīʿ",
+    "Sufyān ibn Wakīʿ"
+   ],
+   "died_ah": "247",
+   "died_ce": "861",
+   "role": "Narrator in al-Ṭabarī's chains",
+   "gen": "Later scholar",
+   "note": "Considered weak as a narrator."
+  },
+  {
+   "id": "yaqub-ibrahim",
+   "name": "Yaʿqūb ibn Ibrāhīm al-Dawraqī",
+   "aliases": [
+    "Yaʿqūb ibn Ibrāhīm"
+   ],
+   "died_ah": "252",
+   "died_ce": "866",
+   "role": "Narrator in al-Ṭabarī's chains",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "yazid-zuray",
+   "name": "Yazīd ibn Zurayʿ",
+   "aliases": [
+    "Yazīd ibn Zurayʿ"
+   ],
+   "died_ah": "182",
+   "died_ce": "798",
+   "role": "Basran hadith scholar",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "ibn-abi-aruba",
+   "name": "Saʿīd ibn Abī ʿArūba",
+   "aliases": [
+    "Saʿīd ibn Abī ʿArūba"
+   ],
+   "died_ah": "156",
+   "died_ce": "773",
+   "role": "Basran transmitter of Qatāda's tafsir",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "tabari",
+   "name": "al-Ṭabarī",
+   "aliases": [
+    "al-Ṭabarī",
+    "Ibn Jarīr"
+   ],
+   "died_ah": "310",
+   "died_ce": "923",
+   "role": "Exegete and historian, author of Jāmiʿ al-Bayān",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "zamakhshari",
+   "name": "al-Zamakhsharī",
+   "aliases": [
+    "al-Zamakhsharī"
+   ],
+   "died_ah": "538",
+   "died_ce": "1144",
+   "role": "Muʿtazilī grammarian and exegete, author of al-Kashshāf",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "razi",
+   "name": "Fakhr al-Dīn al-Rāzī",
+   "aliases": [
+    "Fakhr al-Dīn al-Rāzī",
+    "al-Rāzī"
+   ],
+   "died_ah": "606",
+   "died_ce": "1210",
+   "role": "Ashʿarī theologian, author of Mafātīḥ al-Ghayb",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "qurtubi",
+   "name": "al-Qurṭubī",
+   "aliases": [
+    "al-Qurṭubī"
+   ],
+   "died_ah": "671",
+   "died_ce": "1273",
+   "role": "Mālikī jurist and exegete, author of al-Jāmiʿ li-Aḥkām al-Qurʾān",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "baydawi",
+   "name": "al-Bayḍāwī",
+   "aliases": [
+    "al-Bayḍāwī"
+   ],
+   "died_ah": "c. 685",
+   "died_ce": "c. 1286",
+   "role": "Exegete, author of Anwār al-Tanzīl",
+   "gen": "Later scholar",
+   "note": "His death date is debated."
+  },
+  {
+   "id": "thalabi",
+   "name": "al-Thaʿlabī",
+   "aliases": [
+    "al-Thaʿlabī"
+   ],
+   "died_ah": "427",
+   "died_ce": "1035",
+   "role": "Exegete of Nishapur, author of al-Kashf wa-l-Bayān",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "wahidi",
+   "name": "al-Wāḥidī",
+   "aliases": [
+    "al-Wāḥidī"
+   ],
+   "died_ah": "468",
+   "died_ce": "1076",
+   "role": "Exegete, author of Asbāb al-Nuzūl",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "baghawi",
+   "name": "al-Baghawī",
+   "aliases": [
+    "al-Baghawī"
+   ],
+   "died_ah": "516",
+   "died_ce": "1122",
+   "role": "Exegete, author of Maʿālim al-Tanzīl",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-atiyya",
+   "name": "Ibn ʿAṭiyya",
+   "aliases": [
+    "Ibn ʿAṭiyya"
+   ],
+   "died_ah": "541",
+   "died_ce": "1147",
+   "role": "Andalusian exegete, author of al-Muḥarrar al-Wajīz",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "mawardi",
+   "name": "al-Māwardī",
+   "aliases": [
+    "al-Māwardī"
+   ],
+   "died_ah": "450",
+   "died_ce": "1058",
+   "role": "Shāfiʿī jurist, author of al-Nukat wa-l-ʿUyūn",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "qushayri",
+   "name": "al-Qushayrī",
+   "aliases": [
+    "al-Qushayrī"
+   ],
+   "died_ah": "465",
+   "died_ce": "1072",
+   "role": "Sufi scholar, author of Laṭāʾif al-Ishārāt",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-arabi-qadi",
+   "name": "Abū Bakr ibn al-ʿArabī",
+   "aliases": [
+    "Ibn al-ʿArabī",
+    "Abū Bakr ibn al-ʿArabī"
+   ],
+   "died_ah": "543",
+   "died_ce": "1148",
+   "role": "Mālikī judge, author of Aḥkām al-Qurʾān",
+   "gen": "Later scholar",
+   "note": "Not the Sufi Muḥyī al-Dīn Ibn ʿArabī (d. 638/1240)."
+  },
+  {
+   "id": "suyuti",
+   "name": "al-Suyūṭī",
+   "aliases": [
+    "al-Suyūṭī"
+   ],
+   "died_ah": "911",
+   "died_ce": "1505",
+   "role": "Polymath, author of al-Durr al-Manthūr and co-author of Tafsīr al-Jalālayn",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "alusi",
+   "name": "al-Ālūsī",
+   "aliases": [
+    "al-Ālūsī",
+    "al-Alūsī"
+   ],
+   "died_ah": "1270",
+   "died_ce": "1854",
+   "role": "Baghdadi exegete, author of Rūḥ al-Maʿānī",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-ashur",
+   "name": "Ibn ʿĀshūr",
+   "aliases": [
+    "Ibn ʿĀshūr"
+   ],
+   "died_ah": "1393",
+   "died_ce": "1973",
+   "role": "Tunisian scholar, author of al-Taḥrīr wa-l-Tanwīr",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abu-hayyan",
+   "name": "Abū Ḥayyān al-Andalusī",
+   "aliases": [
+    "Abū Ḥayyān"
+   ],
+   "died_ah": "745",
+   "died_ce": "1344",
+   "role": "Grammarian and exegete, author of al-Baḥr al-Muḥīṭ",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "samin",
+   "name": "al-Samīn al-Ḥalabī",
+   "aliases": [
+    "al-Samīn al-Ḥalabī",
+    "al-Samīn"
+   ],
+   "died_ah": "756",
+   "died_ce": "1355",
+   "role": "Grammarian, author of al-Durr al-Maṣūn",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "mahdawi",
+   "name": "al-Mahdawī",
+   "aliases": [
+    "al-Mahdawī"
+   ],
+   "died_ah": "c. 440",
+   "died_ce": "c. 1048",
+   "role": "Andalusian reciter and exegete",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "makki",
+   "name": "Makkī ibn Abī Ṭālib",
+   "aliases": [
+    "Makkī ibn Abī Ṭālib",
+    "Makkī"
+   ],
+   "died_ah": "437",
+   "died_ce": "1045",
+   "role": "Andalusian reciter and grammarian",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "qaffal",
+   "name": "al-Qaffāl",
+   "aliases": [
+    "al-Qaffāl"
+   ],
+   "role": "Name of two Shāfiʿī scholars: al-Qaffāl al-Shāshī “the elder” (d. 365/976), often cited by al-Rāzī, and al-Qaffāl al-Marwazī (d. 417/1026)",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "jubbai",
+   "name": "Abū ʿAlī al-Jubbāʾī",
+   "aliases": [
+    "al-Jubbāʾī"
+   ],
+   "died_ah": "303",
+   "died_ce": "916",
+   "role": "Muʿtazilī theologian of Basra",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abu-muslim",
+   "name": "Abū Muslim al-Iṣfahānī",
+   "aliases": [
+    "Abū Muslim al-Iṣfahānī",
+    "Abū Muslim"
+   ],
+   "died_ah": "322",
+   "died_ce": "934",
+   "role": "Muʿtazilī exegete, often cited by al-Rāzī",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "asamm",
+   "name": "Abū Bakr al-Aṣamm",
+   "aliases": [
+    "al-Aṣamm"
+   ],
+   "died_ah": "c. 200–225",
+   "died_ce": "c. 816–840",
+   "role": "Early Muʿtazilī exegete",
+   "gen": "Later scholar",
+   "note": "Reports of his death date differ."
+  },
+  {
+   "id": "qadi-abd-jabbar",
+   "name": "al-Qāḍī ʿAbd al-Jabbār",
+   "aliases": [
+    "ʿAbd al-Jabbār",
+    "al-Qāḍī ʿAbd al-Jabbār"
+   ],
+   "died_ah": "415",
+   "died_ce": "1025",
+   "role": "Muʿtazilī theologian",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ashari",
+   "name": "Abū al-Ḥasan al-Ashʿarī",
+   "aliases": [
+    "Abū al-Ḥasan al-Ashʿarī"
+   ],
+   "died_ah": "324",
+   "died_ce": "936",
+   "role": "Theologian, eponym of the Ashʿarī school",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ghazali",
+   "name": "al-Ghazālī",
+   "aliases": [
+    "al-Ghazālī"
+   ],
+   "died_ah": "505",
+   "died_ce": "1111",
+   "role": "Theologian, jurist and Sufi",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-taymiyya",
+   "name": "Ibn Taymiyya",
+   "aliases": [
+    "Ibn Taymiyya"
+   ],
+   "died_ah": "728",
+   "died_ce": "1328",
+   "role": "Ḥanbalī scholar of Damascus",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-qayyim",
+   "name": "Ibn Qayyim al-Jawziyya",
+   "aliases": [
+    "Ibn al-Qayyim",
+    "Ibn Qayyim al-Jawziyya"
+   ],
+   "died_ah": "751",
+   "died_ce": "1350",
+   "role": "Ḥanbalī scholar, student of Ibn Taymiyya",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "shafii",
+   "name": "al-Shāfiʿī",
+   "aliases": [
+    "al-Shāfiʿī"
+   ],
+   "died_ah": "204",
+   "died_ce": "820",
+   "role": "Founder of the Shāfiʿī school",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "abu-hanifa",
+   "name": "Abū Ḥanīfa",
+   "aliases": [
+    "Abū Ḥanīfa"
+   ],
+   "died_ah": "150",
+   "died_ce": "767",
+   "role": "Founder of the Ḥanafī school",
+   "gen": "Successor's follower"
+  },
+  {
+   "id": "suhayli",
+   "name": "al-Suhaylī",
+   "aliases": [
+    "al-Suhaylī"
+   ],
+   "died_ah": "581",
+   "died_ce": "1185",
+   "role": "Andalusian scholar, author of al-Rawḍ al-Unuf",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-jawzi",
+   "name": "Ibn al-Jawzī",
+   "aliases": [
+    "Ibn al-Jawzī"
+   ],
+   "died_ah": "597",
+   "died_ce": "1201",
+   "role": "Ḥanbalī scholar, author of Zād al-Masīr",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "nawawi",
+   "name": "al-Nawawī",
+   "aliases": [
+    "al-Nawawī"
+   ],
+   "died_ah": "676",
+   "died_ce": "1277",
+   "role": "Shāfiʿī jurist and hadith scholar",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-hajar",
+   "name": "Ibn Ḥajar al-ʿAsqalānī",
+   "aliases": [
+    "Ibn Ḥajar",
+    "Ibn Ḥajar al-ʿAsqalānī"
+   ],
+   "died_ah": "852",
+   "died_ce": "1449",
+   "role": "Hadith scholar, author of Fatḥ al-Bārī",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "khattabi",
+   "name": "al-Khaṭṭābī",
+   "aliases": [
+    "al-Khaṭṭābī"
+   ],
+   "died_ah": "388",
+   "died_ce": "998",
+   "role": "Hadith scholar and linguist",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-qutayba",
+   "name": "Ibn Qutayba",
+   "aliases": [
+    "Ibn Qutayba"
+   ],
+   "died_ah": "276",
+   "died_ce": "889",
+   "role": "Philologist, author of Taʾwīl Mushkil al-Qurʾān",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "jahiz",
+   "name": "al-Jāḥiẓ",
+   "aliases": [
+    "al-Jāḥiẓ"
+   ],
+   "died_ah": "255",
+   "died_ce": "869",
+   "role": "Muʿtazilī man of letters",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "ibn-hisham",
+   "name": "Ibn Hishām",
+   "aliases": [
+    "Ibn Hishām"
+   ],
+   "died_ah": "218",
+   "died_ce": "833",
+   "role": "Editor of Ibn Isḥāq's biography of the Prophet ﷺ",
+   "gen": "Later scholar",
+   "note": "Not the grammarian Ibn Hishām al-Anṣārī (d. 761/1360)."
+  },
+  {
+   "id": "waqidi",
+   "name": "al-Wāqidī",
+   "aliases": [
+    "al-Wāqidī"
+   ],
+   "died_ah": "207",
+   "died_ce": "823",
+   "role": "Historian of the Prophet's campaigns",
+   "gen": "Later scholar",
+   "note": "Considered weak as a narrator of hadith."
+  },
+  {
+   "id": "abu-suud",
+   "name": "Abū al-Suʿūd",
+   "aliases": [
+    "Abū al-Suʿūd"
+   ],
+   "died_ah": "982",
+   "died_ce": "1574",
+   "role": "Ottoman jurist and exegete",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "shawkani",
+   "name": "al-Shawkānī",
+   "aliases": [
+    "al-Shawkānī"
+   ],
+   "died_ah": "1250",
+   "died_ce": "1834",
+   "role": "Yemeni scholar, author of Fatḥ al-Qadīr",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "qutb",
+   "name": "Sayyid Quṭb",
+   "aliases": [
+    "Sayyid Quṭb"
+   ],
+   "died_ah": "1386",
+   "died_ce": "1966",
+   "role": "Egyptian writer, author of Fī Ẓilāl al-Qurʾān",
+   "gen": "Later scholar"
+  },
+  {
+   "id": "imru-qays",
+   "name": "Imruʾ al-Qays",
+   "aliases": [
+    "Imruʾ al-Qays"
+   ],
+   "died_ce": "c. 550",
+   "role": "Pre-Islamic poet, author of one of the Muʿallaqāt",
+   "gen": "Poet"
+  },
+  {
+   "id": "nabigha",
+   "name": "al-Nābigha al-Dhubyānī",
+   "aliases": [
+    "al-Nābigha al-Dhubyānī",
+    "al-Nābigha"
+   ],
+   "died_ce": "c. 604",
+   "role": "Pre-Islamic poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "asha",
+   "name": "al-Aʿshā",
+   "aliases": [
+    "al-Aʿshā"
+   ],
+   "died_ah": "c. 7",
+   "died_ce": "c. 629",
+   "role": "Poet of the pre-Islamic era, died around the time of the hijra",
+   "gen": "Poet"
+  },
+  {
+   "id": "zuhayr",
+   "name": "Zuhayr ibn Abī Sulmā",
+   "aliases": [
+    "Zuhayr ibn Abī Sulmā",
+    "Zuhayr"
+   ],
+   "died_ce": "c. 609",
+   "role": "Pre-Islamic poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "labid",
+   "name": "Labīd ibn Rabīʿa",
+   "aliases": [
+    "Labīd"
+   ],
+   "died_ah": "41",
+   "died_ce": "661",
+   "role": "Poet of the Muʿallaqāt who became a Companion",
+   "gen": "Poet"
+  },
+  {
+   "id": "hassan",
+   "name": "Ḥassān ibn Thābit",
+   "aliases": [
+    "Ḥassān ibn Thābit",
+    "Ḥassān"
+   ],
+   "died_ah": "c. 54",
+   "died_ce": "c. 674",
+   "role": "Companion; poet of the Prophet ﷺ",
+   "gen": "Poet"
+  },
+  {
+   "id": "farazdaq",
+   "name": "al-Farazdaq",
+   "aliases": [
+    "al-Farazdaq"
+   ],
+   "died_ah": "110",
+   "died_ce": "728",
+   "role": "Umayyad poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "jarir",
+   "name": "Jarīr",
+   "aliases": [
+    "Jarīr"
+   ],
+   "died_ah": "110",
+   "died_ce": "728",
+   "role": "Umayyad poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "dhu-rumma",
+   "name": "Dhū al-Rumma",
+   "aliases": [
+    "Dhū al-Rumma"
+   ],
+   "died_ah": "117",
+   "died_ce": "735",
+   "role": "Umayyad poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "ajjaj",
+   "name": "al-ʿAjjāj",
+   "aliases": [
+    "al-ʿAjjāj"
+   ],
+   "died_ah": "c. 90",
+   "died_ce": "c. 708",
+   "role": "Poet of rajaz verse",
+   "gen": "Poet"
+  },
+  {
+   "id": "ruba",
+   "name": "Ruʾba ibn al-ʿAjjāj",
+   "aliases": [
+    "Ruʾba"
+   ],
+   "died_ah": "145",
+   "died_ce": "762",
+   "role": "Poet of rajaz verse",
+   "gen": "Poet"
+  },
+  {
+   "id": "tarafa",
+   "name": "Ṭarafa ibn al-ʿAbd",
+   "aliases": [
+    "Ṭarafa"
+   ],
+   "died_ce": "c. 569",
+   "role": "Pre-Islamic poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "antara",
+   "name": "ʿAntara ibn Shaddād",
+   "aliases": [
+    "ʿAntara"
+   ],
+   "died_ce": "c. 608",
+   "role": "Pre-Islamic poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "akhtal",
+   "name": "al-Akhṭal",
+   "aliases": [
+    "al-Akhṭal"
+   ],
+   "died_ah": "92",
+   "died_ce": "710",
+   "role": "Umayyad Christian poet",
+   "gen": "Poet"
+  },
+  {
+   "id": "umayya",
+   "name": "Umayya ibn Abī al-Ṣalt",
+   "aliases": [
+    "Umayya ibn Abī al-Ṣalt"
+   ],
+   "died_ah": "c. 9",
+   "died_ce": "c. 630",
+   "role": "Poet of Taif",
+   "gen": "Poet"
+  }
+ ]
+}

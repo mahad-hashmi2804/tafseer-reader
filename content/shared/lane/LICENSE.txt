@@ -1,0 +1,14 @@
+Lane's Arabic-English Lexicon, converted for this site by tools/make_lane.py from the TEI XML at
+https://github.com/laneslexicon/xml (the Perseus Digital Library edition, with the Lane's Lexicon project's corrections).
+The text is Lane's own (London: Williams and Norgate, 1863–93); only the markup was simplified and the
+transliterated Arabic was written in Arabic script.
+
+Availability statement of the Perseus edition, kept intact as it asks:
+
+  This text may be freely distributed, subject to the following restrictions:
+  - You credit Perseus, as follows, whenever you use the document:
+    "Text provided by Perseus Digital Library, with funding from The U.S. Department of Education and The Max Planck Society."
+  - You leave this availability statement intact.
+  - You offer Perseus any modifications you make.
+
+Additional XML cleanup by Alpheios Technical Services, LLC (as recorded in the Perseus files).

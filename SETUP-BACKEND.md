@@ -91,6 +91,18 @@ https://yourname.github.io,https://comparative-tafseer.vercel.app
 
 Save and deploy.
 
+## 6b. Problem reports, shared lectures and passage notes (December 2026 update)
+
+If you set up Supabase before December 2026, run one more file: Supabase → **SQL Editor** → **New query** → paste all of `supabase/upgrade-2026-12.sql` → **Run**. (New setups get it as part of `schema.sql`.) It adds:
+
+- **reports**: readers' "Report a problem" messages (signed in or not, with length and hourly limits). Nobody can read them except people listed in the `admins` table. To read them yourself: Supabase → Authentication → Users, copy your user id, then in the SQL Editor run `insert into public.admins values ('<your user id>');` and look at the `reports` table in the Table Editor.
+- **shared_lectures**: read-only links to a lecture (Lecture → Share link). Anyone with the link can open it; the owner can revoke it.
+- **notes on single passages**: widens the check on `notes.k` so it also accepts passage keys like `18:9:tabari:3`. Until you run it, ayah notes keep syncing but passage notes stay in the browser (sync shows an error for them).
+
+Collections need nothing new: they sync as lectures (they count towards the 200-lecture limit).
+
+Optional: put an address in `config/site.json` → `"reportEmail"` so readers on sites without accounts (GitHub Pages) get a **Send by email** button for their reports.
+
 ## 7. Check it works
 
 1. Open the Vercel site. There's a new **person icon** in the top bar (it doesn't appear on GitHub Pages).
@@ -123,7 +135,8 @@ The dot on the person icon: **green** = in sync, **amber** = changes waiting (of
 
 | File | What it does |
 |---|---|
-| `supabase/schema.sql` | Tables for notes and lectures, read-only-your-own-rows rules, size limits, the `sync_push` function |
+| `supabase/schema.sql` | Tables for notes and lectures, read-only-your-own-rows rules, size limits, the `sync_push` function, plus reports and shared lectures |
+| `supabase/upgrade-2026-12.sql` | Just the reports and shared-lecture tables, for databases set up earlier |
 | `api/config.js` | Tells the page the Supabase address and publishable key (Vercel only) |
 | `api/delete-account.js` | Deletes the signed-in person's account using the secret key (Vercel only) |
 | `vercel.json` | Build settings and caching for Vercel |
