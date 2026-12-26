@@ -16,6 +16,7 @@ Everything the site shows comes from files under `config/` and `content/`, turne
 | `content/shared/people.json` | Who's-who notes, see below |
 | `content/shared/lane/` | Lane's Lexicon shards, made by `tools/make_lane.py` (see its header for the source) |
 | `content/shared/qac/quran-morphology.txt` | Quranic Arabic Corpus morphology (roots, lemmas, grammar) |
+| `content/help/NN-topic.md` | The user manual, one topic per file, see below |
 
 ### Passage keys
 A passage (one row on the page) is addressed as `<work>` + `<sec>:<seg>`: `sec` is the first ayah of the section (`### 12,13` → `12`), `seg` is the 0-based index of the `>` segment within that section, counting across paragraphs. Lecture items, reports, `review.json` and the `xref` block all use this key.
@@ -43,6 +44,21 @@ Unknown fields stay `null` (shown as "unknown"); never fill them by guessing. Ci
 ```
 `aliases` must be spelled exactly as in the English (with ʿ, ʾ and macrons). An alias starting `al-` also matches `Al-`.
 
+### Help topics (content/help/NN-topic.md)
+`NN` sets the order and `topic` is the address (`/help/topic`). Each file starts with a header, then Markdown:
+```
+---
+title: Planning a lecture
+tour: planner                 (optional: welcome, compare, planner, collections, presenter or root; the "Show me" button)
+related: collecting, presenting
+---
+## A heading
+Text with **bold**, *italic*, `code`, [[Esc]] for a key, and links: [Collections](/collections), [help](/help/collecting),
+[a heading in a topic](/help/commentaries#compare), [outside](https://…).
+- lists, 1. numbered lists, | tables |, and > notes
+```
+The build checks that every `/help/…` link and every `related` topic exists (a heading is addressed by its text in lower case with hyphens) and writes them all into one file, `data/help.json`.
+
 ## Built files (site/data, never edit)
 
 | File | Contents |
@@ -56,6 +72,7 @@ Unknown fields stay `null` (shown as "unknown"); never fill them by guessing. Ci
 | `roots/index.json`, `roots/s/N.json` | Every Qurʾanic root (QAC): `{shards, roots: {root: [count, display]}}`; shard N holds `{root: {r, lem: [lemmas], occ: [[s, a, word, lemmaIndex]]}}`. Root keys are normalised: hamza forms and alif → ء, ى → ي. Shard = Σ code(c_i)·31^i mod shards |
 | `lane/index.json`, `lane/s/N.json` | Lane's Lexicon: `{roots: {root: [shard, entries]}, abbr, credit}`; shard holds `{root: [{n, r, pages, e: [{k, f, h, p}], see?}]}` where `h` is simple HTML (`<i>`, `<q>`, `<ar>` Arabic, `<abbr>` Lane's source abbreviations, `<b class="lf">` verb form) |
 | `refs.json` | Arabic and English of ayat named in "Related ayaat" |
+| `help.json` | The manual: `{topics: [{slug, n, title, tour?, related: [slug], heads: [[id, text, level]], html, text}]}`. `html` is the topic as HTML (headings have `id="h-<id>"`; site links carry `data-site`), `text` is plain text for the manual's search. Loaded only when Help is opened. |
 | `sidx/` | Search index (see `tools/search_index.py`) |
 
 ## Lecture items (browser storage `ct-lectures`, synced as `clips`)
@@ -74,5 +91,8 @@ Both kinds use newest-wins by `ts`, the same per-person limits, export and impor
 ### Backlinks
 Not stored: the page builds a passage-key → items index from local lectures and collections whenever they change, and shows "Used in …" on rows, "Also in …" on items, and a count in Study › My notes.
 
+## Other browser storage
+`tafsir-reader` (settings; also the phone's recent places `recent` and last commentary view `pcomm`), `ct-tours` (`{seen: {welcome: "done"|"skipped", compare: …}, off: true}` when tips are switched off), `ct-banner` (the phone's one-time notice was dismissed), `ct-notice` (the first-visit notice), `ct-templates`, `ct-reports`, `ct-offline`. None of these sync to accounts. The session flag `ct-notour` (set by `?notour=1`) keeps tours from starting in that tab.
+
 ## File count
-The claude.ai preview limits an artifact to 512 files, so the built site is kept at or under 480 files: no extra per-surah files (cross-references live inside meta.json), 48 search shards (count in `sidx/files.json`), 16 root shards, 40 Lane shards.
+The claude.ai preview limits an artifact to 512 files, so the built site is kept at or under 475 files (467 now): no extra per-surah files (cross-references live inside meta.json), one file for the whole manual, 48 search shards (count in `sidx/files.json`), 16 root shards, 40 Lane shards.

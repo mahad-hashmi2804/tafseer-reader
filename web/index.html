@@ -22,6 +22,7 @@
 </head>
 <body>
 <nav class="rail" id="rail" hidden aria-label="Ayat of this surah"></nav>
+<div class="ptop" id="ptop" hidden role="banner"></div>
 <header>
   <div class="wrap">
     <div class="top">
@@ -32,6 +33,7 @@
       <button class="gear" id="findBtn" aria-label="Search the tafaseer" title="Search the tafaseer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <button class="gear lecb" id="lecBtn" aria-label="Lecture" title="Lecture"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="cnt" id="lecCnt" hidden></span></button>
       <button class="gear acct" id="acctBtn" hidden aria-label="Account and sync" title="Account and sync"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span class="sdot" aria-hidden="true"></span></button>
+      <button class="gear helpb" id="helpBtn" aria-label="Help" title="Help (?)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8"/><path d="M12 17.2h.01"/></svg></button>
       <button class="gear" id="setBtn" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
     </div>
     <div id="surahHead" hidden>
@@ -49,6 +51,7 @@
 <div class="bar" id="bar" hidden><div class="wrap">
   <div class="grp"><div class="seg" id="mode"><button data-v="read">Read one</button><button data-v="compare">Compare</button><button data-v="topics">Topics</button><button data-v="words">Words</button></div></div>
   </div></div>
+<div class="pbanner" id="pbanner" role="note" hidden></div>
 <main><div class="wrap" id="view"><p class="loading">Loading…</p></div></main>
 <nav class="dock" id="dock" hidden aria-label="Focus controls"></nav>
 <div class="pop" id="pop" hidden></div>
@@ -60,6 +63,9 @@
 <div id="printArea" aria-hidden="true"></div>
 <dialog class="setdlg" id="setDlg" aria-label="Settings"></dialog>
 <dialog class="setdlg acctdlg" id="acctDlg" aria-label="Account"></dialog>
+<nav class="ptabs" id="ptabs" hidden aria-label="Main"></nav>
+<div class="psheet-bg" id="psheetBg" hidden></div>
+<div class="psheet" id="psheet" role="dialog" aria-modal="true" hidden></div>
 <footer><div class="wrap" id="foot"></div></footer>
 <div class="strip" id="strip" role="note"></div>
 <dialog class="firstv srcdlg" id="srcDlg"><div class="body"></div><form method="dialog"><button>Close</button></form></dialog>

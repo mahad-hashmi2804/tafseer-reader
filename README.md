@@ -29,6 +29,7 @@ content/surahs/018/ everything for one surah, in plain text
   tafsir/KEY.txt     one file per tafsir: Arabic, English, glossary
   notes/KEY.txt      study notes (e.g. Tadabbur)
   review.json        optional: reviewer status per passage
+content/help/       the user manual, one Markdown file per topic
 content/shared/     data used by every surah
   sources.json       provenance of each work (edition, digital text, permission)
   people.json        who's-who notes for names in the English
@@ -65,11 +66,21 @@ python3 tools/build.py && python3 -m http.server -d site 8000 &
 python3 tests/ui_test.py http://localhost:8000/
 ```
 
-It opens every kind of address, goes back and forward, checks that the removed overview feature is gone, creates, fills, moves, copies and renames a collection, adds a passage note and checks it survives a reload, checks the "Used in" backlink, tries the four layouts in light and dark and a phone width, collects a passage into a lecture and presents it, exports a PowerPoint file and saves a surah for offline use. It prints PASS/FAIL per check and exits non-zero on any failure. For a site with real paths (Vercel), add `--path`: `python3 tests/ui_test.py https://your-site.vercel.app/ --path`.
+It opens every kind of address, goes back and forward, checks that the removed overview feature is gone, creates, fills, moves, copies and renames a collection, adds a passage note and checks it survives a reload, checks the "Used in" backlink, tries the four layouts in light and dark, collects a passage into a lecture and presents it, exports a PowerPoint file and saves a surah for offline use. On phones (360, 390 and 430 px wide, touch) it checks for sideways scrolling on every main page, the bottom tabs, the location picker, swiping to the next ayah, the action sheet, the Study sheet, reordering lecture items by touch, and swiping in the presenter. It loads every help topic by its address, searches the manual, follows every link inside it, runs the welcome tour in each layout and at phone width, checks Skip, Replay, every area tour, "Don't show tips" and `?notour=1`. It prints PASS/FAIL per check and exits non-zero on any failure. Most tests open pages with `?notour=1` so the onboarding tours stay out of the way. For a site with real paths (Vercel), add `--path`: `python3 tests/ui_test.py https://your-site.vercel.app/ --path`.
+
+### Help and tours
+
+The user manual lives in `content/help/NN-topic.md`, one Markdown file per topic (the number sets the order). The build turns them into a single file, `site/data/help.json`, which the site loads only when someone opens Help, and it stops with an error if a link inside the manual points to a topic or heading that doesn't exist. The format is described at the top of `tools/help_md.py` and in docs/CONTENT-SCHEMA.md. Readers find the manual at `/help`, behind the **?** button in the top bar, in Settings › Help, in the footer, and behind the small **?** buttons in the lecture planner, collections, Compare, the Study drawer and the slide settings.
+
+The guided tours (the welcome tour and the Compare, planner, collections, presenter and root tours) are defined in `web/assets/app.js` (search for `const TOURS`). Each step points at a real element, and steps that only make sense on a phone or on a wide screen are marked. They run once per browser (stored as `ct-tours` in the browser) and never start with `?notour=1` in the address. `/tour/<name>` starts one directly. When you change a screen, check that its tour still finds its elements: a step whose element is missing is shown in the middle of the screen with a note, so a tour never breaks, but it is less helpful.
+
+### Phones
+
+At 700 px wide or less (and on phones held sideways), the site switches to a phone layout: a one-row top bar with a location picker, tabs at the bottom (Read, Commentary, Study, Lecture, More) and sheets that slide up from the bottom. The four layouts then change only colours and type. The phone rules are the `html.ph` rules at the end of `web/assets/style.css`, and the phone section in `app.js` (search for `phone shell`).
 
 ### Addresses
 
-Pages have readable addresses: `/al-kahf/10`, `/al-kahf/10-16`, `/al-kahf/10/ibn-kathir`, `/al-kahf/10/compare/tabari,qurtubi`, `/al-kahf/10/topics`, `/al-kahf/10/words`, `/root/k-h-f`, `/topics`, `/search/<words>`, `/lecture/<title>`, `/present/<title>`, `/collections`, `/collections/<name>`, `/sources`, `/settings`. On Vercel these are real paths (the build switches this on by itself; `vercel.json` sends every path to the page). Elsewhere (GitHub Pages, Netlify, opening a preview) the same addresses work after `#/`, e.g. `…/#/al-kahf/10`; `site/404.html` forwards plain paths there on GitHub Pages. Old links like `#/18/10` still work. To use real paths on another host that can rewrite every path to `index.html`, set `"routing": "path"` in `config/site.json`.
+Pages have readable addresses: `/al-kahf/10`, `/al-kahf/10-16`, `/al-kahf/10/ibn-kathir`, `/al-kahf/10/compare/tabari,qurtubi`, `/al-kahf/10/topics`, `/al-kahf/10/words`, `/root/k-h-f`, `/topics`, `/search/<words>`, `/lecture/<title>`, `/present/<title>`, `/collections`, `/collections/<name>`, `/sources`, `/settings`, `/help`, `/help/<topic>`, `/tour/<name>`. On Vercel these are real paths (the build switches this on by itself; `vercel.json` sends every path to the page). Elsewhere (GitHub Pages, Netlify, opening a preview) the same addresses work after `#/`, e.g. `…/#/al-kahf/10`; `site/404.html` forwards plain paths there on GitHub Pages. Old links like `#/18/10` still work. To use real paths on another host that can rewrite every path to `index.html`, set `"routing": "path"` in `config/site.json`.
 
 ## Publishing
 

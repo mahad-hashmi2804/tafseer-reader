@@ -109,6 +109,7 @@ function meta(t, s) {
 
 /* ---------- views ---------- */
 function strip() {
+  if (PH()) return '';
   const ts = M.topics.filter(t => t.ayat.includes(S.ayah)); if (!ts.length) return '';
   return `<div class="tstrip"><b>Discussed in this ayah:</b>${ts.map(t => `<button data-topic="${M.topics.indexOf(t)}">${esc(t.title)}</button>`).join('')}</div>`;
 }
@@ -145,15 +146,35 @@ function cmpView() {
   const list = here(); if (!list.length) return noTafsir();
   const pick = list.map(t => `<button data-c="${t.key}" aria-pressed="${S.cmp.includes(t.key)}">${esc(t.name)}</button>`).join('');
   const chosen = S.cmp.map(REG).filter(t => t && M.index[t.key]);
+  if (PH()) return cmpPhone(list, chosen, pick);
   const pv = S.cmpView !== 'cols';
   const cols = pv ? '' : chosen.map(t => {
     const secs = taf(M.n, t.key), s = secFor(secs, S.ayah);
     return `<section class="col" data-sec="${t.key}"><h3>${esc(t.name)}</h3><div class="arname">${esc(t.ar)}</div>${about(t)}${secs ? meta(t, s) : ''}
       <div class="${showCls()}">${!secs ? loading(t.name) : s ? body(t, s, true) : '<div class="empty">No separate comment on this ayah at the source.</div>'}</div></section>`;
   }).join('');
-  return strip() + `<div class="cmphead"><div class="opts">${opt('cmpView', 'phrase', 'Phrase by phrase', pv ? 'phrase' : 'cols')}${opt('cmpView', 'cols', 'Ayah by ayah', pv ? 'phrase' : 'cols')}</div>${pv && chosen.length > 1 ? `<label class="chk2"><input type="checkbox" id="phMerge"${S.phMerge !== false ? ' checked' : ''}> Join phrases only one work comments on</label>` : ''}<span class="sub">${pv ? 'Rows follow the phrases of the ayah.' : 'Each work’s whole comment on the ayah, in columns.'}</span></div><div class="cmp-pick">${pick}<span>Pick the tafaseer to compare.</span></div>
+  return strip() + `<div class="cmphead"><div class="opts">${opt('cmpView', 'phrase', 'Phrase by phrase', pv ? 'phrase' : 'cols')}${opt('cmpView', 'cols', 'Ayah by ayah', pv ? 'phrase' : 'cols')}</div>${pv && chosen.length > 1 ? `<label class="chk2"><input type="checkbox" id="phMerge"${S.phMerge !== false ? ' checked' : ''}> Join phrases only one work comments on</label>` : ''}<span class="sub">${pv ? 'Rows follow the phrases of the ayah.' : 'Each work’s whole comment on the ayah, in columns.'}</span>${hq('commentaries#compare', 'Compare')}</div><div class="cmp-pick">${pick}<span>Pick the tafaseer to compare.</span></div>
     <p class="cmpnote">Side by side for comparison only. These works differ in period, method, school and scholarly standing, and placing them together does not imply they carry equal authority. Open “About this tafsir” on each column for its background.</p>
     ${!chosen.length ? '<div class="empty">Pick at least one tafsir above.</div>' : pv ? phraseView(chosen) : `<div class="cols">${cols}</div>`}${extLinks(false)}`;
+}
+/* compare on a phone: one work at a time (chips or a swipe to switch), or the phrases of the ayah as an accordion */
+function cmpPhone(list, chosen, pick) {
+  const one = chosen.find(t => t.key === S.cmpOne) || chosen[0], ph = S.pcmp === 'phrase';
+  const head = `<div class="pcmph"><div class="opts sm">${opt('pcmp', 'one', 'One at a time', ph ? 'phrase' : 'one')}${opt('pcmp', 'phrase', 'Phrase by phrase', ph ? 'phrase' : 'one')}</div>
+    <details class="pcpick"><summary>Choose works <small>${chosen.length} of ${list.length}</small></summary><div class="cmp-pick">${pick}</div></details>${hq('commentaries#compare', 'Compare')}</div>`;
+  if (!chosen.length) return head + '<div class="empty">Pick at least one tafsir in “Choose works”.</div>';
+  if (ph) {
+    const {ix, cols, rows} = phraseData(chosen), seg = (x, k) => `<div class="row" data-k="${k}">${x[1] ? `<p class="en">${enHTML(x[1])}</p>` : ''}${x[0] ? `<p class="ar">${arHTML(x[0])}</p>` : ''}</div>`;
+    const lab = (r, i) => r === 'gen' ? 'General remarks' : ix.orig.slice(r, rows[i + 1] ?? ix.orig.length).join(' ');
+    return head + `<div class="pacc ${showCls()}">${rows.map((r, i) => { const has = cols.filter(c => c.s && c.a.some(x => x[0] === r));
+      return `<details class="pacd"${i === 0 ? ' open' : ''}><summary><span class="${r === 'gen' ? 'pg2' : 'pa2'}"${r === 'gen' ? '' : ' lang="ar" dir="rtl"'}>${esc(lab(r, i))}</span><small>${has.length} of ${cols.length}</small></summary>${has.map(c => `<div class="pacw" data-sec="${c.t.key}"><h4>${esc(c.t.name)}</h4>${c.a.filter(x => x[0] === r).map(x => seg(x[1], x[2])).join('')}</div>`).join('') || '<p class="sub">No work comments on this phrase.</p>'}</details>`; }).join('')}</div>
+      <p class="ptnote">Rows follow the words of the ayah each commentary quotes, matched automatically, so a passage can land a row early or late.</p>`;
+  }
+  const secs = taf(M.n, one.key), s = secs && secFor(secs, S.ayah), i = chosen.indexOf(one);
+  return head + `<div class="pcone" role="tablist" aria-label="Works being compared">${chosen.map(t => `<button role="tab" data-cone="${t.key}" aria-selected="${t === one}">${esc(t.name)}</button>`).join('')}</div>
+    <article class="pcwork" data-sec="${one.key}" data-swipe="cmp"><div class="shead"><h2>${esc(one.name)}</h2><span class="arname">${esc(one.ar)}</span><small class="pcn">${i + 1} / ${chosen.length}</small></div>${about(one)}${secs ? meta(one, s) : ''}
+    <div class="${showCls()}">${!secs ? loading(one.name) : s ? body(one, s) : '<div class="empty">No separate comment on this ayah at the source.</div>'}</div></article>
+    <p class="cmpnote">Swipe sideways to move between the works. They differ in period, method and standing; placing them together does not make them equal.</p>`;
 }
 const held = p => [...new Set(p.refs.filter(r => r[0] === 'h').map(r => r[1]))];
 const reported = p => [...new Set(p.refs.map(r => r[1]))].filter(k => !held(p).includes(k));
@@ -220,14 +241,14 @@ function ownBlock(t) {
 /* ---------- layouts ---------- */
 const gist = s => { const p = s.paras.find(p => p.nat || p.segs.some(x => x[1])); if (!p) return ''; const t = (p.nat || p.segs.map(x => x[1]).filter(Boolean).join(' ')).replace(/[{}]/g, ''); return t.length > 320 ? t.slice(0, t.lastIndexOf(' ', 320)) + '…' : t; };
 function margins(cur) {
-  if (S.layout !== 'folio' || S.margin === false) return '';
+  if (S.layout !== 'folio' || S.margin === false || PH()) return '';
   const ks = [...new Set([...S.cmp, 'jalalayn', 'ibnkathir', 'tabari'])].filter(k => k !== cur.key && REG(k) && REG(k).kind !== 'notes' && hasSec(k, S.ayah)).slice(0, 3);
   if (!ks.length) return '';
   return `<aside class="margin" aria-label="In the margins"><button class="pcol pcol-r" data-o="margin" data-v="" title="Hide the margin" aria-label="Hide the margin">›</button>${ks.map(k => { const t = REG(k), secs = taf(M.n, k), s = secs && secFor(secs, S.ayah), g = s ? gist(s) : '';
     return `<div><h4>${esc(t.name)}</h4><p>${!secs ? 'Loading…' : g ? esc(g) : '<i>English for this passage is in progress.</i>'}</p><button class="lnk" data-t="${k}">Read in full</button></div>`; }).join('')}<p class="sub">Opening lines from other tafaseer. The list follows your Compare picks.</p></aside>`;
 }
 function dock() {
-  const d = $('#dock'), on = S.layout === 'focus' && S.surah != null && M && M.n === S.surah;
+  const d = $('#dock'), on = !PH() && S.layout === 'focus' && S.surah != null && M && M.n === S.surah;
   d.hidden = !on; document.body.classList.toggle('fa', on && S.fview === 'ayah'); if (!on) return;
   const fv = S.fview === 'ayah', b = (attr, v, label, pressed) => `<button data-${attr}="${v}" aria-pressed="${pressed}">${label}</button>`;
   const ic = (v, label, svg, cls = '') => `<button class="ic ${cls}" data-dk="${v}" aria-label="${label}" title="${label}">${svg}</button>`;
@@ -263,7 +284,7 @@ function anchored(sec) {
   }
   return out;
 }
-function phraseView(list) {
+function phraseData(list) {
   const ix = ayIx(S.ayah), cols = list.map(t => { const secs = taf(M.n, t.key), s = secs && secFor(secs, S.ayah); return {t, secs, s, a: s ? anchored(s) : []}; });
   let anchors = [...new Set(cols.flatMap(c => c.a.map(x => x[0])).filter(x => x !== 'gen'))].sort((a, b) => a - b);
   if (cols.length > 1 && S.phMerge !== false) {   // a phrase only one work comments on joins the phrase before it, so rows are not mostly empty
@@ -274,6 +295,10 @@ function phraseView(list) {
     anchors = keep;
   }
   const rows = (cols.some(c => c.a.some(x => x[0] === 'gen')) || cols.some(c => c.secs && !c.s) ? ['gen'] : []).concat(anchors);
+  return {ix, cols, rows};
+}
+function phraseView(list) {
+  const {ix, cols, rows} = phraseData(list);
   const segHTML = (key, x, k) => `<div class="row" data-k="${k}">${x[1] ? `<p class="en">${enHTML(x[1])}</p>` : ''}${x[0] ? `<p class="ar">${arHTML(x[0])}</p>` : ''}</div>`;
   const cell = (c, r) => {
     if (!c.secs) return `<td><span class="none">Loading…</span></td>`;
@@ -369,6 +394,7 @@ function pageView() {
   if (PAGE === 'topics') return topicsPage();
   if (PAGE === 'root') return rootPage();
   if (PAGE === 'shared') return sharedPage();
+  if (PAGE === 'help') return helpPage();
   return `<div class="xpage"><h1>Page not found</h1><p>Nothing on this site matches <code>/${esc(LASTP || '')}</code>.</p><p>Addresses look like <code>/al-kahf/10</code>, <code>/al-kahf/10-16</code>, <code>/al-kahf/10/ibn-kathir</code>, <code>/al-kahf/10/compare</code> or <code>/root/k-h-f</code>.</p><p><a href="${hrefOf('')}">All surahs</a> · <a href="${hrefOf('sources')}">Sources</a></p></div>`;
 }
 
@@ -656,7 +682,8 @@ function laneBlock(k) {
 }
 function rootPage() {
   const k = rootFrom(ROOTQ), I = rootsIdx(), ix = I && (I.roots || {})[k], disp = ix ? ix[1] : [...k].join('');
-  if (!k) return `<div class="xpage"><h1>Root</h1><p>Type a root as Arabic letters (<code>/root/كهف</code>) or as letters joined by hyphens (<code>/root/k-h-f</code>).</p></div>`;
+  const look = `<form class="rootf" id="rootForm"><input id="rootQ" placeholder="e.g. كهف or k-h-f" aria-label="A root, in Arabic letters or Latin letters with hyphens" autocomplete="off" dir="auto"><button class="tool2">Look up</button></form>`;
+  if (!k) return `<div class="xpage"><h1>Roots</h1><p>Type a root as Arabic letters (كهف) or as Latin letters joined by hyphens (k-h-f). You can also tap any word of an ayah and follow its root link.</p>${look}</div>`;
   let occ = loading('the occurrences');
   if (I && !ix) occ = '<p>This root does not occur in the Qurʾan according to the Quranic Arabic Corpus.</p>';
   else if (ix) { const h = rshardExact(k, I.shards || 64), d = shard(RT, `data/roots/s/${h}.json`, h), r = d && d[k];
@@ -745,11 +772,11 @@ function collectionsPage() {
   if (COLCUR) {
     const L = COLCUR, items = L.clips.map((c, i) => clipItem(c, i, L.clips, L, true)).join('');
     return `<div class="xpage colp"><p><a href="${hrefOf('collections')}">← All collections</a></p><div class="colh">${L.id === 'collected' ? `<h1>${esc(L.title)}</h1>` : `<input id="colTitle" class="lptitle" value="${esc(L.title)}" aria-label="Collection name">`}
-      <div class="lacts">${L.id !== 'collected' ? '<button class="tool2 q" id="colDel">Delete collection</button>' : ''}${L.clips.length ? '<button class="tool2 q" id="colClear">Remove all items</button>' : ''}</div></div>
+      <div class="lacts">${hq('collecting', 'collections')}${L.id !== 'collected' ? '<button class="tool2 q" id="colDel">Delete collection</button>' : ''}${L.clips.length ? '<button class="tool2 q" id="colClear">Remove all items</button>' : ''}</div></div>
       <p class="sub">${L.clips.length} item${L.clips.length === 1 ? '' : 's'}. Items point at their passage; nothing is copied. ${L.id === 'collected' ? 'Collected is your default inbox.' : ''}</p>
       ${L.clips.length ? `<ol class="clips colitems">${items}</ol>` : `<div class="lempty"><p>Nothing here yet. In the reader, tap a sentence, then <b>Collect ▾</b> and choose “${esc(L.title)}”.</p></div>`}</div>`;
   }
-  return `<div class="xpage colp"><h1>Collections</h1><p class="sub">Gather passages by theme (for example “Friday series” or “Ṣabr”) while you read, then send them into lectures. An item can sit in several collections; each one is a link to its passage, not a copy.</p>
+  return `<div class="xpage colp"><h1>Collections ${hq('collecting', 'collections')}</h1><p class="sub">Gather passages by theme (for example “Friday series” or “Ṣabr”) while you read, then send them into lectures. An item can sit in several collections; each one is a link to its passage, not a copy.</p>
     <form class="colnew" id="colNew"><input id="colNewName" placeholder="New collection name" aria-label="New collection name" maxlength="120"><button class="tool2">Create</button></form>
     <ul class="collist">${cs.map(l => `<li><a href="${hrefOf('collections/' + lslug(l))}"><b>${esc(l.title)}</b><small>${l.clips.length} item${l.clips.length === 1 ? '' : 's'}</small></a><span class="colprev">${esc(l.clips.slice(0, 3).map(colLab).join(' · '))}</span></li>`).join('')}</ul></div>`;
 }
@@ -786,7 +813,7 @@ function header() {
   sel.hidden = !av.length;
   sel.innerHTML = `<option value="">All surahs</option>` + av.map(s => `<option value="${s.n}">${s.n}. ${esc(s.name)}</option>`).join('');
   sel.value = home ? '' : String(S.surah);
-  if (home || !M || M.n !== S.surah) { document.body.classList.remove('has-dock'); if (home) { $('#lect').hidden = !S.lecOpen; document.body.classList.toggle('sd', !!S.lecOpen); if (S.lecOpen && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('#lect textarea,#lect input'))) $('#lect').innerHTML = lecPanel(); } return; }
+  if (home || !M || M.n !== S.surah) { document.body.classList.remove('has-dock'); if (home) { const lo = !!S.lecOpen && !PH(); $('#lect').hidden = !lo; document.body.classList.toggle('sd', lo); if (lo && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('#lect textarea,#lect input'))) $('#lect').innerHTML = lecPanel(); } return; }
   const info = surahInfo(M.n), A = M.ayat[S.ayah - 1];
   $('#stitle').innerHTML = `Sūrat ${esc(info.name)} <span class="sar">${esc(info.ar)}</span> <small>${M.n} · ${info.ayat} ayat</small>`;
   const asel = $('#ayahSel');
@@ -804,7 +831,7 @@ function header() {
   const tabs = studyTabs(A);
   $('#studyBtn').hidden = !tabs.length;
   $('#studyBtn').setAttribute('aria-expanded', !!S.studyOpen && !!tabs.length);
-  const sOpen = !!S.studyOpen && !!tabs.length, dk = dockOn(), lOpen = !!S.lecOpen || dk; $('#study').hidden = !sOpen; document.body.classList.toggle('sd', !dk && (sOpen || !!S.lecOpen)); document.body.classList.toggle('has-dock', dk);
+  const sOpen = !!S.studyOpen && !!tabs.length, dk = dockOn(), lOpen = (!!S.lecOpen || dk) && !PH(); $('#study').hidden = !sOpen; document.body.classList.toggle('sd', !dk && (sOpen || !!S.lecOpen)); document.body.classList.toggle('has-dock', dk);
   $('#studyBtn').classList.toggle('dot', !!(NOTES[noteKey()] || '').trim());
   $('#lect').hidden = !lOpen; if (lOpen && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('#lect textarea,#lect input'))) { const lb = $('#lect .sbody'), top = lb ? lb.scrollTop : 0; $('#lect').innerHTML = lecPanel(); if ($('#lect .sbody')) $('#lect .sbody').scrollTop = top; }
   if (sOpen && !(document.activeElement && (document.activeElement.id === 'noteBox' && $('#noteBox').dataset.nk === noteKey() || document.activeElement.dataset.pnk && $('#study').contains(document.activeElement)))) { const sb = $('#study .sbody'), top = sb ? sb.scrollTop : 0, same = $('#study').dataset.k === M.n + ':' + A.n + S.study; $('#study').innerHTML = studyPanel(A, tabs); $('#study').dataset.k = M.n + ':' + A.n + S.study; if (same && $('#study .sbody')) $('#study .sbody').scrollTop = top; }
@@ -817,21 +844,22 @@ function render() {
   if (!CAT) return;
   document.documentElement.style.setProperty('--fs', S.fs); document.documentElement.dataset.layout = S.layout;
   if (S.theme === 'light' || S.theme === 'dark') document.documentElement.dataset.theme = S.theme; else delete document.documentElement.dataset.theme;
-  document.body.classList.toggle('lecpage', !!PAGE); document.body.classList.toggle('simple', !!S.simple && !PAGE);
+  document.body.classList.toggle('lecpage', !!PAGE); document.body.classList.toggle('simple', !!S.simple && !PAGE && !(PH() && S.surah != null && ptab() === 'comm'));
   if (AUD) return drawAud();
   linkPending(); offBadge();
   if (PAGE) {
     header(); rail(); dock(); document.body.classList.remove('has-dock', 'sd', 'has-rail'); $('#lect').hidden = true; $('#lect').innerHTML = ''; $('#study').hidden = true;
     $('#view').dataset.mode = PAGE === 'lecture' ? 'lecture' : 'page'; document.title = pageTitle();
-    const ae = document.activeElement; if (!(ae && ae.closest && ae.closest('#view textarea,#view input'))) { $('#view').innerHTML = PAGE === 'lecture' ? lecPanel(true) : pageView(); fitSlides($('#view')); hlItem(); }
-    save(); syncURL(); return;
+    const ae = document.activeElement; if (!(ae && ae.closest && ae.closest('#view textarea,#view input'))) { $('#view').innerHTML = PAGE === 'lecture' ? lecPanel(true) : pageView(); fitSlides($('#view')); hlItem(); if (PAGE === 'help') helpScroll(); }
+    phShell(); refreshSheet(); save(); syncURL(); areaAuto(); return;
   }
-  if (S.surah != null && (!M || M.n !== S.surah)) { header(); rail(); dock(); $('#view').innerHTML = loading('the surah'); return; }
+  if (S.surah != null && (!M || M.n !== S.surah)) { header(); rail(); dock(); phShell(); $('#view').innerHTML = loading('the surah'); return; }
   header(); rail(); dock(); document.title = pageTitle();
   $('#view').dataset.mode = S.surah == null ? 'home' : S.mode;
   const ae = document.activeElement, typing = ae && ae.dataset && ae.dataset.pnk && $('#view').contains(ae);
-  if (!typing) $('#view').innerHTML = S.surah == null ? homeView() : rangeBox() + (S.simple ? simpleView() : S.mode === 'read' ? readView() : S.mode === 'compare' ? cmpView() : S.mode === 'words' ? wordsView() : topicView());
-  save(); flash(); syncURL();
+  if (PH() && ptab() === 'comm') S.pcomm = S.mode;
+  if (!typing) $('#view').innerHTML = S.surah == null ? homeView() : PH() ? phoneView() : rangeBox() + (S.simple ? simpleView() : S.mode === 'read' ? readView() : S.mode === 'compare' ? cmpView() : S.mode === 'words' ? wordsView() : topicView());
+  phShell(); refreshSheet(); save(); flash(); syncURL(); areaAuto();
 }
 
 
@@ -846,6 +874,7 @@ function trBlock(A) {
     const ur = t.lang === 'ur';
     out.push(`<div class="tr"><p class="ayah-en${ur ? ' ur' : ''}"${ur ? ' lang="ur" dir="rtl"' : ''}>${esc(tx)}</p><p class="ayah-tl">${esc(t.short || t.name)}${t.builtin ? ' · unverified' : ''}</p></div>`);
   }
+  if (PH() && out.length > 1) return out[0] + `<details class="trmore"><summary>${out.length - 1} more translation${out.length > 2 ? 's' : ''}</summary>${out.slice(1).join('')}</details>`;
   if (!out.length && (A.tr || {}).sahih) out.push(`<div class="tr"><p class="ayah-en">${esc(A.tr.sahih)}</p><p class="ayah-tl">Saheeh Intl. · shown because your chosen translation isn’t available for this surah yet</p></div>`);
   return out.join('');
 }
@@ -875,9 +904,9 @@ function settingsPanel() {
   const yn = (k, a, b) => `<div class="opts">${opt(k, '1', a, S[k] ? '1' : '')}${opt(k, '', b, S[k] ? '1' : '')}</div>`;
   return `<div class="sethead"><h2>Settings</h2><form method="dialog"><button class="sx" aria-label="Close">✕</button></form></div>
   <section><h3>Layout</h3>
-    ${row('Layout', `<div class="opts">${opt('layout', 'desk', 'Desk', S.layout)}${opt('layout', 'focus', 'Focus', S.layout)}${opt('layout', 'folio', 'Folio', S.layout)}${opt('layout', 'classic', 'Classic', S.layout)}</div>`, {desk: 'Ayah list, reading and lecture side by side.', focus: 'One thing at a time. Switch with the bar at the bottom.', folio: 'A manuscript page, with other tafaseer in the margin.', classic: 'The original design.'}[S.layout] || '')}
+    ${row('Layout', `<div class="opts">${opt('layout', 'desk', 'Desk', S.layout)}${opt('layout', 'focus', 'Focus', S.layout)}${opt('layout', 'folio', 'Folio', S.layout)}${opt('layout', 'classic', 'Classic', S.layout)}</div>`, (PH() ? 'On a phone, layouts change only colours and type. ' : '') + ({desk: 'Ayah list, reading and lecture side by side.', focus: 'One thing at a time. Switch with the bar at the bottom.', folio: 'A manuscript page, with other tafaseer in the margin.', classic: 'The original design.'}[S.layout] || ''))}
     ${row('Theme', `<div class="opts">${opt('theme', 'auto', 'Match device', S.theme)}${opt('theme', 'light', 'Light', S.theme)}${opt('theme', 'dark', 'Dark', S.theme)}</div>`)}
-    ${S.layout === 'desk' ? row('Ayah list', yn('rail', 'Show', 'Hide'), 'Down the left side, on wide screens.') + row('Lecture panel', yn('lecDock', 'Keep open', 'Only when I ask'), 'Docked on the right, on wide screens.') : ''}
+    ${S.layout === 'desk' && !PH() ? row('Ayah list', yn('rail', 'Show', 'Hide'), 'Down the left side, on wide screens.') + row('Lecture panel', yn('lecDock', 'Keep open', 'Only when I ask'), 'Docked on the right, on wide screens.') : ''}
   </section>
   <section><h3>Ayah</h3>
     ${row('Translations', `<div class="pills">${TRC().filter(t => t.lang === 'en').map(pill).join('')}</div><div class="pills ur">${TRC().filter(t => t.lang === 'ur').map(pill).join('')}</div>`, 'Shown under the Arabic. Pick any.')}
@@ -899,6 +928,7 @@ function settingsPanel() {
   <section><h3>Your notes and lectures</h3>${row('Backup', `<div class="lacts"><button class="tool2 q" id="expBtn">Export to a file</button><label class="tool2 q">Import a file<input type="file" id="impFile" accept=".json,application/json" hidden></label></div>`, SYNC.user ? 'They also sync to your account.' : 'Kept in this browser. Export a copy now and then, or to move them to another device.')}</section>
   <section><h3>Offline and app</h3>${offlineSection(row)}</section>
   <section><h3>My reports</h3>${myReports()}</section>
+  <section><h3>Help</h3>${helpSettings(row)}</section>
   <p class="sfoot">Settings are saved in this browser. <button class="lnk" id="srcBtn">Sources and licences</button></p>`;
 }
 function trPicker() { return ''; }
@@ -926,7 +956,7 @@ function studyPanel(A, tabs) {
   if (cur === 'hadith') body = hadBlock(key);
   if (cur === 'reflect') body = refBlock(key);
   if (cur === 'cited') body = citedBlock(A);
-  return `<div class="stop"><div class="sttl">Study <span>${esc(surahInfo(M.n).name)} ${key}</span></div><button class="sclose" id="studyClose" aria-label="Close">✕</button></div><div class="stabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-st="${k}" aria-selected="${k === cur}">${l}</button>`).join('')}</div><div class="sbody">${body}</div>`;
+  return `<div class="stop"><div class="sttl">Study <span>${esc(surahInfo(M.n).name)} ${key}</span> ${hq('study-drawer', 'the Study drawer')}</div><button class="sclose" id="studyClose" aria-label="Close">✕</button></div><div class="stabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-st="${k}" aria-selected="${k === cur}">${l}</button>`).join('')}</div><div class="sbody">${body}</div>`;
 }
 /* items in the Study drawer that can go into a lecture */
 let STUDY = {}, STUDYN = 0;
@@ -1163,8 +1193,9 @@ const clipPath = c => c.kind === 'study' || !c.s ? '' : ayP(c.s, c.a) + (c.t && 
 function clipBar(clip, rect) {
   const b = $('#clipbar'); CLIP = clip; if (!clip) { b.hidden = true; return; } sources2();
   const L = lec(), cur = !isInbox(L) ? `<button data-ca="add" title="Add to “${esc(L.title)}”">Add to lecture</button>` : '';
-  b.innerHTML = `<span class="cbgrp"><button data-ca="collect" title="Keep it in “${esc(lastCol().title)}”, to sort later">Collect${lastCol().id !== 'collected' ? ` <small>→ ${esc(lastCol().title)}</small>` : ''}</button><button data-ca="colpick" aria-label="Choose a collection" title="Choose a collection">▾</button></span>${clip.ref && clip.ref.t && clip.ref.seg != null ? '<button data-ca="note">Note</button>' : ''}${cur}${sections(L).length && !isInbox(L) ? '<button data-ca="sec">Send to section…</button>' : ''}<span class="cbsep"></span><button data-ca="copy">Copy with citation</button>${clip.kind !== 'study' ? '<button data-ca="link">Copy link</button>' : ''}${clip.ref && clip.ref.t ? '<button data-ca="cite">Cite…</button><button data-ca="report">Report a problem</button>' : ''}`;
+  b.innerHTML = (PH() ? `<div class="cbh"><span class="grab" aria-hidden="true"></span><b>${esc(colLab(clip))}</b><button class="pic sm" data-cbx aria-label="Close">✕</button></div>` : '') + `<span class="cbgrp"><button data-ca="collect" title="Keep it in “${esc(lastCol().title)}”, to sort later">Collect${lastCol().id !== 'collected' ? ` <small>→ ${esc(lastCol().title)}</small>` : ''}</button><button data-ca="colpick" aria-label="Choose a collection" title="Choose a collection">▾</button></span>${clip.ref && clip.ref.t && clip.ref.seg != null ? '<button data-ca="note">Note</button>' : ''}${cur}${sections(L).length && !isInbox(L) ? '<button data-ca="sec">Send to section…</button>' : ''}<span class="cbsep"></span><button data-ca="copy">Copy with citation</button>${clip.kind !== 'study' ? '<button data-ca="link">Copy link</button>' : ''}${clip.ref && clip.ref.t ? '<button data-ca="cite">Cite…</button><button data-ca="report">Report a problem</button>' : ''}`;
   b.hidden = false;
+  if (PH()) { b.style.top = b.style.left = ''; const f = b.querySelector('[data-ca]'); if (f) setTimeout(() => f.focus({preventScroll: true}), 30); return; }
   const top = rect.top - b.offsetHeight - 8 < 60 ? rect.bottom + 8 : rect.top - b.offsetHeight - 8;
   b.style.top = top + 'px'; b.style.left = Math.max(8, Math.min(innerWidth - b.offsetWidth - 8, rect.left + rect.width / 2 - b.offsetWidth / 2)) + 'px';
 }
@@ -1253,15 +1284,20 @@ function inboxSide(L) {   // on the planner page: a collection, ready to drag or
   return `<section class="lpinbox"><h3><label for="sideColSel">Collection</label> <small>${ib.clips.length}</small></h3><select id="sideColSel" class="cmvto wide">${collections().map(l => `<option value="${esc(l.id)}"${l === ib ? ' selected' : ''}>${esc(l.title)} (${l.clips.length})</option>`).join('')}</select> <a class="lnk sml" href="${hrefOf('collections')}">All collections</a>${ib.clips.length ? `<p class="sub">Drag into the lecture, or use the buttons.</p><ul class="inb">${ib.clips.map((c, i) => { const v = c.kind === 'text' || c.kind === 'space' ? {en: c.title || c.body || ''} : cview(c);
     return `<li draggable="true" data-drag="in:${i}"><b>${esc(lab(c))}</b><span>${esc((v.en || v.ar || '').slice(0, 110))}</span><div class="inbb"><button class="tool2 q" data-inb="${i}">Add here</button>${sections(L).length ? `<button class="tool2 q" data-insec="${i}">Send to section…</button>` : ''}</div></li>`; }).join('')}</ul>` : '<p class="sub">Nothing waiting. In the reader, tap a sentence and choose <b>Collect</b>.</p>'}</section>`;
 }
+function hoptsHTML(L, page) {
+  const ib = isInbox(L);
+  const o = lopt(), hck = (k, l, id) => `<label class="hock"><input type="checkbox" ${id ? `id="${id}"` : `data-lo="${k}"`}${(id ? LEC.withNotes : o[k]) ? ' checked' : ''}><span>${l}</span></label>`;
+  const hsel = (k, l, opts) => `<label class="hosel"><span>${l}</span><select data-lo="${k}">${opts.map(([v, t]) => `<option value="${v}"${String(o[k]) === v ? ' selected' : ''}>${t}</option>`).join('')}</select></label>`;
+  return ib ? '' : `<details class="hopts"${page ? ' open' : ''}><summary>Handout options</summary><div class="hogrid">
+    <div class="hogroup"><div class="hoh">Show on the handout</div>${hck('cite', 'Where each quote comes from')}${hck('heads', 'Source headings (tafsir · surah:ayah)')}${hck('nums', 'Numbers on the items')}${hck('foot', 'Footer note about the English')}${Object.values(NOTES).some(x => x && x.trim()) ? hck('', 'My ayah notes', 'lecNotes') : ''}</div>
+    <div class="hogroup"><div class="hoh">Page</div>${hsel('size', 'Text size', [['s', 'Small'], ['m', 'Normal'], ['l', 'Large']])}${hsel('margin', 'Margin for handwriting', [['0', 'None'], ['1', 'Narrow (right)'], ['2', 'Wide (right)']])}</div></div></details>`;
+}
 function lecPanel(page) {
   const L = lec(), cs = L.clips, ib = isInbox(L);
   const pick = `<select id="lecSel" aria-label="Choose lecture">${LEC.list.map((l, i) => isColl(l) ? '' : `<option value="${i}"${i === LEC.cur ? ' selected' : ''}>${esc(l.title)} (${l.clips.length})</option>`).join('')}</select>`;
   const items = cs.map((c, i) => clipItem(c, i, cs, L, page)).join('');
-  const o = lopt(), hck = (k, l, id) => `<label class="hock"><input type="checkbox" ${id ? `id="${id}"` : `data-lo="${k}"`}${(id ? LEC.withNotes : o[k]) ? ' checked' : ''}><span>${l}</span></label>`;
-  const hsel = (k, l, opts) => `<label class="hosel"><span>${l}</span><select data-lo="${k}">${opts.map(([v, t]) => `<option value="${v}"${String(o[k]) === v ? ' selected' : ''}>${t}</option>`).join('')}</select></label>`;
-  const hopts = ib ? '' : `<details class="hopts"${page ? ' open' : ''}><summary>Handout options</summary><div class="hogrid">
-    <div class="hogroup"><div class="hoh">Show on the handout</div>${hck('cite', 'Where each quote comes from')}${hck('heads', 'Source headings (tafsir · surah:ayah)')}${hck('nums', 'Numbers on the items')}${hck('foot', 'Footer note about the English')}${Object.values(NOTES).some(x => x && x.trim()) ? hck('', 'My ayah notes', 'lecNotes') : ''}</div>
-    <div class="hogroup"><div class="hoh">Page</div>${hsel('size', 'Text size', [['s', 'Small'], ['m', 'Normal'], ['l', 'Large']])}${hsel('margin', 'Margin for handwriting', [['0', 'None'], ['1', 'Narrow (right)'], ['2', 'Wide (right)']])}</div></div></details>`;
+  if (page && PH()) return lecPhone();
+  const hopts = hoptsHTML(L, page);
   const empty = ib ? `<div class="lempty"><p><b>Collected is empty.</b></p><p>While you read, tap a sentence (or select some words) and choose <b>Collect</b>. Everything lands here, linked to its source, ready to be moved into a lecture with <b>Move to…</b> or by dragging it on the lecture page.</p></div>`
     : `<div class="lempty"><p><b>Nothing in this lecture yet.</b></p><p>In any tafsir, tap a sentence or select some words, then choose <b>Add to lecture</b> or <b>Collect</b>. Use <b>+ This ayah</b> to add the ayah itself as a heading slide. Items in the Study drawer have a <b>+ Lecture</b> button. <b>+ Text</b> adds your own words; <b>+ Writing space</b> leaves room to write by hand.</p><p>When you're ready, print a handout or present it.</p></div>`;
   const acts = ib ? `${S.surah != null ? '<button class="tool2 q" id="lecAyah">+ This ayah</button>' : ''}${cs.length ? '<button class="tool2 q" id="inbClear">Clear Collected</button>' : ''}`
@@ -1270,7 +1306,7 @@ function lecPanel(page) {
   const title = ib ? `<h2 class="lptitle ib">Collected</h2>` : `<input id="lecTitle" class="lptitle" value="${esc(L.title)}" aria-label="Lecture title">`;
   if (page) {
     const outl = cs.map((c, i) => { const lab = c.kind === 'space' ? 'Writing space' : c.kind === 'text' ? (c.title || (c.body || '').slice(0, 40) || 'Your text') : c.kind === 'ayah' ? `Ayah ${c.s}:${c.a}` : `${c.kind === 'study' ? (c.label || 'Study') : (REG(c.t) ? REG(c.t).name : c.t)} · ${c.s}:${c.a}`; return `<li class="${c.kind === 'ayah' || c.sec ? 'oy' : ''}"><button class="lnk" data-lgo="${i}">${esc(lab)}</button></li>`; }).join('');
-    return `<div class="lpage"><div class="lptop"><button class="tool2 q" id="lecBack">← Back to reading</button><h1>Lecture planner</h1></div>
+    return `<div class="lpage"><div class="lptop"><button class="tool2 q" id="lecBack">← Back to reading</button><h1>Lecture planner ${hq('planning-a-lecture', 'planning a lecture')}</h1></div>
     <div class="lpgrid"><aside class="lpside">
       <section><h3>Your lectures</h3><ul class="lplist">${LEC.list.map((l, i) => isColl(l) ? '' : `<li><button data-lsel="${i}" aria-current="${i === LEC.cur}"${isInbox(l) ? ' class="ibx"' : ''}><span>${esc(isInbox(l) ? 'Collected' : l.title)}</span><small>${l.clips.length} item${l.clips.length === 1 ? '' : 's'}</small></button></li>`).join('')}</ul>
         <div class="lacts"><button class="tool2 q" id="lecNew">+ New lecture</button>${!ib && (lectures().length > 1 || cs.length) ? `<button class="tool2 q" id="lecDel">Delete this one</button>` : ''}</div></section>
@@ -1280,7 +1316,7 @@ function lecPanel(page) {
     <section class="lpmain">${title}${ib ? '' : timingBar(L, true)}<div class="lacts">${acts}</div>${ib ? '' : slideStrip()}
       ${cs.length ? `<ol class="clips" data-drop="1">${items}</ol>` : `<div class="clips-empty" data-drop="1">${empty}</div>`}</section></div></div>`;
   }
-  return `<div class="stop"><div class="sttl">Lecture</div><button class="sclose" id="lecFull" aria-label="Open the lecture planner as a full page" title="Open as a full page">⤢</button>${dockOn() ? `<button class="sclose" id="lecClose" aria-label="Collapse the lecture panel" title="Collapse the lecture panel">›</button>` : `<button class="sclose" id="lecClose" aria-label="Close">✕</button>`}</div>
+  return `<div class="stop"><div class="sttl">Lecture ${hq('planning-a-lecture', 'planning a lecture')}</div><button class="sclose" id="lecFull" aria-label="Open the lecture planner as a full page" title="Open as a full page">⤢</button>${dockOn() ? `<button class="sclose" id="lecClose" aria-label="Collapse the lecture panel" title="Collapse the lecture panel">›</button>` : `<button class="sclose" id="lecClose" aria-label="Close">✕</button>`}</div>
   <div class="lbar"><p class="lcol"><a class="lnk" href="${hrefOf('collections')}">Collections</a> <small>${collections().reduce((n, l) => n + l.clips.length, 0)} items</small></p>${pick}${ib ? '' : `<input id="lecTitle" value="${esc(L.title)}" aria-label="Lecture title">`}<div class="lacts">
     ${acts}<button class="tool2 q" id="lecNew">New lecture</button>${!ib && (lectures().length > 1 || cs.length) ? `<button class="tool2 q" id="lecDel">Delete</button>` : ''}</div>
     ${ib ? '' : timingBar(L)}${hopts}</div>
@@ -1430,7 +1466,7 @@ function slideOpts() {
   const o = sopt(), so = (k, v, l) => `<button data-so="${k}" data-v="${v}" aria-pressed="${String(o[k]) === String(v)}">${l}</button>`, row = (l, x) => `<div class="sorow"><span>${l}</span><div class="opts sm">${x}</div></div>`;
   return `<div class="sogrid">${row('Theme', Object.entries(STHEME).map(([k, v]) => so('theme', k, v[0])).join(''))}${row('Text size', ['s', 'm', 'l', 'xl'].map(k => so('scale', k, k.toUpperCase())).join(''))}
     ${row('Show', so('show', 'item', 'As set on each item') + so('show', 'both', 'Both') + so('show', 'ar', 'Arabic') + so('show', 'en', 'English'))}${row('Arabic and English', so('side', 'false', 'Arabic on top') + so('side', 'true', 'Side by side'))}
-    ${row('Source line', so('cite', 'true', 'Show') + so('cite', 'false', 'Hide'))}${row('Reference', so('ref', 'true', 'Show') + so('ref', 'false', 'Hide'))}</div><p class="srcnote">Saved with this lecture. Long passages are split over several slides (numbered 1/3, 2/3…). Writing spaces are skipped.</p>`;
+    ${row('Source line', so('cite', 'true', 'Show') + so('cite', 'false', 'Hide'))}${row('Reference', so('ref', 'true', 'Show') + so('ref', 'false', 'Hide'))}</div><p class="srcnote">${hq('presenting#slide-settings', 'slide settings')} Saved with this lecture. Long passages are split over several slides (numbered 1/3, 2/3…). Writing spaces are skipped.</p>`;
 }
 function slideStrip() {
   const L = lec(); if (!L.clips.length) return ''; const o = sopt(L), sl = buildSlides(L);
@@ -1471,6 +1507,7 @@ function pgo(i) {
   if (AUD) { psend({t: 'go', i: P.i}); drawAud(); } else drawPres();
 }
 function drawPres() {
+  if (PH()) return drawPresPh();
   const {slides, i} = PRES, o = sopt(), c = slides[i], nx = slides[i + 1], clip = c.ci >= 0 ? lec().clips[c.ci] : null, run = !!PRES.st;
   const lab = s => s.kind === 'title' ? 'Title' : s.kind === 'text' ? (s.title || 'Your text') : s.ref || '';
   const per = clip && clip.kind !== 'text' && (cAr({...clip, show: 'both'}) && cEn({...clip, show: 'both'})) ? `<div class="pph">This slide shows</div><div class="opts sm">${[['', 'As set'], ['both', 'Both'], ['ar', 'Arabic'], ['en', 'English']].map(([v, l]) => `<button data-ss="${v}" aria-pressed="${(clip.sshow || '') === v}">${l}</button>`).join('')}</div>` : '';
@@ -1484,7 +1521,14 @@ function drawPres() {
       ${PRES.set ? `<aside class="ppsheet" aria-label="Slide settings"><div class="pph">Slide settings</div>${slideOpts()}</aside>` : ''}</div>
     <div class="ppbar"><button data-pv="-1"${i ? '' : ' disabled'}>← Previous</button><span class="ppn">${i + 1} / ${slides.length}</span><button data-pv="1"${i < slides.length - 1 ? '' : ' disabled'}>Next →</button>
       <select id="ppJump" aria-label="Jump to slide">${slides.map((s, j) => `<option value="${j}"${j === i ? ' selected' : ''}>${j + 1}. ${esc(lab(s).slice(0, 60))}${s.part ? ' (' + s.part + ')' : ''}</option>`).join('')}</select></div></div>`;
-  fitSlides($('#present')); tick(); pstate();
+  fitSlides($('#present')); tick(); pstate(); areaAuto();
+}
+function drawPresPh() {   // a phone: the slide, swipe or ‹ › to move, a notes toggle, Exit
+  const {slides, i} = PRES, o = sopt(), c = slides[i];
+  $('#present').innerHTML = `<div class="pp pphone" role="dialog" aria-label="Presenter view"><div class="pptop"><button id="presX">Exit</button><span class="ppn" aria-live="polite">${i + 1} / ${slides.length}</span><button id="ppNotes" aria-pressed="${!!PRES.notes}">Notes</button></div>
+    <div class="ppcur">${slideHTML(c, o)}</div>${PRES.notes ? `<div class="ppnotes">${c.note ? esc(c.note).replace(/\n/g, '<br>') : '<i>No notes for this slide. Add them in the lecture under “Your point here”.</i>'}</div>` : ''}
+    <div class="ppbar"><button data-pv="-1"${i ? '' : ' disabled'} aria-label="Previous slide">‹ Previous</button><button data-pv="1"${i < slides.length - 1 ? '' : ' disabled'} aria-label="Next slide">Next ›</button></div><p class="pphint">Swipe sideways to change slides.</p></div>`;
+  fitSlides($('#present')); pstate(); areaAuto();
 }
 function endPresent() { psend({t: 'end'}); PRES = null; clearInterval(present.tk); $('#present').hidden = true; $('#present').innerHTML = ''; try { document.fullscreenElement && document.exitFullscreen(); } catch (e) {} }
 function openAudience() {
@@ -1838,6 +1882,508 @@ async function importData(file) {
 document.addEventListener('click', e => { if (e.target.closest('#expBtn')) exportData(); });
 document.addEventListener('change', e => { if (e.target.id === 'impFile' && e.target.files[0]) { importData(e.target.files[0]); e.target.value = ''; } });
 
+/* ---------- phone shell (≤ 700px): top bar, bottom tabs, bottom sheets ----------
+   On phones the four layouts change only colours and type; the structure comes from here and the .ph rules in style.css.
+   Every sheet (the Study sheet, the clip sheet and pop-ups too) adds a history entry, so the system back gesture closes it
+   before it leaves the page. */
+const PHQ = matchMedia('(max-width: 700px), (max-height: 500px) and (pointer: coarse)');   // phones, upright or sideways
+const PH = () => PHQ.matches;
+const phClass = () => document.documentElement.classList.toggle('ph', PH());
+phClass();
+const phChange = () => { phClass(); closeSheet(); if (CAT) render(); };
+if (PHQ.addEventListener) PHQ.addEventListener('change', phChange); else PHQ.addListener(phChange);
+const LAYERS = [];
+function pushLayer(name, close) {
+  if (!PH() || LAYERS.some(l => l.name === name)) return;
+  LAYERS.push({name, close}); try { history.pushState({...(history.state || {}), layer: LAYERS.length}, '', location.href); } catch (e) {}
+}
+function dropLayer(name) {   // closed from the page (✕, a tap outside, a swipe): take its history entry off too
+  const i = LAYERS.findIndex(l => l.name === name); if (i < 0) return;
+  if (i === LAYERS.length - 1 && history.state && history.state.layer) { LAYERS[i].gone = true; BACKPEND = true; history.back(); } else LAYERS.splice(i, 1);
+}
+let BACKPEND = false, NAVQ = null;   // a sheet's history entry is being taken off: a navigation waits for it
+addEventListener('popstate', () => { const gi = LAYERS.findIndex(x => x.gone), l = gi >= 0 ? LAYERS.splice(gi, 1)[0] : LAYERS.pop(); if (l && !l.gone) l.close(); if (BACKPEND) { BACKPEND = false; if (NAVQ != null) { const q = NAVQ; NAVQ = null; setTimeout(() => nav(q), 0); } } });
+function clearLayers() { for (const l of LAYERS.splice(0)) if (!l.gone) l.close(); }
+const LAYEREL = {study: () => { S.studyOpen = false; render(); }, clipbar: () => { $('#clipbar').hidden = true; document.querySelectorAll('.row.on').forEach(r => r.classList.remove('on')); }, pop: () => { $('#pop').hidden = true; }};
+const layerSeen = {};
+const layerObs = new MutationObserver(ms => { for (const m of ms) { const el = m.target, open = !el.hidden; if (layerSeen[el.id] === open) continue; layerSeen[el.id] = open;
+  if (open) pushLayer(el.id, LAYEREL[el.id]); else dropLayer(el.id); } });
+for (const id of Object.keys(LAYEREL)) { const el = document.getElementById(id); if (el) { layerSeen[id] = !el.hidden; layerObs.observe(el, {attributes: true, attributeFilter: ['hidden']}); } }
+
+/* one bottom-sheet component for the location picker, More, and the lecture's Add and Options */
+let SHEETK = null, SHEETFOCUS = null;
+const SHEETS = {};   // kind -> {label, html(), refresh?: true, full?: true}
+function openSheet(kind) {
+  const d = SHEETS[kind], s = $('#psheet'); if (!d) return;
+  if (!s.hidden && SHEETK === kind) return;
+  SHEETFOCUS = SHEETK ? SHEETFOCUS : document.activeElement; SHEETK = kind;
+  s.innerHTML = `<div class="psh-h" data-dragclose="sheet"><span class="grab" aria-hidden="true"></span><h2 id="pshT">${esc(d.label())}</h2><button class="pic psx" data-psx aria-label="Close">✕</button></div><div class="psh-b">${d.html()}</div>`;
+  s.setAttribute('aria-labelledby', 'pshT'); s.dataset.kind = kind; s.classList.toggle('full', !!d.full); s.hidden = false; $('#psheetBg').hidden = false;
+  document.body.classList.add('psheet-on'); pushLayer('sheet', () => closeSheet(true));
+  setTimeout(() => { const f = s.querySelector('[data-autofocus]') || s.querySelector('.psx'); if (f) f.focus({preventScroll: true}); }, 40);
+}
+function closeSheet(fromHistory) {
+  const s = $('#psheet'); if (!s || s.hidden) return;
+  s.hidden = true; $('#psheetBg').hidden = true; s.innerHTML = ''; s.style.transform = ''; document.body.classList.remove('psheet-on'); SHEETK = null;
+  if (!fromHistory) dropLayer('sheet');
+  if (SHEETFOCUS && SHEETFOCUS.isConnected && SHEETFOCUS.focus) SHEETFOCUS.focus({preventScroll: true}); SHEETFOCUS = null;
+}
+function refreshSheet(force) {   // after a change made inside a sheet
+  const s = $('#psheet'); if (!s || s.hidden || !SHEETK) return; const d = SHEETS[SHEETK]; if (!d || !(d.refresh || force)) return;
+  const b = s.querySelector('.psh-b'), top = b ? b.scrollTop : 0, f = document.activeElement && s.contains(document.activeElement) ? document.activeElement.id : '';
+  if (document.activeElement && document.activeElement.matches && document.activeElement.matches('#psheet input:not([type=checkbox]):not([type=radio]),#psheet textarea')) return;
+  b.innerHTML = d.html(); b.scrollTop = top; if (f && document.getElementById(f)) document.getElementById(f).focus({preventScroll: true});
+}
+/* drag a sheet's handle down to close it (the Study sheet's header, the clip sheet, the picker…) */
+let DRG = null;
+document.addEventListener('touchstart', e => {
+  if (!PH() || e.touches.length !== 1) return; const h = e.target.closest('[data-dragclose],#study .stop,#clipbar .cbh,#pop .grab'); if (!h || e.target.closest('button:not(.grab),input,select,textarea,a')) return;
+  const el = h.closest('#psheet,#study,#clipbar,#pop'); if (!el) return; DRG = {el, y: e.touches[0].clientY, dy: 0}; el.style.transition = 'none';
+}, {passive: true});
+document.addEventListener('touchmove', e => { if (!DRG) return; DRG.dy = Math.max(0, e.touches[0].clientY - DRG.y); DRG.el.style.transform = `translateY(${DRG.dy}px)`; }, {passive: true});
+document.addEventListener('touchend', () => { if (!DRG) return; const {el, dy} = DRG; DRG = null; el.style.transition = ''; el.style.transform = '';
+  if (dy < 90) return; if (el.id === 'psheet') closeSheet(); else if (el.id === 'study') { S.studyOpen = false; render(); } else el.hidden = true; });
+
+/* where we are, for the tabs */
+const reading = () => S.surah != null && !PAGE && !!M && M.n === S.surah;
+function ptab() {
+  if (PAGE === 'lecture') return 'lecture';
+  if (PAGE) return 'more';
+  if (S.surah == null) return 'home';
+  return S.mode === 'compare' || S.mode === 'topics' || (S.mode === 'read' && S.wsel) ? 'comm' : 'read';
+}
+const lastPlace = () => { const n = S.surah != null ? S.surah : S.lastS && surahInfo(S.lastS) ? S.lastS : (CAT.surahs.find(s => s.available && s.tafsirs.length) || CAT.surahs.find(s => s.available) || {n: 1}).n; return ayP(n, S.surah === n ? S.ayah : (S.last[n] || 1)); };
+const commSuffix = () => S.mode === 'compare' ? '/compare' : S.mode === 'topics' ? '/topics' : '/' + wSlug(S.taf || 'ibnkathir');
+const IC = {
+  read: '<path d="M4 5.5C6.5 4 9.5 4 12 5.5v14C9.5 18 6.5 18 4 19.5z"/><path d="M20 5.5C17.5 4 14.5 4 12 5.5v14c2.5-1.5 5.5-1.5 8 0z"/>',
+  comm: '<path d="M4 5h16M4 10h16M4 15h10M4 20h7"/>',
+  study: '<circle cx="11" cy="11" r="6"/><path d="M11 8v6M8 11h6"/><path d="m20 20-4.5-4.5"/>',
+  lecture: '<path d="M6 3h12v18l-6-4-6 4z"/>',
+  more: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
+  find: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>', prev: '<path d="M14 6l-6 6 6 6"/>', next: '<path d="M10 6l6 6-6 6"/>'};
+const svgI = (k, sz = 22) => `<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
+function phShell() {
+  const on = PH() && !AUD, top = $('#ptop'), tabs = $('#ptabs'), ban = $('#pbanner');
+  top.hidden = tabs.hidden = !on; document.body.classList.toggle('phs', on);
+  if (!on) { ban.hidden = true; delete document.body.dataset.pt; return; }
+  document.body.dataset.pt = ptab();
+  const t = ptab(), rd = reading(), nc = lec().clips.length;
+  const loc = rd ? `${sName(S.surah)} ${S.surah}:${S.range ? S.range.join('–') : S.ayah}` : PAGE ? pageTitle().split(' · ')[0] : S.surah != null ? sName(S.surah) : 'All surahs';
+  const back = PAGE && PAGE !== 'lecture';
+  top.innerHTML = `${back ? `<button class="pic" id="pBack" aria-label="Back">${svgI('back')}</button>` : `<a class="pic pbrand" href="${hrefOf('')}" aria-label="All surahs"><img src="assets/icon.svg" alt="" width="26" height="26"></a>`}<button class="ploc" id="pLoc" aria-haspopup="dialog" aria-label="Go to a surah or ayah. Now showing ${esc(loc)}"><span>${esc(loc)}</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>${rd ? `<button class="pic" data-dk="prev" aria-label="Previous ayah"${S.ayah <= 1 ? ' disabled' : ''}>${svgI('prev')}</button><button class="pic" data-dk="next" aria-label="Next ayah"${S.ayah >= M.ayat.length ? ' disabled' : ''}>${svgI('next')}</button>` : ''}${navigator.onLine === false ? '<span class="poff" title="You are offline. Saved surahs and pages you have opened still work.">Offline</span>' : ''}<button class="pic" id="pFind" aria-label="Search the tafaseer">${svgI('find')}</button><button class="pic phelp" id="pHelp" aria-label="Help">?</button>`;
+  const T = [['read', 'Read'], ['comm', 'Commentary'], ['study', 'Study'], ['lecture', 'Lecture'], ['more', 'More']];
+  const cur = S.studyOpen && rd ? 'study' : SHEETK === 'more' ? 'more' : t;
+  tabs.innerHTML = T.map(([k, l]) => `<button data-ptab="${k}"${cur === k ? ' aria-current="page"' : ''}${k === 'study' && !rd ? ' aria-disabled="true"' : ''}>${svgI(k)}<span>${l}</span>${k === 'lecture' && nc ? `<b class="pbadge" aria-label="${nc} items">${nc}</b>` : ''}</button>`).join('');
+  let seen = false; try { seen = !!localStorage.getItem('ct-banner'); } catch (e) {}
+  ban.hidden = seen || PAGE === 'lecture';
+  if (!ban.hidden && !ban.innerHTML) ban.innerHTML = `<p>Research aid. The tafsir English is AI-made and not yet reviewed. Not a source of religious rulings.</p><button class="lnk" data-notice="1">Details</button><button class="pic sm" id="banX" aria-label="Dismiss this notice">✕</button>`;
+}
+/* the reading screen on a phone: the Read tab (ayah, translation, words) or the Commentary tab */
+function phoneView() {
+  if (ptab() === 'read') return rangeBox() + (S.simple ? simpleView() : phWords());
+  const A = M.ayat[S.ayah - 1];
+  const strip = `<button class="pstrip" data-ptab="read" aria-label="Show the ayah ${S.surah}:${S.ayah}"><span class="psa" lang="ar" dir="rtl">${esc(A.ar)}</span><span class="psr">${S.surah}:${S.ayah}</span></button>`;
+  return strip + (S.mode === 'compare' ? cmpView() : S.mode === 'topics' ? topicView() : readView());
+}
+function phWords() {
+  const A = M.ayat[S.ayah - 1], n = here().filter(t => hasSec(t.key, S.ayah)).length;
+  const go = n ? `<button class="pgo" data-ptab="comm">${n} commentar${n === 1 ? 'y' : 'ies'} on this ayah <span aria-hidden="true">→</span></button>` : '';
+  if (!A.w) return go + '<p class="sub">Word-by-word data isn’t available for this ayah.</p>';
+  return `${go}<section class="pwords"><h2>Word by word</h2><ol class="pwl" dir="rtl">${A.w.map((x, i) => `<li><button class="pwc" data-w="${i}" dir="ltr"><span class="wa" lang="ar" dir="rtl">${esc(x[0])}</span><span class="wt">${esc(x[1])}</span>${wMeaning(x, true)}${x[5] ? `<span class="wr" lang="ar" dir="rtl">${esc([...x[5]].join(' '))}</span>` : ''}</button></li>`).join('')}</ol>
+    <p class="srcnote">Tap a word for its grammar, lemma and root. Meanings: word-by-word glosses; lemmas and roots: Quranic Arabic Corpus / QUL.</p></section>`;
+}
+/* the location picker: surah (searchable, recent places), then ayah */
+let PLS = null;
+SHEETS.loc = {label: () => PLS ? sName(PLS) : 'Go to', full: true, html: () => {
+  if (PLS) { const s = surahInfo(PLS); return `<p><button class="lnk" data-plback>← All surahs</button></p><p class="sub">${esc(s.name)} <span lang="ar">${esc(s.ar)}</span> · ${s.ayat} ayat. Choose an ayah.</p><div class="plgrid">${Array.from({length: s.ayat}, (_, i) => `<button data-plgo="${PLS}:${i + 1}"${S.surah === PLS && S.ayah === i + 1 ? ' aria-current="true"' : ''}>${i + 1}</button>`).join('')}</div>`; }
+  const rec = (S.recent || []).filter(([n]) => surahInfo(n));
+  return `<form id="plForm" class="plform"><input id="plq" type="search" data-autofocus autocomplete="off" placeholder="Surah name or number, or 18:10" aria-label="Find a surah, or type surah:ayah"></form>
+    ${rec.length ? `<h3 class="plh">Recent</h3><div class="plrec">${rec.map(([n, a]) => `<button data-plgo="${n}:${a}">${esc(sName(n))} ${n}:${a}</button>`).join('')}</div>` : ''}
+    <h3 class="plh">Surahs</h3><ul class="pllist" id="plList">${plList('')}</ul>`; }};
+function plList(q) {
+  const f = deacc(q.trim()).replace(/[^a-z0-9]/g, '');
+  return CAT.surahs.filter(s => s.available && (!f || String(s.n) === f || skey(deacc(s.name)).includes(f) || s.ar.includes(q.trim()))).map(s => `<li><button data-pls="${s.n}"><i>${s.n}</i><b>${esc(s.name)}</b><span lang="ar" dir="rtl">${esc(s.ar)}</span>${s.tafsirs.length ? '<span class="tfmark" aria-label="has commentaries"></span>' : ''}</button></li>`).join('') || '<li class="sub">No surah by that name.</li>';
+}
+function plGo(n, a) { const path = ayP(n, a) + (ptab() === 'comm' && !PAGE ? commSuffix() : ''); PLS = null; closeSheet(); nav(path); }
+SHEETS.more = {label: () => 'More', html: () => {
+  const L = (p, t, d) => `<li><a href="${hrefOf(p)}"><b>${t}</b><small>${d}</small></a></li>`, B = (id, t, d, x = '') => `<li><button id="${id}"${x}><b>${t}</b><small>${d}</small></button></li>`;
+  return `<ul class="pmore">${L('', 'All surahs', 'The home page and the list of surahs')}${L('collections', 'Collections', 'Passages you gathered by theme')}${L('topics', 'Topics', 'Questions the commentators take positions on')}${L('root/', 'Roots', 'Look up a root: every use and Lane’s Lexicon')}${L('sources', 'Sources', 'Where each text comes from; what the labels mean')}${L('help', 'Help', 'The user manual and guided tours')}
+    ${B('pmSet', 'Settings', 'Layout, theme, translations, text size, offline')}${SYNC.sb ? B('pmAcct', 'Account and sync', SYNC.user ? 'Signed in' : 'Sign in to sync notes and lectures') : ''}${B('pmAbout', 'About and limitations', 'What this site is and is not')}</ul>`; }};
+SHEETS.about = {label: () => 'About and limitations', html: () => `<div class="pabout">${CAT.site.notice ? `<p><b>${esc(CAT.site.notice)}</b></p>` : ''}${(CAT.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('')}<p><button class="tool2 q" data-notice="1">Scope and limitations</button> <button class="tool2 q" id="srcBtn">Sources and licences</button></p></div>`};
+/* the lecture tab's Add and Options sheets */
+SHEETS.lecadd = {label: () => 'Add to the lecture', refresh: true, html: () => {
+  const L = lec(), mk = S.surah != null && META[S.surah];
+  return `<div class="padd">${mk ? `<button class="tool2" id="lecAyah" data-psclose>+ Ayah ${S.surah}:${S.ayah} <small>as a heading slide</small></button>` : ''}<button class="tool2" id="lecText" data-psclose>+ Your text <small>a heading, a point, a question</small></button><button class="tool2" id="lecSpace" data-psclose>+ Writing space <small>room to write by hand</small></button></div>
+    ${inboxSide(L)}<p class="sub">To add a passage, open it in the Commentary tab, tap the sentence and choose <b>Add to lecture</b>.</p>`; }};
+SHEETS.lecopts = {label: () => 'Lecture options', refresh: true, html: () => {
+  const L = lec(), cs = L.clips, n = cs.length;
+  return `<section class="popt"><h3>Share and export</h3><div class="lacts"><button class="tool2" id="lecPrint"${n ? '' : ' disabled'}>Print handout</button><button class="tool2 q" id="lecCopy"${n ? '' : ' disabled'}>Copy as text</button><button class="tool2 q" id="lecPptx"${n ? '' : ' disabled'}>PowerPoint (.pptx)</button><button class="tool2 q" id="lecSPdf"${n ? '' : ' disabled'}>PDF of the slides</button>${SYNC.sb ? `<button class="tool2 q" id="lecShare"${n ? '' : ' disabled'}>Share link</button>` : ''}<button class="tool2 q" id="lecBib"${cs.some(c => c.t) ? '' : ' disabled'}>Bibliography</button></div>
+    <p class="xhint">Want it in Canva? Upload the .pptx in Canva (Create a design › Import).</p></section>
+    <section class="popt"><h3>Handout</h3>${hoptsHTML(L, true)}</section>
+    <section class="popt"><h3>Slides</h3>${slideOpts()}</section>
+    <section class="popt"><h3>Lectures and templates</h3><div class="lacts"><button class="tool2 q" id="lecNew" data-psclose>+ New lecture</button>${tplSide(L).match(/<button[^>]*id="tplSave"[^>]*>[^<]*<\/button>/)[0]}${lectures().length > 1 || n ? '<button class="tool2 q" id="lecDel" data-psclose>Delete this lecture</button>' : ''}</div></section>`; }};
+/* the planner on a phone: switcher, title, Present and Options, a list with drag handles, and a floating Add button */
+function lecPhone() {
+  const L = lec(), cs = L.clips, ib = isInbox(L);
+  const pick = `<select id="lecSel" aria-label="Choose lecture">${LEC.list.map((l, i) => isColl(l) ? '' : `<option value="${i}"${i === LEC.cur ? ' selected' : ''}>${esc(l.title)} (${l.clips.length})</option>`).join('')}</select>`;
+  const items = cs.map((c, i) => clipItemPh(c, i, cs, L)).join('');
+  return `<div class="plec"><div class="plec-top">${pick}${hq('planning-a-lecture', 'planning a lecture')}<a class="tool2 q" href="${hrefOf('collections')}">Collections</a></div>
+    ${ib ? '' : `<input id="lecTitle" class="lptitle" value="${esc(L.title)}" aria-label="Lecture title">`}
+    <div class="lacts plec-acts"><button class="tool2" id="lecPresent"${cs.length ? '' : ' disabled'}>Present</button><button class="tool2 q" id="plOpts">Options</button></div>${timingBar(L)}
+    ${cs.length ? `<ol class="clips pclips">${items}</ol>` : `<div class="lempty"><p><b>Nothing in this lecture yet.</b></p><p>In the Commentary tab, tap a sentence and choose <b>Add to lecture</b> or <b>Collect</b>. Or tap <b>+ Add</b> below for the ayah, your own text, a writing space or something from a collection.</p></div>`}
+    <button class="pfab" id="plAdd" aria-haspopup="dialog">+ Add</button></div>`;
+}
+function clipItemPh(c, i, cs, L) {
+  const ex = S.pexp === c.id, h = clipItem(c, i, cs, L, true);
+  return h.replace(/^<li class="clip/, `<li data-pi="${i}" class="clip${ex ? ' pexp' : ''}`)
+    .replace('<div class="ch">', `<div class="ch"><button class="pdrag" data-pdrag="${i}" aria-label="Drag to reorder (or use the arrows)">${'<i></i>'.repeat(3)}</button>`)
+    .replace('<span class="cmv">', `<button class="pxt lnk" data-pexp="${esc(c.id)}" aria-expanded="${ex}">${ex ? 'Less' : 'Edit'}</button><span class="cmv">`);
+}
+/* touch drag on the handle: reorder lecture items */
+let PD = null;
+document.addEventListener('pointerdown', e => {
+  const h = e.target.closest && e.target.closest('.pdrag'); if (!h) return; const li = h.closest('li.clip'), ol = li && li.parentElement; if (!ol) return;
+  e.preventDefault(); try { h.setPointerCapture(e.pointerId); } catch (x) {}
+  const its = [...ol.children]; PD = {h, li, from: its.indexOf(li), y0: e.pageY, mids: its.map(x => { const r = x.getBoundingClientRect(); return r.top + scrollY + r.height / 2; }), to: its.indexOf(li)};
+  li.classList.add('pdragging');
+});
+document.addEventListener('pointermove', e => {
+  if (!PD) return; const dy = e.pageY - PD.y0; PD.li.style.transform = `translateY(${dy}px)`;
+  let to = 0; PD.mids.forEach((m, j) => { if (j !== PD.from && m < e.pageY) to++; }); PD.to = to;
+  [...PD.li.parentElement.children].forEach((x, j) => x.classList.toggle('pdropat', x !== PD.li && j === (to >= PD.from ? to + 1 : to)));
+  if (e.clientY > innerHeight - 90) scrollBy(0, 12); else if (e.clientY < 110) scrollBy(0, -12);
+});
+const pdEnd = () => { if (!PD) return; const {li, from, to} = PD; PD = null; li.style.transform = ''; li.classList.remove('pdragging'); document.querySelectorAll('.pdropat').forEach(x => x.classList.remove('pdropat'));
+  if (to === from) return; const cs = curList().clips, [c] = cs.splice(from, 1); cs.splice(to, 0, c); saveLec(); render(); toast('Moved'); };
+document.addEventListener('pointerup', pdEnd); document.addEventListener('pointercancel', pdEnd);
+/* swipes: the ayah (next / previous ayah) and a compared work (next / previous work) */
+let SW = null;
+document.addEventListener('touchstart', e => {
+  SW = null; if (!PH() || PRES || AUD || e.touches.length !== 1 || DRG || PD) return;
+  const t = e.target; if (t.closest('input,textarea,select,.tlist,.pcone,.ptwrap,.wtab,.cmp-pick,.plrec,#psheet,#study,#clipbar,#pop,.pdrag')) return;
+  const zone = t.closest('#surahHead,.pwords,.rangebox') && reading() ? 'ayah' : t.closest('[data-swipe=cmp]') ? 'cmp' : null; if (!zone) return;
+  SW = {zone, x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now()};
+}, {passive: true});
+document.addEventListener('touchend', e => {
+  if (!SW) return; const s = SW; SW = null; const p = e.changedTouches[0], dx = p.clientX - s.x, dy = p.clientY - s.y;
+  if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.6 || Date.now() - s.t > 900) return;
+  const sel = window.getSelection(); if (sel && !sel.isCollapsed) return;
+  if (s.zone === 'ayah') { go(S.ayah + (dx < 0 ? 1 : -1)); return; }
+  const ch = S.cmp.map(REG).filter(t => t && M.index[t.key]); if (ch.length < 2) return;
+  const i = Math.max(0, ch.findIndex(t => t.key === S.cmpOne)), j = (i + (dx < 0 ? 1 : -1) + ch.length) % ch.length; S.cmpOne = ch[j].key; render(); window.scrollTo({top: 0});
+}, {passive: true});
+/* taps */
+document.addEventListener('click', e => {
+  if (e.target.id === 'psheetBg') { e.stopPropagation(); return closeSheet(); }
+  const b = e.target.closest('button,a'); if (!b) return;
+  if (b.closest('#psheet') && b.hasAttribute('data-psclose')) setTimeout(closeSheet, 0);
+  if (b.hasAttribute('data-psx')) { e.stopPropagation(); return closeSheet(); }
+  if (b.closest('#psheet') && b.tagName === 'A' && b.getAttribute('href') && !b.target) { closeSheet(true); clearLayers(); }
+  const pt = b.dataset.ptab; if (pt) { e.stopPropagation(); if (b.getAttribute('aria-disabled') === 'true') return toast('Open an ayah first');
+    if (pt !== 'more') closeSheet();
+    if (pt === 'read' || pt === 'comm') { if (!reading()) return nav(lastPlace() + (pt === 'comm' ? '/' + wSlug(S.taf || 'ibnkathir') : ''));
+      S.studyOpen = false; if (pt === 'read') { S.wsel = false; if (S.mode !== 'words') S.mode = 'read'; } else { S.wsel = true; S.mode = ['read', 'compare', 'topics'].includes(S.pcomm) ? S.pcomm : 'read'; }
+      render(); return window.scrollTo({top: 0}); }
+    if (pt === 'study') { S.studyOpen = !S.studyOpen; if (S.studyOpen) S.lecOpen = false; return render(); }
+    if (pt === 'lecture') { S.studyOpen = false; return PAGE === 'lecture' ? window.scrollTo({top: 0}) : nav('lecture/' + lslug(lec())); }
+    if (pt === 'more') { if (SHEETK === 'more') return closeSheet(); S.studyOpen = false; render(); return openSheet('more'); } }
+  if (b.id === 'pLoc') { PLS = null; return openSheet('loc'); }
+  if (b.id === 'pBack') { if (NAVN > 0) return history.back(); return nav(S.surah != null ? ayP(S.surah, S.ayah) : ''); }
+  if (b.id === 'banX') { try { localStorage.setItem('ct-banner', '1'); } catch (x) {} $('#pbanner').hidden = true; return; }
+  if (b.dataset.pls) { PLS = +b.dataset.pls; $('#pshT').textContent = sName(PLS); $('#psheet .psh-b').innerHTML = SHEETS.loc.html(); $('#psheet .psh-b').scrollTop = 0; const c = $('#psheet [aria-current=true]') || $('#psheet .plgrid button'); if (c) c.focus(); return; }
+  if (b.hasAttribute('data-plback')) { PLS = null; $('#pshT').textContent = 'Go to'; $('#psheet .psh-b').innerHTML = SHEETS.loc.html(); return; }
+  if (b.dataset.plgo) { const [n, a] = b.dataset.plgo.split(':').map(Number); return plGo(n, a); }
+  if (b.id === 'pmSet') { closeSheet(true); clearLayers(); return nav('settings'); }
+  if (b.id === 'pmAcct') { closeSheet(); ACCT.view = 'main'; ACCT.err = ACCT.msg = ''; return openAcct(); }
+  if (b.id === 'pmAbout') { SHEETK = null; return openSheet('about'); }
+  if (b.id === 'plAdd') return openSheet('lecadd');
+  if (b.id === 'plOpts') return openSheet('lecopts');
+  if (b.dataset.pexp) { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); S.pexp = S.pexp === b.dataset.pexp ? null : b.dataset.pexp; return render(); }
+  if (b.dataset.cone) { S.cmpOne = b.dataset.cone; return render(); }
+  if (b.id === 'ppNotes' && PRES) { PRES.notes = !PRES.notes; return drawPres(); }
+  if (b.hasAttribute('data-cbx')) { e.stopPropagation(); $('#clipbar').hidden = true; document.querySelectorAll('.row.on').forEach(r => r.classList.remove('on')); return; }
+}, true);
+document.addEventListener('submit', e => { if (e.target.id !== 'rootForm') return; e.preventDefault(); const q = $('#rootQ').value.trim(), r = rootFrom(q); if (r) nav('root/' + rootSlug(r)); });
+document.addEventListener('input', e => { if (e.target.id === 'plq') { const l = $('#plList'); if (l) l.innerHTML = plList(e.target.value); } });
+document.addEventListener('submit', e => {
+  if (e.target.id !== 'plForm') return; e.preventDefault(); const q = $('#plq').value.trim(), m = q.match(/^(.+?)[\s:.]+(\d{1,3})$/);
+  if (m) { const n = surahN(m[1].trim()); if (n && surahInfo(n)) return plGo(n, Math.min(+m[2], surahInfo(n).ayat)); }
+  const first = $('#plList [data-pls]'); if (first) first.click();
+});
+document.addEventListener('keydown', e => {
+  const s = $('#psheet'); if (!s || s.hidden) return;
+  if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); return closeSheet(); }
+  if (e.key === 'Tab') { const f = [...s.querySelectorAll('button,a[href],input,select,textarea')].filter(x => !x.disabled && x.offsetParent); if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); } }
+}, true);
+
+/* ---------- the user manual: /help and /help/<topic>, from data/help.json (built from content/help/*.md) ---------- */
+let HELP = null, helpP = null, HELPQ = '', HELPA = '', HELPBACK = null;
+function helpData() { if (HELP) return HELP; helpP ||= getJSON('data/help.json').then(d => { HELP = d; render(); helpSheetDraw(); }).catch(() => { HELP = {topics: []}; render(); }); return null; }
+const helpT = s => HELP && HELP.topics.find(t => t.slug === s);
+const TOURNAME = {welcome: 'Welcome tour', compare: 'Compare', planner: 'Lecture planner', collections: 'Collections', presenter: 'Presenter', root: 'Root explorer'};
+function helpHTML(t) {   // a topic's text, with site links made to work in this copy of the site
+  return t.html.replace(/href="\/([^"]*)" data-site="1"/g, (m, p) => `href="${esc(hrefOf(p))}" data-hl="${esc(p)}"`);
+}
+function helpSearch(q) {
+  const ws = enNorm(q).split(/\s+/).filter(w => w.length > 1); if (!ws.length || !HELP) return null;
+  const res = [];
+  for (const t of HELP.topics) {
+    const ti = enNorm(t.title), tx = enNorm(t.text); if (!ws.every(w => ti.includes(w) || tx.includes(w))) continue;
+    const score = ws.reduce((n, w) => n + (ti.includes(w) ? 10 : 0) + Math.min(5, tx.split(w).length - 1), 0), at = tx.indexOf(ws[0]);
+    const a = Math.max(0, at - 70), snip = t.text.slice(a, a + 200);
+    res.push({t, score, snip: (a ? '…' : '') + snip + (a + 200 < t.text.length ? '…' : '')});
+  }
+  return res.sort((x, y) => y.score - x.score);
+}
+function helpResHTML(q) {
+  const r = helpSearch(q); if (!r) return '';
+  if (!r.length) return `<p class="sub" role="status">Nothing in the manual matches “${esc(q)}”. Try fewer or simpler words.</p>`;
+  const mark = s => { let h = esc(s); for (const w of enNorm(q).split(/\s+/).filter(w => w.length > 1)) h = h.replace(new RegExp(`(${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi'), '<mark>$1</mark>'); return h; };
+  return `<p class="sub" role="status">${r.length} topic${r.length === 1 ? '' : 's'}</p><ul class="hres">${r.map(x => `<li><a href="${hrefOf('help/' + x.t.slug)}"><b>${esc(x.t.title)}</b><span>${mark(x.snip)}</span></a></li>`).join('')}</ul>`;
+}
+const helpSearchBox = () => `<form class="hsearch" id="helpForm" role="search"><input id="helpQ" type="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" value="${esc(S.helpQ || '')}"></form><div id="helpRes" aria-live="polite">${helpResHTML(S.helpQ || '')}</div>`;
+const tourBtn = (k, label) => `<button class="tool2 q" data-tour="${k}">${esc(label || 'Show me')}</button>`;
+function helpPage() {
+  if (!helpData()) return loading('the manual');
+  const T = HELP.topics, t = HELPQ && helpT(HELPQ);
+  const toc = `<ol class="htoc">${T.map(x => `<li><a href="${hrefOf('help/' + x.slug)}"${t === x ? ' aria-current="page"' : ''}>${esc(x.title)}</a></li>`).join('')}</ol>`;
+  if (HELPQ && !t) return `<div class="xpage"><h1>Help</h1><div class="empty">There is no help topic called “${esc(HELPQ)}”.</div>${toc}</div>`;
+  const back = HELPBACK != null && !/^help/.test(HELPBACK) ? `<p><button class="lnk" id="helpBack">← Back to where you were</button></p>` : '';
+  if (!t) return `<div class="xpage helpp">${back}<h1>Help</h1><p class="sub">How to use Comparative Tafseer, from first steps to presenting a lecture. Search, or pick a topic.</p>${helpSearchBox()}
+    <div class="hcols"><section><h2>Contents</h2>${toc}</section><section><h2>Guided tours</h2><p class="sub">Each tour points at the real buttons on the screen. Nothing you have made is changed.</p><ul class="htours">${Object.entries(TOURNAME).map(([k, l]) => `<li>${tourBtn(k, l)}</li>`).join('')}</ul></section></div></div>`;
+  const i = T.indexOf(t), pv = T[i - 1], nx = T[i + 1];
+  const rel = t.related.map(helpT).filter(Boolean);
+  return `<div class="xpage helpp"><div class="hgrid"><aside class="hside"><p><a href="${hrefOf('help')}">Help contents</a></p>${helpSearchBox()}<nav aria-label="Help topics">${toc}</nav></aside>
+    <article class="harticle">${back}<p class="sub">Help · ${t.n} of ${T.length}</p><h1>${esc(t.title)}</h1>${t.tour ? `<p class="hshow">${tourBtn(t.tour, 'Show me')} <small>A short guided tour of this on the screen.</small></p>` : ''}
+    <div class="hbody">${helpHTML(t)}</div>
+    ${rel.length ? `<section class="hrel"><h2>Related</h2><ul>${rel.map(r => `<li><a href="${hrefOf('help/' + r.slug)}">${esc(r.title)}</a></li>`).join('')}</ul></section>` : ''}
+    <nav class="hpn" aria-label="Previous and next topic">${pv ? `<a href="${hrefOf('help/' + pv.slug)}" rel="prev">← ${esc(pv.title)}</a>` : '<span></span>'}${nx ? `<a href="${hrefOf('help/' + nx.slug)}" rel="next">${esc(nx.title)} →</a>` : ''}</nav></article></div></div>`;
+}
+function helpScroll() { if (!HELPA) return; const el = document.getElementById('h-' + HELPA); HELPA = ''; if (el) setTimeout(() => el.scrollIntoView({block: 'start'}), 30); }
+/* the side sheet: a help topic over the page, so nobody loses their place */
+let HSHEET = null;
+const hq = (slug, label) => `<button class="hq" data-help="${slug}" aria-label="Help: ${esc(label)}" title="Help: ${esc(label)}">?</button>`;
+function openHelpSheet(slug, anchor) {
+  HSHEET = {slug, anchor}; let d = $('#helpDlg');
+  if (!d) { d = document.createElement('dialog'); d.id = 'helpDlg'; d.className = 'helpsheet'; d.setAttribute('aria-labelledby', 'helpDlgT'); d.addEventListener('click', e => { if (e.target === d) d.close(); }); d.addEventListener('close', () => { HSHEET = null; dropLayer('help'); }); }
+  const host = document.fullscreenElement || document.body; if (d.parentElement !== host) host.appendChild(d);
+  helpSheetDraw(); if (!d.open) d.showModal(); pushLayer('help', () => { if (d.open) d.close(); });
+}
+function helpSheetDraw() {
+  const d = $('#helpDlg'); if (!d || !HSHEET) return; const t = helpData() && helpT(HSHEET.slug);
+  d.innerHTML = `<div class="sethead"><h2 id="helpDlgT">${t ? esc(t.title) : 'Help'}</h2><form method="dialog"><button class="sx" aria-label="Close help">✕</button></form></div><div class="hsb">${!HELP ? loading('the manual') : !t ? '<p>Topic not found.</p>' : `${t.tour ? `<p class="hshow">${tourBtn(t.tour, 'Show me')}</p>` : ''}<div class="hbody">${helpHTML(t)}</div><p class="hfull"><a href="${hrefOf('help/' + t.slug)}" data-hfull="1">Open in the full manual →</a></p>`}</div>`;
+  const el = HSHEET.anchor && d.querySelector('#h-' + CSS.escape(HSHEET.anchor)); if (el) setTimeout(() => el.scrollIntoView({block: 'start'}), 30); else d.querySelector('.hsb').scrollTop = 0;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button,a'); if (!b) return;
+  if (b.dataset.help) { e.preventDefault(); e.stopPropagation(); const [s, a] = b.dataset.help.split('#'); return openHelpSheet(s, a); }
+  if (b.closest('#helpDlg') && b.tagName === 'A' && b.dataset.hl != null) {   // inside the sheet: other help topics open in the sheet, other links leave it
+    const p = b.dataset.hl; e.preventDefault(); e.stopPropagation();
+    const m = p.match(/^help\/([^/]+)(?:\/(.+))?$/); if (m) { HSHEET = {slug: m[1], anchor: m[2]}; return helpSheetDraw(); }
+    $('#helpDlg').close(); return nav(p);
+  }
+  if (b.dataset.hfull) { e.preventDefault(); e.stopPropagation(); const s = HSHEET && HSHEET.slug; $('#helpDlg').close(); return nav('help/' + s); }
+  if (b.id === 'helpBtn' || b.id === 'pHelp' || b.id === 'footHelp') { e.preventDefault(); e.stopPropagation(); if (PAGE !== 'help') HELPBACK = canon(); return nav('help'); }
+  if (b.id === 'helpBack') { const p = HELPBACK; HELPBACK = null; return nav(p || ''); }
+  if (b.dataset.tour) { e.preventDefault(); e.stopPropagation(); const n = b.dataset.tour; const d = b.closest('dialog'); if (d && d.open) d.close(); setTimeout(() => startTour(n, {manual: true}), 60); return; }
+  if (b.dataset.tips != null) { const t = tourState(); t.off = !b.dataset.tips; tourState(t); toast(t.off ? 'Tips are off' : 'Tips are on'); return drawSettings(); }
+  if (b.id === 'tipsReset') { tourState({seen: {welcome: 'done'}, off: false}); toast('Tips reset: each area shows its tour once more'); return drawSettings(); }
+}, true);
+document.addEventListener('input', e => { if (e.target.id === 'helpQ') { S.helpQ = e.target.value; const r = $('#helpRes'); if (r) r.innerHTML = helpResHTML(S.helpQ); } });
+document.addEventListener('submit', e => { if (e.target.id !== 'helpForm') return; e.preventDefault(); const a = $('#helpRes a'); if (a) a.click(); });
+document.addEventListener('keydown', e => {
+  if (e.key !== '?' || TOUR || PRES || AUD || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,textarea,select,[contenteditable]') || document.querySelector('dialog[open]')) return;
+  e.preventDefault(); if (PAGE !== 'help') HELPBACK = canon(); nav('help');
+});
+function helpSettings(row) {
+  const t = tourState(), on = !t.off;
+  return row('User manual', `<div class="lacts"><a class="tool2 q" href="${hrefOf('help')}">Open the manual</a></div>`, 'How everything works, with search.') +
+    row('Guided tours', `<div class="lacts">${tourBtn('welcome', 'Replay the welcome tour')}</div><ul class="htours sm">${Object.entries(TOURNAME).filter(([k]) => k !== 'welcome').map(([k, l]) => `<li>${tourBtn(k, l)}${t.seen && t.seen[k] ? ' <small>seen</small>' : ''}</li>`).join('')}</ul>`, 'Each tour points at the real buttons. Nothing you have made is changed.') +
+    row('Tips', `<div class="opts">${opt('tipsx', '1', 'On', on ? '1' : '').replace('data-o="tipsx"', 'data-tips="1"')}${opt('tipsx', '', 'Off', on ? '1' : '').replace('data-o="tipsx"', 'data-tips=""')}</div><div class="lacts"><button class="tool2 q" id="tipsReset">Reset all tips</button></div>`, 'A short tour the first time you open Compare, the planner, collections, the presenter or a root page.');
+}
+
+/* ---------- onboarding tours: a spotlight on the real element, and a bubble with Back / Next / Skip ----------
+   A tour never changes the person's notes, lectures or collections. If it needs an example it opens one
+   (al-Mulk 67:1) and goes back to where the person was at the end. Steps whose element is hidden in the
+   current layout or width are shown in the middle of the screen with a note instead. */
+const tourState = v => { if (v === undefined) { const t = store('ct-tours') || {}; t.seen ||= {}; return t; } store('ct-tours', v); };
+let NOTOUR = false; try { NOTOUR = !!sessionStorage.getItem('ct-notour'); } catch (e) {}
+(() => {   // ?notour=1 (for automated tests): no tour starts in this tab
+  const re = /([?&])notour=1(&|$)/;
+  if (!re.test(location.search) && !re.test(location.hash)) return;
+  NOTOUR = true; try { sessionStorage.setItem('ct-notour', '1'); } catch (e) {}
+  const clean = x => x.replace(re, (m, a, b) => b ? a : '').replace(/[?&]$/, '');
+  try { history.replaceState(history.state, '', location.pathname + clean(location.search) + clean(location.hash)); } catch (e) {}
+})();
+const EX = 'al-mulk/1';   // the example page tours use when they need one
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function waitFor(fn, ms = 6000) { const t0 = Date.now(); while (Date.now() - t0 < ms) { try { if (fn()) return true; } catch (e) {} await sleep(100); } return false; }
+const firstRow = () => document.querySelector('#view article[data-sec] .row[data-k]');
+function showClip() { const r = firstRow(); if (!r) return; document.querySelectorAll('.row.on').forEach(x => x.classList.remove('on')); r.classList.add('on'); const c = rowClip(r); if (c) clipBar(c, r.getBoundingClientRect()); }
+function hideClip() { $('#clipbar').hidden = true; document.querySelectorAll('.row.on').forEach(x => x.classList.remove('on')); }
+async function toExample(st, suffix = '') {   // a surah page with commentaries, in the wanted view
+  const ok = () => reading() && here().length;
+  if (!ok()) { st.moved = true; nav(EX + suffix); await waitFor(() => reading() && M.n === 67); await sleep(400); return; }
+  if (suffix === '/compare' && S.mode !== 'compare') { st.moved = true; nav(ayP(S.surah, S.ayah) + '/compare'); await sleep(500); }
+  if (suffix === '' && !PH() && S.mode !== 'read') { st.moved = true; nav(ayP(S.surah, S.ayah) + '/' + wSlug(S.taf || 'ibnkathir')); await sleep(500); }
+}
+const TOURS = {
+  welcome: {title: 'Welcome', setup: st => toExample(st), steps: [
+    {title: 'Welcome to Comparative Tafseer', text: 'A quick look round: about a minute. Use Next and Back, or the arrow keys. Skip ends the tour at any time. Nothing you have made is changed.'},
+    {el: ['#surahHead .ay'], title: 'The ayah and its translation', text: 'The ayah in Arabic, with your chosen translation. Tap any Arabic word for its meaning, grammar and root.'},
+    {el: ['#surahHead .ay'], only: 'phone', title: 'Move between ayat', text: 'Swipe left on the ayah for the next one, right for the previous one. The ‹ › buttons at the top do the same.'},
+    {el: ['#pLoc'], only: 'phone', title: 'Go anywhere', text: 'Tap the title to pick a surah and ayah. You can also type 18:10. Your recent places are at the top.'},
+    {el: ['#setBtn'], only: 'wide', title: 'Settings', text: 'Layout, light or dark theme, translations, word by word, text size and offline reading.'},
+    {el: ['.read .tlist'], only: 'wide', title: 'The commentaries', text: 'Pick a work to read its whole comment on this ayah. Greyed names have no separate comment on it. “About this tafsir” gives each work’s background.'},
+    {el: ['#ptabs [data-ptab=comm]'], only: 'phone', title: 'The Commentary tab', text: 'The commentaries on this ayah. Pick a work from the row of names at the top, or switch to Compare or Topics.'},
+    {el: ['#mode [data-v=compare]', '#dock [data-fm=compare]'], only: 'wide', title: 'Compare', text: 'Set several works side by side, phrase by phrase or ayah by ayah. Topics groups the positions the commentators take.'},
+    {el: ['#clipbar'], title: 'Tap a sentence', text: 'Tap any sentence of a commentary for these actions: Collect it to sort later, write a private Note, Add it to your lecture, copy it with its citation, or report a problem.', enter: async () => { if (PH() && ptab() !== 'comm') { S.wsel = true; S.mode = 'read'; render(); await sleep(500); } const r = firstRow(); if (r) { r.scrollIntoView({block: 'center'}); await waitFor(() => TAF[`${M.n}/${S.taf}`] || firstRow(), 3000); await sleep(450); } showClip(); }, leave: hideClip},
+    {el: ['#study'], title: 'The Study drawer', text: 'Your notes on the ayah, the occasion of revelation, related ayat, ahadith and reflections, and where other commentaries quote this ayah.', enter: async () => { S.studyOpen = true; render(); await sleep(350); }, leave: () => { S.studyOpen = false; render(); }},
+    {el: ['#findBtn', '#pFind'], title: 'Search', text: 'Search every commentary in English or Arabic, in this surah or all of them, by work, or for an exact phrase.'},
+    {el: ['#lect:not([hidden])', '#lecBtn'], only: 'wide', title: 'Your lecture', text: 'What you add goes here. Put it in order, add your own points, then print a handout, export slides or present. ⤢ opens the full planner.'},
+    {el: ['#ptabs [data-ptab=lecture]'], only: 'phone', title: 'The Lecture tab', text: 'Your lecture: put the items in order, add your own points, then print a handout, export slides or present.'},
+    {el: ['#helpBtn'], only: 'wide', title: 'Help is here', text: 'The ? button opens the user manual. You can replay this tour from Settings › Help.'},
+    {el: ['#ptabs [data-ptab=more]'], only: 'phone', title: 'More, and help', text: 'Collections, topics, roots, sources, Settings and Help live under More. The ? at the top opens the manual. Replay this tour from Settings › Help.'}]},
+  compare: {title: 'Compare', setup: st => toExample(st, '/compare'), steps: [
+    {el: ['.cmp-pick'], only: 'wide', title: 'Choose the works', text: 'Tap names to add or remove works. Your choice is remembered.'},
+    {el: ['.cmphead .opts'], only: 'wide', title: 'Two arrangements', text: 'Phrase by phrase puts each comment beside the words of the ayah it quotes. Ayah by ayah shows each work’s whole comment in columns.'},
+    {el: ['#phMerge'], only: 'wide', title: 'Fewer empty rows', text: 'Joins a phrase that only one work comments on to the phrase before it.'},
+    {el: ['.ptab', '.cols'], only: 'wide', title: 'Read across', text: 'Rows follow the phrases of the ayah, matched automatically, so a passage can land a row early or late. Tap any sentence to collect it.'},
+    {el: ['.pcmph .opts'], only: 'phone', title: 'One at a time, or by phrase', text: 'On a phone you read one work at a time, or open the phrases of the ayah one by one to see what each work says about them.'},
+    {el: ['.pcpick'], only: 'phone', title: 'Choose the works', text: 'Open this to add or remove works.'},
+    {el: ['.pcone'], only: 'phone', title: 'Switch works', text: 'Tap a name, or swipe sideways on the text, to move to the next work.'},
+    {el: ['.cmphead .hq', '.pcmph .hq'], title: 'Help on Compare', text: 'This ? opens the help on Compare without leaving the page.'}]},
+  planner: {title: 'Lecture planner', setup: async st => { if (PAGE !== 'lecture') { st.moved = true; nav('lecture/' + lslug(lec())); await waitFor(() => PAGE === 'lecture'); await sleep(300); } }, steps: [
+    {el: ['.lplist'], only: 'wide', title: 'Your lectures', text: 'Every lecture you have made. + New lecture offers templates such as Khutbah and Halaqa, with sections to fill.'},
+    {el: ['.lpinbox'], only: 'wide', title: 'From a collection', text: 'Passages you collected wait here. Drag them into the lecture, or use Add here or Send to section.'},
+    {el: ['.lpmain .lacts'], only: 'wide', title: 'Present, print, export', text: 'Present on screen, print a handout, copy it as text, export PowerPoint or PDF slides, and make a bibliography.'},
+    {el: ['.tbar'], only: 'wide', title: 'Timing', text: 'An estimate of how long it takes to deliver, against a target you set.'},
+    {el: ['.sstrip'], only: 'wide', title: 'Slides', text: 'A preview of every slide. Click one to present from there. Slide options set the theme and text size.'},
+    {el: ['.hopts'], only: 'wide', title: 'Handout options', text: 'Choose what the printed handout shows: citations, headings, numbers, your notes, and a margin for handwriting.'},
+    {el: ['#lecSel'], only: 'phone', title: 'Your lectures', text: 'Switch between lectures here. Collections is next to it.'},
+    {el: ['.plec-acts'], only: 'phone', title: 'Present and options', text: 'Present full screen. Options holds printing, PowerPoint and PDF export, handout and slide settings, and templates.'},
+    {el: ['.pclips'], only: 'phone', title: 'Your items', text: 'Drag the ≡ handle to move an item, or use the arrows. Tap Edit to trim, reword or add your point.'},
+    {el: ['#plAdd'], only: 'phone', title: 'Add', text: 'Add the ayah, your own text, a writing space, or items from a collection.'},
+    {el: ['.lptop .hq', '.plec-top .hq'], title: 'Help on planning', text: 'This ? opens the help on planning a lecture without leaving the page.'}]},
+  collections: {title: 'Collections', setup: async st => { if (PAGE !== 'collections') { st.moved = true; nav('collections'); await waitFor(() => PAGE === 'collections'); await sleep(300); } }, steps: [
+    {title: 'Collections', text: 'Gather passages by theme while you read, then send them into lectures. Each item points at its passage, so nothing is copied.'},
+    {el: ['#colNew'], title: 'Make a collection', text: 'Type a name, for example “Friday series” or “Ṣabr”, and press Create.'},
+    {el: ['.collist'], title: 'Your collections', text: 'Collected is your default inbox. Open a collection to rename it, trim or reword its items, or send them to a lecture.'},
+    {title: 'Collecting while you read', text: 'In a commentary, tap a sentence and choose Collect. The ▾ beside it picks another collection or makes a new one.'},
+    {el: ['.colp h1 .hq'], title: 'Help on collecting', text: 'This ? opens the help on collecting without leaving the page.'}]},
+  presenter: {title: 'Presenter', setup: async st => { if (!PRES) { if (PAGE !== 'lecture') { st.moved = true; nav('lecture/' + lslug(lec())); await waitFor(() => PAGE === 'lecture'); } present(0); st.pres = true; await sleep(400); } }, steps: [
+    {el: ['.ppcur'], title: 'The current slide', text: 'This is what the audience sees. Move with the arrow keys, the buttons below, or a swipe.', },
+    {el: ['.ppside'], only: 'wide', title: 'Next slide and notes', text: 'The next slide, and your speaker notes: the “Your point here” note on each item.'},
+    {el: ['.pptimer'], only: 'wide', title: 'Timer', text: 'Start, pause and reset. With timing on, a bar shows your time against the target.'},
+    {el: ['#ppAud'], only: 'wide', title: 'Audience window', text: 'Opens a second window with only the slide. Put it on the projector; it follows you as you move on.'},
+    {el: ['#ppSet'], only: 'wide', title: 'Slide settings', text: 'Theme, text size, Arabic and English side by side or stacked, and the source line. Saved with the lecture.'},
+    {el: ['#ppNotes'], only: 'phone', title: 'Your notes', text: 'Show or hide your speaker notes under the slide.'},
+    {el: ['.ppbar'], title: 'Move through the slides', text: 'Previous and next. Exit, or Esc, ends the presentation.'}]},
+  root: {title: 'Root explorer', setup: async st => { if (PAGE !== 'root' || !rootFrom(ROOTQ)) { st.moved = true; nav('root/k-h-f'); await waitFor(() => PAGE === 'root'); await sleep(500); } }, steps: [
+    {el: ['.rootp h1'], title: 'A root', text: 'Arabic words are built on roots, usually three letters. This page gathers one root.'},
+    {el: ['.rsec'], title: 'Where it occurs', text: 'Every use in the Qurʾan, from the Quranic Arabic Corpus, grouped by word form and surah. This is data, not interpretation.'},
+    {el: ['.lane'], title: 'What the lexicon says', text: 'Entries from Lane’s Arabic-English Lexicon, with page references. Nothing on this page is written by AI.'},
+    {el: ['.slot'], title: 'More lexicons to come', text: 'Places kept for other classical lexicons. They say “Not added yet” until their texts are added.'}]},
+};
+let TOUR = null, TOURQUIET = null;
+async function startTour(name, o = {}) {
+  const T = TOURS[name]; if (!T || TOUR) return;
+  closeSheet(); if ($('#helpDlg') && $('#helpDlg').open) $('#helpDlg').close();
+  for (const d of document.querySelectorAll('dialog[open]')) if (!d.classList.contains('firstv')) d.close();
+  if (document.querySelector('dialog.firstv[open]')) return;
+  const st = {name, back: curPath(), snap: {studyOpen: S.studyOpen, lecOpen: S.lecOpen, recent: JSON.stringify(S.recent || []), last: JSON.stringify(S.last || {}), lastS: S.lastS, pcomm: S.pcomm, wsel: S.wsel, mode: S.mode}, moved: false, pres: false, focus: document.activeElement};
+  TOUR = {...st, busy: true, steps: [], i: 0}; S.studyOpen = false; S.lecOpen = false;
+  try { await T.setup(TOUR); } catch (e) {}
+  if (!TOUR) return;
+  TOUR.steps = T.steps.filter(s => !s.only || (s.only === 'phone') === PH()); TOUR.busy = false; TOUR.T = T;
+  tourLayer(); tourStep(0);
+}
+function tourLayer() {
+  let L = $('#tourL'); if (L) L.remove();
+  L = document.createElement('div'); L.id = 'tourL'; L.className = 'tour';
+  L.innerHTML = `<div class="tour-shade" aria-hidden="true"></div><div class="tour-spot" aria-hidden="true"></div><div class="tour-bub" role="dialog" aria-modal="true" aria-labelledby="tourT" aria-describedby="tourX" tabindex="-1"><p class="tour-n" id="tourN"></p><h2 id="tourT"></h2><p id="tourX"></p><p class="tour-note" id="tourNote" hidden></p>${TOUR.name !== 'welcome' ? '<label class="tour-off"><input type="checkbox" id="tourOff"> Don’t show tips</label>' : ''}<div class="tour-b"><button class="tool2 q" id="tourSkip">Skip</button><span class="spacer"></span><button class="tool2 q" id="tourBack">Back</button><button class="tool2" id="tourNext">Next</button></div></div><div class="sr-only" aria-live="polite" id="tourLive"></div>`;
+  L.addEventListener('click', e => { e.stopPropagation(); const b = e.target.closest('button'); if (!b) return; if (b.id === 'tourNext') tourGo(1); if (b.id === 'tourBack') tourGo(-1); if (b.id === 'tourSkip') tourEnd('skipped'); });
+  ['pointerdown', 'mousedown', 'touchstart', 'touchend', 'dblclick'].forEach(t => L.addEventListener(t, e => e.stopPropagation(), {passive: true}));
+  (document.fullscreenElement || document.body).appendChild(L);
+}
+const tourVisible = el => { if (!el || !el.isConnected || el.closest('[hidden]')) return false; const r = el.getBoundingClientRect(), cs = getComputedStyle(el); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
+const tourTarget = s => { for (const q of s.el || []) { const el = document.querySelector(q); if (tourVisible(el)) return el; } return null; };
+async function tourStep(i) {
+  if (!TOUR) return; const prev = TOUR.steps[TOUR.i];
+  if (prev && TOUR.entered && prev.leave) { try { await prev.leave(); } catch (e) {} }
+  TOUR.i = i; TOUR.entered = false; TOUR.busy = true; const s = TOUR.steps[i];
+  const L = $('#tourL'); if (L) L.classList.add('tour-wait');
+  try { if (s.enter) await s.enter(); } catch (e) {}
+  if (!TOUR) return; TOUR.entered = true;
+  let el = tourTarget(s);
+  if (el && !s.enter) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 70) { el.scrollIntoView({block: 'center'}); await sleep(320); } }
+  if (!TOUR) return; TOUR.busy = false; if (L) L.classList.remove('tour-wait');
+  const n = TOUR.steps.length;
+  $('#tourN').textContent = `Step ${i + 1} of ${n}`; $('#tourT').textContent = s.title; $('#tourX').textContent = s.text;
+  const miss = !!(s.el && !tourTarget(s)), note = $('#tourNote'); note.hidden = !miss; note.textContent = miss ? 'This part isn’t shown in your current layout or screen size.' : '';
+  $('#tourBack').disabled = i === 0; $('#tourNext').textContent = i === n - 1 ? 'Done' : 'Next';
+  $('#tourLive').textContent = `Step ${i + 1} of ${n}. ${s.title}. ${s.text}`;
+  tourPlace(); const bub = $('#tourL .tour-bub'); if (bub) bub.focus({preventScroll: true});
+}
+function tourPlace() {
+  if (!TOUR || TOUR.busy) return; const L = $('#tourL'); if (!L) return; if (!L.isConnected) (document.fullscreenElement || document.body).appendChild(L);
+  const s = TOUR.steps[TOUR.i], el = tourTarget(s), spot = L.querySelector('.tour-spot'), bub = L.querySelector('.tour-bub');
+  const vw = document.documentElement.clientWidth, vh = innerHeight, bw = Math.min(380, vw - 24);
+  bub.style.width = bw + 'px';
+  const shade = L.querySelector('.tour-shade'); shade.style.clipPath = '';
+  if (!el) { spot.style.cssText = 'left:50%;top:50%;width:0;height:0'; L.classList.add('tour-c'); bub.style.left = (vw - bw) / 2 + 'px'; bub.style.top = Math.max(12, (vh - bub.offsetHeight) / 2) + 'px'; return; }
+  L.classList.remove('tour-c');
+  const r = el.getBoundingClientRect(), p = 6, x = Math.max(4, r.left - p), y = Math.max(4, r.top - p), w = Math.min(vw - 4, r.right + p) - x, h = Math.min(vh - 4, r.bottom + p) - y;
+  spot.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+  shade.style.clipPath = `path(evenodd, "M0 0H${vw}V${vh}H0Z M${x} ${y}h${w}v${h}h${-w}Z")`;   // a dark screen with a hole over the element
+  const bh = bub.offsetHeight, below = vh - (y + h), above = y;
+  let top = below >= bh + 16 ? y + h + 10 : above >= bh + 16 ? y - bh - 10 : below > above ? vh - bh - 12 : 12;
+  top = Math.max(8, Math.min(vh - bh - 8, top));
+  bub.style.top = top + 'px'; bub.style.left = Math.max(12, Math.min(vw - bw - 12, x + w / 2 - bw / 2)) + 'px';
+}
+addEventListener('resize', () => setTimeout(tourPlace, 60)); addEventListener('scroll', () => tourPlace(), {passive: true});
+function tourGo(d) { if (!TOUR || TOUR.busy) return; const j = TOUR.i + d; if (j < 0) return; if (j >= TOUR.steps.length) return tourEnd('done'); tourStep(j); }
+async function tourEnd(how) {
+  if (!TOUR) return; const t = TOUR, s = t.steps[t.i]; TOUR = null;
+  if (s && t.entered && s.leave) { try { await s.leave(); } catch (e) {} }
+  const off = $('#tourOff') && $('#tourOff').checked; const L = $('#tourL'); if (L) L.remove();
+  const st = tourState(); st.seen[t.name] = how; if (off) st.off = true; tourState(st);
+  hideClip(); S.studyOpen = t.snap.studyOpen; S.lecOpen = t.snap.lecOpen;
+  if (t.pres && PRES) endPresent();
+  if (t.moved) { try { history.replaceState(null, '', hrefOf(t.back)); } catch (e) {} await route(); }
+  Object.assign(S, {recent: JSON.parse(t.snap.recent), last: JSON.parse(t.snap.last), lastS: t.snap.lastS, pcomm: t.snap.pcomm});
+  if (!t.moved) { S.wsel = t.snap.wsel; S.mode = t.snap.mode; }
+  render(); TOURQUIET = curPath();
+  if (t.focus && t.focus.isConnected && t.focus.focus) t.focus.focus({preventScroll: true});
+  if (how === 'skipped' && t.name === 'welcome') toast('Tour skipped. Replay it any time from Settings › Help.');
+}
+addEventListener('keydown', e => {
+  if (!TOUR) return; const k = e.key;
+  if (k === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); return tourEnd('skipped'); }
+  if (k === 'ArrowRight' || (k === 'Enter' && !e.target.closest('button,input'))) { e.preventDefault(); e.stopImmediatePropagation(); return tourGo(1); }
+  if (k === 'ArrowLeft') { e.preventDefault(); e.stopImmediatePropagation(); return tourGo(-1); }
+  if (k === 'Tab') { const L = $('#tourL'), f = L ? [...L.querySelectorAll('button:not([disabled]),input')] : []; if (!f.length) return; e.preventDefault(); e.stopImmediatePropagation();
+    const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); return; }
+  if (!e.target.closest('#tourL')) { e.preventDefault(); e.stopImmediatePropagation(); }
+}, true);
+/* when tours start by themselves */
+function tourMayStart() {
+  if (NOTOUR || TOUR || AUD || !CAT) return false;
+  if (document.querySelector('dialog[open]') || ($('#psheet') && !$('#psheet').hidden)) return false;
+  return !/^(audience|present\/)/.test(curPath());
+}
+function welcomeAuto() { if (!tourMayStart() || tourState().seen.welcome) return; startTour('welcome'); }
+let areaT = null;
+function areaAuto() {
+  clearTimeout(areaT); areaT = setTimeout(() => {
+    const st = tourState(); if (!tourMayStart() || st.off || !st.seen.welcome || TOURQUIET === curPath()) return; TOURQUIET = null;
+    const n = PRES ? 'presenter' : PAGE === 'lecture' ? 'planner' : PAGE === 'collections' && !COLCUR ? 'collections' : PAGE === 'root' && rootFrom(ROOTQ) ? 'root' : !PAGE && reading() && S.mode === 'compare' && here().length ? 'compare' : null;
+    if (n && !st.seen[n]) startTour(n);
+  }, 900);
+}
+
 /* ---------- addresses: readable URLs ----------
    /al-kahf/10, /al-kahf/10-16, /al-kahf/10/ibn-kathir, /al-kahf/10/compare/tabari,qurtubi, /al-kahf/10/topics,
    /al-kahf/10/words, /root/k-h-f, /topics, /search/<q>, /lecture/<slug>, /present/<slug>, /sources/<work>, /settings.
@@ -1882,6 +2428,8 @@ function parseRoute(p) {
   if (s0 === 'search') return {page: 'home', search: seg.slice(1).join('/'), q};
   if (s0 === 'root') return {page: 'root', root: seg[1] || '', from: q.get('from') || ''};
   if (s0 === 'shared') return {page: 'shared', id: seg[1] || ''};
+  if (s0 === 'help') return {page: 'help', topic: (seg[1] || '').toLowerCase(), anchor: (seg[2] || '').toLowerCase()};
+  if (s0 === 'tour') return {page: 'tour', name: (seg[1] || 'welcome').toLowerCase()};
   const n = surahN(s0); if (!n) return {page: 'notfound'};
   const r = {page: 'surah', surah: n};
   const m = (seg[1] || '').match(/^(\d{1,3})(?:[-–](\d{1,3}))?$/); if (m) { r.ayah = +m[1]; if (m[2] && +m[2] > +m[1]) r.range = [+m[1], +m[2]]; }
@@ -1907,10 +2455,11 @@ function canon() {
   if (PAGE === 'topics') return 'topics';
   if (PAGE === 'root') return 'root/' + ROOTQ + (ROOTFROM ? '?from=' + ROOTFROM : '');
   if (PAGE === 'shared') return 'shared/' + SHAREDID;
+  if (PAGE === 'help') return 'help' + (HELPQ ? '/' + HELPQ : '');
   if (PAGE === 'notfound') return LASTP || '';
   if (S.surah == null) return '';
   const base = ayP(S.surah, S.range ? S.range.join('-') : S.ayah);
-  if (S.simple) return base;
+  if (S.simple && !PH()) return base;
   const v = S.mode === 'compare' ? 'compare' + (S.cmp.join() !== CMPDEF.join() && S.cmp.length ? '/' + S.cmp.map(wSlug).join(',') : '') : S.mode === 'topics' || S.mode === 'words' ? S.mode : S.wsel ? wSlug(S.taf) : '';
   return base + (v ? '/' + v : '');
 }
@@ -1919,7 +2468,8 @@ function syncURL() {
   try { history[NAVREP ? 'replaceState' : 'pushState'](null, '', hrefOf(p)); } catch (e) {}
   LASTP = p; NAVREP = false;
 }
-function nav(p) { try { history.pushState(null, '', hrefOf(p)); } catch (e) { location.hash = '#/' + p; return; } route(); }
+let NAVN = 0;
+function nav(p) { if (BACKPEND) { NAVQ = p; return; } if (LAYERS.length) { closeSheet(true); clearLayers(); } NAVN++; try { history.pushState(null, '', hrefOf(p)); } catch (e) { location.hash = '#/' + p; return; } route(); if (PH()) window.scrollTo(0, 0); }
 function pageTitle() {
   const T = CAT.site.title, cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   if (PAGE === 'lecture') return `${isInbox(lec()) ? 'Collected' : lec().title} · Lecture planner · ${T}`;
@@ -1928,24 +2478,26 @@ function pageTitle() {
   if (PAGE === 'topics') return 'Topics · ' + T;
   if (PAGE === 'root') return `Root ${ROOTQ} · ${T}`;
   if (PAGE === 'shared') return 'Shared lecture · ' + T;
+  if (PAGE === 'help') { const t = HELPQ && HELP && helpT(HELPQ); return (t ? t.title + ' · ' : '') + 'Help · ' + T; }
   if (PAGE === 'notfound') return 'Page not found · ' + T;
   if (S.surah == null) return T;
   const info = surahInfo(S.surah), w = S.mode === 'read' ? (REG(S.taf) || {}).name : {compare: 'Compare', topics: 'Topics', words: 'Word study'}[S.mode];
   return `${cap(info.name)} ${S.surah}:${S.range ? S.range.join('–') : S.ayah}${w && !S.simple ? ' · ' + w : ''} · ${T}`;
 }
 async function route() {
-  const p = curPath(); if (p === LASTP) return; LASTP = p; NAVREP = true;
+  const p = curPath(); if (p === LASTP) return; const prevP = LASTP; LASTP = p; NAVREP = true;
   if (document.activeElement && document.activeElement.blur && document.activeElement !== document.body) document.activeElement.blur();
   const r = parseRoute(p); OVER = '';
+  if (r.page === 'tour') { const back = prevP != null && !/^tour/.test(prevP) ? prevP : ''; try { history.replaceState(null, '', hrefOf(back)); } catch (e) {} LASTP = null; await route(); setTimeout(() => startTour(TOURS[r.name] ? r.name : 'welcome', {manual: true}), 350); return; }
   if (r.page === 'audience') { AUD ||= {i: 0}; document.body.classList.add('aud'); document.title = 'Slides · ' + CAT.site.title; render(); psend({t: 'hello'}); return; }
   ROUTEBUSY = true; if ($('#findDlg').open && r.search == null) $('#findDlg').close();
   if ($('#setDlg').open && !r.settings) $('#setDlg').close(); ROUTEBUSY = false;
-  PAGE = ['lecture', 'collections', 'sources', 'topics', 'root', 'shared', 'notfound'].includes(r.page) ? r.page : null; LECPAGE = PAGE === 'lecture';
+  PAGE = ['lecture', 'collections', 'sources', 'topics', 'root', 'shared', 'notfound', 'help'].includes(r.page) ? r.page : null; LECPAGE = PAGE === 'lecture';
   if (PAGE) {
     S.lecOpen = false; S.studyOpen = false;
     if (LECPAGE && r.slug) { const i = LEC.list.findIndex(l => !isColl(l) && lslug(l) === r.slug); if (i >= 0) LEC.cur = i; }
     if (PAGE === 'collections') COLCUR = r.slug ? collections().find(l => lslug(l) === r.slug) || null : null;
-    if (PAGE === 'sources') SRCW = r.work; if (PAGE === 'root') { ROOTQ = rootFrom(r.root) ? rootSlug(rootFrom(r.root)) : r.root; ROOTFROM = r.from; } if (PAGE === 'shared') SHAREDID = r.id;
+    if (PAGE === 'sources') SRCW = r.work; if (PAGE === 'root') { ROOTQ = rootFrom(r.root) ? rootSlug(rootFrom(r.root)) : r.root; ROOTFROM = r.from; } if (PAGE === 'shared') SHAREDID = r.id; if (PAGE === 'help') { HELPQ = r.topic; HELPA = r.anchor; }
     render(); if (r.present) present(0); return;
   }
   const over = () => {
@@ -1968,10 +2520,10 @@ async function route() {
     if (S.surah !== r.surah) return;
     S.ayah = Math.min(S.ayah, M.ayat.length); if (S.range) S.range = [S.range[0], Math.min(S.range[1], M.ayat.length)];
   }
-  S.last[S.surah] = S.ayah;
+  S.last[S.surah] = S.ayah; S.lastS = S.surah; S.recent = [[S.surah, S.ayah], ...(S.recent || []).filter(x => x[0] !== S.surah)].slice(0, 6);
   render();
 }
-const go = (n, keep) => { if (!M || n < 1 || n > M.ayat.length) return; S.hadPages = 1; S.refPage = 1; $('#pop').hidden = true; S.ayah = n; if (!keep) S.range = null; S.last[S.surah] = n; render(); };
+const go = (n, keep) => { if (!M || n < 1 || n > M.ayat.length) return; S.hadPages = 1; S.refPage = 1; $('#pop').hidden = true; S.ayah = n; if (!keep) S.range = null; S.last[S.surah] = n; if (S.recent && S.recent[0] && S.recent[0][0] === S.surah) S.recent[0][1] = n; render(); };
 document.addEventListener('click', e => {   // in-site links: no page reload, and a URL in the history
   const a = e.target.closest('a[href]'); if (!a || a.target || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
   const h = a.getAttribute('href'); let p = null;
@@ -2051,10 +2603,10 @@ document.addEventListener('click', e => {
     if (PRES) { const ci = PRES.slides[PRES.i].ci; PRES.slides = buildSlides(); const j = PRES.slides.findIndex(s => s.ci === ci); PRES.i = j >= 0 ? j : Math.min(PRES.i, PRES.slides.length - 1); drawPres(); }
     const d = b.closest('details'); render(); if (d && LECPAGE) { const n = $('#view .sopts'); if (n) n.open = true; } return; }
   if (b.dataset.ss !== undefined && PRES) { const c = lec().clips[PRES.slides[PRES.i].ci]; if (c) { c.sshow = b.dataset.ss; saveLec(); const ci = PRES.slides[PRES.i].ci; PRES.slides = buildSlides(); PRES.i = Math.max(0, PRES.slides.findIndex(s => s.ci === ci)); drawPres(); render(); } return; }
-  if (b.id === 'lecPptx') { b.closest('details').open = false; return exportPptx(); }
-  if (b.id === 'lecSPdf') { b.closest('details').open = false; return printSlides(); }
+  if (b.id === 'lecPptx') { const d = b.closest('details'); if (d) d.open = false; return exportPptx(); }
+  if (b.id === 'lecSPdf') { const d = b.closest('details'); if (d) d.open = false; return printSlides(); }
   if (b.id === 'notesCopy') { copyText(allNotesText()).then(ok => toast(ok ? 'All notes copied' : 'Copy failed: your browser blocked it')); return; }
-  if (b.id === 'findBtn') { const d = $('#findDlg'); d.innerHTML = findPanel(); d.showModal(); $('#findQ').focus(); return; }
+  if (b.id === 'findBtn' || b.id === 'pFind') { const d = $('#findDlg'); d.innerHTML = findPanel(); d.showModal(); $('#findQ').focus(); return; }
   if (b.id === 'fMore') { showMore(); return; }
   if (b.dataset.o === 'fscope') { FIND.scope = b.dataset.v; return drawFind(); }
   if (b.dataset.fr) { const r = FIND.res[+b.dataset.fr]; $('#findDlg').close(); OVER = ''; S.flash = {t: r.t, k: r.k}; return nav(ayP(r.s, r.ayat[0]) + '/' + wSlug(r.t)); }
@@ -2080,8 +2632,8 @@ document.addEventListener('click', e => {
   if (b.id === 'prev') return go(S.ayah - 1);
   if (b.id === 'next') return go(S.ayah + 1);
   const seg = b.closest('.seg');
-  if (seg && b.dataset.v) { if (seg.id === 'size') S.fs = Math.min(1.5, Math.max(.8, +(S.fs + (+b.dataset.v) * .1).toFixed(2))); else S[seg.id] = b.dataset.v; return render(); }
-  if (b.dataset.t) { S.taf = b.dataset.t; render(); window.scrollTo({top: $('main').offsetTop - 60}); return; }
+  if (seg && b.dataset.v) { if (PH() && seg.id === 'mode') S.wsel = true; if (seg.id === 'size') S.fs = Math.min(1.5, Math.max(.8, +(S.fs + (+b.dataset.v) * .1).toFixed(2))); else S[seg.id] = b.dataset.v; return render(); }
+  if (b.dataset.t) { S.taf = b.dataset.t; render(); window.scrollTo({top: PH() ? 0 : $('main').offsetTop - 60}); return; }
   if (b.dataset.c) { const k = b.dataset.c; S.cmp = S.cmp.includes(k) ? S.cmp.filter(x => x !== k) : [...S.cmp, k]; return render(); }
   if (b.dataset.fix) {
     const t = REG(b.dataset.fix), s = secFor(TAF[`${M.n}/${t.key}`], S.ayah);
@@ -2184,7 +2736,7 @@ function notice(force) {
   try { if (!force && localStorage.getItem(k) === v) return; } catch (e) {}
   const d = document.createElement('dialog'); d.className = 'firstv'; d.setAttribute('aria-labelledby', 'fvT');
   d.innerHTML = `<h2 id="fvT">${esc(F.title)}</h2><p>${esc(F.lead)}</p><ul>${F.items.map(([b, t]) => `<li><b>${esc(b)}</b> ${esc(t)}</li>`).join('')}</ul><p class="ack">${esc(F.ack)}</p><form method="dialog"><button class="btn">${esc(F.button)}</button></form>`;
-  d.addEventListener('close', () => { try { localStorage.setItem(k, v); } catch (e) {} d.remove(); });
+  d.addEventListener('close', () => { try { localStorage.setItem(k, v); } catch (e) {} d.remove(); setTimeout(() => { welcomeAuto(); areaAuto(); }, 500); });
   d.addEventListener('cancel', e => { if (!force) e.preventDefault(); });
   document.body.appendChild(d); d.showModal();
 }
@@ -2199,7 +2751,7 @@ document.addEventListener('change', e => {
 });
 getJSON('data/catalog.json').then(c => {
   CAT = c;
-  $('#foot').innerHTML = (c.site.notice ? `<p class="fnotice">${esc(c.site.notice)}</p>` : '') + (c.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('') + `<p><button class="lnk" data-notice="1">Scope and limitations</button> · <button class="lnk" id="srcBtn">Sources and licences</button></p>`;
+  $('#foot').innerHTML = (c.site.notice ? `<p class="fnotice">${esc(c.site.notice)}</p>` : '') + (c.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('') + `<p><button class="lnk" id="footHelp">Help</button> · <button class="lnk" data-notice="1">Scope and limitations</button> · <button class="lnk" id="srcBtn">Sources and licences</button></p>`;
   $('#strip').innerHTML = `<span>Academic research aid · Tafsir English is AI-assisted and unverified · Not a source of religious rulings</span><button class="lnk" data-notice="1">Details</button>`;
   if (!/^audience/.test(curPath())) { notice(); SYNC.ready = SYNC.start(); swStart(); }
   if (!curPath()) {                          // open straight into the only surah, or the last one read
@@ -2207,6 +2759,6 @@ getJSON('data/catalog.json').then(c => {
     const n = S.surah && av.find(s => s.n === S.surah) ? S.surah : av.length === 1 ? av[0].n : null;
     if (n) { history.replaceState(null, '', hrefOf(ayP(n, S.last[n] || 1))); }
   }
-  route();
+  route(); setTimeout(welcomeAuto, 1600);
 }).catch(() => { $('#view').innerHTML = '<p class="loading">The site data could not be loaded. Reload the page to try again.</p>'; });
 }

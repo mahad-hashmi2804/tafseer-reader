@@ -13,6 +13,7 @@ import hashlib, json, os, re, shutil, sys
 from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from search_index import build_index
+from help_md import build_help
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, 'config')
@@ -412,6 +413,8 @@ def build(write=True):
     out_files['data/refs.json'] = SH.ref_file()
     out_files.update(build_index([(v['surah'], v['key'], v['secs']) for k, v in out_files.items() if re.match(r'data/\d{3}/(?!meta)', k)]))
     out_files['data/catalog.json'] = catalog
+    hp = build_help(os.path.join(ROOT, 'content', 'help'), err)   # the user manual: one file, loaded only when it is opened
+    if hp: out_files['data/help.json'] = hp
     build_roots(out_files)
     nx = build_xref(out_files)
     for name in list(out_files):   # cross-references ride inside each surah's meta.json (fewer files to serve)
