@@ -33,6 +33,12 @@ Short explanations of the Arabic and technical words used on this site.
 | **QAC** | The Quranic Arabic Corpus, which gives the grammar, lemmas and roots of every word. |
 | **QUL** | The Quranic Universal Library (Tarteel), the source of the word-by-word data and several datasets. |
 | **Lane** | Edward William Lane's *An Arabic-English Lexicon* (1863–93), a classical dictionary built from the Arabic lexicons. |
+| **Maqāyīs** | *Maqāyīs al-Lugha* by Ibn Fāris (d. 395/1004): short entries giving the core meaning(s) of each root. |
+| **Mufradāt** | *al-Mufradāt fī Gharīb al-Qurʾān* by al-Rāghib al-Iṣfahānī (d. c. 502/1108): a lexicon of the Qurʾan's vocabulary. |
+| **ʿUmda** | *ʿUmdat al-Ḥuffāẓ* by al-Samīn al-Ḥalabī (d. 756/1355): a fuller Qurʾanic lexicon, with readings and grammar. |
+| **Lisān** | *Lisān al-ʿArab* by Ibn Manẓūr (d. 711/1311): the great classical dictionary. |
+| **Tāj** | *Tāj al-ʿArūs* by al-Zabīdī (d. 1205/1790): the largest classical dictionary, a commentary on the *Qāmūs*. |
+| **OpenITI** | The Open Islamicate Texts Initiative, the source of the Arabic lexicon texts (CC BY-NC-SA 4.0). |
 | **Structurally checked** | The level of most of the site's English: automatic checks passed, meaning not yet checked by a person. See [Getting started](/help/getting-started). |
 | **Passage** | One sentence-sized piece of a tafsir, as shown on a row. Collections, lectures, notes and reports all point at passages. |
 | **Collection** | A list of passages you gathered by theme. |

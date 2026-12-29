@@ -443,6 +443,7 @@ function workRecord(k, full) {
 function sourcesPage() {
   if (!sources2()) return loading('the sources');
   const legend = `<section class="slegend"><h3>What the labels on the English mean</h3><dl>${STORD.map(s => `<div><dt><span class="trl st-${s}">${esc(STLAB[s])}</span></dt><dd>${esc({ai: 'Machine translation that has not been checked at all.', checked: 'Machine translation that passed automatic structural checks: every Arabic sentence has an English line, numbers, names and quoted ayat line up. Its meaning has not been checked by a person.', sampled: 'A person has checked a sample of passages from this tafsir against the Arabic.', reviewed: 'A qualified person has checked this passage against the Arabic.', revised: 'A person has checked this passage and corrected the English.'}[s])}</dd></div>`).join('')}</dl><p class="sub">All current English is at “structurally checked” unless a passage says otherwise. A reviewer's record (content/surahs/NNN/review.json) raises the level passage by passage.</p></section>`;
+  if (SRCW && LEXSRC.includes(SRCW)) return lexSourcePage(SRCW);
   if (SRCW) {
     const t = REG(SRCW); if (!t) return `<div class="xpage"><p><a href="${hrefOf('sources')}">← All sources</a></p><div class="empty">No tafsir by that name. </div></div>`;
     const w = (SRC.works || {})[t.key] || {}, cov = (w.coverage || []).map(n => `<a href="${hrefOf(surP(n) + '/1/' + wSlug(t.key))}">${n}. ${esc(sName(n))}</a>`).join('');
@@ -451,7 +452,34 @@ function sourcesPage() {
   }
   return `<div class="xpage"><h1>Sources</h1><p class="sub">Where each text comes from, what edition it follows when that is known, and how far its English has been checked. Unknown fields are marked “unknown” rather than guessed.</p>
     <div class="slist">${CAT.tafsirs.map(t => `<section class="scard"><h2><a href="${hrefOf('sources/' + wSlug(t.key))}">${esc(t.name)}</a> <span class="arname">${esc(t.ar)}</span></h2>${workRecord(t.key)}</section>`).join('')}</div>${legend}
+    ${lexSourcesList()}
     <p><button class="lnk" id="srcBtn">Licences of the other data (translations, word by word, morphology)</button></p></div>`;
+}
+/* the classical lexicons on the Sources page */
+function lexRecord(key, full) {
+  const m = lexM(key), I = LX.idx || {}, o = I.openiti || {}, row = (l, v) => `<div><dt>${l}</dt><dd>${v}</dd></div>`, n = key === 'lane' ? 0 : m.n;
+  return `<dl class="srec">${row('Title', `<span lang="ar" dir="rtl">${esc(m.title_ar)}</span> · <i>${esc(m.title_tr)}</i> (${esc(m.title_en)})`)}${row('Author', `${esc(m.author)} (${esc(m.died)})`)}
+    ${row('Best for', esc((m.tags || []).join(' · ')))}${row('Print edition', esc(m.edition || ''))}
+    ${row('Digital text used', key === 'lane' ? `${esc(m.digital || '')} · <a href="${esc(m.digital_url || '')}" target="_blank" rel="noopener">${esc((m.digital_url || '').replace(/^https?:\/\//, ''))} ↗</a>` : `OpenITI (KITAB project)${m.source ? ` · <a href="${esc(m.source)}" target="_blank" rel="noopener">the file used ↗</a>` : ''}`)}
+    ${row('Licence', key === 'lane' ? esc(m.licence || '') : `<a href="${esc(o.licence_url || '')}" target="_blank" rel="noopener">${esc(o.licence || '')}</a>: attribution, no commercial use, share-alike`)}
+    ${row('Volume and page numbers', key === 'lane' ? 'Page numbers only; the part number is not in the digital text.' : 'Yes, from the page markers of the digital text, for every entry.')}
+    ${n ? row('Coverage', `${n.toLocaleString()} of the Qurʾan’s roots have an entry (Quranic roots only are included)`) : ''}
+    ${row('English', key === 'lane' ? 'Written in English' : (I.en || {})[key] ? `${(I.en[key] || []).length} root${(I.en[key] || []).length === 1 ? '' : 's'} so far (AI translation, labelled on each entry)` : 'Not yet: the Arabic is shown with a note')}</dl>`;
+}
+function lexSourcesList() {
+  if (!lexIdx()) return '';
+  return `<h2 class="lxsrch">Classical lexicons <small>on root pages</small></h2><p class="sub">${esc((LX.idx.openiti || {}).note || '')} Translations of these texts on this site are shared under the same licence, CC BY-NC-SA 4.0.</p>
+    <div class="slist">${LEXSRC.map(k => `<section class="scard"><h2><a href="${hrefOf('sources/' + k)}">${esc(lexM(k).title_tr)}</a> <span class="arname">${esc(lexM(k).title_ar)}</span></h2><p class="lxtip">${esc(lexM(k).tip)}</p>${lexRecord(k)}</section>`).join('')}</div>`;
+}
+function lexSourcePage(key) {
+  if (!lexIdx()) return loading('the sources');
+  const m = lexM(key), o = LX.idx.openiti || {};
+  return `<div class="xpage"><p><a href="${hrefOf('sources')}">← All sources</a></p><h1>${esc(m.title_tr)} <span class="arname">${esc(m.title_ar)}</span></h1>
+    <p class="lxtags">${(m.tags || []).map((t, i) => `<span class="lxtag${i === 0 ? ' t0' : ''}">${esc(t)}</span>`).join('')}</p>
+    ${(m.about || []).map(p => `<p class="lxabout">${esc(p)}</p>`).join('')}${lexRecord(key, true)}
+    ${key === 'lane' ? '' : `<h3>How to cite</h3><p class="sub">Each entry gives its volume and page in the printed edition named above, for example:</p><p class="lcite">${esc((m.citation || '').replace('{vol}', '1').replace('{pages}', 'p. 100'))}</p>
+    <h3>Licence</h3><p>${esc(o.note || '')} Cite the OpenITI release (${esc(o.cite || '')}) as well as the printed edition. Translations of these texts on this site are shared under the same licence, <a href="${esc(o.licence_url || '')}" target="_blank" rel="noopener">${esc(o.licence || '')}</a>.</p>`}
+    <h3>Where it helps</h3><p>${esc(m.tip)} <a href="${hrefOf('help/roots-and-lexicon')}">Choosing a lexicon</a></p></div>`;
 }
 /* ---------- other pages: topics index, word study, passages, not found ---------- */
 function topicsPage() {
@@ -664,7 +692,7 @@ function sharedPage() {
   const x = loadShared(SHAREDID); if (x.loading) return loading('the shared lecture'); if (x.err) return `<div class="xpage"><h1>Shared lecture</h1><div class="empty">${esc(x.err)}</div></div>`;
   const d = x.row.data || {}, cs = (d.clips || []).filter(c => c.kind !== 'space');
   const item = c => { if (c.kind === 'text') return `<li class="clip tx${c.sec ? ' tsec' : ''}">${c.title ? `<h3>${esc(c.title)}</h3>` : ''}${c.body ? `<p>${esc(c.body).replace(/\n/g, '<br>')}</p>` : ''}</li>`;
-    const t = REG(c.t), head = c.kind === 'ayah' ? `${esc(sName(c.s))} ${c.s}:${c.a}` : `${esc(c.kind === 'study' ? c.label || '' : t ? t.name : '')} · ${esc(sName(c.s))} ${c.s}:${c.a}`;
+    const t = REG(c.t), head = c.kind === 'lex' ? esc(lexLab(c)) : c.kind === 'ayah' ? `${esc(sName(c.s))} ${c.s}:${c.a}` : `${esc(c.kind === 'study' ? c.label || '' : t ? t.name : '')} · ${esc(sName(c.s))} ${c.s}:${c.a}`;
     return `<li class="clip${c.kind === 'ayah' ? ' ay' : ''}"><div class="ch">${clipPath(c) ? `<a href="${esc(hrefOf(clipPath(c)))}">${head}</a>` : head}</div>${cAr(c) ? `<p class="car${c.kind === 'ayah' ? '' : ' sm'}">${esc(cAr(c))}</p>` : ''}${cEn(c) ? `<p class="cen">${esc(cEn(c))}</p>` : ''}${c.note ? `<p class="pmy2">${esc(c.note)}</p>` : ''}</li>`; };
   return `<div class="xpage shared"><p class="sub">Shared lecture · read-only · ${new Date(x.row.created_at).toLocaleDateString()}</p><h1>${esc(d.title || x.row.title)}</h1>
     <div class="lacts"><button class="tool2" id="shCopy">Copy to my lectures</button></div><ol class="clips ro">${cs.map(item).join('')}</ol><p class="srcnote">Tafsir English on this site is AI-assisted. Passages link to the full text.</p></div>`;
@@ -746,7 +774,7 @@ function rootFrom(q) {
 }
 const RT = {idx: null, sh: {}}, LN = {idx: null, sh: {}};
 function rootsIdx() { if (RT.idx) return RT.idx; RT.p ||= getJSON('data/roots/index.json').then(d => { RT.idx = d; render(); }).catch(() => { RT.idx = {roots: {}, shards: 64}; }); return null; }
-function laneIdx() { if (LN.idx) return LN.idx; LN.p ||= getJSON('data/lane/index.json').then(d => { LN.idx = d; render(); }).catch(() => { LN.idx = {roots: {}}; render(); }); return null; }
+function laneIdx() { if (LN.idx) return LN.idx; LN.p ||= getJSON('data/lane/index.json').then(d => { LN.idx = d; render(); lexPopFix(); }).catch(() => { LN.idx = {roots: {}}; render(); }); return null; }
 function shard(T, url, h) { if (T.sh[h] !== undefined) return T.sh[h]; T.sh[h] = null; getJSON(url).then(d => { T.sh[h] = d; render(); }).catch(() => { T.sh[h] = {}; render(); }); return null; }
 const LATER = ['ك', 'ل', 'م', 'ن', 'ه', 'و', 'ي'];
 function laneBlock(k) {
@@ -758,7 +786,8 @@ function laneBlock(k) {
   const pages = [...new Set(recs.flatMap(r => r.pages))].sort((a, b) => a - b);
   const thin = LATER.includes(k[0]) ? `<p class="sub">Lane died before reaching this part of the alphabet. The entries from ك onward were completed from his notes by Stanley Lane-Poole and are much briefer; many roots only say “See Supplement”.</p>` : '';
   const jump = laneJump(recs);
-  const body = recs.map((r, ri) => r.e.length ? `<div class="lroot"><p class="lrh"><span lang="ar" dir="rtl">${esc(r.r)}</span></p>${(all ? r.e : r.e.slice(0, 5)).map((x, j) => `<div class="lent" id="ln-${ri}-${j}">${x.k ? `<span class="lk" lang="ar" dir="rtl">${esc(x.k)}</span> ` : ''}${fix(x.h)}${x.p ? `<span class="lpg">p. ${esc(x.p)}</span>` : ''}</div>`).join('')}${!all && r.e.length > 5 ? `<button class="lnk" data-laneall="${esc(k)}">Show all ${r.e.length} entries</button>` : ''}</div>` : `<p>Lane: <i>${esc(r.see || 'no entry')}</i></p>`).join('');
+  const lsel = (ri, j) => LXSEL && LXSEL.id === `lane:${k}:${ri}` && j >= LXSEL.a && j <= LXSEL.b ? ' on' : '';
+  const body = recs.map((r, ri) => r.e.length ? `<div class="lroot"><p class="lrh"><span lang="ar" dir="rtl">${esc(r.r)}</span></p>${(all ? r.e : r.e.slice(0, 5)).map((x, j) => `<div class="lent${lsel(ri, j)}" id="ln-${ri}-${j}" data-lxp="lane:${k}:${ri}:${j}">${x.k ? `<span class="lk" lang="ar" dir="rtl">${esc(x.k)}</span> ` : ''}${fix(x.h)}${x.p ? `<span class="lpg">p. ${esc(x.p)}</span>` : ''}</div>`).join('')}${!all && r.e.length > 5 ? `<button class="lnk" data-laneall="${esc(k)}">Show all ${r.e.length} entries</button>` : ''}${PAGE === 'root' ? laneAct(k, ri, r) : ''}</div>` : `<p>Lane: <i>${esc(r.see || 'no entry')}</i></p>`).join('');
   return `${thin}${jump}${body}<p class="lcite">Lane, <i>An Arabic-English Lexicon</i> (London: Williams and Norgate, 1863–93)${pages.length ? `, ${pages.length > 1 ? 'pp. ' + pages[0] + '–' + pages[pages.length - 1] : 'p. ' + pages[0]}` : ''}. The part number is not given in the digital text. ${esc(I.credit || '')}</p>`;
 }
 function rootPage() {
@@ -780,15 +809,13 @@ function rootPage() {
     } }
   const ctx = (ROOTFROM || '').match(/^(\d+):(\d+)$/), cm = ctx && meta2(+ctx[1]);
   const lang = ctx && cm ? ['kashshaf', 'ibnashur', 'darwish'].filter(t => REG(t) && cm.index[t] && cm.index[t].secs.some(x => x.includes(+ctx[2]))) : [];
-  const SLOTS = [['Maqāyīs al-Lugha', 'Ibn Fāris (d. 395/1004)'], ['al-Mufradāt fī Gharīb al-Qurʾān', 'al-Rāghib al-Iṣfahānī'], ['Lisān al-ʿArab', 'Ibn Manẓūr (d. 711/1311)'], ['Tāj al-ʿArūs', 'al-Zabīdī (d. 1205/1790)'], ['ʿUmdat al-Ḥuffāẓ', 'al-Samīn al-Ḥalabī (d. 756/1355)']];
-  const tab = ROOTTAB === 'lexicon' ? 'lexicon' : 'occurrences', le = laneIdx(), lhas = le && (le.roots || {})[k];
+  const tab = ROOTTAB === 'lexicon' ? 'lexicon' : 'occurrences', lnames = lexNames(k, 6), lh = lexHave(k);
   const head = `<div class="rthead"><h1><span class="rtl0">Root</span> <span lang="ar" dir="rtl" class="rta">${esc([...disp].join(' '))}</span> <small>${esc(rootSlug(k))}</small></h1>
-    <p class="rmeta">${ix ? `<b>${ix[0]}</b> word${ix[0] === 1 ? '' : 's'} in the Qurʾan` : I ? 'Not in the Qurʾan' : 'Counting…'} · Lexicons: ${!le || lhas ? 'Lane’s Lexicon' : 'Lane’s Lexicon has no entry under this spelling'}; ${SLOTS.length} more to come</p></div>`;
-  const tabs = rootTabsBar(tab);
+    <p class="rmeta">${ix ? `<b>${ix[0]}</b> word${ix[0] === 1 ? '' : 's'} in the Qurʾan` : I ? 'Not in the Qurʾan' : 'Counting…'} · Lexicons: ${!lh ? 'checking…' : lh.length ? `${esc(lnames)} <small>(${lh.length} of 6)</small>` : 'no entry under this spelling'}</p></div>`;
+  const tabs = rootTabsBar(tab, tab === 'lexicon' ? lexSwitch(k) : '');   // the lexicon switcher rides in the sticky tab bar
   const occP = `<section class="rsec" id="rootOcc" role="tabpanel" aria-labelledby="rtab-occ" tabindex="-1"><h2>Where it occurs in the Qurʾan${ix ? ` <small>${ix[0]} words</small>` : ''}</h2>${occ}<p class="srcnote">Occurrences from the Quranic Arabic Corpus (morphology, GNU GPL). Translation: Saheeh International. This is data, not interpretation.</p></section>`;
   const lexP = `<section class="rsec" id="rootLex" role="tabpanel" aria-labelledby="rtab-lex" tabindex="-1"><h2>Meaning in the classical lexicons</h2><p class="sub">Only what the lexicographers wrote, with their references. Nothing here is generated.</p>
-      <h3>Lane, An Arabic-English Lexicon</h3><div class="lane">${laneBlock(k)}</div>
-      ${SLOTS.map(([t, a]) => `<h3>${esc(t)} <small>${esc(a)}</small></h3><p class="slot">Not added yet.</p>`).join('')}</section>`;
+      ${lexPanel(k)}</section>`;
   rootRemember(ROOTQ, tab);
   return `<div class="xpage rootp">${head}
     ${lang.length ? `<p class="rctx">The language of ${esc(sName(+ctx[1]))} ${ctx[1]}:${ctx[2]} is discussed in ${lang.map(t => `<a href="${hrefOf(ayP(+ctx[1], +ctx[2]) + '/' + wSlug(t))}">${esc(REG(t).name)}</a>`).join(', ')}.</p>` : ''}
@@ -798,7 +825,7 @@ const rootHref = (slug, from) => hrefOf('root/' + slug + ((S.rootTab || {})[slug
 let ROOTTAB = '';
 /* root page tabs: Occurrences | Meaning & lexicons, each with its own address (/root/k-h-f/occurrences, /root/k-h-f/lexicon) */
 const RTABS = [['occ', 'occurrences', 'Occurrences in the Qurʾan'], ['lex', 'lexicon', 'Meaning & lexicons']];
-const rootTabsBar = tab => `<div class="rtabs" id="rootTabs"><div class="seg" role="tablist" aria-label="Root views">${RTABS.map(([id, t, l]) => `<button type="button" role="tab" class="rtab" id="rtab-${id}" data-rtab="${id}" aria-controls="${id === 'lex' ? 'rootLex' : 'rootOcc'}" aria-selected="${t === tab}" tabindex="${t === tab ? 0 : -1}">${l.replace(' in the Qurʾan', '<span class="rtlong"> in the Qurʾan</span>')}</button>`).join('')}</div></div>`;
+const rootTabsBar = (tab, extra = '') => `<div class="rtabs${extra ? ' wlx' : ''}" id="rootTabs"><div class="seg" role="tablist" aria-label="Root views">${RTABS.map(([id, t, l]) => `<button type="button" role="tab" class="rtab" id="rtab-${id}" data-rtab="${id}" aria-controls="${id === 'lex' ? 'rootLex' : 'rootOcc'}" aria-selected="${t === tab}" tabindex="${t === tab ? 0 : -1}">${l.replace(' in the Qurʾan', '<span class="rtlong"> in the Qurʾan</span>')}</button>`).join('')}</div>${extra}</div>`;
 function rootRemember(slug, tab) {   // only the lexicon choice is kept, per root, in the saved settings (localStorage)
   if (!slug) return; const o = S.rootTab && typeof S.rootTab === 'object' ? S.rootTab : (S.rootTab = {}), was = o[slug];
   if (tab === 'lexicon') { delete o[slug]; o[slug] = 'lexicon'; const ks = Object.keys(o); ks.slice(0, Math.max(0, ks.length - 200)).forEach(x => delete o[x]); } else delete o[slug];
@@ -825,7 +852,7 @@ function laneJump(recs) {   // a "Jump to" list for long entries: Lane's verb fo
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('#rootTabs [data-rtab]'); if (b) { e.preventDefault(); rootTabGo(b.dataset.rtab); } });
 document.addEventListener('keydown', e => { const b = e.target.closest && e.target.closest('#rootTabs [data-rtab]'); if (!b || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
   e.preventDefault(); const i = RTABS.findIndex(x => x[0] === b.dataset.rtab), n = e.key === 'Home' ? 0 : e.key === 'End' ? RTABS.length - 1 : (i + (e.key === 'ArrowRight' ? 1 : -1) + RTABS.length) % RTABS.length; rootTabGo(RTABS[n][0], true); });
-let ROOTFROM = '';
+let ROOTFROM = '', ROOTLX = '';
 document.addEventListener('toggle', e => { const d = e.target.closest && e.target.closest('[data-rs]'); if (!d) return; const n = +d.dataset.rs, o = S.rootOpen ||= []; if (d.open && !o.includes(n)) { o.push(n); render(); } else if (!d.open && o.includes(n)) o.splice(o.indexOf(n), 1); }, true);
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
@@ -837,10 +864,239 @@ document.addEventListener('click', e => {
   if (b.id === 'simpleOff') { S.simple = false; toast('Full reading mode. Turn Simple back on in Settings.'); return render(); }
 }, true);
 
+/* ---------- the classical Arabic lexicons beside Lane: Maqāyīs, al-Mufradāt, ʿUmdat al-Ḥuffāẓ, Lisān al-ʿArab, Tāj al-ʿArūs ----------
+   data/lex/index.json says which lexicon has which root (word counts; negative = only text borrowed from another root) and
+   describes each lexicon; data/lex/<key>/<hex>.json holds one root's entries as paragraphs of simple HTML (built by
+   tools/lexicon_build.py), with volume/page, a jump list for long entries and, when there is one, a parallel English text.
+   A saved or collected passage is a reference {kind: 'lex', ref: {lx, r, e, p0, p1}}, read from these files like any other. */
+const LX = {idx: null, p: null, sh: {}}, LXOPEN = new Set();
+let LXSEL = null, LXGO = null;   // chosen paragraphs {id, a, b, anchor}; the lexicon last jumped to {key, t}
+const LXK = ['maqayis', 'mufradat', 'umda', 'lisan', 'taj'];
+const lxHex = r => [...r].map(c => c.codePointAt(0).toString(16).padStart(3, '0')).join('');
+function lexIdx() {
+  if (LX.idx) return LX.idx;
+  LX.p ||= getJSON('data/lex/index.json').then(d => { LX.idx = d; render(); lexPopFix(); }).catch(() => { LX.idx = {roots: {}, lex: {}, keys: [], order: [], guide: []}; render(); });
+  return null;
+}
+function lexShard(key, r) { const id = key + ':' + r; if (LX.sh[id] !== undefined) return LX.sh[id]; LX.sh[id] = null; getJSON(`data/lex/${key}/${lxHex(r)}.json`).then(d => { LX.sh[id] = d; render(); }).catch(() => { LX.sh[id] = false; render(); }); return null; }
+const lexW = (I, key, r) => { const row = (I.roots || {})[r], i = (I.keys || LXK).indexOf(key); return row && i >= 0 ? row[i] : 0; };
+const lexM = key => (((LX.idx || lexIdx()) || {}).lex || {})[key] || {short: key, title_tr: key, tags: [], citation: ''};
+function lexHave(k) {   // the lexicons with an entry for root k, in card order; null while the indexes load
+  const I = lexIdx(), le = laneIdx(); if (!I || !le) return null;
+  return (I.order || ['lane', ...LXK]).filter(x => x === 'lane' ? !!(le.roots || {})[k] : lexW(I, x, k) !== 0);
+}
+function lexNames(k, max = 3) { const h = lexHave(k); if (!h || !h.length) return ''; const n = h.map(x => x === 'lane' ? 'Lane' : lexM(x).short); return n.slice(0, max).join(', ') + (n.length > max ? ` +${n.length - max}` : ''); }
+function lexPopFix() {   // the word pop-up was drawn before the index arrived: add the lexicon names to its root link
+  const a = document.querySelector('#pop:not([hidden]) .prl[data-root]'); if (!a || a.querySelector('.prlx')) return;
+  const n = lexNames(a.dataset.root); if (n) a.insertAdjacentHTML('beforeend', `<span class="prlx">${esc(n)}</span>`);
+}
+const lxPages = e => e.p === e.pe && e.v === e.ve ? `p. ${e.p}` : e.v === e.ve ? `pp. ${e.p}–${e.pe}` : `p. ${e.p} – vol. ${e.ve}, p. ${e.pe}`;
+const lxCite = (key, e) => (lexM(key).citation || '').replace('{vol}', e.v).replace('{pages}', lxPages(e));
+const lxVolPage = (key, e) => (lexM(key).single_volume ? '' : `vol. ${e.v}, `) + lxPages(e);
+const lxPlain = h => h.replace(/<\/span><span class="hm">/g, ' … ').replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+const lxTime = w => { w = Math.abs(w); const m = Math.round(w / 100); return `≈ ${w.toLocaleString()} word${w === 1 ? '' : 's'} · ${m < 1 ? 'under a minute' : `about ${m} min`} to read`; };
+const rootDisp = r => [...r].join(' ');
+const LXPREV = 1400;   // characters shown before “Show the whole entry”
+function lxPrevN(e) { let n = 0, c = 0; for (const [, h] of e.P) { n++; c += h.length; if (c >= LXPREV) break; } return n; }
+const lxLong = e => e.P.reduce((c, [, h]) => c + h.length, 0) > LXPREV * 1.25;
+function lxRange(key, r, ei, e) {   // what Copy, Save and Add take: the chosen paragraphs, else a short entry whole, else its opening
+  const id = `${key}:${r}:${ei}`;
+  if (LXSEL && LXSEL.id === id) return [LXSEL.a, LXSEL.b];
+  if (e.n <= 3000) return [0, e.P.length - 1];
+  return [0, lxPrevN(e) - 1];
+}
+/* Lane as a lexicon passage: entry = one of Lane's root records, paragraphs = his entries (headword + text) */
+function laneRecs(k) { const le = laneIdx(); if (!le) return null; const e = (le.roots || {})[k]; if (!e) return false; const d = shard(LN, `data/lane/s/${e[0]}.json`, e[0]); return d === null ? null : (d && d[k]) || false; }
+const laneTxt = x => { const h = x.h.replace(/<[^>]+>/g, ''); return ((x.k && !h.slice(0, 60).includes(x.k) ? x.k + ' ' : '') + h).replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim(); };
+function laneCite(rec, a, b) {
+  const ps = [...new Set(rec.e.slice(a, b + 1).map(x => +x.p).filter(Boolean))].sort((x, y) => x - y);
+  return `Lane, An Arabic-English Lexicon (London: Williams and Norgate, 1863–93)${ps.length ? `, ${ps.length > 1 ? `pp. ${ps[0]}–${ps[ps.length - 1]}` : `p. ${ps[0]}`}` : ''}.`;
+}
+function laneClip(k, ri) {
+  const recs = laneRecs(k), rec = recs && recs[ri]; if (!rec || !rec.e.length) return null;
+  const id = `lane:${k}:${ri}`, n = rec.e.length, size = rec.e.reduce((t, x) => t + x.h.length, 0);
+  const [p0, p1] = LXSEL && LXSEL.id === id ? [LXSEL.a, LXSEL.b] : size <= 3000 || S.laneAll === k ? [0, n - 1] : [0, Math.min(n, 5) - 1];
+  const c = {kind: 'lex', lx: 'lane', r: k, lab: 'Lane', cite: laneCite(rec, p0, p1), ref: {lx: 'lane', r: k, e: ri, p0, p1}};
+  return newRefClip(c, srcOf(c) || {ar: '', en: ''});
+}
+function laneAct(k, ri, rec) {
+  const id = `lane:${k}:${ri}`, sel = LXSEL && LXSEL.id === id ? LXSEL : null, n = rec.e.length, size = rec.e.reduce((t, x) => t + x.h.length, 0), part = !(size <= 3000 || S.laneAll === k) && n > 5;
+  const used = usedIn(`lex:lane:${k}:${ri}`);
+  return `<div class="lxact"><button class="tool2 q sm" data-lxa="copy" data-lxid="${id}">Copy with citation</button><span class="cbgrp"><button class="tool2 q sm" data-lxa="save" data-lxid="${id}">Save</button><button class="tool2 q sm" data-lxa="colpick" data-lxid="${id}" aria-label="Choose a collection" title="Choose a collection">▾</button></span><button class="tool2 q sm" data-lxa="add" data-lxid="${id}">Add to lecture</button>
+    <span class="lxselnote">${sel ? `${sel.b - sel.a + 1} entr${sel.b > sel.a ? 'ies' : 'y'} chosen. <button class="lnk" data-lxa="clear" data-lxid="${id}">Use the whole entry</button>` : part ? 'These take the first entries shown. Tap entries to choose others.' : n > 1 ? 'Tap an entry to take only part.' : ''}</span>${used.length ? `<span class="usedin">Used in ${blLinks(used)}</span>` : ''}</div>`;
+}
+function lexClip(key, r, ei) {
+  if (key === 'lane') return laneClip(r, ei);
+  const d = LX.sh[key + ':' + r], e = d && d.e[ei]; if (!e) return null;
+  const [p0, p1] = lxRange(key, r, ei, e), c = {kind: 'lex', lx: key, r, lab: lexM(key).short, cite: lxCite(key, e), ref: {lx: key, r, e: ei, p0, p1}};   // lab and cite: for when the index is not loaded yet
+  return newRefClip(c, srcOf(c) || {ar: '', en: ''});
+}
+function lexSrc(r) {   // srcOf for a lexicon passage
+  if (r.lx === 'lane') { const recs = laneRecs(r.r); if (recs === null) return null; const rec = recs && recs[r.e]; if (!rec) return false; const xs = rec.e.slice(r.p0 || 0, (r.p1 == null ? rec.e.length - 1 : r.p1) + 1); return xs.length ? {ar: '', en: xs.map(laneTxt).join('\n')} : false; }
+  const d = lexShard(r.lx, r.r); if (d === null) return null; const e = d && d.e[r.e]; if (!e) return false;
+  const a = r.p0 || 0, b = r.p1 == null ? e.P.length - 1 : r.p1, ps = e.P.slice(a, b + 1); if (!ps.length) return false;
+  return {ar: ps.map(([, h]) => lxPlain(h)).join('\n'), en: e.en ? e.en.slice(a, b + 1).filter(Boolean).join('\n') : ''};
+}
+const lexLab = c => { const m = lexM(c.lx); return `${m.short && m.short !== c.lx ? m.short : c.lab || c.lx} · root ${rootDisp(c.r || '')}`; };
+const lexPartLab = c => { const r = c.ref || {}, L = r.lx === 'lane', recs = L && laneRecs(r.r), d = !L && LX.sh[r.lx + ':' + r.r], n = L ? recs && recs[r.e] && recs[r.e].e.length : d && d.e[r.e] && d.e[r.e].P.length, w = L ? 'entr' : 'paragraph';
+  return n && (r.p0 > 0 || r.p1 < n - 1) ? (r.p0 === r.p1 ? `${w}${L ? 'y' : ''} ${r.p0 + 1}` : `${w}${L ? 'ies' : 's'} ${r.p0 + 1}–${r.p1 + 1}`) + ` of ${n}` : ''; };
+function lexCiteLine(c) {
+  const r = c.ref || {};
+  if (r.lx === 'lane') { const recs = laneRecs(r.r), rec = recs && recs[r.e]; return rec ? laneCite(rec, r.p0 || 0, r.p1 == null ? rec.e.length - 1 : r.p1) : c.cite || 'Lane, An Arabic-English Lexicon.'; }
+  const d = LX.sh[r.lx + ':' + r.r], e = d && d.e[r.e];
+  const base = e ? lxCite(r.lx, e) : c.cite || `${lexM(r.lx).title_tr || r.lx}, root ${rootDisp(r.r || '')}.`;
+  return base.replace(/\.$/, '') + (e && e.h && rnorm(e.h) !== r.r ? `, s.v. ${e.h}` : '') + '. Arabic text: OpenITI, CC BY-NC-SA 4.0' + (cEn(c) ? '. English: Comparative Tafseer (AI translation, not yet reviewed)' : '');
+}
+const lexPath = c => 'root/' + rootSlug(c.r || (c.ref || {}).r || '') + '/lexicon?lx=' + (c.lx || (c.ref || {}).lx);
+
+/* the "Meaning & lexicons" tab */
+function lexGuide(I) {
+  const g = I.guide || [], li = g.map(([t, x]) => `<li><b>${esc(t)}.</b> ${esc(x)}</li>`).join('');
+  if (S.lexGuideOff) return `<p class="lxgshow"><button class="lnk" data-lxguide="1">How to use these lexicons</button></p>`;
+  if (PH()) return `<div class="lxtipbox" role="note"><b>How to use these lexicons</b><ol>${li}</ol><button class="tool2 q sm" data-lxguide="0">Got it</button></div>`;
+  return `<details class="lxguide" open data-lxgd><summary>How to use these lexicons</summary><ol>${li}</ol><p class="sub">Tags on each card say what it is good for. <button class="lnk" data-lxguide="0">Hide this guide</button></p></details>`;
+}
+function lexGap(key, k) {   // why a lexicon has no entry, when that is known
+  const m = lexM(key), g = (m.gaps || {})[k];
+  if (g && m.gapText && m.gapText[g]) return m.gapText[g];
+  if (k.length === 4 && m.quadGap) return m.quadGap;
+  return '';
+}
+function lexSwitch(k) {   // a row of chips under the tabs, for the lexicons that have this root, with the length of each entry
+  const I = lexIdx(), have = lexHave(k); if (!I || !have || !have.length) return '';
+  const chip = x => `<button type="button" class="lxchip" data-lxgo="${x}"><b>${esc(x === 'lane' ? 'Lane' : lexM(x).short)}</b><small>${x === 'lane' ? 'English' : `${Math.abs(lexW(I, x, k)).toLocaleString()} w`}</small></button>`;
+  return `<nav class="lxsw" id="lxSw" aria-label="Jump to a lexicon"><span class="lxswl">Jump to</span>${have.map(chip).join('')}</nav>`;
+}
+function lexNot(k, have, I) {   // the lexicons without this root, quietly, with the reason when it is known
+  const le = laneIdx(), lw = ((le && le.roots) || {})[k], not = (I.order || []).filter(x => !have.includes(x));
+  return not.length ? `<p class="lxnot">Not in this lexicon: ${not.map(x => { const why = (x === 'lane' ? (lw ? '' : 'Lane may file this root under another spelling, especially with hamza or a weak letter') : lexGap(x, k)).replace(/\.$/, ''); return `<span>${esc(x === 'lane' ? 'Lane' : lexM(x).short)}</span>${why ? ` <small>(${esc(why)})</small>` : ''}`; }).join('; ')}.</p>` : '';
+}
+function lexHead(key, m, w, en) {
+  const tl = key === 'lane' ? 'English' : en ? `<span class="trl st-${esc(en)}">English: ${esc(STLAB[en] || en)}</span>` : '<span class="trl st-none">Arabic only · English not yet available</span>';
+  return `<div class="lxh"><h3><span class="lxtr">${esc(m.title_tr)}</span> <span class="lxar" lang="ar" dir="rtl">${esc(m.title_ar)}</span></h3>
+    <p class="lxby">${esc(m.title_en)} · ${esc(m.author)} <span class="lxd">(${esc(m.died)})</span></p>
+    <p class="lxtags">${(m.tags || []).map((t, i) => `<span class="lxtag${i === 0 ? ' t0' : ''}">${esc(t)}</span>`).join('')}</p>
+    <p class="lxtip">${esc(m.tip)}</p>
+    <p class="lxmeta">${w ? `<span>${lxTime(w)}</span>` : ''}<span>${tl}</span><a class="lnk" href="${hrefOf('sources/' + key)}">About this lexicon</a></p></div>`;
+}
+function laneCard(k) {
+  const m = lexM('lane'), le = laneIdx(), d = le && (le.roots || {})[k] && LN.sh[(le.roots[k] || [])[0]];
+  const w = d && d[k] ? d[k].reduce((n, r) => n + r.e.reduce((x, y) => x + (y.h.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length, 0), 0) : 0;
+  const lt = w ? `${w.toLocaleString()} words · about ${Math.max(1, Math.round(w / 200))} min to read` : '';
+  return `<article class="lxcard" id="lx-lane" data-lx="lane">${lexHead('lane', m, 0, '').replace('<p class="lxmeta">', `<p class="lxmeta">${lt ? `<span>${lt}</span>` : ''}`)}<div class="lane">${laneBlock(k)}</div></article>`;
+}
+function lexCard(key, k, I) {
+  const m = lexM(key), d = lexShard(key, k), w = lexW(I, key, k);
+  const en = d && (d.e.find(x => x.en) || {}).st;
+  const head = lexHead(key, m, w, en);
+  if (d === null) return `<article class="lxcard" id="lx-${key}" data-lx="${key}">${head}${loading('the entry')}</article>`;
+  if (!d) return `<article class="lxcard" id="lx-${key}" data-lx="${key}">${head}<p class="sub">This entry could not be loaded. <button class="lnk" data-lxretry="${key}">Try again</button></p></article>`;
+  const hasEn = d.e.some(x => x.en), lang = hasEn && (S.lexLang || {})[key] === 'ar' ? 'ar' : hasEn ? 'en' : 'ar';
+  const tog = hasEn ? `<span class="cseg lxlang" role="group" aria-label="Language">${[['en', 'English'], ['ar', 'Arabic']].map(([x, l]) => `<button data-lxlang="${key}:${x}" aria-pressed="${lang === x}">${l}</button>`).join('')}</span>` : '';
+  return `<article class="lxcard" id="lx-${key}" data-lx="${key}">${head}${tog}${d.e.map((e, ei) => lexEntry(key, k, d, e, ei, m, lang)).join('')}</article>`;
+}
+function lexEntry(key, k, d, e, ei, m, lang) {
+  const id = `${key}:${k}:${ei}`, open = LXOPEN.has(id), long = lxLong(e), sel = LXSEL && LXSEL.id === id ? LXSEL : null;
+  const n = !long || open ? e.P.length : lxPrevN(e), many = d.e.length > 1;
+  const via = e.via ? `<p class="lxvia">This text is printed under <b lang="ar" dir="rtl">${esc(rootDisp(e.via))}</b>: ${esc(m.short)} treats this root in that entry.</p>` : '';
+  const hw = many || via || (e.h && rnorm(e.h) !== k) ? `<p class="lxhw">${many ? `Entry ${ei + 1} of ${d.e.length} · ` : ''}headword <b lang="ar" dir="rtl">${esc(e.h)}</b> · ${esc(lxVolPage(key, e))}</p>` : '';
+  const jump = e.J && e.n > 5000 ? lexJump(key, k, ei, e) : '';
+  const en = lang === 'en' && e.en;
+  const para = ([t, h], i) => { const on = sel && i >= sel.a && i <= sel.b, E = en && e.en[i];
+    const ar = `<p class="lxp${t === 'v' ? ' lxv' : ''}${E ? ' lxsub' : ''}" lang="ar" dir="rtl">${lxQref(h)}</p>`;
+    return `<div class="lxpw${on ? ' on' : ''}" id="lxp-${key}-${ei}-${i}" data-lxp="${id}:${i}">${E ? `<p class="lxen">${esc(E)}</p>` : en ? '<p class="lxen none">No English for this paragraph yet.</p>' : ''}${ar}</div>`; };
+  const body = `<div class="lxbody${!open && long ? ' lxclip' : ''}">${e.P.slice(0, n).map(para).join('')}</div>`;
+  const more = long ? `<button class="tool2 q lxmore" data-lxopen="${id}" aria-expanded="${open}">${open ? 'Show less' : `Show the whole entry <small>${lxTime(e.w)}</small>`}</button>` : '';
+  const [a, b] = lxRange(key, k, ei, e), part = a > 0 || b < e.P.length - 1;
+  const used = usedIn(`lex:${key}:${k}:${ei}`);
+  const act = `<div class="lxact"><button class="tool2 q sm" data-lxa="copy" data-lxid="${id}">Copy with citation</button><span class="cbgrp"><button class="tool2 q sm" data-lxa="save" data-lxid="${id}" title="Save it in “${esc(lastCol().title)}”">Save</button><button class="tool2 q sm" data-lxa="colpick" data-lxid="${id}" aria-label="Choose a collection" title="Choose a collection">▾</button></span><button class="tool2 q sm" data-lxa="add" data-lxid="${id}" title="Add to “${esc(lec().title)}”">Add to lecture</button>
+    <span class="lxselnote">${sel ? `${b - a + 1} paragraph${b > a ? 's' : ''} chosen. <button class="lnk" data-lxa="clear" data-lxid="${id}">Use the whole entry</button>` : part ? 'These take the opening shown. Tap paragraphs to choose others.' : e.P.length > 1 ? 'Tap a paragraph to take only part.' : ''}</span>${used.length ? `<span class="usedin">Used in ${blLinks(used)}</span>` : ''}</div>`;
+  return `<section class="lxent" data-lxe="${id}">${via}${hw}${jump}${body}${more}${act}<p class="lcite">${esc(lxCite(key, e))}${e.h && rnorm(e.h) !== k ? ` (s.v. ${esc(e.h)})` : ''}</p></section>`;
+}
+function lxQref(h) {   // a small link to the ayah after each Qurʾan quotation whose place is known
+  return h.replace(/<q class="lq" data-a="(\d+):(\d+)(?:-(\d+))?">([\s\S]*?)<\/q>/g, (x, s, a, b, inner) => surahInfo(+s) ? `<q class="lq" data-a="${s}:${a}" title="Qurʾan ${s}:${a}${b ? '–' + b : ''}">${inner}</q><a class="lqr" href="${hrefOf(ayP(+s, +a))}" dir="ltr">${s}:${a}${b ? '–' + b : ''}</a>` : x);
+}
+function lexJump(key, k, ei, e) {   // a jump list for very long entries: sub-headwords, figurative senses, additions, Qurʾan, hadith, poetry
+  const g = {h: [], m: [], x: [], q: [], d: [], v: []}, seenQ = new Set();
+  for (const [i, t, l] of e.J) { if (t === 'q') { if (seenQ.has(l)) continue; seenQ.add(l); } (g[t] || []).push([i, l]); }
+  const b = (i, label, ar) => `<button class="lnk" data-lxj="${key}:${k}:${ei}:${i}">${ar ? `<span lang="ar" dir="rtl">${esc(label)}</span>` : esc(label)}</button>`;
+  const rows = [['h', 'Words', x => b(x[0], x[1], 1)], ['m', 'Figurative senses', (x, j) => b(x[0], g.m.length > 1 ? `ومن المجاز ${j + 1}` : x[1], 1)], ['x', 'Al-Zabīdī’s additions', x => b(x[0], x[1], 1)],
+    ['q', 'Qurʾan', x => b(x[0], x[1])], ['d', 'Hadith', (x, j) => b(x[0], String(j + 1))], ['v', 'Poetry', (x, j) => b(x[0], String(j + 1))]];
+  const cap = {h: 30, q: 24, d: 16, v: 20};
+  const out = rows.filter(([t]) => g[t].length).map(([t, l, f]) => `<div><b>${l}${g[t].length > (cap[t] || 99) ? ` <small>(first ${cap[t]} of ${g[t].length})</small>` : ''}</b>${g[t].slice(0, cap[t] || 99).map(f).join('')}</div>`);
+  return out.length ? `<nav class="ljump lxjump" aria-label="Jump within ${esc(lexM(key).short)}">${out.join('')}</nav>` : '';
+}
+function lexFoot(I) {
+  const o = I.openiti || {}, ed = LXK.map(x => `${lexM(x).short}: ${lexM(x).edition}`).join('; ');
+  return `<p class="srcnote lxfoot">Arabic texts from the <a href="${esc(o.url || '')}" target="_blank" rel="noopener">OpenITI corpus</a> (KITAB project), <a href="${esc(o.licence_url || '')}" target="_blank" rel="noopener">${esc(o.licence || '')}</a>. Editions: ${esc(ed)}. Volume and page refer to these printed editions. Lane: Perseus Digital Library. <a href="${hrefOf('sources')}">Sources and licences</a></p>`;
+}
+function lexPanel(k) {
+  const I = lexIdx(), have = lexHave(k); if (!I || !have) return loading('the lexicons');
+  const cards = have.map(x => x === 'lane' ? laneCard(k) : lexCard(x, k, I)).join('');
+  return `${lexGuide(I)}${have.length ? lexNot(k, have, I) : '<p>None of the lexicons has an entry under this spelling. Roots with hamza or weak letters are sometimes filed under a related spelling.</p>'}<div class="lxcards">${cards}</div>${lexFoot(I)}`;
+}
+function lexStickTop() { const bar = $('#rootTabs'); if (!bar) return 0; const cs = getComputedStyle(bar); return (parseFloat(cs.top) || 0) + bar.offsetHeight; }
+function lexAfter() {   // after a render of the lexicon tab: the switcher sits under the tab bar; keep a card you jumped to in place
+  const top = lexStickTop() + 4; document.querySelectorAll('.lxent, .lxpw, .lent').forEach(el => { el.style.scrollMarginTop = top + 'px'; });
+  const sw = $('#lxSw'); if (!sw) return; sw.scrollLeft = LXSWX;
+  if (LXGO && Date.now() - LXGO.t < 4000) lexAlign(LXGO.key, false);
+  if (ROOTLX && !LXGO) { const k = ROOTLX; ROOTLX = ''; LXGO = {key: k, t: Date.now()}; setTimeout(() => lexAlign(k, false), 30); }
+  lexSpy();
+}
+function lexAlign(key, smooth) {
+  const c = document.getElementById('lx-' + key); if (!c) return;
+  const y = c.getBoundingClientRect().top + scrollY - lexStickTop() - 8;
+  if (Math.abs(y - scrollY) > 2) window.scrollTo({top: y, behavior: smooth ? 'smooth' : 'auto'});
+}
+function lexSpy() {   // mark the chip of the card being read
+  const sw = $('#lxSw'); if (!sw) return; const lim = sw.getBoundingClientRect().bottom + 20; let cur = null;
+  document.querySelectorAll('.lxcard').forEach(c => { if (c.getBoundingClientRect().top <= lim) cur = c.dataset.lx; });
+  if (LXGO && Date.now() - LXGO.t < 4000) cur = LXGO.key;
+  sw.querySelectorAll('[data-lxgo]').forEach(b => { const on = b.dataset.lxgo === cur; if (on && b.getAttribute('aria-current') !== 'true' && sw.scrollWidth > sw.clientWidth) { const l = b.offsetLeft - sw.offsetLeft; if (l < sw.scrollLeft || l + b.offsetWidth > sw.scrollLeft + sw.clientWidth) sw.scrollTo({left: l - 16, behavior: 'smooth'}); } b.setAttribute('aria-current', String(on)); });
+}
+let lxSpyT = 0, LXSWX = 0;
+document.addEventListener('scroll', e => { if (e.target && e.target.id === 'lxSw') LXSWX = e.target.scrollLeft; }, true);
+addEventListener('scroll', () => { if (PAGE !== 'root') return; clearTimeout(lxSpyT); lxSpyT = setTimeout(lexSpy, 80); }, {passive: true});
+['wheel', 'touchstart', 'keydown'].forEach(ev => addEventListener(ev, e => { if (LXGO && !(e.target.closest && e.target.closest('#lxSw'))) LXGO = null; }, {passive: true}));
+function lexJumpTo(key, k, ei, i) {
+  const id = `${key}:${k}:${ei}`, el0 = `lxp-${key}-${ei}-${i}`, go2 = () => { const el = document.getElementById(el0); if (!el) return; lexAfter(); el.scrollIntoView({block: 'start'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); };
+  if (!document.getElementById(el0)) { LXOPEN.add(id); render(); setTimeout(go2, 40); } else go2();
+}
+document.addEventListener('toggle', e => { const d = e.target; if (d && d.matches && d.matches('[data-lxgd]') && !d.open) { S.lexGuideOff = true; save(); render(); } }, true);
+document.addEventListener('click', e => {
+  if (PAGE !== 'root') return;
+  if (e.target.closest && e.target.closest('a')) return;
+  const b = e.target.closest && e.target.closest('button');
+  if (!b) {   // tap a paragraph to choose it (and tap another to choose the run between them)
+    const p = e.target.closest && e.target.closest('[data-lxp]'); if (!p || !window.getSelection().isCollapsed) return;
+    const parts = p.dataset.lxp.split(':'), i = +parts.pop(), id = parts.join(':');
+    const X = LXSEL && LXSEL.id === id ? LXSEL : null;
+    if (X && X.a === i && X.b === i) LXSEL = null;   // tapping the one chosen paragraph again lets it go
+    else if (X) LXSEL = {id, a: Math.min(X.anchor, i), b: Math.max(X.anchor, i), anchor: X.anchor};
+    else LXSEL = {id, a: i, b: i, anchor: i};
+    return render();
+  }
+  if (b.dataset.lxguide) { S.lexGuideOff = b.dataset.lxguide === '0'; save(); return render(); }
+  if (b.dataset.lxgo) { LXGO = {key: b.dataset.lxgo, t: Date.now()}; lexAlign(b.dataset.lxgo, true); lexSpy(); const c = document.getElementById('lx-' + b.dataset.lxgo); if (c) { c.classList.add('flash'); setTimeout(() => c.classList.remove('flash'), 1400); } return; }
+  if (b.dataset.lxopen) { const id = b.dataset.lxopen, card = b.closest('.lxent'); if (LXOPEN.has(id)) { LXOPEN.delete(id); render(); const c = document.querySelector(`[data-lxe="${CSS.escape(id)}"]`); if (c && c.getBoundingClientRect().top < 0) c.scrollIntoView({block: 'start'}); } else { LXOPEN.add(id); render(); } return; }
+  if (b.dataset.lxj) { const [key, k, ei, i] = b.dataset.lxj.split(':'); return lexJumpTo(key, k, +ei, +i); }
+  if (b.dataset.lxlang) { const [key, l] = b.dataset.lxlang.split(':'); S.lexLang = {...(S.lexLang || {}), [key]: l}; save(); return render(); }
+  if (b.dataset.lxretry) { delete LX.sh[b.dataset.lxretry + ':' + rootFrom(ROOTQ)]; return render(); }
+  if (b.dataset.lxa) {
+    const [key, k, ei] = (b.dataset.lxid || '').split(':');
+    if (b.dataset.lxa === 'clear') { LXSEL = null; return render(); }
+    const c = lexClip(key, k, +ei); if (!c) return;
+    if (b.dataset.lxa === 'copy') { copyText(clipText(c)).then(ok => toast(ok ? 'Copied with citation' : 'Copy failed: your browser blocked it')); return; }
+    if (b.dataset.lxa === 'save') { LXSEL = null; return addClip(c, lastCol()); }
+    if (b.dataset.lxa === 'colpick') { e.stopImmediatePropagation(); return colMenu(b.getBoundingClientRect(), c); }
+    if (b.dataset.lxa === 'add') { LXSEL = null; const L = lec(); if (sections(L).length) { e.stopImmediatePropagation(); return secMenu(b.getBoundingClientRect(), {clip: c}); } return addClip(c, L); }
+  }
+});
+
 /* ---------- passage keys, passage notes, backlinks ----------
    A passage is "s:sec:work:seg" (surah, first ayah of its section, work, segment); an ayah item is "s:a".
    Passage notes live in the same store as ayah notes (ct-notes), so sync, export and import carry them. */
-const passKey = c => !c || !c.ref ? '' : c.kind === 'phrase' ? phRange2(c.ref.s, c.ref.a, c.ref.w1, c.ref.w2) : c.kind === 'ayah' ? `${c.ref.s}:${c.ref.a}` : c.ref.t && c.ref.seg != null ? `${c.ref.s}:${c.ref.sec}:${c.ref.t}:${c.ref.seg}` : '';
+const passKey = c => !c || !c.ref ? '' : c.kind === 'lex' ? `lex:${c.ref.lx}:${c.ref.r}:${c.ref.e}` : c.kind === 'phrase' ? phRange2(c.ref.s, c.ref.a, c.ref.w1, c.ref.w2) : c.kind === 'ayah' ? `${c.ref.s}:${c.ref.a}` : c.ref.t && c.ref.seg != null ? `${c.ref.s}:${c.ref.sec}:${c.ref.t}:${c.ref.seg}` : '';
 const isAyahKey = k => /^\d{1,3}:\d{1,3}$/.test(k), isPassKey = k => /^\d{1,3}:\d{1,3}:[a-z_0-9]{1,20}:\d{1,4}$/.test(k);
 function pnEditor(k) {   // the note on one passage, in the same editor as every other note
   return `<div class="pnedit">${noteEd(k, {rows: 3, on: noteOn(k), label: 'Note on this passage', ph: 'Only you see this. It stays with this passage wherever it appears, and goes with it into lectures.'})}<p class="srcnote">Saved as you type.${NOTES[k] ? ` <button class="lnk" data-pndel="${k}">Delete note</button>` : ''} <button class="lnk" data-pnopen="${k}">Close</button></p></div>`;
@@ -1146,7 +1402,7 @@ function colMenu(rect, clip) {
   p.style.left = Math.max(8, Math.min(innerWidth - p.offsetWidth - 8, rect.left)) + 'px'; p.style.top = Math.min(innerHeight - p.offsetHeight - 8, rect.bottom + 6) + 'px';
 }
 let COLPICK = null;
-const colLab = c => c.kind === 'ayah' ? `Ayah ${c.s}:${c.a}` : c.kind === 'phrase' ? `Words ${c.s}:${c.a} (${phRange(c.ref.w1, c.ref.w2)})` : c.kind === 'text' ? (c.title || 'Your text') : c.kind === 'study' ? `${c.label || 'Study'} · ${c.s}:${c.a}` : `${REG(c.t) ? REG(c.t).name : c.t || ''} · ${c.s}:${c.a}`;
+const colLab = c => c.kind === 'lex' ? lexLab(c) : c.kind === 'ayah' ? `Ayah ${c.s}:${c.a}` : c.kind === 'phrase' ? `Words ${c.s}:${c.a} (${phRange(c.ref.w1, c.ref.w2)})` : c.kind === 'text' ? (c.title || 'Your text') : c.kind === 'study' ? `${c.label || 'Study'} · ${c.s}:${c.a}` : `${REG(c.t) ? REG(c.t).name : c.t || ''} · ${c.s}:${c.a}`;
 function colItemPh(h) {   // F31: on a phone, a collection item's tools (↑ ↓ ✕, copy, send, open) sit in a ⋯ menu with 44 px targets
   const t = document.createElement('template'); t.innerHTML = h.trim(); const li = t.content.firstElementChild, ch = li && li.querySelector('.ch'); if (!ch) return h;
   const d = document.createElement('details'); d.className = 'cmore'; d.innerHTML = '<summary aria-label="Item tools" title="Item tools">⋯</summary><div class="cmorep"></div>';
@@ -1250,7 +1506,7 @@ function render() {
   if (PAGE) {
     header(); rail(); dock(); document.body.classList.remove('has-dock', 'sd', 'has-rail'); $('#lect').hidden = true; $('#lect').innerHTML = ''; $('#study').hidden = true;
     $('#view').dataset.mode = PAGE === 'lecture' ? 'lecture' : 'page'; document.title = pageTitle();
-    const ae = document.activeElement; if (!(ae && ae.closest && ae.closest('#view textarea,#view input'))) { $('#view').innerHTML = PAGE === 'lecture' ? lecPanel(true) : pageView(); fitSlides($('#view')); hlItem(); if (PAGE === 'help') helpScroll(); }
+    const ae = document.activeElement; if (!(ae && ae.closest && ae.closest('#view textarea,#view input'))) { $('#view').innerHTML = PAGE === 'lecture' ? lecPanel(true) : pageView(); fitSlides($('#view')); hlItem(); if (PAGE === 'help') helpScroll(); if (PAGE === 'root') lexAfter(); }
     phShell(); refreshSheet(); save(); syncURL(); areaAuto(); return;
   }
   if (S.surah != null && (!M || M.n !== S.surah)) { header(); rail(); dock(); phShell(); $('#view').innerHTML = loading('the surah'); return; }
@@ -1303,7 +1559,7 @@ function wordPop(x, i) {
 function wordPop0(x) {
   const bits = [x[4] && `lemma <span lang="ar">${esc(x[4])}</span>`, x[5] && `root <span lang="ar">${esc([...x[5]].join(' '))}</span>`].filter(Boolean).join(' · ');
   const I = x[5] && rootsIdx(), n = I && ((I.roots || {})[rnorm(x[5])] || [])[0];
-  return `<span class="w">${esc(x[0])}</span><i>${esc(x[1])}</i><div class="pm">${wMeaning(x)}</div>${x[7] ? `<div class="pg">${esc(x[7])}</div>` : ''}${bits ? `<div class="pr">${bits}</div>` : ''}${x[5] ? `<a class="prl" href="${rootHref(rootSlug(x[5]), M ? `${M.n}:${S.ayah}` : '')}">Root ${esc(rootSlug(x[5]))}${n ? `: ${n} uses` : ''}, lexicon →</a>` : ''}`;
+  return `<span class="w">${esc(x[0])}</span><i>${esc(x[1])}</i><div class="pm">${wMeaning(x)}</div>${x[7] ? `<div class="pg">${esc(x[7])}</div>` : ''}${bits ? `<div class="pr">${bits}</div>` : ''}${x[5] ? `<a class="prl" data-root="${esc(rnorm(x[5]))}" href="${rootHref(rootSlug(x[5]), M ? `${M.n}:${S.ayah}` : '')}">Root ${esc(rootSlug(x[5]))}${n ? `: ${n} uses` : ''}, lexicon →${lexNames(rnorm(x[5])) ? `<span class="prlx">${esc(lexNames(rnorm(x[5])))}</span>` : ''}</a>` : ''}`;
 }
 const opt = (grp, v, label, cur) => `<button data-o="${grp}" data-v="${v}" aria-pressed="${cur === v}">${label}</button>`;
 function settingsPanel() {   // F33: the five common settings first; everything else under More settings
@@ -1404,7 +1660,8 @@ function sources() {
     (C.asbab ? `<h4>Occasions of revelation</h4><ul>${li(C.asbab.name, C.asbab.licence, C.asbab.source)}<li>${esc(C.asbab.en)}</li></ul>` : '') +
     (C.surahInfo ? `<h4>Surah introductions</h4><ul>${Object.values(C.surahInfo).map(x => li(x.name, x.licence, x.source)).join('')}</ul>` : '') + `<h4>Related ayaat</h4><ul>${['similar', 'phrases', 'topics', 'script'].filter(k => r[k]).map(k => li(r[k].name || 'Quran text (Uthmani)', r[k].licence, r[k].source)).join('')}</ul>` +
     (CAT.site.qfRelay ? `<h4>Loaded live (not stored in the site)</h4><ul><li>Ahadith linked to ayat: Sunnah.com, via the Quran Foundation API</li><li>Lessons &amp; reflections: QuranReflect (reviewed feed), via the Quran Foundation API</li><li>Curated related verses: Quran.com, via the Quran Foundation API</li></ul>` : '') +
-    `<h4>Lexicon</h4><ul><li>Lane, An Arabic-English Lexicon (1863–93). Text provided by Perseus Digital Library, with funding from The U.S. Department of Education and The Max Planck Society; corrections by the Lane's Lexicon project — <a href="https://github.com/laneslexicon/xml" target="_blank" rel="noopener">github.com/laneslexicon/xml</a></li></ul>` +
+    `<h4>Lexicons</h4><ul><li>Lane, An Arabic-English Lexicon (1863–93). Text provided by Perseus Digital Library, with funding from The U.S. Department of Education and The Max Planck Society; corrections by the Lane's Lexicon project — <a href="https://github.com/laneslexicon/xml" target="_blank" rel="noopener">github.com/laneslexicon/xml</a></li>` +
+    `<li>Maqāyīs al-Lugha (Ibn Fāris, ed. Hārūn), al-Mufradāt fī Gharīb al-Qurʾān (al-Rāghib al-Iṣfahānī, ed. al-Dāwūdī), ʿUmdat al-Ḥuffāẓ (al-Samīn al-Ḥalabī, ed. ʿUyūn al-Sūd), Lisān al-ʿArab (Ibn Manẓūr, Dār Ṣādir) and Tāj al-ʿArūs (al-Zabīdī, Kuwait edition) — Arabic texts from the OpenITI corpus (KITAB project), CC BY-NC-SA 4.0 (attribution, non-commercial, share-alike; translations of them on this site are shared under the same licence) — <a href="https://github.com/OpenITI" target="_blank" rel="noopener">github.com/OpenITI</a>, release DOI 10.5281/zenodo.3082463. Editions and files: <a href="${hrefOf('sources')}">Sources</a></li></ul>` +
     `<h4>Software</h4><ul><li>PptxGenJS (MIT) and JSZip (MIT), loaded only for PowerPoint export</li><li>Supabase JS (MIT), only where accounts are available</li></ul>` +
     `<p>Data downloaded from the Quranic Universal Library (qul.tarteel.ai). Tafsir texts: see each tafsir’s “About” panel and the <a href="${hrefOf('sources')}">Sources</a> page.</p>`;
 }
@@ -1520,10 +1777,11 @@ const tHash = x => fnv((x.en || '') + '|' + (x.ar || ''));
 const cleanEn = s => (s || '').replace(/[{}]/g, ''), cleanAr = s => (s || '').replace(/\{([^}]*)\}/g, '﴿$1﴾');
 const metaP = {};
 function meta2(n) { if (META[n]) return META[n]; metaP[n] ||= getJSON(`data/${pad3(n)}/meta.json`).then(d => { META[n] = d; render(); }).catch(() => { META[n] = false; render(); }); return null; }
-const isLinked = c => !!c.ref && (c.kind === 'ayah' || c.kind === 'phrase' || (!c.kind || c.kind === 'tafsir') && c.ref.seg != null);
+const isLinked = c => !!c.ref && (c.kind === 'ayah' || c.kind === 'lex' || c.kind === 'phrase' || (!c.kind || c.kind === 'tafsir') && c.ref.seg != null);
 function secSegs(sec) { const out = []; sec.paras.forEach(p => p.segs.forEach((x, i) => out.push({x, p, first: i === 0}))); return out; }
 function srcOf(c) {   // the passage as the site has it now: {ar, en} · null while it loads · false if it can't be found
   const r = c.ref;
+  if (c.kind === 'lex') return lexSrc(r);
   if (c.kind === 'ayah') { const m = meta2(r.s); if (m === null) return null; const A = m && m.ayat[r.a - 1]; if (!A) return false; const t = TRC().find(x => x.key === r.tr);
     return {ar: A.ar, en: (t ? (t.builtin ? A.en : (A.tr || {})[r.tr]) : '') || aEn(A)}; }
   if (c.kind === 'phrase') { const m = meta2(r.s); if (m === null) return null; const A = m && m.ayat[r.a - 1]; if (!A || !A.w || r.w2 > A.w.length || r.w1 < 1) return false; const t = TRC().find(x => x.key === r.tr);
@@ -1603,6 +1861,7 @@ function ayahTrText(A) { const k = trSel()[0], t = TRC().find(x => x.key === k);
 function ayahClip(n, a) { const m = META[n], A = m.ayat[a - 1], c = {kind: 'ayah', s: n, a, ref: {s: n, a, tr: trSel()[0] || 'sahih'}}; return newRefClip(c, srcOf(c) || {ar: A.ar, en: ayahTrText(A)}); }
 function citeLine(c) {
   if (c.kind === 'study') return c.src || c.label || '';
+  if (c.kind === 'lex') return lexCiteLine(c);
   if (c.kind === 'phrase') return `${sName(c.s)} ${c.s}:${c.a}, ${phRange(c.ref.w1, c.ref.w2)}`;
   const t = REG(c.t);
   if (!t) return `${sName(c.s)} ${c.s}:${c.a}`;
@@ -1617,7 +1876,7 @@ function clipText(c, md) {
   if (c.kind === 'phrase') return [ar && q + ar, ...(en ? en.split('\n').map(x => q + x) : []), `— ${citeLine(c)}`].filter(Boolean).join('\n');
   return [ar && q + ar, en && `${q}“${en}”`, `— ${citeLine(c)}${md || c.kind === 'study' ? (c.kind === 'study' && !md && c.url ? '\n' + c.url : '') : '\n' + absURL(clipPath(c))}`].filter(Boolean).join('\n');
 }
-const clipPath = c => c.kind === 'study' || !c.s ? '' : ayP(c.s, c.a) + (c.t && REG(c.t) ? '/' + wSlug(c.t) : '');
+const clipPath = c => c.kind === 'lex' ? lexPath(c) : c.kind === 'study' || !c.s ? '' : ayP(c.s, c.a) + (c.t && REG(c.t) ? '/' + wSlug(c.t) : '');
 function clipBar(clip, rect) {
   const b = $('#clipbar'); CLIP = clip; if (!clip) { b.hidden = true; return; } sources2();
   const L = lec(), cur = !isInbox(L) ? `<button data-ca="add" title="Add to “${esc(L.title)}”${sections(L).length ? ', choosing a section' : ''}"${sections(L).length ? ' aria-haspopup="menu"' : ''}>Add to lecture${sections(L).length ? ' ▾' : ''}</button>` : '';
@@ -1697,7 +1956,7 @@ function clipItem(c, i, cs, L, page) {
   if (c.kind === 'space') return `<li class="clip sp"${drag}><div class="ch"><b>Writing space</b>${mv}</div><label class="csp">Lines <select data-cl="${i}">${[3, 6, 10, 15, 20, 30].map(v => `<option${(c.lines || 6) === v ? ' selected' : ''}>${v}</option>`).join('')}</select></label> <label class="csp"><input type="checkbox" data-cru="${i}"${c.ruled === false ? '' : ' checked'}> ruled</label></li>`;
   if (c.kind === 'text' && c.sec) return `<li class="clip tx tsec slim"${drag}><div class="ch"><input class="ctitle" data-ct="${i}" value="${esc(c.title || '')}" placeholder="Section heading" aria-label="Section heading">${time}<details class="cmore"><summary aria-label="Section tools" title="Section tools">⋯</summary><div class="cmorep">${mv}${mvTo ? `<div class="ctools">${mvTo}</div>` : ''}${spSel}</div></details></div><textarea class="cnote sbody2" data-cb="${i}" rows="1" placeholder="${esc(c.prompt || 'Notes for this section (optional)')}" aria-label="${esc((c.title || 'Section') + ': your words')}">${esc(c.body || '')}</textarea></li>`;   // F18
   if (c.kind === 'text') return `<li class="clip tx${c.sec ? ' tsec' : ''}"${drag}><div class="ch"><b>${c.sec ? 'Section' : 'Your text'}</b>${time}${mv}</div><input class="ctitle" data-ct="${i}" value="${esc(c.title || '')}" placeholder="${c.sec ? 'Section heading' : 'Heading (optional)'}"><textarea class="cnote" data-cb="${i}" rows="${c.sec ? 2 : 3}" placeholder="${esc(c.prompt || 'Your words: an introduction, a point, a question for the audience…')}">${esc(c.body || '')}</textarea><div class="ctools">${mvTo}</div>${spSel}</li>`;
-  const v = cview(c), head = c.kind === 'phrase' ? `Words · ${esc(sName(c.s))} ${c.s}:${c.a} <small>${phRange(c.ref.w1, c.ref.w2)}</small>` : c.kind === 'ayah' ? `Ayah · ${esc(sName(c.s))} ${c.s}:${c.a}` : c.kind === 'study' ? `${esc(c.label || 'Study')} · ${esc(sName(c.s))} ${c.s}:${c.a}` : `${esc(t ? t.name : c.t)} · ${esc(sName(c.s))} ${c.s}:${c.a}`;
+  const v = cview(c), head = c.kind === 'lex' ? `${esc(lexLab(c))}${lexPartLab(c) ? ` <small>${esc(lexPartLab(c))}</small>` : ''}` : c.kind === 'phrase' ? `Words · ${esc(sName(c.s))} ${c.s}:${c.a} <small>${phRange(c.ref.w1, c.ref.w2)}</small>` : c.kind === 'ayah' ? `Ayah · ${esc(sName(c.s))} ${c.s}:${c.a}` : c.kind === 'study' ? `${esc(c.label || 'Study')} · ${esc(sName(c.s))} ${c.s}:${c.a}` : `${esc(t ? t.name : c.t)} · ${esc(sName(c.s))} ${c.s}:${c.a}`;
   const hasAr = !!(v.orig.ar || v.ar), hasEn = !!(v.orig.en || v.en), show = c.show || 'both';
   const seg = hasAr && hasEn ? `<span class="cseg">${[['both', 'Both'], ['ar', 'Arabic'], ['en', 'English']].map(([x, l]) => `<button data-cs="${i}:${x}" aria-pressed="${show === x}">${l}</button>`).join('')}</span>` : '';
   const linked = isLinked(c) && v.st !== 'missing' && c.kind !== 'phrase';
@@ -1710,7 +1969,7 @@ function clipItem(c, i, cs, L, page) {
     <select class="cmvto" data-csend="${i}" aria-label="Send to a lecture"><option value="">Send to lecture…</option>${lectures().map(l => `<optgroup label="${esc(l.title)}"><option value="${esc(l.id)}|">End of the lecture</option>${sections(l).map(([s, j]) => `<option value="${esc(l.id)}|${j}">Section: ${esc(s.title || 'Untitled')}</option>`).join('')}</optgroup>`).join('')}</select>
     ${href ? `<a class="lnk" href="${esc(hrefOf(href))}" data-ctx="${esc(c.t || '')}:${c.ref && c.ref.seg != null ? c.ref.seg : ''}">Open in context</a>` : ''}</div>` : '';
   const pn = pk && c.ref && c.ref.t ? `<button class="lnk pnl" data-pnopen="${pk}" aria-expanded="${S.pnOpen === pk}">${NOTES[pk] ? 'Note on the passage ✎' : '+ Note on the passage note'}</button>` : '';
-  return `<li class="clip${c.kind === 'ayah' ? ' ay' : ''}${c.kind === 'phrase' ? ' phc' : ''}${c.kind === 'study' ? ' st' : ''}" data-cid="${esc(c.id)}"${drag}><div class="ch">${href ? `<a href="${esc(hrefOf(href))}">${head}</a>` : `<span>${head}</span>`}${time}${mv}</div>
+  return `<li class="clip${c.kind === 'ayah' ? ' ay' : ''}${c.kind === 'phrase' ? ' phc' : ''}${c.kind === 'study' ? ' st' : ''}${c.kind === 'lex' ? ' lx' : ''}" data-cid="${esc(c.id)}"${drag}><div class="ch">${href ? `<a href="${esc(hrefOf(href))}">${head}</a>` : `<span>${head}</span>`}${time}${mv}</div>
     ${clipFlag(c, v, i)}${body}${page && c.kind === 'ayah' ? ayNotesHTML(c) : ''}<div class="ctools">${tools}${pn}</div>${S.pnOpen === pk && pk ? pnEditor(pk) : ''}${colx}
     ${attNotes(c, pk)}${noteEd('item-' + c.id, {val: c.note || '', attr: `data-cn="${i}"`, cls: 'cnote', rows: 2, noexp: true, on: col ? 'on this item' : 'on this lecture item (your speaker notes)', label: 'Note on this item', ph: col ? 'A note on this item (optional)' : 'Your point here: it becomes a speaker note (optional)'})}${col ? '' : spSel}${alsoIn(c, L)}</li>`;
 }
@@ -1732,7 +1991,7 @@ function attNotes(c, pk) {   // notes on the passage, words or ayah that an item
 const sideCol = () => colById(S.sideCol) || inbox();
 function inboxSide(L) {   // on the planner page: a collection, ready to drag or send into this lecture
   const ib = sideCol(); if (isInbox(L)) return '';
-  const lab = c => c.kind === 'ayah' ? `Ayah ${c.s}:${c.a}` : c.kind === 'phrase' ? colLab(c) : c.kind === 'study' ? `${c.label || 'Study'} · ${c.s}:${c.a}` : `${REG(c.t) ? REG(c.t).name : c.t || ''} · ${c.s}:${c.a}`;
+  const lab = c => c.kind === 'lex' ? lexLab(c) : c.kind === 'ayah' ? `Ayah ${c.s}:${c.a}` : c.kind === 'phrase' ? colLab(c) : c.kind === 'study' ? `${c.label || 'Study'} · ${c.s}:${c.a}` : `${REG(c.t) ? REG(c.t).name : c.t || ''} · ${c.s}:${c.a}`;
   return `<section class="lpinbox"><h3><label for="sideColSel">Collection</label> <small>${ib.clips.length}</small></h3><select id="sideColSel" class="cmvto wide">${collections().map(l => `<option value="${esc(l.id)}"${l === ib ? ' selected' : ''}>${esc(l.title)} (${l.clips.length})</option>`).join('')}</select> <a class="lnk sml" href="${hrefOf('collections')}">All collections</a>${ib.clips.length ? `<p class="sub">Drag into the lecture, or use the buttons.</p><ul class="inb">${ib.clips.map((c, i) => { const v = c.kind === 'text' || c.kind === 'space' ? {en: c.title || c.body || ''} : cview(c);
     return `<li draggable="true" data-drag="in:${i}"><b>${esc(lab(c))}</b><span>${esc((v.en || v.ar || '').slice(0, 110))}</span><div class="inbb"><button class="tool2 q" data-inb="${i}">Add here</button>${sections(L).length ? `<button class="tool2 q" data-insec="${i}">Send to section…</button>` : ''}</div></li>`; }).join('')}</ul>` : '<p class="sub">Nothing waiting. In the reader, tap a sentence and choose <b>Save</b>.</p>'}</section>`;
 }
@@ -1757,7 +2016,7 @@ function lecPanel(page) {
     ${S.surah != null ? '<button class="tool2 q" id="lecAyah">+ This ayah</button>' : ''}<button class="tool2 q" id="lecText">+ Text</button><button class="tool2 q" id="lecSpace">+ Writing space</button>`;
   const title = ib ? `<h2 class="lptitle ib">Saved</h2>` : `<input id="lecTitle" class="lptitle" value="${esc(L.title)}" aria-label="Lecture title">`;
   if (page) {
-    const outl = cs.map((c, i) => { const lab = c.kind === 'space' ? 'Writing space' : c.kind === 'text' ? (c.title || (c.body || '').slice(0, 40) || 'Your text') : c.kind === 'ayah' ? `Ayah ${c.s}:${c.a}` : c.kind === 'phrase' ? colLab(c) : `${c.kind === 'study' ? (c.label || 'Study') : (REG(c.t) ? REG(c.t).name : c.t)} · ${c.s}:${c.a}`; return `<li class="${c.kind === 'ayah' || c.sec ? 'oy' : ''}"><button class="lnk" data-lgo="${i}">${esc(lab)}</button></li>`; }).join('');
+    const outl = cs.map((c, i) => { const lab = c.kind === 'space' ? 'Writing space' : c.kind === 'text' ? (c.title || (c.body || '').slice(0, 40) || 'Your text') : c.kind === 'lex' ? lexLab(c) : c.kind === 'ayah' ? `Ayah ${c.s}:${c.a}` : c.kind === 'phrase' ? colLab(c) : `${c.kind === 'study' ? (c.label || 'Study') : (REG(c.t) ? REG(c.t).name : c.t)} · ${c.s}:${c.a}`; return `<li class="${c.kind === 'ayah' || c.sec ? 'oy' : ''}"><button class="lnk" data-lgo="${i}">${esc(lab)}</button></li>`; }).join('');
     return `<div class="lpage"><div class="lptop"><button class="tool2 q" id="lecBack">← Back to reading</button><h1>Lecture planner ${hq('planning-a-lecture', 'planning a lecture')}</h1></div>
     <div class="lpgrid"><aside class="lpside">
       <section><h3>Your lectures</h3><ul class="lplist">${LEC.list.map((l, i) => isColl(l) ? '' : `<li><button data-lsel="${i}" aria-current="${i === LEC.cur}"${isInbox(l) ? ' class="ibx"' : ''}><span>${esc(isInbox(l) ? 'Saved' : l.title)}</span><small>${nItems(l)} item${nItems(l) === 1 ? '' : 's'}</small></button></li>`).join('')}</ul>
@@ -1862,7 +2121,7 @@ function printLecture() {
     const ar = cAr(c), en = cEn(c);
     if (c.kind === 'phrase') return `<section class="pay"><h2>${n}${esc(sName(c.s))} ${k} <small>${phRange(c.ref.w1, c.ref.w2)}</small></h2>${ar ? `<p class="par">${esc(ar)}</p>` : ''}${en ? `<p class="pen">${esc(en).replace(/\n/g, '<br>')}</p>` : ''}${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}${lines(c.sp)}</section>`;
     if (c.kind === 'ayah') return `<section class="pay"><h2>${n}${esc(sName(c.s))} ${k}</h2>${ar ? `<p class="par">${esc(ar)}</p>` : ''}${en ? `<p class="pen">${esc(en)}</p>` : ''}${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}${lines(c.sp)}</section>`;
-    const t = REG(c.t), hd = o.heads ? `<p class="phd">${n}${esc(c.kind === 'study' ? (c.label || '') : (t ? t.name : ''))} · ${esc(sName(c.s))} ${k}</p>` : (n ? `<p class="phd">${n}</p>` : '');
+    const t = REG(c.t), hd = o.heads ? `<p class="phd">${n}${c.kind === 'lex' ? esc(lexLab(c)) : `${esc(c.kind === 'study' ? (c.label || '') : (t ? t.name : ''))} · ${esc(sName(c.s))} ${k}`}</p>` : (n ? `<p class="phd">${n}</p>` : '');
     return `<section class="pclip">${hd}${ar ? `<p class="par sm">${esc(ar)}</p>` : ''}${en ? `<p class="pen">“${esc(en)}”</p>` : ''}${o.cite ? `<p class="pcite">— ${esc(citeLine(c))}</p>` : ''}${c.note ? `<p class="pmy">${esc(c.note)}</p>` : ''}${nt}${lines(c.sp)}</section>`;
   }).join('') + (o.foot ? `<p class="pfoot">Prepared with Comparative Tafseer. Tafsir English is AI-assisted and unverified; check it against the Arabic.</p>` : '');
   const css = [...document.styleSheets].map(sh => { try { return [...sh.cssRules].filter(r => r.media && /print/.test(r.media.mediaText)).map(r => [...r.cssRules].filter(x => x.selectorText && x.selectorText.includes('#printArea')).map(x => x.cssText).join('\n')).join('\n'); } catch (e) { return ''; } }).join('\n');
@@ -1905,8 +2164,8 @@ function buildSlides(L = lec()) {
     const show = c.sshow || (o.show === 'item' ? c.show || 'both' : o.show), ay = c.kind === 'ayah' || c.kind === 'phrase', t = REG(c.t);
     const v = cview(c); let ar = show === 'en' ? '' : v.ar, en = show === 'ar' ? '' : v.en;
     if (!ar && !en) { ar = v.ar; en = v.en; }   // asked for a side the item doesn't have
-    const ref = c.kind === 'phrase' ? `${sName(c.s)} ${c.s}:${c.a} · ${phRange(c.ref.w1, c.ref.w2)}` : ay ? `${sName(c.s)} ${c.s}:${c.a}` : `${c.kind === 'study' ? c.label || 'Study' : t ? t.name : ''} · ${sName(c.s)} ${c.s}:${c.a}`;
-    const cite = ay ? '' : c.kind === 'study' ? c.src || '' : t ? (t.author || t.name) + (t.about && t.about.title ? ', ' + t.about.title : '') : '';
+    const ref = c.kind === 'lex' ? lexLab(c) : c.kind === 'phrase' ? `${sName(c.s)} ${c.s}:${c.a} · ${phRange(c.ref.w1, c.ref.w2)}` : ay ? `${sName(c.s)} ${c.s}:${c.a}` : `${c.kind === 'study' ? c.label || 'Study' : t ? t.name : ''} · ${sName(c.s)} ${c.s}:${c.a}`;
+    const cite = ay ? '' : c.kind === 'lex' ? lexCiteLine(c).split('. Arabic text')[0] : c.kind === 'study' ? c.src || '' : t ? (t.author || t.name) + (t.about && t.about.title ? ', ' + t.about.title : '') : '';
     const n = Math.max(1, Math.ceil(nWords(en) / 70), Math.ceil(nWords(ar) / 45)), A = chunks(ar, n, true), E = chunks(en, n);
     for (let j = 0; j < n; j++) out.push({kind: ay ? 'ayah' : 'clip', ci, ref, ar: A[j], en: E[j], cite, part: n > 1 ? `${j + 1}/${n}` : '', note: itemNoteText(c)});
   });
@@ -2497,7 +2756,7 @@ function plList(q) {
 function plGo(n, a) { const path = ayP(n, a) + (ptab() === 'comm' && !PAGE ? commSuffix() : ''); PLS = null; closeSheet(); nav(path); }
 SHEETS.more = {label: () => 'More', html: () => {
   const L = (p, t, d) => `<li><a href="${hrefOf(p)}"><b>${t}</b><small>${d}</small></a></li>`, B = (id, t, d, x = '') => `<li><button id="${id}"${x}><b>${t}</b><small>${d}</small></button></li>`;
-  return `<ul class="pmore">${L('', 'All surahs', 'The home page and the list of surahs')}${L('collections', 'Collections', 'Passages you gathered by theme')}${L('topics', 'Topics', 'Questions the commentators take positions on')}${L('root/', 'Roots', 'Look up a root: every use and Lane’s Lexicon')}${L('sources', 'Sources', 'Where each text comes from; what the labels mean')}${L('help', 'Help', 'The user manual and guided tours')}
+  return `<ul class="pmore">${L('', 'All surahs', 'The home page and the list of surahs')}${L('collections', 'Collections', 'Passages you gathered by theme')}${L('topics', 'Topics', 'Questions the commentators take positions on')}${L('root/', 'Roots', 'Look up a root: every use and six classical lexicons')}${L('sources', 'Sources', 'Where each text comes from; what the labels mean')}${L('help', 'Help', 'The user manual and guided tours')}
     ${B('pmSet', 'Settings', 'Layout, theme, translations, text size, offline')}${SYNC.sb ? B('pmAcct', 'Account and sync', SYNC.user ? 'Signed in' : 'Sign in to sync notes and lectures') : ''}${B('pmAbout', 'About and limitations', 'What this site is and is not')}</ul>`; }};
 SHEETS.about = {label: () => 'About and limitations', html: () => `<div class="pabout">${CAT.site.notice ? `<p><b>${esc(CAT.site.notice)}</b></p>` : ''}${(CAT.site.footer || []).map(p => `<p>${esc(p)}</p>`).join('')}<p><button class="tool2 q" data-notice="1">Scope and limitations</button> <button class="tool2 q" id="srcBtn">Sources and licences</button></p></div>`};
 /* the lecture tab's Add and Options sheets */
@@ -2782,8 +3041,10 @@ const TOURS = {
   root: {title: 'Root explorer', area: () => PAGE === 'root' && !!rootFrom(ROOTQ), where: 'a root page', go: () => 'root/k-h-f', steps: [
     {el: ['.rootp h1'], title: 'A root', text: 'Arabic words are built on roots, usually three letters. This page gathers one root: where it occurs in the Qurʾan, and what the lexicons say.'},
     {el: ['[data-rtab=lex]', '#rootTabs'], title: 'Meaning and lexicons', text: 'The page has two tabs: the occurrences, and the meaning of the root in the classical lexicons. Each tab has its own address, and Back moves between them.', try: () => PH() ? 'Tap “Meaning & lexicons”.' : 'Click “Meaning & lexicons”.', anyPath: true, enter: rootTab('occ'), done: () => tourVisible($('#rootLex'))},
-    {el: ['#rootLex .lane', '.lane'], title: 'What the lexicon says', text: 'Entries from Lane’s Arabic-English Lexicon, with page references. Nothing on this page is written by AI.', anyPath: true, enter: rootTab('lex')},
-    {el: ['.slot'], title: 'More lexicons to come', text: 'Places kept for other classical lexicons. They say “Not added yet” until their texts are added.', anyPath: true, enter: rootTab('lex')}]},
+    {el: ['#lxSw', '#rootLex'], title: 'Six lexicons', text: 'Lane in English, and five classical Arabic lexicons. Tap a name to jump to its card; the row stays at the top as you read. Lexicons without this root are listed underneath, with the reason when it is known.', anyPath: true, enter: rootTab('lex')},
+    {el: ['#lx-maqayis .lxh', '.lxcard .lxh'], title: 'Which one to read', text: 'Each card says what the lexicon is good for: Maqāyīs for the core meaning, al-Mufradāt and the ʿUmda for Qurʾanic usage, Lisān and Tāj for everything, Lane for English. Nothing on this page is written by AI.', anyPath: true, enter: rootTab('lex')},
+    {el: ['#rootLex .lxmore', '.lxcard'], title: 'Long entries', text: 'Long entries open as a preview. Very long ones have a list of their words, poetry, hadith and Qurʾan quotations to jump to.', try: () => (PH() ? 'Tap' : 'Click') + ' “Show the whole entry” on one of the cards.', anyPath: true, enter: rootTab('lex'), init: () => LXOPEN.size, done: i => LXOPEN.size > i},
+    {el: ['#rootLex .lxact', '.lxcard'], title: 'Use a passage', text: 'Copy it with its citation (volume and page), save it, or add it to your lecture. Tap paragraphs first to take only part of an entry. Like everything you save, it stays linked to its source.', anyPath: true, enter: rootTab('lex')}]},
 };
 const lastPlaceN = () => S.lastS && surahInfo(S.lastS) ? S.lastS : (CAT.surahs.find(s => s.available && s.tafsirs.length) || {n: 67}).n;
 /* the engine */
@@ -2996,6 +3257,8 @@ const WSLUG = {ibnkathir: 'ibn-kathir', kashshaf: 'zamakhshari', ibnashur: 'ibn-
 const WALIAS = {kashshaf: ['kashshaf'], durr: ['durr', 'samin', 'al-samin'], zilal: ['qutb', 'sayyid-qutb'], razi: ['mafatih', 'mafatih-al-ghayb'], alusi: ['ruh-al-maani'], ibnkathir: ['ibnkathir'], ibnashur: ['tahrir', 'ibnashur']};
 const wSlug = k => WSLUG[k] || k;
 const workKey = x => { const k = skey(deacc(x)); const t = CAT.tafsirs.find(t => [t.key, wSlug(t.key), ...(WALIAS[t.key] || [])].some(y => skey(y) === k)); return t ? t.key : null; };
+const LEXSRC = ['lane', 'maqayis', 'mufradat', 'umda', 'lisan', 'taj'];
+const lexKeyOf = x => { const k = skey(deacc(x)); return LEXSRC.find(y => skey(y) === k) || null; };
 const lslug = L => L.id === 'collected' ? 'saved' : deacc(L.title).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'lecture';
 const CMPDEF = ['ibnkathir', 'qurtubi', 'kashshaf', 'ibnashur'];
 function parseRoute(p) {
@@ -3005,11 +3268,11 @@ function parseRoute(p) {
   if (s0 === 'lecture' || s0 === 'present') return {page: 'lecture', slug: (seg[1] || '').toLowerCase(), present: s0 === 'present'};
   if (s0 === 'collections' || s0 === 'collection') return {page: 'collections', slug: (seg[1] || '').toLowerCase()};
   if (s0 === 'audience') return {page: 'audience'};
-  if (s0 === 'sources') return {page: 'sources', work: seg[1] ? workKey(seg[1]) || '?' : null};
+  if (s0 === 'sources') return {page: 'sources', work: seg[1] ? workKey(seg[1]) || lexKeyOf(seg[1]) || '?' : null};
   if (s0 === 'topics') return {page: 'topics'};
   if (s0 === 'settings') return {page: 'home', settings: true};
   if (s0 === 'search') return {page: 'home', search: seg.slice(1).join('/'), q};
-  if (s0 === 'root') return {page: 'root', root: seg[1] || '', tab: ['lexicon', 'occurrences'].includes((seg[2] || '').toLowerCase()) ? seg[2].toLowerCase() : '', from: q.get('from') || ''};
+  if (s0 === 'root') return {page: 'root', root: seg[1] || '', tab: ['lexicon', 'occurrences'].includes((seg[2] || '').toLowerCase()) ? seg[2].toLowerCase() : '', from: q.get('from') || '', lx: q.get('lx') || ''};
   if (s0 === 'shared') return {page: 'shared', id: seg[1] || ''};
   if (s0 === 'help') return {page: 'help', topic: (seg[1] || '').toLowerCase(), anchor: (seg[2] || '').toLowerCase()};
   if (s0 === 'tour') return {page: 'tour', name: (seg[1] || 'welcome').toLowerCase()};
@@ -3067,7 +3330,7 @@ function pageTitle() {
   const T = CAT.site.title, cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   if (PAGE === 'lecture') return `${isInbox(lec()) ? 'Saved' : lec().title} · Lecture planner · ${T}`;
   if (PAGE === 'collections') return (COLCUR ? COLCUR.title + ' · ' : '') + 'Collections · ' + T;
-  if (PAGE === 'sources') return (SRCW && REG(SRCW) ? REG(SRCW).name + ' · ' : '') + 'Sources · ' + T;
+  if (PAGE === 'sources') return (SRCW && REG(SRCW) ? REG(SRCW).name + ' · ' : SRCW && LEXSRC.includes(SRCW) ? lexM(SRCW).title_tr + ' · ' : '') + 'Sources · ' + T;
   if (PAGE === 'topics') return 'Topics · ' + T;
   if (PAGE === 'root') return ROOTQ ? `Root ${ROOTQ} · ${ROOTTAB === 'lexicon' ? 'Meaning & lexicons' : 'Occurrences'} · ${T}` : `Roots · ${T}`;
   if (PAGE === 'shared') return 'Shared lecture · ' + T;
@@ -3091,7 +3354,7 @@ async function route() {
     S.lecOpen = false; S.studyOpen = false;
     if (LECPAGE && r.slug) { const i = LEC.list.findIndex(l => !isColl(l) && lslug(l) === r.slug); if (i >= 0) LEC.cur = i; }
     if (PAGE === 'collections') COLCUR = r.slug ? collections().find(l => lslug(l) === r.slug) || null : null;
-    if (PAGE === 'sources') SRCW = r.work; if (PAGE === 'root') { ROOTQ = rootFrom(r.root) ? rootSlug(rootFrom(r.root)) : r.root; ROOTFROM = r.from; ROOTTAB = r.tab || ((S.rootTab || {})[ROOTQ] === 'lexicon' ? 'lexicon' : ''); } if (PAGE === 'shared') SHAREDID = r.id; if (PAGE === 'help') { HELPQ = r.topic; HELPA = r.anchor; }
+    if (PAGE === 'sources') SRCW = r.work; if (PAGE === 'root') { ROOTQ = rootFrom(r.root) ? rootSlug(rootFrom(r.root)) : r.root; ROOTFROM = r.from; ROOTLX = r.lx || ''; ROOTTAB = r.tab || ((S.rootTab || {})[ROOTQ] === 'lexicon' ? 'lexicon' : ''); } if (PAGE === 'shared') SHAREDID = r.id; if (PAGE === 'help') { HELPQ = r.topic; HELPA = r.anchor; }
     render(); if (r.present) present(0); return;
   }
   const over = () => {

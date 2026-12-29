@@ -34,10 +34,14 @@ content/shared/     data used by every surah
   sources.json       provenance of each work (edition, digital text, permission)
   people.json        who's-who notes for names in the English
   lane/              Lane's Lexicon by root (made by tools/make_lane.py)
+  lexicons/          five classical Arabic lexicons (Maqāyīs, Mufradāt, ʿUmda, Lisān, Tāj), Qurʾanic roots only,
+                     from OpenITI (CC BY-NC-SA 4.0); see its README. English goes in lexicons/<key>/en/<root>.txt
 web/               the page itself (HTML, CSS, JavaScript, service worker, manifest)
 tests/ui_test.py   browser tests of the built site
 tools/build.py     checks everything and writes the finished site to site/
 tools/new_surah.py starts the folder for a new surah
+tools/lexicons/    parsers for the OpenITI lexicon files; tools/make_lexicons.py copies their output into content/
+tools/lexicon_build.py  the lexicon step of the build (per-root files, Qurʾan quotations, jump lists, size check)
 ```
 
 You never edit `site/`: it is rebuilt from the files above every time.
@@ -66,7 +70,7 @@ python3 tools/build.py && python3 -m http.server -d site 8000 &
 python3 tests/ui_test.py http://localhost:8000/
 ```
 
-It opens every kind of address, goes back and forward, checks that the removed overview feature is gone, creates, fills, moves, copies and renames a collection, adds a passage note and checks it survives a reload, checks the "Used in" backlink, tries the four layouts in light and dark, collects a passage into a lecture and presents it, exports a PowerPoint file and saves a surah for offline use. On phones (360, 390 and 430 px wide, touch) it checks for sideways scrolling on every main page, the bottom tabs, the location picker, swiping to the next ayah, the action sheet, the Study sheet, reordering lecture items by touch, and swiping in the presenter. It loads every help topic by its address, searches the manual, follows every link inside it, runs the welcome tour in each layout and at phone width, checks Skip, Replay, every area tour, "Don't show tips" and `?notour=1`. It prints PASS/FAIL per check and exits non-zero on any failure. Most tests open pages with `?notour=1` so the onboarding tours stay out of the way. For a site with real paths (Vercel), add `--path`: `python3 tests/ui_test.py https://your-site.vercel.app/ --path`. It also runs the tours by doing what they ask (clicks reach the spotlit element, try-it steps advance, the tour follows a sheet that opens, wandering off pauses it, no practice items are left), and checks notes on parts of an ayah: highlighting by real selection ranges and mouse drags in every word mode and on a phone, several and overlapping notes, marks with counts, the outline order, export/import, phrase items, backlinks, speaker notes, and a two-device sync round-trip through the mock server (`phrase_sync`, skipped elsewhere).
+It opens every kind of address, goes back and forward, checks that the removed overview feature is gone, creates, fills, moves, copies and renames a collection, adds a passage note and checks it survives a reload, checks the "Used in" backlink, checks the six lexicon cards on root pages (tags, tips, citations, the sticky switcher, Show the whole entry, jump lists, saving a lexicon passage as a reference, missing-root and "printed under" labels, the English slot with a test file from `tests/fixtures/`, the phone layout and the 300 KB limit per root file), tries the four layouts in light and dark, collects a passage into a lecture and presents it, exports a PowerPoint file and saves a surah for offline use. On phones (360, 390 and 430 px wide, touch) it checks for sideways scrolling on every main page, the bottom tabs, the location picker, swiping to the next ayah, the action sheet, the Study sheet, reordering lecture items by touch, and swiping in the presenter. It loads every help topic by its address, searches the manual, follows every link inside it, runs the welcome tour in each layout and at phone width, checks Skip, Replay, every area tour, "Don't show tips" and `?notour=1`. It prints PASS/FAIL per check and exits non-zero on any failure. Most tests open pages with `?notour=1` so the onboarding tours stay out of the way. For a site with real paths (Vercel), add `--path`: `python3 tests/ui_test.py https://your-site.vercel.app/ --path`. It also runs the tours by doing what they ask (clicks reach the spotlit element, try-it steps advance, the tour follows a sheet that opens, wandering off pauses it, no practice items are left), and checks notes on parts of an ayah: highlighting by real selection ranges and mouse drags in every word mode and on a phone, several and overlapping notes, marks with counts, the outline order, export/import, phrase items, backlinks, speaker notes, and a two-device sync round-trip through the mock server (`phrase_sync`, skipped elsewhere).
 
 ### Help and tours
 
@@ -138,3 +142,11 @@ The same repository can also run on Vercel with sign-in (Google, email link, or 
 Before publishing publicly, note that two of the Arabic tafaseer are by authors who died within the last 70 years, so they may still be under copyright in many countries: **Fi Zilal al-Qur'an** (Sayyid Qutb, d. 1966) and **al-Tahrir wa'l-Tanwir** (Ibn ʿAshur, d. 1973). To hide one without deleting any work, set `"enabled": false` on it in `config/tafsirs.json` and rebuild. The topics view adjusts its counts automatically.
 
 Tadabbur-i-Qur'an appears only as study notes in our own words; readers can load their own copy of the book, which stays in their browser. Tafheem and Bayan are linked, not copied.
+
+## Classical lexicons on root pages
+
+The **Meaning & lexicons** tab of a root page shows Lane's Lexicon (English) and five classical Arabic lexicons: *Maqāyīs al-Lugha* (Ibn Fāris), *al-Mufradāt* (al-Rāghib), *ʿUmdat al-Ḥuffāẓ* (al-Samīn), *Lisān al-ʿArab* (Ibn Manẓūr) and *Tāj al-ʿArūs* (al-Zabīdī). The Arabic texts come from the OpenITI corpus (CC BY-NC-SA 4.0: attribution, non-commercial, share-alike; translations of them must use the same licence) and are kept, Qurʾanic roots only, in `content/shared/lexicons/<key>/entries.json`. Card titles, tags, tips, citations and known gaps are in `content/shared/lexicons/lexicons.json`.
+
+The build writes one file per lexicon and root (`site/data/lex/<key>/<hex>.json`, about 8,000 files, 49 MB, the largest about 105 KB; the build stops if one passes 300 KB) and an index (`site/data/lex/index.json`, 60 KB). To add English for a root, put `content/shared/lexicons/<key>/en/<root>.txt` in the site's `> Arabic` / `= English` format (see the top of `tools/lexicon_build.py`) and rebuild: no code changes.
+
+To re-parse from the OpenITI files (kept outside the repository; set `LEX_RAW` to their folder): `python3 -I tools/lexicons/parse_<key>.py` for each lexicon, then `python3 tools/make_lexicons.py`.

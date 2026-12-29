@@ -30,7 +30,7 @@ Tapping a word shows (on a phone, as a sheet from the bottom):
 - its **lemma** (dictionary form) and **root**;
 - a link, **Root k-h-f: N uses, lexicon →**, to the root page.
 
-The grammar, lemmas and roots come from the Quranic Arabic Corpus. See [Roots and Lane's Lexicon](/help/roots-and-lexicon).
+The grammar, lemmas and roots come from the Quranic Arabic Corpus. See [Roots and the lexicons](/help/roots-and-lexicon).
 
 ## Word study
 

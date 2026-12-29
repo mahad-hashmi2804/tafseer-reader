@@ -1,0 +1,31 @@
+{
+ "parsed": {
+  "title": "Taj al-Arus min Jawahir al-Qamus (al-Zabidi, d. 1205/1790)",
+  "source": "https://github.com/OpenITI/1225AH/blob/master/data/1205MurtadaZabidi/1205MurtadaZabidi.TajCarus/1205MurtadaZabidi.TajCarus.Shamela0007030-ara1",
+  "edition": "Kuwait edition (various editors, \"majmuat min al-muhaqqiqin\"), Dar al-Hidaya, 40 vols (Shamela 7030)",
+  "citation": "vol/page = Dar al-Hidaya/Kuwait printed edition (PageVxxPyyy milestones)"
+ },
+ "stats": {
+  "entries": 11891,
+  "distinct_roots": 11833,
+  "quran_roots_total": 1651,
+  "quran_roots_covered": 1644,
+  "coverage_pct": 99.6,
+  "median_len": 537,
+  "max_len": 55541,
+  "median_len_qentries": 5114,
+  "quran_chars_total": 11184964,
+  "quran_chars_unique": 11119262,
+  "entries_with_page": 11891,
+  "empty_entries": 65
+ },
+ "missing_quran_roots": [
+  "بسم",
+  "صرخ",
+  "ضيز",
+  "عضو",
+  "كوكب",
+  "هاء",
+  "هات"
+ ]
+}

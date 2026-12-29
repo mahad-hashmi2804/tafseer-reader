@@ -14,6 +14,7 @@ from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from search_index import build_index
 from help_md import build_help
+from lexicon_build import build_lexicons, LIMIT as LEX_LIMIT
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, 'config')
@@ -444,6 +445,14 @@ def build(write=True):
             w['status'] = REVIEW.get(k, {})
         out_files['data/sources.json'] = {'works': works, 'statuses': STATUS_LABELS}
 
+    # the classical lexicons on root pages: one file per lexicon and root, plus an index (tools/lexicon_build.py)
+    LEXFILES = {}
+    if os.path.exists(os.path.join(ROOT, 'content', 'shared', 'lexicons', 'lexicons.json')):
+        ay = [(m['n'], a['n'], a['ar']) for k, m in sorted(out_files.items()) if re.match(r'data/\d{3}/meta\.json$', k) for a in m['ayat']]
+        lidx, LEXFILES, rep = build_lexicons(ay, err=lambda m: err('lexicons', m), warn=lambda m: warn('lexicons', m))
+        out_files['data/lex/index.json'] = lidx
+        for k, r in rep.items():
+            print(f"lexicon {k}: {r['files']} roots, {r['bytes'] / 1048576:.1f} MB, largest {r['largest'][1]} {r['largest'][0] / 1024:.0f} KB (limit {LEX_LIMIT // 1024} KB)")
     if errors or not write:
         return out_files, site
     # write
@@ -469,16 +478,27 @@ def build(write=True):
     h = hashlib.sha1()
     for root_, _, fs in sorted(os.walk(WEB)):
         for f in sorted(fs): h.update(open(os.path.join(root_, f), 'rb').read())
-    for name in ('data/catalog.json', 'data/refs.json', 'data/sources.json', 'data/sidx/files.json'):
+    for name in ('data/catalog.json', 'data/refs.json', 'data/sources.json', 'data/sidx/files.json', 'data/lex/index.json'):
         if name in out_files: h.update(json.dumps(out_files[name], sort_keys=True, ensure_ascii=False).encode())
+    ver = h.hexdigest()[:12]
+    # stamp the app's own code and styles with the version, so a new build can never run with an old cached copy of either
+    ip = os.path.join(OUT, 'index.html')
+    if os.path.exists(ip):
+        ix = open(ip, encoding='utf-8').read()
+        for a in ('assets/app.js', 'assets/style.css'):
+            ix = re.sub(re.escape(a) + r'(\?v=[0-9a-f]*)?(?=["\'])', a + '?v=' + ver, ix)
+        with open(ip, 'w', encoding='utf-8') as f: f.write(ix)
     swp = os.path.join(OUT, 'sw.js')
     if os.path.exists(swp):
-        sw = open(swp, encoding='utf-8').read().replace('{{version}}', h.hexdigest()[:12])
+        sw = open(swp, encoding='utf-8').read().replace('{{version}}', ver)
         with open(swp, 'w', encoding='utf-8') as f: f.write(sw)
     lane = os.path.join(ROOT, 'content', 'shared', 'lane')
     if os.path.isdir(lane):
         shutil.copytree(lane, os.path.join(OUT, 'data', 'lane'))
         strip_lane_markers(os.path.join(OUT, 'data', 'lane'))
+    for name, b in LEXFILES.items():
+        p = os.path.join(OUT, name); os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, 'wb') as f: f.write(b)
     for name, obj in out_files.items():
         p = os.path.join(OUT, name); os.makedirs(os.path.dirname(p), exist_ok=True)
         with open(p, 'w', encoding='utf-8') as f:

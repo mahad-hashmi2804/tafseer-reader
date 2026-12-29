@@ -1,0 +1,27 @@
+{
+ "parsed": {
+  "title": "Lisan al-Arab (Ibn Manzur, d. 711/1311)",
+  "source": "https://github.com/OpenITI/0725AH/blob/master/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.LisanCarab/0711IbnManzurIfriqi.LisanCarab.Shamela0001687-ara1.mARkdown",
+  "edition": "Dar Sadir, Beirut, 3rd ed. 1414/1993-4, 15 vols (Shamela 1687; pagination checked by OpenITI against the 1st Dar Sadir ed.)",
+  "citation": "vol/page = Dar Sadir printed edition (PageVxxPyyy milestones)"
+ },
+ "stats": {
+  "entries": 9426,
+  "distinct_roots": 9358,
+  "quran_roots_total": 1651,
+  "quran_roots_covered": 1648,
+  "coverage_pct": 99.8,
+  "median_len": 608,
+  "max_len": 43550,
+  "median_len_qentries": 4356,
+  "quran_chars_total": 9604469,
+  "quran_chars_unique": 9447027,
+  "entries_with_page": 9426,
+  "empty_entries": 8
+ },
+ "missing_quran_roots": [
+  "صلصل",
+  "هاء",
+  "هات"
+ ]
+}

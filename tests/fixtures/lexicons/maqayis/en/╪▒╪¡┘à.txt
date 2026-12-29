@@ -1,0 +1,7 @@
+#! A test fixture for tests/ui_test.py (the English slot on lexicon cards). Not shipped: content/ has no copy.
+#! status: ai
+### 1
+> الراء والحاء والميم أصل واحد يدل على الرقة والعطف والرأفة.
+= Rāʾ, ḥāʾ and mīm form one root, meaning tenderness, sympathy and compassion. From it one says raḥimahu, yarḥamuhu, when one feels tender towards someone and sympathises with them. Al-ruḥm, al-marḥama and al-raḥma mean the same. Al-raḥim is the bond of kinship; the womb was then called raḥim from this, because from it comes the child for whom one feels compassion and tenderness. A ewe is called raḥūm when her womb ails after giving birth. Al-Aṣmaʿī said: Abū ʿAmr ibn al-ʿAlāʾ used to recite this verse of Zuhayr:
+> ومن ضريبته التقوى ويعصمه ... من سيئ العثرات الله والرحم
+= Godfearing is his nature, and God and the bond of kinship / keep him from the worst of stumbles.

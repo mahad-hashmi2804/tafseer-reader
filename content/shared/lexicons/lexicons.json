@@ -1,0 +1,158 @@
+{
+  "_help": "The classical lexicons shown on root pages, in the order of the cards. Text is plain; keep tips to one short, neutral sentence. 'citation' fills {vol} and {pages} ('p. 230' or 'pp. 230–233'). 'gaps' explains a Qurʾanic root the lexicon has no entry for: a root → a reason key in 'gapText'; 'quadGap' covers four-letter roots. Edit the parsed text with tools/make_lexicons.py, not by hand.",
+  "order": ["lane", "maqayis", "mufradat", "umda", "lisan", "taj"],
+  "guide": [
+    ["Core meaning", "Start with Maqāyīs: a short entry naming the one or two basic ideas behind the root."],
+    ["In the Qurʾan", "Then al-Mufradāt (clear) or ʿUmdat al-Ḥuffāẓ (fuller): how the Qurʾan itself uses the word, verse by verse."],
+    ["Full classical usage", "Lisān al-ʿArab or Tāj al-ʿArūs for everything: poetry, hadith, rare senses, named authorities. Long and dense."],
+    ["In English", "Lane draws on all of these and is the only one in English."]
+  ],
+  "lexicons": {
+    "lane": {
+      "short": "Lane",
+      "title_ar": "مد القاموس",
+      "title_tr": "An Arabic-English Lexicon",
+      "title_en": "Lane’s Lexicon",
+      "author": "Edward William Lane",
+      "died": "d. 1876",
+      "tags": ["English", "classical sources"],
+      "tip": "Lane compiled his English entries from the Arabic lexicons, Tāj al-ʿArūs above all, so it is the easiest way in for a reader without strong Arabic.",
+      "english": "native",
+      "about": [
+        "Edward William Lane worked for some thirty years on an English dictionary drawn from the classical Arabic lexicons, chiefly Tāj al-ʿArūs and Lisān al-ʿArab, citing them by abbreviation. The volumes appeared in London from 1863 to 1893.",
+        "Lane died while working on the letter ق. The entries from ك onward were completed from his notes by Stanley Lane-Poole and are much briefer."
+      ],
+      "edition": "London: Williams and Norgate, 1863–93, 8 parts",
+      "digital": "Perseus Digital Library text, with corrections by the Lane's Lexicon project",
+      "digital_url": "https://github.com/laneslexicon/xml",
+      "licence": "Text provided by Perseus Digital Library, with funding from The U.S. Department of Education and The Max Planck Society (public-domain work)"
+    },
+    "maqayis": {
+      "short": "Maqāyīs",
+      "title_ar": "مقاييس اللغة",
+      "title_tr": "Maqāyīs al-Lugha",
+      "title_en": "The Measures of Language",
+      "author": "Aḥmad ibn Fāris",
+      "author_cite": "Ibn Fāris",
+      "died": "d. 395/1004",
+      "tags": ["Start here", "core meaning", "short"],
+      "tip": "Names the one or two basic ideas behind a root and shows how its words branch from them: the best first stop.",
+      "about": [
+        "Ibn Fāris set out to find the one, two or three original meanings (uṣūl) under each root and to show how its other uses grow from them. Each entry opens with a formula such as “al-rāʾ wa-l-ḥāʾ wa-l-mīm aṣl wāḥid yadullu ʿalā al-riqqa wa-l-ʿaṭf”: these letters form one root, meaning tenderness and kindness.",
+        "Entries are short, with a little poetry. It is the most concise and conceptual of these lexicons. Its derivations are sometimes speculative, and it does not treat most four-letter roots or a handful of others."
+      ],
+      "edition": "ed. ʿAbd al-Salām Muḥammad Hārūn, Dār al-Fikr, 1399/1979, 6 vols.",
+      "citation": "Ibn Fāris, Maqāyīs al-Lugha, ed. ʿAbd al-Salām Hārūn (Dār al-Fikr, 1979), vol. {vol}, {pages}.",
+      "gaps": {"عون": "harun", "عول": "harun", "عوم": "harun", "عوق": "harun"},
+      "gapText": {
+        "harun": "Ibn Fāris skipped several roots of the ʿayn–wāw section; Hārūn’s edition notes the gap.",
+        "default": "Ibn Fāris has no entry for this root under this spelling."
+      },
+      "quadGap": "Ibn Fāris does not treat most four-letter roots as roots of their own."
+    },
+    "mufradat": {
+      "short": "Mufradāt",
+      "title_ar": "المفردات في غريب القرآن",
+      "title_tr": "al-Mufradāt fī Gharīb al-Qurʾān",
+      "title_en": "The Vocabulary of the Qurʾan",
+      "author": "al-Rāghib al-Iṣfahānī",
+      "author_cite": "al-Rāghib al-Iṣfahānī",
+      "died": "d. c. 502/1108",
+      "tags": ["Qurʾan-focused", "clear", "moderate length"],
+      "tip": "Written only for the Qurʾan’s vocabulary: starts from a word’s basic sense and follows it through the verses that use it.",
+      "about": [
+        "Al-Rāghib wrote this lexicon for the words of the Qurʾan alone. Each entry starts from the root’s basic, often physical sense and follows it through its Qurʾanic uses, quoting verses with their surah and number. He often draws ethical and theological distinctions, for example between kinds of raḥma or khawf.",
+        "Entries are of moderate length and clear, with little poetry. It is the classic reference for Qurʾanic semantics and easy to read alongside a verse, but it skips some roots."
+      ],
+      "edition": "ed. Ṣafwān ʿAdnān al-Dāwūdī, Damascus and Beirut: Dār al-Qalam and al-Dār al-Shāmiyya, 1st ed. 1412/1992, 1 vol.",
+      "citation": "al-Rāghib al-Iṣfahānī, al-Mufradāt fī Gharīb al-Qurʾān, ed. Ṣafwān ʿAdnān al-Dāwūdī (Damascus: Dār al-Qalam, 1992), {pages}.",
+      "single_volume": true,
+      "gaps": {"زبن": "samin", "غوط": "samin", "قرش": "samin", "كلح": "samin", "هلع": "samin", "لجأ": "samin", "سردق": "samin", "حصب": "samin", "مرت": "samin", "سفح": "samin", "نضخ": "samin", "قدو": "samin"},
+      "gapText": {
+        "samin": "Al-Rāghib left this word out; al-Samīn names it among his omissions, and the ʿUmda covers it.",
+        "default": "Al-Rāghib does not treat every Qurʾanic root; none is found under this spelling."
+      },
+      "quadGap": "Al-Rāghib does not treat this four-letter word."
+    },
+    "umda": {
+      "short": "ʿUmda",
+      "title_ar": "عمدة الحفاظ في تفسير أشرف الألفاظ",
+      "title_tr": "ʿUmdat al-Ḥuffāẓ fī Tafsīr Ashraf al-Alfāẓ",
+      "title_en": "The Mainstay of the Memorisers",
+      "author": "al-Samīn al-Ḥalabī",
+      "author_cite": "al-Samīn al-Ḥalabī",
+      "died": "d. 756/1355",
+      "tags": ["Qurʾan-focused", "detailed", "qirāʾāt & grammar"],
+      "tip": "Completes al-Rāghib’s Mufradāt: goes through a root’s Qurʾanic uses with readings, grammar, poetry and the views of exegetes.",
+      "about": [
+        "Al-Samīn al-Ḥalabī, author of the tafsir al-Durr al-Maṣūn, wrote the ʿUmda to complete al-Rāghib’s Mufradāt, which he found too brief, and lists roots al-Rāghib left out. Each entry goes through the Qurʾanic occurrences of a root.",
+        "He adds variant readings (qirāʾāt), grammar, numbered lines of poetry, hadith, and the opinions of exegetes and philologists. It is fuller than the Mufradāt and more scholarly in tone, while staying focused on the Qurʾan."
+      ],
+      "edition": "ed. Muḥammad Bāsil ʿUyūn al-Sūd, Beirut: Dār al-Kutub al-ʿIlmiyya, 1st ed. 1417/1996, 4 vols.",
+      "citation": "al-Samīn al-Ḥalabī, ʿUmdat al-Ḥuffāẓ, ed. Muḥammad Bāsil ʿUyūn al-Sūd (Beirut: Dār al-Kutub al-ʿIlmiyya, 1996), vol. {vol}, {pages}.",
+      "gapText": {
+        "default": "No entry under this root was found in the digital text (a few of its headings are missing there)."
+      },
+      "quadGap": "No entry for this four-letter root was found in the digital text."
+    },
+    "lisan": {
+      "short": "Lisān",
+      "title_ar": "لسان العرب",
+      "title_tr": "Lisān al-ʿArab",
+      "title_en": "The Tongue of the Arabs",
+      "author": "Ibn Manẓūr",
+      "author_cite": "Ibn Manẓūr",
+      "died": "d. 711/1311",
+      "tags": ["Vast", "poetry & hadith", "dense"],
+      "tip": "The great classical dictionary: how a word was actually used, with poetry, hadith and the views of named authorities.",
+      "about": [
+        "Ibn Manẓūr merged five earlier works into one: al-Azharī’s Tahdhīb, Ibn Sīdah’s Muḥkam, al-Jawharī’s Ṣiḥāḥ, Ibn Barrī’s notes on it, and Ibn al-Athīr’s Nihāya on the vocabulary of hadith.",
+        "Entries for Qurʾanic roots are long, often several thousand words, and full of poetry, hadith, Qurʾanic citations and the views of named philologists. It is the fullest standard reference for how a word was used, and hard going: dense, unvowelled in this text, and arranged by the last letter of the root in print."
+      ],
+      "edition": "Beirut: Dār Ṣādir, 3rd ed. 1414/1993–4, 15 vols. (pagination as the 1st Dār Ṣādir edition)",
+      "citation": "Ibn Manẓūr, Lisān al-ʿArab (Beirut: Dār Ṣādir), vol. {vol}, {pages}.",
+      "gaps": {"هاء": "interj", "هات": "interj"},
+      "gapText": {
+        "interj": "An interjection; Ibn Manẓūr discusses it among the particles, not under a root.",
+        "default": "No entry was found under this spelling."
+      }
+    },
+    "taj": {
+      "short": "Tāj",
+      "title_ar": "تاج العروس من جواهر القاموس",
+      "title_tr": "Tāj al-ʿArūs min Jawāhir al-Qāmūs",
+      "title_en": "The Bride’s Crown",
+      "author": "Murtaḍā al-Zabīdī",
+      "author_cite": "al-Zabīdī",
+      "died": "d. 1205/1790",
+      "tags": ["Most comprehensive", "hardest to read"],
+      "tip": "The largest classical dictionary, a commentary on al-Fīrūzābādī’s Qāmūs: best for checking a rare sense, not for a first look.",
+      "about": [
+        "Tāj al-ʿArūs is a commentary on al-Fīrūzābādī’s al-Qāmūs al-Muḥīṭ. It quotes the Qāmūs phrase by phrase (shown in bold here, as in the printed edition’s brackets) and adds material from Lisān al-ʿArab and many other sources: proper names, place names, hadith transmitters, later usage, and figurative senses marked “wa-min al-majāz”.",
+        "Its entries for Qurʾanic roots are the longest of all. It is the most complete reference and the hardest to read."
+      ],
+      "edition": "Kuwait edition (several editors), as distributed by Dār al-Hidāya, 40 vols.",
+      "citation": "al-Zabīdī, Tāj al-ʿArūs min Jawāhir al-Qāmūs (Kuwait edition; Dār al-Hidāya), vol. {vol}, {pages}.",
+      "gaps": {"هاء": "interj", "هات": "interj"},
+      "gapText": {
+        "interj": "An interjection, treated among the particles rather than under a root.",
+        "default": "No entry was found under this spelling in the digital text."
+      }
+    }
+  },
+  "openiti": {
+    "name": "OpenITI (Open Islamicate Texts Initiative), KITAB project",
+    "url": "https://github.com/OpenITI",
+    "licence": "CC BY-NC-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "cite": "Release DOI 10.5281/zenodo.3082463",
+    "note": "The texts are premodern and in the public domain. The digital versions follow the printed editions named for each lexicon and are shared by OpenITI under CC BY-NC-SA 4.0: attribution, no commercial use, and derivatives (translations included) under the same licence. Editors’ footnotes and introductions are not included."
+  },
+  "sources": {
+    "maqayis": "https://github.com/OpenITI/0400AH/blob/master/data/0395IbnFarisQazwini/0395IbnFarisQazwini.MucjamMaqayis/0395IbnFarisQazwini.MucjamMaqayis.Shamela0021710-ara1",
+    "mufradat": "https://github.com/OpenITI/0525AH/blob/master/data/0502RaghibIsbahani/0502RaghibIsbahani.Mufradat/0502RaghibIsbahani.Mufradat.Masaha003644-ara1",
+    "umda": "https://github.com/OpenITI/0775AH/blob/master/data/0756IbnYusufSaminHalabi/0756IbnYusufSaminHalabi.CumdatHuffaz/0756IbnYusufSaminHalabi.CumdatHuffaz.Sham19Y0017829-ara1",
+    "lisan": "https://github.com/OpenITI/0725AH/blob/master/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.LisanCarab/0711IbnManzurIfriqi.LisanCarab.Shamela0001687-ara1.mARkdown",
+    "taj": "https://github.com/OpenITI/1225AH/blob/master/data/1205MurtadaZabidi/1205MurtadaZabidi.TajCarus/1205MurtadaZabidi.TajCarus.Shamela0007030-ara1"
+  }
+}

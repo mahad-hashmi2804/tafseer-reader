@@ -591,7 +591,7 @@ def root_tabs(b):   # the root page: compact header, Occurrences | Meaning & lex
     check('root: plain address keeps its URL', here(pg) == 'root/D-r-b' and 'Occurrences' in pg.title(), f'{here(pg)} {pg.title()}')
     pg.click('#rootTabs [data-rtab=lex]'); pg.wait_for_timeout(1500)
     check('root: lexicon tab has its own address and title', here(pg) == 'root/D-r-b/lexicon' and tab() == 'lex' and 'Meaning & lexicons' in pg.title(), f'{here(pg)} {pg.title()}')
-    check('root: lexicon panel shows Lane and the empty slots', pg.query_selector('#rootLex .lane .lent') is not None and len(pg.query_selector_all('#rootLex .slot')) >= 5 and pg.query_selector('#rootOcc') is None)
+    check('root: lexicon panel shows Lane and the other lexicons', pg.query_selector('#rootLex .lane .lent') is not None and len(pg.query_selector_all('#rootLex .lxcard')) >= 6 and pg.query_selector('#rootOcc') is None)
     check('root: a long Lane entry has a jump list of verb forms', pg.query_selector('#rootLex .ljump') is not None and 'Verb forms' in pg.text_content('#rootLex .ljump'))
     pg.click('#rootLex .ljump [data-lnj="0-20"]'); pg.wait_for_timeout(2500)
     check('root: jumping lands just under the sticky tab bar', pg.evaluate("(() => { const t = document.querySelector('#rootTabs').getBoundingClientRect(), e = document.getElementById('ln-0-20').getBoundingClientRect(); return e.top >= t.bottom - 1 && e.top < t.bottom + 40; })()"))
@@ -624,6 +624,108 @@ def root_tabs(b):   # the root page: compact header, Occurrences | Meaning & lex
             check(f'root: tapping a tab on a phone ({layout}/{theme})', here(pg) == 'root/D-r-b/occurrences', here(pg))
         ctx.close()
     check('root: no sideways scroll in any layout or theme', not wide, ', '.join(wide))
+
+def lexicons(b):   # the five classical Arabic lexicons beside Lane on the root page
+    import subprocess, glob
+    LXK = ['maqayis', 'mufradat', 'umda', 'lisan', 'taj']
+    # build-time limit: no root file over 300 KB (checked by the build too), and an index of which lexicon has which root
+    site = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'site')
+    if os.path.isdir(os.path.join(site, 'data', 'lex')):
+        big = max(((os.path.getsize(f), f) for f in glob.glob(os.path.join(site, 'data', 'lex', '*', '*.json'))), default=(0, ''))
+        idx = json.load(open(os.path.join(site, 'data', 'lex', 'index.json'), encoding='utf-8'))
+        check('lexicons: every root file is under 300 KB', 0 < big[0] <= 300 * 1024, f'largest {big[0] // 1024} KB {os.path.basename(big[1])}')
+        check('lexicons: the index lists each lexicon’s roots', all(sum(1 for r in idx['roots'].values() if r[i]) > 1400 for i in range(5)) and idx['keys'] == LXK)
+    ctx, pg = page(b)
+    stub = "(() => { window.__clip = ''; navigator.clipboard.writeText = x => { window.__clip = x; return Promise.resolve(); }; })()"
+    for slug in ('r-H-m', 'k-t-b', 'q-w-l'):
+        go(pg, u(f'root/{slug}/lexicon'), 3000)
+        got = pg.evaluate("""(keys) => keys.map(k => { const c = document.getElementById('lx-' + k); if (!c) return k + ': no card';
+          const tags = c.querySelectorAll('.lxtag').length, tip = (c.querySelector('.lxtip') || {}).textContent || '', cite = (c.querySelector('.lcite') || {}).textContent || '', prev = c.querySelectorAll('.lxp').length;
+          return tags >= 2 && tip.length > 30 && /p{1,2}\\. \\d/.test(cite) && (k === 'mufradat' || /vol\\. \\d+/.test(cite)) && prev > 0 ? '' : `${k}: tags ${tags} tip ${tip.length} cite "${cite.slice(0, 60)}" paragraphs ${prev}`; }).filter(Boolean)""", LXK)
+        check(f'lexicons: each card renders for {slug} (tags, tip, volume/page, preview)', not got and pg.query_selector('#lx-lane .lane') is not None, '; '.join(got))
+    go(pg, u('root/r-H-m/lexicon'), 3000)
+    check('lexicons: a guide on choosing, with Maqāyīs first for the core meaning', 'Maqāyīs' in pg.inner_text('.lxguide') and pg.query_selector('.lxguide[open]') is not None)
+    check('lexicons: every card, Lane’s too, has Copy with citation, Save and Add to lecture', pg.evaluate("[...document.querySelectorAll('.lxcard')].every(c => ['copy', 'save', 'add'].every(a => c.querySelector(`[data-lxa=${a}]`)))"))
+    check('lexicons: cards in order, Lane first', pg.eval_on_selector_all('.lxcard', 'els => els.map(e => e.dataset.lx).join()') == 'lane,maqayis,mufradat,umda,lisan,taj')
+    check('lexicons: cards say the entry length and that English is not yet available', all(x in pg.inner_text('#lx-lisan .lxmeta') for x in ('words', 'min to read', 'English not yet available')))
+    check('lexicons: the Maqāyīs citation has volume and page', 'vol. 2, p. 498' in pg.inner_text('#lx-maqayis .lcite'), pg.inner_text('#lx-maqayis .lcite'))
+    check('lexicons: Qurʾan quotations are marked ﴿…﴾ with their reference', pg.query_selector('#lx-mufradat q.lq[data-a="7:156"]') is not None)
+    check('lexicons: poetry is set as verse', pg.query_selector('#lx-maqayis .lxv .hm + .hm') is not None)
+    # the switcher: chips for the lexicons that have the root, sticky under the tabs; a jump lands under it and stays
+    check('lexicons: switcher chips with word counts', pg.eval_on_selector_all('#lxSw [data-lxgo]', 'els => els.length') == 6 and ' w' in pg.inner_text('#lxSw [data-lxgo=lisan]'))
+    pg.click('#lxSw [data-lxgo=taj]'); pg.wait_for_timeout(1200)
+    pos = lambda: pg.evaluate("(() => { const c = document.getElementById('lx-taj').getBoundingClientRect(), t = document.getElementById('rootTabs').getBoundingClientRect(); return [Math.round(c.top - t.bottom), Math.round(t.top)]; })()")
+    p1 = pos(); pg.wait_for_timeout(2500); p2 = pos()
+    check('lexicons: a chip scrolls to its card, just under the sticky bar', 0 <= p1[0] <= 30, str(p1))
+    check('lexicons: the card stays put', p1 == p2 and pg.get_attribute('#lxSw [data-lxgo=taj]', 'aria-current') == 'true', f'{p1} {p2}')
+    # long entries: a preview, "Show the whole entry", a jump list
+    n0 = len(pg.query_selector_all('#lx-lisan .lxpw')); pg.click('#lx-lisan .lxmore'); pg.wait_for_timeout(500); n1 = len(pg.query_selector_all('#lx-lisan .lxpw'))
+    check('lexicons: "Show the whole entry" opens a long entry', 0 < n0 < n1 and 'Show less' in pg.inner_text('#lx-lisan .lxmore'), f'{n0} → {n1}')
+    pg.click('#lx-lisan .lxmore'); pg.wait_for_timeout(400)
+    check('lexicons: very long entries have a jump list', pg.query_selector('#lx-taj .lxjump') is not None and 'ومن المجاز' in pg.inner_text('#lx-taj .lxjump'))
+    pg.click('#lx-taj .lxjump [data-lxj]:has-text("ومن المجاز")'); pg.wait_for_timeout(900)
+    j = pg.evaluate("(() => { const t = document.getElementById('rootTabs').getBoundingClientRect(), e = document.querySelector('#lx-taj .lxpw.flash'); if (!e) return null; const r = e.getBoundingClientRect(); return [Math.round(r.top - t.bottom), e.textContent.slice(0, 20)]; })()")
+    check('lexicons: the jump list opens the entry and lands on the place, under the bar', j is not None and -2 <= j[0] <= 40 and 'المجاز' in j[1], str(j))
+    # Copy with citation, Save, Add to lecture: references, with backlinks
+    pg.evaluate(stub); pg.click('#lx-maqayis [data-lxa=copy]'); pg.wait_for_timeout(400); txt = pg.evaluate('window.__clip')
+    check('lexicons: Copy with citation gives the Arabic and the citation with volume and page', 'الراء والحاء والميم' in txt and 'Ibn Fāris, Maqāyīs al-Lugha' in txt and 'vol. 2, p. 498' in txt and 'CC BY-NC-SA' in txt, txt[-160:])
+    pg.click('#lx-lisan .lxpw[data-lxp$=":1"]'); pg.wait_for_timeout(300)
+    check('lexicons: tapping a paragraph chooses it', len(pg.query_selector_all('#lx-lisan .lxpw.on')) == 1 and '1 paragraph chosen' in pg.inner_text('#lx-lisan .lxact'))
+    pg.click('#lx-lisan [data-lxa=save]'); pg.wait_for_timeout(500)
+    it = [c for l in lists(pg) for c in l['clips'] if c.get('kind') == 'lex']
+    check('lexicons: Save stores a reference (no copy of the text as the item)', len(it) == 1 and it[0]['ref'] == {'lx': 'lisan', 'r': 'رحم', 'e': 0, 'p0': 1, 'p1': 1} and 'ar' not in it[0], json.dumps(it[0]['ref'] if it else None, ensure_ascii=False))
+    pg.click('#lx-maqayis [data-lxa=add]'); pg.wait_for_timeout(500)
+    if pg.query_selector('#pop:not([hidden]) [data-tosec=end]'): pg.click('#pop [data-tosec=end]'); pg.wait_for_timeout(400)
+    check('lexicons: Add to lecture puts it in the lecture', any(c.get('kind') == 'lex' and c['ref']['lx'] == 'maqayis' for l in lists(pg) if l['id'] != 'collected' and not str(l['id']).startswith('col-') for c in l['clips']))
+    pg.wait_for_timeout(300)
+    check('lexicons: backlinks show where a lexicon passage is used', 'Used in' in pg.inner_text('#lx-lisan .lxact') and 'Used in' in pg.inner_text('#lx-maqayis .lxact'))
+    go(pg, u('collections/saved'), 2500)
+    t = pg.inner_text('.colp') if pg.query_selector('.colp') else ''
+    check('lexicons: the saved passage shows in the collection, read from its source', 'Lisān · root ر ح م' in t and 'paragraph 2' in t and pg.query_selector('.colp .clip.lx .car') is not None, t[:200])
+    # guide remembered when closed
+    go(pg, u('root/r-H-m/lexicon'), 2500); pg.click('.lxguide [data-lxguide="0"]'); pg.wait_for_timeout(300)
+    go(pg, u('root/r-H-m/lexicon'), 2500)
+    check('lexicons: the guide stays closed once hidden', pg.query_selector('.lxguide') is None and pg.query_selector('[data-lxguide="1"]') is not None)
+    # missing roots and borrowed (via) entries are labelled
+    go(pg, u('root/E-w-n/lexicon'), 2500)
+    check('lexicons: a missing root is listed, with the reason when known', 'Not in this lexicon' in pg.inner_text('.lxnot') and 'Maqāyīs' in pg.inner_text('.lxnot') and 'Hārūn' in pg.inner_text('.lxnot'), pg.inner_text('.lxnot') if pg.query_selector('.lxnot') else '')
+    go(pg, u('root/r-D-w/lexicon'), 2500)
+    check('lexicons: a borrowed entry says where it is printed', pg.query_selector('#lx-lisan .lxvia') is not None and 'printed under' in pg.inner_text('#lx-lisan .lxvia') and 'ر ض ي' in pg.inner_text('#lx-lisan .lxvia'))
+    # sources
+    go(pg, u('sources/lisan'), 2000)
+    check('lexicons: About this lexicon page (edition, licence)', 'Lisān al-ʿArab' in pg.inner_text('.xpage h1') and 'Dār Ṣādir' in pg.inner_text('.xpage') and 'CC BY-NC-SA 4.0' in pg.inner_text('.xpage'))
+    go(pg, u('sources'), 2000)
+    check('lexicons: listed on the Sources page, with the licence of translations', 'Classical lexicons' in pg.inner_text('.xpage') and 'same licence' in pg.inner_text('.xpage'))
+    # the word pop-up names the lexicons that have the root
+    go(pg, u('al-kahf/10'), 2000); names = ''
+    for i in range(len(pg.query_selector_all('#ayahAr [data-w]'))):
+        pg.click(f'#ayahAr [data-w="{i}"]'); pg.wait_for_timeout(500)
+        if pg.query_selector('#pop:not([hidden]) .prl'): pg.wait_for_timeout(800); names = pg.inner_text('#pop .prl'); break
+    check('lexicons: the word pop-up says which lexicons have the root', 'Lane' in names and ('Maqāyīs' in names or 'Lisān' in names), names)
+    ctx.close()
+    # English: one tiny test file (tests/fixtures, not shipped), built by the real build code and served in place of the real file
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    fx = os.path.join(root, 'tests', 'fixtures', 'lexicons', 'maqayis', 'en', 'رحم.txt')
+    body = subprocess.run([sys.executable, os.path.join(root, 'tools', 'lexicon_build.py'), 'shard', 'maqayis', 'رحم', fx], capture_output=True, text=True).stdout
+    ctx, pg = page(b)
+    pg.route('**/data/lex/maqayis/63162d645.json', lambda r: r.fulfill(status=200, content_type='application/json', body=body))
+    go(pg, u('root/r-H-m/lexicon'), 3000)
+    check('lexicons: English shows when a translation file exists, with its status label', pg.query_selector('#lx-maqayis .lxen') is not None and 'Rāʾ, ḥāʾ and mīm' in pg.inner_text('#lx-maqayis') and 'AI translation' in pg.inner_text('#lx-maqayis .lxmeta'))
+    check('lexicons: a paragraph without English says so', 'No English for this paragraph yet' in pg.inner_text('#lx-maqayis'))
+    pg.click('#lx-maqayis [data-lxlang="maqayis:ar"]'); pg.wait_for_timeout(400)
+    check('lexicons: the English/Arabic switch', pg.query_selector('#lx-maqayis .lxen') is None and pg.query_selector('#lx-maqayis .lxp') is not None and 'English not yet available' in pg.inner_text('#lx-lisan .lxmeta'))
+    ctx.close()
+    # phone: cards stack, the switcher is a sideways row, the guide is a tip; nothing wider than the screen
+    for layout, theme in (('focus', 'light'), ('desk', 'dark')):
+        ctx, pg = page(b, 390, 844, layout, theme, touch=True)
+        go(pg, u('root/r-H-m/lexicon'), 3000)
+        ok = pg.evaluate("(() => { const s = document.getElementById('lxSw'); return !!s && getComputedStyle(s).flexWrap === 'nowrap' && s.scrollWidth > s.clientWidth; })()")
+        check(f'lexicons phone ({layout}/{theme}): the switcher is a sideways chip row', ok)
+        check(f'lexicons phone ({layout}/{theme}): the guide is a dismissible tip', pg.query_selector('.lxtipbox [data-lxguide="0"]') is not None)
+        pg.tap('#lxSw [data-lxgo=taj]'); pg.wait_for_timeout(1200); pg.tap('#lx-taj .lxmore'); pg.wait_for_timeout(600)
+        check(f'lexicons phone ({layout}/{theme}): no sideways scroll', pg.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
+        pg.screenshot(path=f'{SHOTS}/lexicons-phone-{layout}-{theme}.png'); ctx.close()
+
 
 # and add root_tabs to the tuple of tests in the main loop (after backlinks)
 
@@ -842,7 +944,9 @@ def ux_lecture(b):   # F17, F18, F19, F30, F31, F36, F37, F35
 
 with sync_playwright() as p:
     b = p.chromium.launch()
-    for t in (urls, layouts, lecture_flow, overview_gone, collections_flow, passage_note, backlinks, root_tabs, phone, help_pages, tours, tours_interactive, phrase_notes, phrase_phone, phrase_sync, offline, ux_search, ux_reading, ux_layout, ux_lecture):
+    ONLY = [a[7:] for a in sys.argv if a.startswith('--only=')]
+    for t in (urls, layouts, lecture_flow, overview_gone, collections_flow, passage_note, backlinks, root_tabs, lexicons, phone, help_pages, tours, tours_interactive, phrase_notes, phrase_phone, phrase_sync, offline, ux_search, ux_reading, ux_layout, ux_lecture):
+        if ONLY and t.__name__ not in ONLY: continue
         try: t(b)
         except Exception as e: check(t.__name__ + ' ran', False, str(e)[:160])
     b.close()

@@ -37,7 +37,7 @@ Every page has an address you can type, bookmark or send. The address bar always
 | `/al-kahf/10/compare/tabari,qurtubi` | Compare these tafsirs |
 | `/al-kahf/10/topics` | Topics on this ayah |
 | `/al-kahf/10/words` | Word study (on a phone it is part of the Read tab) |
-| `/root/k-h-f` or `/root/كهف` | A root: every use in the Qurʾan, and Lane's Lexicon |
+| `/root/k-h-f` or `/root/كهف` | A root: every use in the Qurʾan, and six classical lexicons |
 | `/topics` | All mapped topics |
 | `/search/Dajjal` | Search (add `?work=tabari`, `?scope=all`, `?lang=ar` or `?exact=1`) |
 | `/lecture`, `/lecture/<title>` | The lecture planner |

@@ -6,7 +6,7 @@
             ct-fonts      Google font files (not their CSS)
    Never cached: /api/*, the Quran Foundation relay, Supabase, other sites. */
 const VERSION = '{{version}}', SHELL = 'ct-shell-' + VERSION, CAP = 30 * 1024 * 1024;
-const SHELL_FILES = ['./', 'index.html', 'assets/app.js', 'assets/style.css', 'assets/owncopy.js', 'assets/icon.svg', 'manifest.webmanifest',
+const SHELL_FILES = ['./', 'index.html', 'assets/app.js?v=' + VERSION, 'assets/style.css?v=' + VERSION, 'assets/owncopy.js', 'assets/icon.svg', 'manifest.webmanifest',
   'assets/icons/icon-192.png', 'data/catalog.json', 'data/sources.json', 'data/sidx/files.json'];
 const scope = new URL(self.registration.scope);
 self.addEventListener('install', e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES.map(f => new Request(f, {cache: 'reload'})))).catch(() => {})); });
@@ -35,7 +35,8 @@ self.addEventListener('fetch', e => {
   }
   if (rel.startsWith('data/') || rel.startsWith('assets/')) {   // cache first (saved, shell, visited), then the network
     return e.respondWith((async () => {
-      const hit = await caches.match(req, {ignoreSearch: true}); if (hit) return hit;
+      const own = /^assets\/(app\.js|style\.css)$/.test(rel);   // the app's code and styles are versioned: match the exact version, never an older copy
+      const hit = await caches.match(req, {ignoreSearch: !own}); if (hit) return hit;
       const r = await fetch(req); if (r.ok && !rel.startsWith('assets/vendor/supabase')) runPut(req, r.clone()); return r;
     })());
   }
