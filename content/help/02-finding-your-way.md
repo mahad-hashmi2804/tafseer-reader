@@ -5,7 +5,7 @@ related: getting-started, reading-an-ayah, keyboard-shortcuts
 ---
 ## The home page
 
-The home page has a short introduction, the surahs that have commentaries (each card says how many works and topics it has), a list of **all surahs** with a box to find one by name or number, and short notes on each commentary. Surahs marked with a small dot have the commentaries. Every surah has the Arabic, the translations, word by word and the Study drawer.
+The home page has a short introduction, the surahs that have tafsirs (each card says how many tafsirs and topics it has), a list of **all surahs** with a box to find one by name or number, and short notes on each tafsir. Surahs marked with a small dot have the tafsirs. Every surah has the Arabic, the translations, word by word and the Study drawer.
 
 ## Moving between surahs and ayat
 
@@ -13,7 +13,7 @@ The home page has a short introduction, the surahs that have commentaries (each 
 
 - The surah menu in the top bar switches surah.
 - Under the surah name, the **Ayah** menu lists every ayah, grouped by rukūʿ. **Go to ayah** takes a number.
-- The big arrows beside the ayah move to the next or previous ayah. As in an Arabic book, the left arrow (←) is the *next* ayah.
+- The arrows beside the ayah move to the previous (‹, on the left) or next (›, on the right) ayah, as on a phone. The ← and → keys do the same.
 - In the **Desk** layout on a wide screen, the ayah list down the left side has a filter box. Type a number or a few words.
 
 **On a phone**
@@ -21,7 +21,7 @@ The home page has a short introduction, the surahs that have commentaries (each 
 - The title in the top bar (for example **al-Kahf 18:10 ▾**) opens the location picker. Type a surah name or number, or type `18:10` and press Enter. Your recent places sit at the top. Tap a surah, then an ayah.
 - The **‹ ›** buttons in the top bar move to the previous and next ayah.
 - Swipe left on the ayah for the next ayah, and right for the previous one.
-- The tabs at the bottom are **Read** (the ayah, its translation and word by word), **Commentary**, **Study**, **Lecture** and **More** (collections, topics, roots, sources, help, settings and your account).
+- The tabs at the bottom are **Read** (the ayah, its translation and word by word), **Tafsir**, **Study**, **Lecture** and **More** (collections, topics, roots, sources, help, settings and your account).
 
 ## Readable addresses
 
@@ -31,10 +31,10 @@ Every page has an address you can type, bookmark or send. The address bar always
 |---|---|
 | `/al-kahf` | A surah, at the ayah you last read |
 | `/al-kahf/10` | One ayah |
-| `/al-kahf/10-16` | A passage: the ayat listed together, with the commentary on the first |
-| `/al-kahf/10/ibn-kathir` | One commentary on the ayah (also `tabari`, `qurtubi`, `zamakhshari` or `kashshaf`, `razi`, `jalalayn`, `alusi`, `ibn-ashur`, `zilal`, `muyassar`, `darwish`, `durr-al-masun`, `tadabbur`) |
-| `/al-kahf/10/compare` | Compare, with your usual works |
-| `/al-kahf/10/compare/tabari,qurtubi` | Compare these works |
+| `/al-kahf/10-16` | A passage: the ayat listed together, with the tafsir on the first |
+| `/al-kahf/10/ibn-kathir` | One tafsir on the ayah (also `tabari`, `qurtubi`, `zamakhshari` or `kashshaf`, `razi`, `jalalayn`, `alusi`, `ibn-ashur`, `zilal`, `muyassar`, `darwish`, `durr-al-masun`, `tadabbur`) |
+| `/al-kahf/10/compare` | Compare, with your usual tafsirs |
+| `/al-kahf/10/compare/tabari,qurtubi` | Compare these tafsirs |
 | `/al-kahf/10/topics` | Topics on this ayah |
 | `/al-kahf/10/words` | Word study (on a phone it is part of the Read tab) |
 | `/root/k-h-f` or `/root/كهف` | A root: every use in the Qurʾan, and Lane's Lexicon |

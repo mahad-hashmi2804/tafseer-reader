@@ -4,11 +4,11 @@ related: collecting, planning-a-lecture, accounts-and-sync
 ---
 ## From any sentence
 
-Tap a sentence in a commentary, then:
+Tap a sentence in a tafsir, then:
 
 - **Copy with citation:** the Arabic and English with a line saying who wrote it and on which ayah, plus a link back to the passage. The citation notes that the English is an AI translation, not yet reviewed.
-- **Copy link:** the readable address of the passage, for example `…/al-kahf/10/ibn-kathir`. Anyone who opens it lands on the same ayah and work.
-- **Cite…:** a formal citation in **Plain**, **Chicago**, **APA**, **MLA** or **BibTeX** style. It uses the work's record on the [Sources](/sources) page: author, death date, title, and edition where known.
+- **Copy link:** the readable address of the passage, for example `…/al-kahf/10/ibn-kathir`. Anyone who opens it lands on the same ayah and tafsir.
+- **Cite…:** a formal citation in **Plain**, **Chicago**, **APA**, **MLA** or **BibTeX** style. It uses the tafsir's record on the [Sources](/sources) page: author, death date, title, and edition where known.
 
 ### Volume and page numbers
 

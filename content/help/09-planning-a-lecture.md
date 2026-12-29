@@ -26,16 +26,16 @@ You can drag items to reorder them, or use the ↑ ↓ buttons. ✕ removes an i
 
 ## What goes in a lecture
 
-- **Passages** from the commentaries (tap a sentence, then **Add to lecture**) and items from the Study drawer (**+ Lecture**).
+- **Passages** from the tafsirs (tap a sentence, then **Add to lecture**) and items from the Study drawer (**+ Lecture**).
 - **+ This ayah:** the ayah itself, which becomes a heading slide.
 - **+ Text:** your own words, such as an introduction, a point or a question for the audience.
 - **+ Writing space:** room to write by hand on the printed handout (3 to 30 lines, ruled or plain).
-- **Your point here** under each item: your own note on it. It becomes the speaker notes when you present.
+- **Note** under each item: your own note on it. It becomes the speaker notes when you present.
 - **Writing space after** an item leaves room under it on the handout.
 
 ## Templates and sections
 
-**+ New lecture** offers templates: **Blank**, **Khutbah**, **Halaqa / dars**, **Āyah study** and **Thematic talk**. A template gives you section headings, each with a prompt, and a target length. Fill a section by sending passages into it with **Send to section…**, from a commentary sentence or a collection item.
+**+ New lecture** offers templates: **Blank**, **Khutbah**, **Halaqa / dars**, **Āyah study** and **Thematic talk**. A template gives you section headings, each with a prompt, and a target length. Fill a section from a tafsir sentence with **Add to lecture**, which asks which section (and remembers your last choice), or from a collection item with **Send to section…**. When you start a template on an ayah, that ayah goes into its **The ayah** section. Section headings do not count as items or add to the timing.
 
 **Save structure as a template** saves your lecture's headings, prompts and target length, not its content, so you can reuse them. Your own templates can be renamed or deleted.
 
@@ -47,10 +47,10 @@ You can drag items to reorder them, or use the ↑ ↓ buttons. ✕ removes an i
 
 **Print handout** opens your browser's print window. To make a PDF, choose *Save as PDF* there. **Handout options** set:
 
-- **Where each quote comes from** (a citation line), **Source headings** (work · surah:ayah), **Numbers on the items**, and the **Footer note about the English**;
+- **Where each quote comes from** (a citation line), **Source headings** (tafsir · surah:ayah), **Numbers on the items**, and the **Footer note about the English**;
 - **My ayah notes**, to include your Study notes (shown when you have some);
 - **Text size**, and a **Margin for handwriting** (narrow or wide, on the right).
 
 **Copy as text** copies the whole lecture as plain text with citations. **Bibliography** lists every work the lecture quotes, in the style you choose.
 
-> **Show me:** the planner tour runs the first time you open the full-page planner (on a phone, the Lecture tab).
+> **Show me:** the first time you open the full-page planner (on a phone, the Lecture tab), a **Show me how** chip offers a short tour.

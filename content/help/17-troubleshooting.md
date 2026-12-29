@@ -6,13 +6,13 @@ related: offline-and-app, accounts-and-sync, report-a-problem
 
 Reload the page. If you're offline, only saved surahs and pages you opened recently can open (see [Using it offline](/help/offline-and-app)). Opening the site's files straight from your computer doesn't work, because the browser blocks the data files. Use the published site.
 
-## A commentary shows only Arabic
+## A tafsir shows only Arabic
 
-Its English for this passage is still in progress. See [The commentaries](/help/commentaries#english-in-progress).
+Its English for this passage is still in progress. See [The tafsirs](/help/commentaries#english-in-progress).
 
-## A work is greyed out, or says "no comment on this ayah"
+## A tafsir is greyed out, or says "no comment on this ayah"
 
-That work has no separate comment on this ayah in its source. It may comment on it together with a neighbouring ayah: try the ayah before.
+That tafsir has no separate comment on this ayah in its source. It may comment on it together with a neighbouring ayah: try the ayah before.
 
 ## The Arabic looks odd, or the words are spaced strangely
 
@@ -22,7 +22,7 @@ The site uses the Amiri and Amiri Quran fonts from Google Fonts. If they can't l
 
 They come live from the Quran Foundation, so they need an internet connection and the site's connection to it. They don't work offline or in previews.
 
-## My notes or lectures disappeared
+## Notes or lectures disappeared
 
 Without an account, they live in this browser only. A different browser, a private window, or clearing site data won't have them. If you exported a backup, use **Settings › Import a file**. With an account, sign in again and they sync back.
 
@@ -44,7 +44,7 @@ Use **Print handout** (not your browser's own print button), so the handout is l
 
 ## A tour got in the way
 
-Press **Skip** or **Esc**. Tours run once each. To stop the area tours, tick **Don't show tips**, or switch tips off in **Settings › Help**.
+Press **End tour** or **Esc**. Tours only run when you ask: from the welcome card, a **Show me how** chip, **Settings › Help** or `/tour/<name>`. If you wander off during a tour, it pauses with a **Resume tour** chip. To stop the **Show me how** chips, tick **Don't show tips**, or switch tips off in **Settings › Help**.
 
 ## On a phone, the back gesture closed a sheet instead of leaving the page
 

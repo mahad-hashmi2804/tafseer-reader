@@ -9,8 +9,8 @@ Open **Settings** with the gear in the top bar (on a phone: **More › Settings*
 On a computer or tablet, the layout changes how the screen is arranged:
 
 - **Desk:** the ayah list down the left, the reading in the middle and the lecture panel on the right, on wide screens. Choose whether to show the **Ayah list**, and whether the **Lecture panel** stays open. The small tabs at the screen edges bring hidden panels back.
-- **Focus:** one thing at a time. A bar at the bottom switches between the ayah, the commentary, Compare, Topics, Words and Study, with the next and previous arrows and the lecture.
-- **Folio:** a manuscript-style page, with the opening lines of other commentaries in the margin. The margin follows your Compare picks. The › button hides it.
+- **Focus:** one thing at a time. A bar at the bottom switches between the ayah, the tafsir, Compare, Topics, Words and Study, with the next and previous arrows and the lecture.
+- **Folio:** a manuscript-style page, with the opening lines of other tafsirs in the margin. The margin follows your Compare picks. The › button hides it.
 - **Classic:** the original design.
 
 **On a phone**, every layout uses the same phone screens (top bar, bottom tabs, sheets). There, the layout changes only colours and type.
@@ -26,8 +26,8 @@ On a computer or tablet, the layout changes how the screen is arranged:
 
 ## Reading
 
-- **Reading mode:** **Full**, or **Simple**: the ayah, one translation and one short commentary (al-Jalālayn, or the first paragraph of Ibn Kathīr). Simple is good on phones and for a quick read. **Read more commentaries** switches back to Full.
-- **Who's who:** turn the name notes in the commentaries on or off.
+- **Reading mode:** **Full**, or **Simple**: the ayah, one translation and one short tafsir (al-Jalālayn, or the first paragraph of Ibn Kathīr). Simple is good on phones and for a quick read. **Read more tafsirs** switches back to Full.
+- **Who's who:** turn the name notes in the tafsirs on or off.
 
 ## Tafsir
 

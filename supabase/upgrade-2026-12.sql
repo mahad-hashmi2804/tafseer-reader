@@ -86,6 +86,7 @@ revoke all on function public.revoke_share(text) from public, anon;
 grant execute on function public.share_lecture(text, text, jsonb) to authenticated;
 grant execute on function public.revoke_share(text) to authenticated;
 
--- ---------- notes on single passages (December 2026): the notes table also holds keys like "18:9:tabari:3" ----------
+-- ---------- notes on single passages and on part of an ayah (December 2026): the notes table also holds
+--            keys like "18:9:tabari:3" (a passage) and "18:10:3-5" (words 3 to 5 of an ayah) ----------
 alter table public.notes drop constraint if exists notes_k_check;
-alter table public.notes add constraint notes_k_check check (k ~ '^[0-9]{1,3}:[0-9]{1,3}(:[a-z_0-9]{1,20}:[0-9]{1,4})?$');
+alter table public.notes add constraint notes_k_check check (k ~ '^[0-9]{1,3}:[0-9]{1,3}(:[a-z_0-9]{1,20}:[0-9]{1,4}|:[0-9]{1,3}-[0-9]{1,3})?$');

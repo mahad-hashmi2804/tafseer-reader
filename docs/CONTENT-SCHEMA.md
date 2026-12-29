@@ -78,7 +78,7 @@ The build checks that every `/help/…` link and every `related` topic exists (a
 ## Lecture items (browser storage `ct-lectures`, synced as `clips`)
 Items that come from a source hold a reference, not a copy:
 `{id, v: 2, s, a, t, ref: {s, a, t, sec, seg, n?, nat?}, excerpt?: {en|ar: [[start, end]] | false}, edit?: {en?, ar?}, show?, note, srcHash, snapshot: {ar, en}}`.
-Ayah items: `{kind: "ayah", ref: {s, a, tr}}`. `text`, `space` and `study` items keep their own text. `snapshot` is only a fallback (offline, or a passage that moved) and the "Source updated" comparison.
+Ayah items: `{kind: "ayah", ref: {s, a, tr}}`. Phrase items (some words of an ayah): `{kind: "phrase", s, a, ref: {s, a, w1, w2, tr}}`, word positions 1-based in reading order; they show the Arabic words, their word-by-word English and translation `tr`, read from the surah's `meta.json` (nothing copied but the `snapshot` fallback). `text`, `space` and `study` items keep their own text. `snapshot` is only a fallback (offline, or a passage that moved) and the "Source updated" comparison.
 
 ### Collections
 Research collections live in the same list as lectures (so they sync and export the same way) and are told apart by their id: `collected` (the default inbox) or `col-<random>`. They hold the same reference items as lectures. Copying an item to another collection makes a new item with the same `ref`; nothing is copied from the source text. Pages: `/collections`, `/collections/<slug-of-title>`.
@@ -86,10 +86,18 @@ Research collections live in the same list as lectures (so they sync and export 
 ### Notes (browser storage `ct-notes`, `ct-notes-ts`; synced through the `notes` table)
 - Ayah notes: key `"18:10"`.
 - Passage notes: key `"<surah>:<sec>:<work>:<seg>"`, e.g. `"18:9:tabari:3"` (the passage key with the surah in front). The same key is used for backlinks.
-Both kinds use newest-wins by `ts`, the same per-person limits, export and import. Databases set up before 26 Dec 2026 need `supabase/upgrade-2026-12.sql` to accept passage keys.
+- Notes on part of an ayah (phrase notes): key `"<surah>:<ayah>:<w1>-<w2>:<id>"`, e.g. `"18:10:1-3:m2k9x4ab"`, word positions 1-based in reading order, `id` 4–12 lowercase letters and digits, unique per note. Any number of notes can share a range or overlap; each is its own row, so deleting one never touches another. The value is JSON: `{"t": title, "b": text (Markdown-lite), "c": created ms, "u": updated ms, "o": order within its range (optional)}`. Changing a note's words writes the same id under the new range and deletes the old key.
+- Backlinks for phrase items use the range without the id: `"18:10:1-3"`.
+All kinds use newest-wins by `ts`, the same per-person limits (a note's body is at most 20,000 characters), export and import. Note text may use `## headings`, `- lists`, `1. lists` and `**bold**`. Databases set up before 29 Dec 2026 need `supabase/upgrade-2026-12.sql` (run it again: it is idempotent) to accept passage and phrase keys.
+
+Lecture and collection items keep their own note in `note` (it becomes the speaker note); notes on the passage, words or ayah an item uses are shown with it and added to its speaker notes, read from `ct-notes`.
+
+Tours: `ct-tours` = `{seen: {<tour>: "done"|"skipped"|"declined"}, off}` (not synced). While a tour runs, `ct-tour-undo` holds a copy of lectures and notes so practice items are removed even if the tab is closed mid-tour.
+
+The default collection has id `collected` (kept for old data) and is shown as **Saved**, at `/collections/saved` (`/collections/collected` and `/lecture/collected` still open it).
 
 ### Backlinks
-Not stored: the page builds a passage-key → items index from local lectures and collections whenever they change, and shows "Used in …" on rows, "Also in …" on items, and a count in Study › My notes.
+Not stored: the page builds a passage-key → items index from local lectures and collections whenever they change, and shows "Used in …" on rows, "Also in …" on items, and a count in Study › Notes.
 
 ## Other browser storage
 `tafsir-reader` (settings; also the phone's recent places `recent` and last commentary view `pcomm`), `ct-tours` (`{seen: {welcome: "done"|"skipped", compare: …}, off: true}` when tips are switched off), `ct-banner` (the phone's one-time notice was dismissed), `ct-notice` (the first-visit notice), `ct-templates`, `ct-reports`, `ct-offline`. None of these sync to accounts. The session flag `ct-notour` (set by `?notour=1`) keeps tours from starting in that tab.

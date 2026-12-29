@@ -8,8 +8,9 @@ Shortcuts work when you're not typing in a box.
 
 | Key | Does |
 |---|---|
-| [[←]] | Next ayah (as in an Arabic book, left is forward) |
-| [[→]] | Previous ayah |
+| [[←]] | Previous ayah |
+| [[→]] | Next ayah |
+| [[/]] | Search the tafsirs |
 | [[?]] | Open this manual |
 | [[Esc]] | Close a pop-up, then the Study drawer or lecture panel, or a sheet |
 | [[Tab]] / [[Shift]]+[[Tab]] | Move between buttons and links. Every control can be reached with the keyboard. |
@@ -31,6 +32,8 @@ Shortcuts work when you're not typing in a box.
 |---|---|
 | [[→]] or [[Enter]] | Next step |
 | [[←]] | Previous step |
-| [[Esc]] | Skip the tour |
+| [[Esc]] | End the tour |
 
-On touch screens: swipe left or right on the ayah to change ayah (on a phone), on a compared work to change work, and on a slide to change slide.
+In a **Try it** step the keys go to the page, so you can do the thing the step asks; use the buttons in the tour's bubble to move on.
+
+On touch screens: swipe left or right on the ayah to change ayah (on a phone), on a compared tafsir to change tafsir, and on a slide to change slide.

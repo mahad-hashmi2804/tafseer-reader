@@ -21,6 +21,7 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip" id="skipLink" href="#view">Skip to reading</a>
 <nav class="rail" id="rail" hidden aria-label="Ayat of this surah"></nav>
 <div class="ptop" id="ptop" hidden role="banner"></div>
 <header>
@@ -30,7 +31,7 @@
       <span class="spacer"></span>
       <span class="offb" id="offB" hidden title="You are offline. Saved surahs and pages you have opened still work.">Offline</span>
       <select class="surahSel" id="surahSel" aria-label="Choose surah" hidden></select>
-      <button class="gear" id="findBtn" aria-label="Search the tafaseer" title="Search the tafaseer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="gear" id="findBtn" aria-label="Search the tafsirs" title="Search the tafsirs"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <button class="gear lecb" id="lecBtn" aria-label="Lecture" title="Lecture"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="cnt" id="lecCnt" hidden></span></button>
       <button class="gear acct" id="acctBtn" hidden aria-label="Account and sync" title="Account and sync"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span class="sdot" aria-hidden="true"></span></button>
       <button class="gear helpb" id="helpBtn" aria-label="Help" title="Help (?)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8"/><path d="M12 17.2h.01"/></svg></button>
@@ -40,9 +41,9 @@
       <h1 class="stitle" id="stitle"></h1>
       <div class="navrow"><div class="pick"><label for="ayahSel">Ayah</label><select id="ayahSel" aria-label="Choose ayah"></select></div><form class="goto" id="goto"><label for="gotoIn">Go to ayah</label><input id="gotoIn" type="number" min="1" inputmode="numeric"></form></div>
       <div class="hero">
-        <button class="arrow" id="next" aria-label="Next ayah" title="Next ayah">←</button>
+        <button class="arrow" id="prev" aria-label="Previous ayah" title="Previous ayah (← key)">‹</button>
         <div class="ay"><div class="ayah-ar" id="ayahAr"></div><div id="ayahTr"></div><div class="aytools"><span class="aref" id="ayahRef"></span><button class="tool" id="studyBtn" aria-expanded="false" aria-controls="study">Study</button></div></div>
-        <button class="arrow" id="prev" aria-label="Previous ayah" title="Previous ayah">→</button>
+        <button class="arrow" id="next" aria-label="Next ayah" title="Next ayah (→ key)">›</button>
       </div>
     </div>
     <div class="home-hero" id="homeHead" hidden><h2>{{title}}</h2><p>{{tagline}}</p></div>
@@ -52,6 +53,7 @@
   <div class="grp"><div class="seg" id="mode"><button data-v="read">Read one</button><button data-v="compare">Compare</button><button data-v="topics">Topics</button><button data-v="words">Words</button></div></div>
   </div></div>
 <div class="pbanner" id="pbanner" role="note" hidden></div>
+<div class="sban" id="sban" role="note" hidden></div>
 <main><div class="wrap" id="view"><p class="loading">Loading…</p></div></main>
 <nav class="dock" id="dock" hidden aria-label="Focus controls"></nav>
 <div class="pop" id="pop" hidden></div>
@@ -67,7 +69,6 @@
 <div class="psheet-bg" id="psheetBg" hidden></div>
 <div class="psheet" id="psheet" role="dialog" aria-modal="true" hidden></div>
 <footer><div class="wrap" id="foot"></div></footer>
-<div class="strip" id="strip" role="note"></div>
 <dialog class="firstv srcdlg" id="srcDlg"><div class="body"></div><form method="dialog"><button>Close</button></form></dialog>
 <script src="assets/owncopy.js"></script>
 <script src="assets/app.js"></script>

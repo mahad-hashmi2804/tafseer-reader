@@ -9,9 +9,9 @@ Short explanations of the Arabic and technical words used on this site.
 | **Ayah** (pl. *ayat*, *āyāt*) | A verse of the Qurʾan. |
 | **Surah** | A chapter of the Qurʾan. |
 | **Rukūʿ** | A section of a surah, marked for reading. The ayah menu groups ayat by rukūʿ. |
-| **Tafsir** (pl. *tafāsīr*, *tafaseer*) | Commentary on, or explanation of, the Qurʾan. Also a book of commentary. |
+| **Tafsir** (pl. *tafāsīr*, *tafsirs*) | Commentary on, or explanation of, the Qurʾan. Also a book of tafsir. |
 | **Mufassir** (pl. *mufassirūn*) | A commentator on the Qurʾan. |
-| **Tafsīr bi-l-maʾthūr** | Transmitted commentary: explaining the Qurʾan by the Qurʾan, hadith and the reports of the early generations. |
+| **Tafsīr bi-l-maʾthūr** | Transmitted tafsir: explaining the Qurʾan by the Qurʾan, hadith and the reports of the early generations. |
 | **Iʿrāb** | Grammatical analysis: what each word is, its case or mood, and how the sentence fits together. Also the name of works devoted to it. |
 | **Balāgha** | Rhetoric: how the wording achieves its effect. |
 | **Asbāb al-nuzūl** | Occasions of revelation: reports about the events an ayah came down in connection with. |
@@ -34,5 +34,5 @@ Short explanations of the Arabic and technical words used on this site.
 | **QUL** | The Quranic Universal Library (Tarteel), the source of the word-by-word data and several datasets. |
 | **Lane** | Edward William Lane's *An Arabic-English Lexicon* (1863–93), a classical dictionary built from the Arabic lexicons. |
 | **Structurally checked** | The level of most of the site's English: automatic checks passed, meaning not yet checked by a person. See [Getting started](/help/getting-started). |
-| **Passage** | One sentence-sized piece of a commentary, as shown on a row. Collections, lectures, notes and reports all point at passages. |
+| **Passage** | One sentence-sized piece of a tafsir, as shown on a row. Collections, lectures, notes and reports all point at passages. |
 | **Collection** | A list of passages you gathered by theme. |

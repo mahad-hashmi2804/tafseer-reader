@@ -38,4 +38,4 @@ The **Words** view (`/al-kahf/10/words`) lists every word in a table: number, wo
 
 ## A passage of several ayat
 
-An address such as `/al-kahf/10-16` shows those ayat together at the top. The commentary below is on the highlighted ayah; tap another ayah in the box to read its commentary.
+An address such as `/al-kahf/10-16` shows those ayat together at the top. The tafsir below is on the highlighted ayah; tap another ayah in the box to read its tafsir.

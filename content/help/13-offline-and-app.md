@@ -13,10 +13,10 @@ Open **Settings › Offline and app** (on a phone: **More › Settings**).
 
 ## Save surahs for offline reading
 
-Once the app has loaded once, it opens without a connection. Commentaries are kept offline only when you choose:
+Once the app has loaded once, it opens without a connection. Tafsirs are kept offline only when you choose:
 
 1. Open the surah you want.
-2. In **Settings › Offline and app**, open **Choose works** if you only want some of the commentaries.
+2. In **Settings › Offline and app**, open **Choose tafsirs** if you only want some of the tafsirs.
 3. Press **Save this surah for offline**. A bar shows the progress.
 
 **Saved surahs** lists what is on this device and how much space it uses, with **Remove** for each. **Save again (update)** refreshes a saved surah after the site has been updated.

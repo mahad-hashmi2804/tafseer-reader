@@ -10,7 +10,7 @@ related: planning-a-lecture, keyboard-shortcuts
 The presenter view fills the screen and shows:
 
 - the **current slide**, and the **next** one;
-- your **speaker notes** (the *Your point here* note on each item);
+- your **speaker notes** (the **Note** on each item);
 - the time now, and a **timer** with **Start timer**, **Pause** and **Reset**. When timing is on, it also shows the estimate and a bar against your target;
 - **Previous**, **Next**, a slide counter and a menu to jump to any slide;
 - **This slide shows**, to choose Arabic, English or both for the current slide only.
@@ -46,4 +46,4 @@ Present on a phone shows a simple full-screen view: the slide, **‹ Previous** 
 
 > **Canva tip:** to use your slides in Canva, export the .pptx, then in Canva choose **Create a design › Import** and upload it.
 
-> **Show me:** the presenter tour runs the first time you present.
+> **Show me:** the first time you present, a **Show me how** chip offers a short tour.

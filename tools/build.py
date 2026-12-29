@@ -338,6 +338,16 @@ def parse_topics(path, seccount, known, off=()):
     return [t for t in topics if t['pos']]
 
 # ---------------------------------------------------------------- build
+LANE_MARK = re.compile(r'(?<=[\s>\u2015(])-[Ab]\d+-(?:\s(?=\S))?')
+def strip_lane_markers(d):
+    """Lane's sense-break markers (-b2-, -A3- ...) left by the conversion are not meant to be read: drop them (F27)."""
+    for root_, _, fs in os.walk(d):
+        for f in fs:
+            if not f.endswith('.json'): continue
+            p = os.path.join(root_, f); t = open(p, encoding='utf-8').read(); u = LANE_MARK.sub('', t)
+            if u != t:
+                with open(p, 'w', encoding='utf-8') as fh: fh.write(u)
+
 def build(write=True):
     site = load_json(os.path.join(CONFIG, 'site.json'))
     reg = [t for t in load_json(os.path.join(CONFIG, 'tafsirs.json'))['tafsirs']]
@@ -466,7 +476,9 @@ def build(write=True):
         sw = open(swp, encoding='utf-8').read().replace('{{version}}', h.hexdigest()[:12])
         with open(swp, 'w', encoding='utf-8') as f: f.write(sw)
     lane = os.path.join(ROOT, 'content', 'shared', 'lane')
-    if os.path.isdir(lane): shutil.copytree(lane, os.path.join(OUT, 'data', 'lane'))
+    if os.path.isdir(lane):
+        shutil.copytree(lane, os.path.join(OUT, 'data', 'lane'))
+        strip_lane_markers(os.path.join(OUT, 'data', 'lane'))
     for name, obj in out_files.items():
         p = os.path.join(OUT, name); os.makedirs(os.path.dirname(p), exist_ok=True)
         with open(p, 'w', encoding='utf-8') as f:
