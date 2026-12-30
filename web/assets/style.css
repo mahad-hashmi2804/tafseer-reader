@@ -1526,3 +1526,10 @@ html.ph[data-layout] .lxmeta a{min-height:32px;display:inline-flex;align-items:c
 @media (hover:hover){.lxpw:hover{background:var(--paper)}}
 html.ph[data-layout] .lxswl{display:none}
 .lent[data-lxp]{cursor:pointer;border-radius:6px}.lent.on{background:var(--sel);box-shadow:inset 3px 0 0 var(--lapis2)}@media (hover:hover){.lent[data-lxp]:hover{background:var(--paper)}.lent.on:hover{background:var(--sel)}}
+
+/* Lane, easier to read: the English meanings (Lane's italics) stand out, the source codes step back and can be hidden */
+.lane{font:16px/1.85 var(--en)}.lent{padding:12px 0}
+.lane i{font-style:normal;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--lapis2) 12%,transparent);border-radius:3px;padding:0 2px}
+.lane .lsrc{font:11.5px var(--ui);color:var(--mute);opacity:.8}.lane .lsrc abbr{font-size:1em}
+.lane.nosrc .lsrc{display:none}.lnsrc{margin:6px 0 2px}
+.lent .la,.lane .la{font-size:19px;line-height:1.8}

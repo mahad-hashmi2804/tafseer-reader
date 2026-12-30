@@ -1,6 +1,6 @@
 {
   "_help": "The classical lexicons shown on root pages, in the order of the cards. Text is plain; keep tips to one short, neutral sentence. 'citation' fills {vol} and {pages} ('p. 230' or 'pp. 230–233'). 'gaps' explains a Qurʾanic root the lexicon has no entry for: a root → a reason key in 'gapText'; 'quadGap' covers four-letter roots. Edit the parsed text with tools/make_lexicons.py, not by hand.",
-  "order": ["lane", "maqayis", "mufradat", "umda", "lisan", "taj"],
+  "order": ["maqayis", "mufradat", "umda", "lane", "lisan", "taj"],
   "guide": [
     ["Core meaning", "Start with Maqāyīs: a short entry naming the one or two basic ideas behind the root."],
     ["In the Qurʾan", "Then al-Mufradāt (clear) or ʿUmdat al-Ḥuffāẓ (fuller): how the Qurʾan itself uses the word, verse by verse."],

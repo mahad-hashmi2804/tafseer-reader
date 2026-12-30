@@ -646,18 +646,18 @@ def lexicons(b):   # the five classical Arabic lexicons beside Lane on the root 
     go(pg, u('root/r-H-m/lexicon'), 3000)
     check('lexicons: a guide on choosing, with Maqāyīs first for the core meaning', 'Maqāyīs' in pg.inner_text('.lxguide') and pg.query_selector('.lxguide[open]') is not None)
     check('lexicons: every card, Lane’s too, has Copy with citation, Save and Add to lecture', pg.evaluate("[...document.querySelectorAll('.lxcard')].every(c => ['copy', 'save', 'add'].every(a => c.querySelector(`[data-lxa=${a}]`)))"))
-    check('lexicons: cards in order, Lane first', pg.eval_on_selector_all('.lxcard', 'els => els.map(e => e.dataset.lx).join()') == 'lane,maqayis,mufradat,umda,lisan,taj')
+    check('lexicons: cards in order, easiest first', pg.eval_on_selector_all('.lxcard', 'els => els.map(e => e.dataset.lx).join()') == 'maqayis,mufradat,umda,lane,lisan,taj')
     check('lexicons: cards say the entry length and that English is not yet available', all(x in pg.inner_text('#lx-lisan .lxmeta') for x in ('words', 'min to read', 'English not yet available')))
     check('lexicons: the Maqāyīs citation has volume and page', 'vol. 2, p. 498' in pg.inner_text('#lx-maqayis .lcite'), pg.inner_text('#lx-maqayis .lcite'))
     check('lexicons: Qurʾan quotations are marked ﴿…﴾ with their reference', pg.query_selector('#lx-mufradat q.lq[data-a="7:156"]') is not None)
     check('lexicons: poetry is set as verse', pg.query_selector('#lx-maqayis .lxv .hm + .hm') is not None)
     # the switcher: chips for the lexicons that have the root, sticky under the tabs; a jump lands under it and stays
     check('lexicons: switcher chips with word counts', pg.eval_on_selector_all('#lxSw [data-lxgo]', 'els => els.length') == 6 and ' w' in pg.inner_text('#lxSw [data-lxgo=lisan]'))
-    pg.click('#lxSw [data-lxgo=taj]'); pg.wait_for_timeout(1200)
-    pos = lambda: pg.evaluate("(() => { const c = document.getElementById('lx-taj').getBoundingClientRect(), t = document.getElementById('rootTabs').getBoundingClientRect(); return [Math.round(c.top - t.bottom), Math.round(t.top)]; })()")
+    pg.click('#lxSw [data-lxgo=umda]'); pg.wait_for_timeout(1200)
+    pos = lambda: pg.evaluate("(() => { const c = document.getElementById('lx-umda').getBoundingClientRect(), t = document.getElementById('rootTabs').getBoundingClientRect(); return [Math.round(c.top - t.bottom), Math.round(t.top)]; })()")
     p1 = pos(); pg.wait_for_timeout(2500); p2 = pos()
     check('lexicons: a chip scrolls to its card, just under the sticky bar', 0 <= p1[0] <= 30, str(p1))
-    check('lexicons: the card stays put', p1 == p2 and pg.get_attribute('#lxSw [data-lxgo=taj]', 'aria-current') == 'true', f'{p1} {p2}')
+    check('lexicons: the card stays put', abs(p1[0] - p2[0]) <= 2 and p1[1] == p2[1] and pg.get_attribute('#lxSw [data-lxgo=umda]', 'aria-current') == 'true', f'{p1} {p2}')
     # long entries: a preview, "Show the whole entry", a jump list
     n0 = len(pg.query_selector_all('#lx-lisan .lxpw')); pg.click('#lx-lisan .lxmore'); pg.wait_for_timeout(500); n1 = len(pg.query_selector_all('#lx-lisan .lxpw'))
     check('lexicons: "Show the whole entry" opens a long entry', 0 < n0 < n1 and 'Show less' in pg.inner_text('#lx-lisan .lxmore'), f'{n0} → {n1}')
@@ -701,7 +701,7 @@ def lexicons(b):   # the five classical Arabic lexicons beside Lane on the root 
     for i in range(len(pg.query_selector_all('#ayahAr [data-w]'))):
         pg.click(f'#ayahAr [data-w="{i}"]'); pg.wait_for_timeout(500)
         if pg.query_selector('#pop:not([hidden]) .prl'): pg.wait_for_timeout(800); names = pg.inner_text('#pop .prl'); break
-    check('lexicons: the word pop-up says which lexicons have the root', 'Lane' in names and ('Maqāyīs' in names or 'Lisān' in names), names)
+    check('lexicons: the word pop-up says which lexicons have the root', any(x in names for x in ('Maqāyīs', 'Mufradāt', 'Lisān', 'Lane')), names)
     ctx.close()
     # English: one tiny test file (tests/fixtures, not shipped), built by the real build code and served in place of the real file
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

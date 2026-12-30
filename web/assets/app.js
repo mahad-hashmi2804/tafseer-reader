@@ -782,7 +782,7 @@ function laneBlock(k) {
   const e = (I.roots || {})[k]; if (!e) return `<p>No entry for this root was found in Lane's Lexicon (spellings of roots with hamza or weak letters sometimes differ).</p>`;
   const d = shard(LN, `data/lane/s/${e[0]}.json`, e[0]); if (!d) return loading('the entry');
   const recs = d[k] || [], ab = I.abbr || {}, all = S.laneAll === k;
-  const fix = h => h.replace(/<abbr>([^<]+)<\/abbr>/g, (m, a) => `<abbr title="${esc(ab[a] || '')}">${a}</abbr>`).replace(/<ar>/g, '<span class="la" lang="ar" dir="rtl">').replace(/<\/ar>/g, '</span>');
+  const fix = h => h.replace(/\((?:\s*\*?\s*(?:<abbr>[^<]+<\/abbr>|[A-Z][A-Za-z]{0,4}|&(?:amp;)?c\.)\s*[,;:.]?)+\s*\)\s*[,;:.]?/g, m => m.replace(/<[^>]+>|&(?:amp;)?c\.|[\s()*,;:.]/g, ' ').trim().split(/\s+/).every(t => ab[t]) || m.includes('<abbr>') ? `<span class="lsrc">${m}</span>` : m).replace(/<abbr>([^<]+)<\/abbr>/g, (m, a) => `<abbr title="${esc(ab[a] || '')}">${a}</abbr>`).replace(/<ar>/g, '<span class="la" lang="ar" dir="rtl">').replace(/<\/ar>/g, '</span>');
   const pages = [...new Set(recs.flatMap(r => r.pages))].sort((a, b) => a - b);
   const thin = LATER.includes(k[0]) ? `<p class="sub">Lane died before reaching this part of the alphabet. The entries from ك onward were completed from his notes by Stanley Lane-Poole and are much briefer; many roots only say “See Supplement”.</p>` : '';
   const jump = laneJump(recs);
@@ -857,6 +857,7 @@ document.addEventListener('toggle', e => { const d = e.target.closest && e.targe
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.pp) { e.stopPropagation(); clearTimeout(ppT); return showPpl(b); }
+  if (b.hasAttribute('data-lanesrc')) { S.laneSrc = !S.laneSrc; save(); return render(); }
   if (b.dataset.laneall) { S.laneAll = b.dataset.laneall; return render(); }
   if (b.dataset.lnj) { const k = rootFrom(ROOTQ), id = 'ln-' + b.dataset.lnj, go2 = () => { const el = document.getElementById(id); if (el) { el.scrollIntoView({block: 'start', behavior: 'smooth'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); } }; if (!document.getElementById(id)) { S.laneAll = k; render(); setTimeout(go2, 60); } else go2(); return; }
   if (b.dataset.rcol) { const [s, a] = b.dataset.rcol.split(':').map(Number); if (META[s]) addClip(ayahClip(s, a), lastCol()); return; }
@@ -983,7 +984,7 @@ function laneCard(k) {
   const m = lexM('lane'), le = laneIdx(), d = le && (le.roots || {})[k] && LN.sh[(le.roots[k] || [])[0]];
   const w = d && d[k] ? d[k].reduce((n, r) => n + r.e.reduce((x, y) => x + (y.h.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length, 0), 0) : 0;
   const lt = w ? `${w.toLocaleString()} words · about ${Math.max(1, Math.round(w / 200))} min to read` : '';
-  return `<article class="lxcard" id="lx-lane" data-lx="lane">${lexHead('lane', m, 0, '').replace('<p class="lxmeta">', `<p class="lxmeta">${lt ? `<span>${lt}</span>` : ''}`)}<div class="lane">${laneBlock(k)}</div></article>`;
+  return `<article class="lxcard" id="lx-lane" data-lx="lane">${lexHead('lane', m, 0, '').replace('<p class="lxmeta">', `<p class="lxmeta">${lt ? `<span>${lt}</span>` : ''}`)}<p class="lnsrc"><button class="tool2 q sm" data-lanesrc aria-pressed="${!S.laneSrc}">${S.laneSrc ? 'Show' : 'Hide'} source codes <small>(S, K, Msb…)</small></button></p><div class="lane${S.laneSrc ? ' nosrc' : ''}">${laneBlock(k)}</div></article>`;
 }
 function lexCard(key, k, I) {
   const m = lexM(key), d = lexShard(key, k), w = lexW(I, key, k);
