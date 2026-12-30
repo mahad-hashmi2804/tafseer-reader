@@ -1,0 +1,1394 @@
+## 1 | Where the surah was revealed
+? Is Sūrat al-Raḥmān Makkan or Madinan?
++ Makkan | The majority view; reports include Ibn Masʿūd reciting it aloud in Mecca. | h:qurtubi@1:0,3-9 h:alusi@1:1 h:ibnkathir@1:1 h:razi@1:2
++ Makkan except ayah 29 | "Whoever is in the heavens and the earth asks of Him" is Madinan. | h:jalalayn@1:0 r:qurtubi@1:1 r:alusi@1:2-4
++ Madinan | Reported from Ibn Masʿūd, Muqātil and Ibn ʿAbbās; al-Zamakhsharī states it. | h:kashshaf@1:0 r:qurtubi@1:2 r:alusi@1:1
+
+## 1 | Link with Sūrat al-Qamar
+? How does the opening of this surah connect with the end of the one before it?
++ From a sura of awe to one of mercy | Al-Qamar opens with the split moon, a sign of might; this opens with the Qur'an, a sign of mercy. | h:razi@1:6-9 r:alusi@1:31
++ It details al-Qamar's closing summary | The Hour, the criminals and the God-fearing are expanded here (al-Suyūṭī). | r:alusi@1:5-7
++ It answers "who is the Sovereign?" | After "a Sovereign, Perfect in Ability" (54:55), the answer is al-Raḥmān (Abū Ḥayyān). | r:alusi@1:7-9
++ Punishments there, blessings here | Al-Qamar lists punishments of past nations; this lists blessings and rebukes ingratitude. | h:alusi@1:9-10
+
+## 1 | Parsing of "al-Raḥmān"
+? Is "al-Raḥmān" a subject, a predicate, or a verse standing with an implied word?
++ Subject, with "He taught the Qur'an" as predicate | It forms one sentence with what follows; the later verbs are further predicates. | h:durr@1:3 h:razi@1:30 h:alusi@1:37 h:darwish@1:12 h:kashshaf@1:2-3 h:muyassar@2:0 r:muyassar@1:0
++ Predicate of an omitted subject, or subject of an omitted predicate | "Allah is al-Raḥmān" or "al-Raḥmān is our Lord"; needed if it is a separate verse. | r:durr@1:0-2 r:muyassar@1:0 r:razi@1:30 r:alusi@1:39 r:darwish@1:12
+
+## 1 | The name al-Raḥmān
+? Is al-Raḥmān a proper name, and may anyone else be called by it?
++ Exclusive to Allah | Al-Rāzī: like a name-like epithet, not a proper name; the mercy of creating belongs to none else. | h:razi@1:21-27
++ A proper name of Allah | Some rely on "Call upon Allah or call upon al-Raḥmān"; al-Rāzī calls this weak. | r:razi@1:11-12,21
++ Composed from the letters opening three surahs | Alif-Lām-Rā, Ḥā-Mīm and Nūn together (Saʿīd ibn Jubayr, al-Shaʿbī). | r:qurtubi@1:17
+
+## 1,2 | Why open with al-Raḥmān and the Qur'an
+? Why does the list of blessings begin with the teaching of the Qur'an, ascribed to al-Raḥmān?
++ It is the greatest blessing, the peak of religion | Highest in rank and the standard of earlier scriptures. | h:kashshaf@1:1-2 h:alusi@1:25 h:razi@1:50-51 h:tabari@1:1-2,4
++ The teaching flows from Allah's vast mercy | All His acts described afterwards come from His being al-Raḥmān. | h:alusi@1:39 h:razi@1:7 r:qurtubi@1:133
+
+## 2 | Occasion of "taught the Qur'an"
+? Was this revealed in answer to something the Meccans said?
++ Reply to "What is al-Raḥmān?" | He taught the Qur'an to His Prophet ﷺ to convey to all people. | r:qurtubi@1:18
++ Reply to "Only a human teaches him" | They named the Raḥmān of al-Yamāma, Musaylima; the verse says al-Raḥmān taught it. | r:qurtubi@1:19
+
+## 2 | Meaning of "ʿallama"
+? What does "He taught the Qur'an" mean?
++ Imparted knowledge of it | From teaching, taking two objects; al-Ālūsī includes knowing its meanings. | h:durr@2:0 h:razi@1:38 h:alusi@1:32-33 h:tabari@1:1-2
++ Made it easy to learn, remember and recite | As in "We have made the Qur'an easy"; al-Zajjāj. | r:qurtubi@1:20 r:razi@1:33 r:alusi@1:37
++ Made it a sign | From ʿalāma: a sign of prophethood or of worship; al-Ālūsī finds this far-fetched. | r:razi@1:32 r:alusi@1:30-32 r:durr@2:1 r:qurtubi@1:20 r:kashshaf@1:9
+
+## 2 | The omitted object of "ʿallama"
+? Whom did al-Raḥmān teach the Qur'an?
++ Man | Supplied as "man"; the context of "He created man" points to it. | h:alusi@1:26 h:durr@2:0-1 h:razi@1:36
++ Left general: whoever learns | Omitted so the favour is the teaching itself, not teaching one person. | h:muyassar@2:0 h:darwish@1:12,24 h:razi@1:37
++ Jibrīl or the angels | They learned it first, then it was sent down. | r:razi@1:35,44-45 r:alusi@1:28 r:alusi@3:3-4 r:durr@2:0
++ Muḥammad ﷺ | Shows the Qur'an is Allah's speech, not the Prophet's. | h:qurtubi@1:18 r:razi@1:35 r:alusi@1:28 r:durr@2:0
++ Whom He willed | Al-Jalālayn's gloss. | h:jalalayn@2:0
+
+## 3 | Who "man" is
+? Who is meant by "al-insān" in "He created man"?
++ Humankind as a genus | Singular in wording for the whole species. | h:jalalayn@3:0 h:muyassar@3:0 h:razi@1:54 h:alusi@3:1 h:ibnashur@1:1 h:darwish@1:13 h:tabari@1:11 r:qurtubi@1:26
++ Ādam | Qatāda, Ibn ʿAbbās, al-Ḥasan; al-Ṭabarī finds this and the generic reading both possible. | r:tabari@1:7-11 r:qurtubi@1:21 r:razi@1:54 r:alusi@3:5 r:kashshaf@1:10
++ Muḥammad ﷺ | Ibn ʿAbbās and Ibn Kaysān. | r:qurtubi@1:23 r:razi@1:54 r:alusi@3:7-8 r:kashshaf@1:10
+
+## 2,3 | Why teaching is mentioned before creation
+? Why does "He taught the Qur'an" come before "He created man"?
++ Teaching is the purpose of creating him | Man was created for religion and knowledge, so the aim is put first. | h:kashshaf@1:2 h:durr@2:5-6 r:alusi@3:0
++ It is the greatest favour, explained by what follows | Creation and bayān then show how the teaching happened. | h:razi@1:50-51 h:alusi@3:0
++ The angels were taught before man existed | The order then follows the order of events. | r:razi@1:44-45 r:alusi@3:3
+
+## 4 | Meaning of "al-bayān"
+? What is the bayān that man was taught?
++ Speech and expression of what is in the mind | It sets man apart from animals; includes understanding others. | h:jalalayn@4:0 h:ibnkathir@1:18,20 h:kashshaf@1:2 h:alusi@3:1-2 h:ibnashur@4:0-2 h:darwish@1:3 r:tabari@1:20-22 r:razi@1:55 r:qurtubi@1:26
++ Lawful and unlawful, this world and the next | Qatāda: so that the argument is established against man. | r:tabari@1:15-18 r:qurtubi@1:23 r:alusi@3:5,7
++ Good and evil, guidance and error | Qatāda, al-Ḍaḥḥāk and others. | r:tabari@1:19 r:ibnkathir@1:19 r:qurtubi@1:24-25 r:alusi@3:4
++ Everything man needs of religion and worldly life | Al-Ṭabarī prefers this: the word is left general. | h:tabari@1:23
++ Names, languages or writing | All names, all tongues, or script with the pen. | r:qurtubi@1:22,27-28 r:alusi@3:4-6
++ The Qur'an itself | A detailing of "He taught the Qur'an"; al-Ālūsī finds it far-fetched. | h:razi@1:56-57 r:alusi@3:5
+
+## 4 | How man was taught bayān
+? How did Allah teach speech, and does the verse show that language comes from Him?
++ Creating the capacity and inspiring language | Man was made ready for it and inspired to devise language. | h:ibnashur@4:3
++ Languages may be taught by Allah (tawqīfiyya) | Al-Rāzī says the verse may possibly be cited for this. | h:razi@1:60
+
+## 1,2,3,4 | Why the clauses have no conjunction
+? Why are "taught the Qur'an", "created man" and "taught him bayān" not joined by "and"?
++ Enumerating blessings one by one | Each stands as a separate favour calling for thanks. | h:kashshaf@1:3 h:durr@2:2 h:alusi@6:3-4,7-9 h:razi@5:23-27 h:darwish@1:12
++ To rebuke those who deny them | Like counting off a person's errors or a benefactor's favours to an ingrate. | h:kashshaf@1:8 h:ibnashur@1:2 h:ibnashur@4:6-8 h:alusi@6:7-9
+
+## 5 | Meaning of "bi-ḥusbān"
+? How do the sun and moon run "bi-ḥusbān"?
++ By a precise reckoning through fixed stations | They do not overstep or falter. | h:jalalayn@5:0 h:ibnkathir@1:22 h:tabari@1:26-32,34,42 h:kashshaf@1:4 h:alusi@5:0-1,3 h:ibnashur@5:2,13 r:qurtubi@1:29-30 r:razi@5:16
++ So that people may reckon time by them | Times and lifespans are known through them (Ibn Zayd). | r:tabari@1:33 r:qurtubi@1:31 h:kashshaf@1:5 h:ibnashur@5:9,12
++ Towards an appointed term | They run to a set end and then perish (al-Suddī, Qatāda). | r:qurtubi@1:32 r:tabari@1:31,34
++ By a set measure | Al-Ḍaḥḥāk's gloss. | r:tabari@1:35-37 r:qurtubi@1:32
++ In an orbit like a millstone's axle | Mujāhid: ḥusbān is the circuit on which they turn. | r:tabari@1:38-41 r:qurtubi@1:33 r:razi@5:18 r:alusi@5:1-3 r:durr@5:2
+
+## 5 | Grammar of "ḥusbān" and its clause
+? What is the form of "ḥusbān", and how is the sentence built?
++ A verbal noun meaning reckoning | Like ghufrān and kufrān. | h:tabari@1:42 h:ibnashur@5:8 h:alusi@5:0 r:qurtubi@1:34 r:durr@5:1 r:darwish@1:4
++ Plural of ḥisāb | Like shihāb and shuhbān (al-Akhfash, al-Ḍaḥḥāk, Abū ʿUbayda). | r:tabari@1:42 r:qurtubi@1:35 r:alusi@5:1 r:durr@5:1 r:darwish@1:4
++ "Bi-ḥusbān" is the predicate | Either directly or through an implied "they run". | h:muyassar@5:0 h:durr@5:0-1 h:alusi@5:0 h:ibnashur@5:9 r:tabari@1:43-44 r:qurtubi@1:29
+
+## 5 | Why the sun and moon are singled out
+? Why mention these two among the signs and favours?
++ Their benefit is the most evident to everyone | Light, seasons and time-reckoning depend on them; all can see them. | h:razi@5:2-3 h:ibnashur@5:3-4,14
++ Their measured motion proves a Maker who chooses | Against naturalists and philosophers; and against those who worshipped them. | h:razi@5:6-10 h:ibnashur@5:3-5
+
+## 6 | Meaning of "al-najm"
+? Is "al-najm" here stemless plants or the stars of the sky?
++ Plants without stalks | Ibn ʿAbbās, Saʿīd ibn Jubayr, al-Suddī; paired with trees. Al-Ṭabarī prefers this. | h:tabari@6:1-6,13 h:jalalayn@6:0 h:kashshaf@1:5 h:razi@5:36-37 h:alusi@6:0,3 h:darwish@1:5 r:ibnkathir@1:27-28 r:qurtubi@1:39 r:ibnashur@6:9-10
++ The stars of the sky | Mujāhid, al-Ḥasan, Qatāda; Ibn Kathīr finds it more apparent, citing al-Ḥajj 18. | h:ibnkathir@1:29-30 r:tabari@6:7-12 r:qurtubi@1:46 r:razi@5:37 r:alusi@6:2 r:kashshaf@1:11 r:ibnashur@6:8 r:darwish@1:5
++ Plants are meant, while the word suggests stars | The double sense (tawriya) follows the mention of sun and moon. | h:alusi@6:3 h:darwish@1:25-26 h:ibnashur@6:1
+
+## 6 | The prostration of al-najm and trees
+? How do plants, stars and trees prostrate?
++ By their shadows | Their shade turns morning and evening. | h:tabari@6:20-22,25 h:razi@5:38-39 r:qurtubi@1:43-45 r:alusi@6:2
++ Submission to what Allah wills | Compliance in what they were created for, likened to one prostrating. | h:jalalayn@6:0 h:kashshaf@1:6 h:alusi@6:0-2 r:qurtubi@1:49-50 r:razi@5:40 r:tabari@6:23
++ A real prostration we do not perceive | Like their glorification, which people do not understand. | r:razi@5:41
++ Their heads are their roots, in the earth | A likeness, not a literal prostration. | r:razi@5:42-43
++ Setting of the star, bending of the trees | Stars sink to their setting; trees bow to wind and picker. | h:ibnashur@6:13-14 r:qurtubi@1:47 r:alusi@6:2
+
+## 6 | The dual verb "yasjudān"
+? Why is the verb dual when al-najm and al-shajar are collective nouns?
++ Dual is allowed, though singular is commoner | Al-Farrāʾ: Arabs often give two paired collectives a singular verb. | r:tabari@6:26-27
+
+## 5,6 | Joining the two clauses to the surah
+? How are the sun-and-moon and plant-and-tree sentences tied to al-Raḥmān and to each other?
++ Linked to al-Raḥmān by meaning | Understood as "His reckoning" and prostration "to Him"; no pronoun is needed. | h:kashshaf@1:6-7 h:ibnashur@5:2 h:alusi@6:5-6
++ Joined by "and" for their contrast | Heavenly pair and earthly pair, both submitting to Allah's command. | h:kashshaf@1:8-9 h:alusi@6:5 h:ibnashur@6:1,3-5
++ Joined to vary the style | Favours listed first without "and", then with it, eight in all. | h:razi@5:22-25,32-33
+
+## 7 | Raising the heaven
+? In what sense did Allah raise the heaven?
++ Physically raised above the earth | Al-Ālūsī: the apparent sense; created raised, not lowered and then lifted. | h:tabari@6:30 h:alusi@7:0 h:ibnashur@7:4
++ Also raised in rank | Source of His decrees and dwelling of the angels. | h:kashshaf@1:11 h:ibnashur@7:4 h:alusi@7:0-1
++ Mentioned as a sign to reflect on | The wondrous creation invites a lesson. | h:ibnashur@7:3,5
+
+## 7 | Reading and syntax of "wa-l-samāʾa"
+? Why is "the heaven" accusative, and can it be read in the nominative?
++ Accusative by an implied verb | "He raised the heaven", explained by "rafaʿahā". | h:muyassar@7:0 h:razi@7:2 h:qurtubi@1:53 h:durr@7:0 h:darwish@1:13
++ Nominative (Abū al-Sammāl) | A nominal clause joined to "the sun and the moon" or "al-najm and the trees". | r:qurtubi@1:52 r:razi@7:2 r:alusi@7:1 r:kashshaf@1:15
++ What the accusative clause is joined to | Joining a verbal clause to nominal ones is weighed; grammarians differ. | h:alusi@7:2-5 h:durr@7:0-3
+
+## 7 | Meaning of "al-mīzān"
+? What is the balance that Allah set up?
++ Justice | Mujāhid, Qatāda, al-Suddī; al-Ālūsī reports it from most authorities. | h:jalalayn@7:0 h:tabari@6:33,37 h:ibnkathir@1:32 h:ibnashur@7:8 h:razi@7:2-3 r:qurtubi@1:54 r:alusi@7:5,9
++ The weighing instrument | Al-Ḥasan, Qatāda, al-Ḍaḥḥāk: so people receive their due. | r:qurtubi@1:56 r:alusi@7:9,11 h:razi@8:0-2
++ Every means of measuring | Scales, steelyard, dry measure and measuring rod. | h:kashshaf@1:11
++ Both justice and the measuring tool | A shared word used in both senses at once. | h:ibnashur@7:20,23-24
++ The Qurʾān | It explains what is needed; al-Ḥusayn ibn al-Faḍl. | r:qurtubi@1:55
++ The Sharīʿa, or judgement | Two further reported glosses. | r:qurtubi@1:54,56
++ The scale of deeds in the Hereafter | Reported without a name. | r:qurtubi@1:57
+
+## 7 | "Waḍaʿa": setting the balance
+? What does "setting down" the balance mean?
++ Instituting or legislating justice | Appointed to uphold the order of creation. | h:ibnashur@7:8 h:alusi@7:5 r:razi@8:0,3
++ Creating it placed low on the earth | Tied to people's rulings and fair exchange. | h:kashshaf@1:12 r:alusi@7:10
++ "Khafaḍa" in ʿAbd Allāh's reading | "He lowered the balance"; al-Ṭabarī: close in meaning to "set down". | r:tabari@6:34 r:kashshaf@1:11 r:alusi@7:13
++ Reading "wa-waḍʿi l-mīzān" (Ibrāhīm) | A verbal noun in the genitive, with its syntax explained. | r:alusi@7:16-17 r:durr@7:4-5
+
+## 7 | Why the balance belongs among the favours
+? Why is the balance mentioned with the Qurʾān and the raising of the heaven?
++ Justice keeps heaven and earth standing | Cited: "By justice the heavens and the earth stand." | h:alusi@7:6-8 h:ibnashur@7:14 h:ibnkathir@1:32-33
++ It pairs with the Book | As in al-Ḥadīd 25: act by the Book and deal by the balance. | h:razi@7:3-4 r:ibnkathir@1:32
++ It prevents cheating and enmity | A great favour, overlooked because it is so common, like air and water. | h:razi@7:5-6
++ Coupled with the heaven to exalt justice | Sent from the higher world; its command is among the weightiest. | h:ibnashur@7:11-12,15
++ Rhetoric of "raised" and "set down" | Matching by opposites and a suggestion of antithesis. | h:ibnashur@7:10
+
+## 7,10 | Noun before verb, or verb first
+? Why does the passage say "the heaven He raised" and "the earth He laid", but "He set up the balance"?
++ Verb first for favours particular to humans | Where all creatures share the benefit, the noun comes first. | h:razi@9:5-9
++ "For al-anām" does not break this | Al-anām includes animals, or humans are named for their greater benefit. | h:razi@10:1-3
++ Fronting draws attention to the thing created | The heaven is placed first to invite reflection. | h:ibnashur@7:5
+
+## 8 | Syntax of "allā taṭghaw"
+? Is "an" a verbal-noun particle or explanatory, and is "lā" negation or prohibition?
++ Verbal-noun "an" with an implied lām | "So that you do not transgress"; lā negates. | h:muyassar@8:0-1 h:durr@8:0 h:kashshaf@1:12 h:alusi@7:13-14 h:ibnashur@7:19-21 h:darwish@1:14 h:qurtubi@1:59
++ Explanatory "an" with prohibitive "lā" | "Do not transgress" spells out the command implied in setting the balance. | h:ibnashur@7:16-18 h:muyassar@8:2 h:razi@8:3 r:durr@8:1,3 r:alusi@7:14-15 r:darwish@1:14 r:qurtubi@1:60 r:kashshaf@1:12
++ Objection to the explanatory reading | Abū Ḥayyān: no earlier clause carries the sense of speech. | r:alusi@7:15 r:durr@8:2
++ ʿAbd Allāh read "lā taṭghaw" without "an" | Understood with an implied "saying". | r:kashshaf@1:13 r:alusi@7:17
+
+## 8 | What transgressing in the balance is
+? What is the "ṭughyān" forbidden here?
++ Cheating or short-changing in weighing | Ibn ʿAbbās: do not cheat those you weigh for. | h:tabari@6:40 r:qurtubi@1:62-64
++ Acting unjustly | Injustice with respect to what is weighed or owed. | h:jalalayn@8:0 r:qurtubi@1:61 r:razi@8:1
++ Overstepping by adding | Distinguished from "khusrān", which is giving short. | h:kashshaf@1:13 r:qurtubi@1:60
++ Even the slightest breach, in justice or trade | "In" forbids every transgression touching the balance. | h:ibnashur@7:25-29
++ Covers taking as well as giving | The instrument is named to include both sides of an exchange. | h:razi@8:4-5
+
+## 7,8,9 | Why "balance" is repeated three times
+? Why is "al-mīzān" named each time instead of being replaced by a pronoun?
++ To stress the command | Urges its use and shows its importance. | h:kashshaf@1:14 h:alusi@9:2 h:durr@9:8 h:ibnashur@7:40 r:qurtubi@1:74
++ Three senses: instrument, weighing, thing weighed | Al-Rāzī: one word that is wider in benefit. | h:razi@9:1-3
++ The same meaning throughout | As if "do not transgress in it". | h:razi@8:4
++ For the sake of the verse endings | A reported explanation. | r:qurtubi@1:73
+
+## 9 | Establishing the weight with "qisṭ"
+? What does "aqīmū l-wazna bi-l-qisṭ" command?
++ Weigh straight, with justice | Set the weighing upright in dealings. | h:jalalayn@9:0 h:ibnkathir@1:33 h:kashshaf@1:13 h:qurtubi@1:67 h:alusi@9:0 h:muyassar@9:0 h:darwish@1:6
++ Keep the tongue of the scale straight | Ibn ʿAbbās, Abū al-Dardāʾ, Mujāhid. | h:tabari@6:45,48 r:qurtubi@1:68 r:alusi@9:0
++ Upholding by hand, equity by heart | Sufyān ibn ʿUyayna; Darwīsh attributes it to Abū ʿUbayda. | r:qurtubi@1:69 r:alusi@9:0 r:darwish@1:6
++ Carry it out constantly | Like "establish the prayer": do not abandon fair weighing. | r:qurtubi@1:70 h:razi@8:8 h:ibnashur@7:32
++ Fairness in all deeds and words | Al-Rāghib; Ibn ʿĀshūr: make justice inseparable from all you set right. | r:alusi@9:0 h:ibnashur@7:37
++ A warning tied to past nations and the polytheists' habit | Short measure destroyed earlier peoples; polytheists practised it. | r:tabari@6:43-44,54 r:qurtubi@1:64 h:ibnashur@7:38-39
+
+## 9 | The word "qisṭ"
+? Where does "qisṭ" come from, and how does it relate to "qasaṭa" (to be unjust)?
++ An Arabised Greek word for justice | Mujāhid; Ibn ʿĀshūr links it to "qisṭās". | r:qurtubi@1:69 h:ibnashur@7:35
++ A noun from which opposite verbs derive | "Aqsaṭa" upholds qisṭ; "qasaṭa" distorts it. | h:razi@8:9-15
+
+## 9 | "Do not make the balance deficient"
+? What loss is forbidden?
++ Giving short weight and measure | Do not reduce what is weighed for people. | h:jalalayn@9:0 h:tabari@6:51,55 h:ibnkathir@1:33 h:qurtubi@1:71 h:razi@9:0 h:alusi@9:2 h:kashshaf@1:13
++ Do not be lax about justice | The meaning if "mīzān" is justice: the one with a right is cheated. | h:ibnashur@7:39,42
++ Do not forfeit your scale on the Day of Resurrection | Lest your good deeds weigh light and you regret it. | r:qurtubi@1:73 r:alusi@9:6-8
+
+## 9 | Readings of "tukhsirū"
+? How is the verb read, and what follows for its grammar?
++ Majority: "tukhsirū", from akhsara | To make deficient. | h:qurtubi@1:75 h:durr@9:0
++ "Takhsirū" or "takhsurū" with fatḥa on the tāʾ | Dialect forms with the same meaning. | r:durr@9:0-1,6 r:alusi@9:3 r:qurtubi@1:76 r:kashshaf@1:15
++ "Takhsarū": a preposition has been dropped | Al-Zamakhsharī: "do not suffer loss in the balance". | h:kashshaf@1:16 r:alusi@9:4 r:durr@9:2-4,7-8 r:qurtubi@1:77
++ No need to assume an omission | Abū Ḥayyān: "khasira" is transitive; al-Ālūsī and al-Durr al-Maṣūn report replies. | r:alusi@9:5-6 r:durr@9:4-6
+
+## 10 | How the earth was "set down"
+? What does "wa-l-arḍa waḍaʿahā" describe?
++ Levelled and spread out for creatures | A bed on which they go about their lives. | h:tabari@10:1 h:kashshaf@1:18 h:darwish@1:16 h:ibnkathir@1:35
++ Made firm and anchored with mountains | So that it stays steady for those on it. | h:jalalayn@10:0 h:ibnkathir@1:35
++ Created lowered beneath the sky | Placed below, underfoot, for benefit; the counterpart of raising. | h:alusi@10:0 h:ibnashur@10:2
++ Spread over the water | Al-Ālūsī: spread after creation, per Ibn ʿAbbās. | h:kashshaf@1:17 r:alusi@10:0,2-3
+
+## 10 | Who are "al-anām"?
+? For whom was the earth laid down?
++ All creatures or living beings | Ibn ʿAbbās, Mujāhid, Qatāda, Ibn Zayd. | h:jalalayn@10:0 h:tabari@10:1,4-11 h:ibnkathir@1:35-36 h:kashshaf@1:17 r:alusi@10:3-4 r:ibnashur@10:4-5 r:durr@10:0
++ Jinn and humankind | Al-Ḥasan. | r:tabari@10:6 r:kashshaf@1:18 r:qurtubi@1:78 r:alusi@10:3 r:durr@10:1
++ Human beings | Ibn ʿAbbās; Ibn ʿĀshūr says the context favours this. | r:qurtubi@1:78 r:alusi@10:4 h:ibnashur@10:6 r:durr@10:0
++ Everything that moves on the earth | Al-Ḍaḥḥāk. | r:qurtubi@1:79
++ The word itself | Lexicons differ; its forms and plurals. | h:ibnashur@10:3,7 h:durr@10:1
+
+## 10 | Syntax of "wa-l-arḍa"
+? How is "the earth" parsed, and what does "li-l-anām" do?
++ Object of an implied verb | Explained by "waḍaʿahā", to which "li-l-anām" attaches. | h:muyassar@10:0 h:darwish@1:16
++ Nominative in Abū al-Sammāl's reading | Read as a subject. | r:alusi@10:5 r:durr@10:0
++ "Li-l-anām" states the purpose | The lām gives the reason for laying the earth down. | h:ibnashur@10:3 h:durr@10:0
+
+## 11 | Syntax of "fīhā fākiha"
+? How does "in it are fruit" connect to what precedes?
++ A circumstantial clause from the earth | An anticipated ḥāl. | h:muyassar@11:0 h:darwish@1:16 r:alusi@11:0 r:durr@11:0
++ The prepositional phrase alone is the ḥāl | "Fākiha" is its agent; al-Durr al-Maṣūn prefers this. | h:durr@11:1
++ A new sentence, or one clarifying ayah 10 | It details how the earth benefits creatures. | h:alusi@11:0 h:ibnashur@10:8-9
+
+## 11 | Fruit and the date palm
+? Why is "fruit" indefinite, and why is the palm named separately and after it?
++ Indefiniteness shows abundance and variety | Many kinds, too great to be fully known. | h:alusi@11:1 h:razi@10:5-7,15-16
++ Ascending from lesser to greater benefit | Fruit, then palm, then grain. | h:razi@10:10-11 h:durr@11:1
++ Staple food is known; fruit varies | Hence the palm is definite and fruit is not. | h:razi@10:13-14
++ The palm is singled out for its merit and use | Fresh and dried, fruit and food, foremost among the Arabs. | h:ibnkathir@1:37 h:ibnashur@10:13 h:razi@10:18-19
++ What "fākiha" covers | What is enjoyed, not eaten as sustenance. | h:ibnashur@10:10-12 h:qurtubi@1:80 h:razi@10:5
+
+## 11 | Meaning of "al-akmām"
+? What are the palm's "akmām"?
++ Sheaths of the spathe or blossom | Ibn ʿAbbās, Ibn Zayd; plural of kimm. | h:jalalayn@11:0 r:ibnkathir@1:38-39 r:tabari@10:22-24 r:alusi@11:1 h:ibnashur@10:15 h:darwish@1:7 h:durr@11:1
++ The fibre around the palm | Al-Ḥasan, Qatāda. | r:tabari@10:14-18 r:ibnkathir@1:44 r:qurtubi@1:90
++ Dry broken parts (rufāt) | Reported from Qatāda. | r:tabari@10:19-21
++ Every covering: fibre, branch and spathe | All of them are of use. | h:kashshaf@1:18 r:alusi@11:2 r:razi@10:21
++ Both fibre and spathe, left general | Al-Ṭabarī: Allah did not restrict it. | h:tabari@10:25-26
++ Loads of fruit | ʿIkrima. | r:qurtubi@1:90
+
+## 11 | Why mention the sheaths?
+? What does "dhāt al-akmām" add?
++ The sheaths and coverings are themselves useful | Fibre, branches and heart all serve. | h:kashshaf@1:18 h:razi@10:21 h:alusi@11:2
++ Fruit comes clustered and easy to harvest | One cluster feeds a person or two. | h:razi@10:23-24
++ A description of beauty | The casing itself is of no use; it shows the palm's loveliness. | h:ibnashur@10:14-15
+
+## 12 | Meaning of "al-ʿaṣf"
+? What is the ʿaṣf that the grain has?
++ Straw | Ibn ʿAbbās, Qatāda, al-Ḍaḥḥāk; the dried stalks. | h:jalalayn@12:0 h:tabari@10:29,32,35-37,40 r:ibnkathir@1:45,47 r:qurtubi@1:91 r:razi@12:1 r:alusi@11:2
++ The leaves of the crop | Some specify dry or cut leaves; Ibn ʿĀshūr includes the stalks that turn to straw. | h:kashshaf@1:19 h:ibnashur@10:16 h:ibnkathir@1:51 r:ibnkathir@1:46 r:qurtubi@1:96,101-102 r:tabari@10:33,39 r:razi@12:2-3 r:alusi@11:2 r:darwish@1:8
++ The first green growth of the crop | Saʿīd ibn Jubayr, al-Suddī, al-Farrāʾ: what sprouts first. | r:tabari@10:34,38 r:qurtubi@1:93 r:alusi@11:3 r:ibnkathir@1:52
++ The grain itself, or what is eaten of the crop | A report from al-Ḍaḥḥāk; al-Farrāʾ: the eaten part. | r:tabari@10:42-44,65 r:qurtubi@1:107 r:darwish@1:8
++ The husk or chaff | Al-Ḍaḥḥāk in one report: the covering on the grain. | r:alusi@11:3 r:kashshaf@1:19
+
+## 12 | Meaning of "al-rayḥān"
+? Is al-rayḥān provision, fragrant plants, or part of the crop?
++ Provision, sustenance or the edible kernel | Ibn ʿAbbās, Mujāhid; al-Ṭabarī prefers this: the grain that is eaten. | h:tabari@10:45-48,62-64 h:kashshaf@1:19 h:durr@12:13 r:qurtubi@1:105,108 r:alusi@11:4-6 r:ibnkathir@1:48
++ Sweet-smelling plants | The familiar rayḥān and other scented herbs and flowers. | h:jalalayn@12:0 h:ibnashur@10:21-22 r:tabari@10:52-56 r:qurtubi@1:106,109 r:kashshaf@1:21 r:alusi@11:4 r:ibnkathir@1:49 r:razi@12:3,5 r:durr@12:13
++ The leaves or greenery of the crop | Ibn ʿAbbās in one report; the leaf around the stalk. | h:ibnkathir@1:51 r:ibnkathir@1:48,50,53 r:tabari@10:57-58 r:qurtubi@1:106,115 r:darwish@1:9 r:razi@12:3
++ What stands on a stalk | Saʿīd ibn Jubayr. | r:tabari@10:59-61 r:qurtubi@1:106
++ The blossom from which the grain forms | Al-Rāzī finds this most apparent; ʿaṣf is then the leaves. | h:razi@12:3-4
+
+## 12 | Readings of "wa-l-ḥabbu dhū l-ʿaṣfi wa-l-rayḥān"
+? Is it nominative, genitive or accusative, and what does each join to?
++ All nominative, joined to "fruit" (majority) | In the earth are also grain and rayḥān. | h:muyassar@12:0 h:qurtubi@1:116 h:ibnashur@10:18 h:durr@12:8 r:tabari@10:66 h:darwish@1:16
++ "Wa-l-rayḥāni", genitive, joined to ʿaṣf | Ḥamza, al-Kisāʾī: grain having husks and rayḥān. Al-Ṭabarī prefers this. | h:tabari@10:67-69 r:qurtubi@1:119-120 r:ibnashur@10:18 r:durr@12:7 r:kashshaf@1:20 r:razi@12:4,7 r:alusi@11:6
++ All accusative (Ibn ʿĀmir) | By "He created" or "I single out", or joined to "the earth"; matches the Syrian codices. | r:qurtubi@1:117-118 r:ibnashur@10:19-20 r:durr@12:0-5 r:kashshaf@1:21 r:alusi@11:12 r:darwish@1:16-17
++ Elided first term: "possessor of rayḥān" | Dhū is dropped and rayḥān takes its place; al-Rāzī finds it fits "provision". | h:razi@12:6 r:kashshaf@1:20,22 r:durr@12:10 r:alusi@11:12
+
+## 12 | Morphology of "rayḥān"
+? What is the word's pattern and root?
++ Faʿlān from a root with wāw or from scent | Original rawḥān (Abū ʿAlī), or from rāʾiḥa. | h:ibnashur@10:21 r:qurtubi@1:109 r:alusi@11:14 r:durr@12:14-15
++ Fayʿalān, lightened | Wāw became yāʾ, merged, then one yāʾ dropped, as in mayt. | h:alusi@11:12-13 r:qurtubi@1:111 r:durr@12:16-18
+
+## 12 | Why grain and rayḥān are mentioned with these descriptions
+? What does the grouping and ordering of these plants convey?
++ Covers enjoyment, enjoyment with food, and food alone | Fruit, then the date palm, then grain, the staple. | h:kashshaf@1:19 h:durr@12:9 r:alusi@11:7-10
++ Food for humans and for their animals | ʿAṣf feeds beasts; grain or rayḥān feeds people. | h:alusi@11:4 h:ibnashur@10:17 h:razi@12:4 h:qurtubi@1:120
++ An ascent to the more beneficial | Grain is more useful and widespread than the palm. | h:razi@12:0
++ "With husks" reminds of the crop's beauty | Like "with sheaths" for the palm. | h:ibnashur@10:17
+
+## 13 | Meaning of "ālāʾ"
+? Does ālāʾ mean blessings or power?
++ Blessings, favours | The common gloss. | h:jalalayn@13:0 h:tabari@13:1,3,8-9 h:qurtubi@1:130 h:ibnashur@13:5 h:darwish@1:10 h:ibnkathir@1:58
++ Power | Ibn Zayd, al-Kalbī: which power of your Lord do you deny? | r:tabari@13:11 r:qurtubi@1:132,135-137
+
+## 13 | Who the dual "you two" addresses
+? Whom does "your Lord… do you both deny" address?
++ Humankind and jinn | The majority; "al-anām" includes both, and later "O you two weighty ones". | h:jalalayn@13:0 h:muyassar@13:0 h:tabari@13:1,13 h:qurtubi@1:121-122,130 h:kashshaf@1:22 h:razi@12:25 h:alusi@11:14 h:ibnkathir@1:58 h:durr@13:3 h:darwish@1:17
++ Believers and disbelievers among humans | Ibn ʿĀshūr's view; he holds the Qurʾan does not address the jinn. | h:ibnashur@13:6-8,11-14
++ One addressee in dual form | An Arab usage, as in "alqiyā" (Qāf 24). | r:tabari@13:14 r:qurtubi@1:127-129 r:ibnashur@13:9-10 r:alusi@11:15-16 r:durr@13:4 r:razi@12:16
++ Male and female | Reported and judged remote by some. | r:razi@12:15 r:alusi@11:15 r:ibnashur@13:17 r:durr@13:3
++ Everyone, by an exhaustive two-fold division | Al-Rāzī says generality may be more fitting. | h:razi@12:17-19,26-27
+
+## 13 | Why address two when the jinn are not yet mentioned
+? What does the dual pronoun refer back to?
++ To "al-anām", which covers both | The pronoun returns to the kinds included in it. | h:qurtubi@1:121 h:alusi@11:14 h:kashshaf@1:22 r:razi@12:12
++ Forward to the jinn, named just after | "He created man… and the jinn" shows who is meant. | h:tabari@13:12-13 r:razi@12:13 r:qurtubi@1:123
++ The jinn were already known as accountable | Al-Jurjānī: earlier revelation mentioned them. | r:qurtubi@1:125-126
++ A turn (iltifāt) to whoever hears | Direct address sharpens the rebuke. | h:razi@12:29-30
+
+## 13 | Why "your Lord" in the question
+? Why "Lord", and why not "My favours"?
++ Lordship and nurture intensify the rebuke | It recalls total ownership and care. | h:alusi@11:16
++ A gentle name suited to a surah of mercy | The previous surah spoke of punishment in the first person. | h:razi@12:31-34
+
+## 13 | What denying the favours consists of
+? How are the favours "denied"?
++ Denying they come from Allah, or that they are blessings | Including ascribing them to others, alone or as partners. | h:alusi@11:16-18
++ Associating partners with Allah | A metonymy for shirk, aimed chiefly at the polytheists. | h:ibnashur@13:8,19-20 h:qurtubi@1:135-136
++ Denial by heart, tongue or both | Also denial of the Messenger and of rational proofs. | h:razi@12:20-24
+
+## 13,16,18 | Why the question is repeated
+? What is the purpose of repeating it through the surah?
++ Emphasis and establishing the proof | It drives away heedlessness and presses acknowledgement. | h:qurtubi@1:137,146 h:razi@12:36,40-41 h:durr@15:3 h:ibnashur@16:4,6 h:darwish@1:20
++ Each follows a different favour, so it is not mere repetition | Ibn Qutayba: a divider after each blessing. | h:ibnashur@16:2,5 r:qurtubi@1:138 r:durr@15:4
++ A known Arab style | Poets repeat a line when enumerating or lamenting. | h:qurtubi@1:139-145 h:ibnashur@16:7-11 h:darwish@1:21-23
++ Allusions in the number of repetitions | Links to the gates of Paradise and Hell, or to tenfold reward. | h:razi@12:42,45-47 r:razi@12:43-44
+
+## 13 | The response on hearing the question
+? What should one say on hearing it?
++ "None of Your blessings, our Lord, do we deny" | The jinn's answer, reported from the Prophet ﷺ and Ibn ʿAbbās. | h:jalalayn@13:0 h:ibnkathir@1:5-6,12-13,59 h:tabari@13:4-7,10 h:alusi@11:19-21 r:qurtubi@1:8
++ The hadith's authenticity is assessed | Al-Tirmidhī: gharīb; al-Ālūsī reports sound chains; Ibn ʿĀshūr notes a weak narrator. | r:ibnkathir@1:7-8 r:ibnashur@13:15-17 r:alusi@11:19,21
+
+## 13 | A variant reading "fa-bi-ayyin"
+? How is "ayy" read with tanwīn explained?
++ "Favours of your Lord" substitutes for an implied noun | The majority read it in construct with "ālāʾ". | r:alusi@11:21-23 r:durr@13:0-1
+
+## 14 | Who "man" is here
+? Is "al-insān" Adam or humankind?
++ Adam | Al-Qurṭubī reports the commentators' agreement. | h:jalalayn@14:0 h:tabari@13:17 h:qurtubi@14:0 h:alusi@14:0 h:ibnashur@14:4 h:razi@14:4 h:ibnkathir@14:5
++ The human species | Allowable since their father was created from this. | r:alusi@14:1
+
+## 14 | Meaning of "ṣalṣāl"
+? What kind of clay is ṣalṣāl?
++ Dry, unfired clay that rings when struck | So it sounds like pottery. | h:jalalayn@14:0 h:tabari@13:17,25,27-28,30 h:kashshaf@14:0 h:qurtubi@14:1 h:alusi@14:1 h:ibnashur@14:5 h:darwish@14:10 h:razi@14:2
++ Stinking, putrid clay | From "ṣalla" said of meat; al-Ālūsī finds "like pottery" makes it unlikely. | h:tabari@13:31 r:razi@14:1 r:alusi@14:1-2 r:qurtubi@14:2
++ Clay mixed with sand | ʿIkrima. | r:tabari@13:26 r:qurtubi@14:1
++ Finely pounded dust | A report from Ibn ʿAbbās. | r:tabari@13:23-24
+
+## 14 | Reconciling dust, mud, sticky clay and ṣalṣāl
+? How do the different accounts of Adam's material fit together?
++ Successive stages of one material | Dust, then clay, altered mud, then ringing dry clay. | h:kashshaf@14:1-2 h:qurtubi@14:3-4 h:razi@14:3,5-7 h:alusi@14:2 h:ibnashur@14:10
++ Some descriptions concern Adam, others his children | "Despised fluid" is about his offspring. | h:razi@14:4
+
+## 14 | Grammar of "ka-l-fakhkhār"
+? What does "like pottery" qualify?
++ An adjective of ṣalṣāl | The usual analysis. | h:muyassar@14:0 h:durr@14:0 h:darwish@14:17 r:ibnashur@14:7-8
++ A ḥāl of "man" | Ibn ʿĀshūr: man became like pottery in form and hardness. | h:ibnashur@14:9
+
+## 14 | Why pottery is called "fakhkhār"
+? What links the word to fakhr (boasting)?
++ It is as though it boasts | Fired dust no longer crumbles; or it sounds out when struck. | h:razi@14:7 h:alusi@14:2
+
+## 15 | Who "al-jānn" is
+? Is al-jānn Iblīs, another forefather, or the jinn as a kind?
++ Iblīs, father of the jinn | Al-Ḥasan's view. | h:jalalayn@15:0 h:ibnashur@14:11 r:qurtubi@14:5 r:alusi@15:0 r:durr@15:0 r:kashshaf@14:2
++ Father of the jinn, not (necessarily) Iblīs | Mujāhid: he is not Iblīs. | h:kashshaf@14:2 h:darwish@14:10 r:alusi@15:0 r:durr@15:0 r:razi@15:0
++ A generic noun for the jinn | Like "al-insān" for people. | r:razi@15:1 r:alusi@15:0 r:durr@15:0 r:qurtubi@14:6
+
+## 15 | Meaning of "mārij"
+? What kind of fire is the mārij?
++ Pure, smokeless flame | Also "the best of the fire" or the tip of its flame. | h:jalalayn@15:0 h:kashshaf@14:2 h:razi@15:3-4,6-7 h:alusi@15:0 h:darwish@14:11 h:ibnkathir@14:0-4 r:tabari@13:37-41 r:qurtubi@14:6-7,12
++ Mingled flames of red, yellow and green | From "marija", to be confused and mixed. | h:tabari@13:34 r:tabari@13:42-43 r:qurtubi@14:9,11 r:durr@15:2 r:alusi@15:0
++ Fire mixed with blackness or smoke | Reported alongside the other views. | r:kashshaf@14:2 r:razi@15:3 r:durr@15:2 r:darwish@14:11
++ Fire mixed with other elements | Fire predominates, as earth does in man. | h:ibnashur@14:12
++ Flame let loose, unrestrained | Al-Mubarrad. | r:qurtubi@14:10,12
+
+## 15 | Grammar of "min nār"
+? What does "of fire" add after "min mārij"?
++ It explains what the mārij is | A flame made of fire. | h:kashshaf@14:3 h:alusi@15:1 h:razi@15:4 r:muyassar@15:0 r:durr@15:1 r:darwish@14:17
++ Partitive or starting point | Some of the fire, or from a particular fire. | r:muyassar@15:0 r:durr@15:1 r:darwish@14:17 r:alusi@15:1 r:kashshaf@14:4
+
+## 15 | Why the jinn's creation is mentioned
+? What does it add in a passage counting favours?
++ The favour is on both jinn and humans | The dual address covers both. | h:razi@15:8-9
++ It shows man's distinction | Man, from a denser or softer matter, was preferred over the jinn. | h:razi@15:10 h:ibnashur@14:13,15
++ It displays Allah's power and wisdom | A reminder rather than only a blessing. | h:razi@15:11,14 h:ibnashur@14:14
++ It refutes those who hold the jinn are immaterial | They were created from a material. | h:alusi@15:2
+
+## 17 | What the two easts and two wests are
+? Which two risings and settings are meant?
++ Of summer and of winter | The majority: the two extremes of the sun's rising and setting. | h:jalalayn@17:0 h:ibnkathir@14:9 h:tabari@17:1,4-11 h:kashshaf@17:0 h:alusi@17:0,2 h:ibnashur@17:2 h:darwish@14:18 r:razi@15:19-20 r:durr@17:3-5
++ Of the sun and of the moon | Ibn ʿĀshūr rejects this as shallow. | r:razi@15:18 r:alusi@17:1 r:durr@17:3 r:darwish@14:18 r:ibnashur@17:4
++ Of dawn or sunrise, and of twilight | A report from Ibn ʿAbbās; also from Abū Ḥayyān. | r:alusi@17:2
++ A figure for everything | The dual covers the two exhaustive kinds. | r:razi@15:21
+
+## 17 | Two easts here, one or many elsewhere
+? How does the dual fit "the easts and the wests" and the daily shifting of the sun?
++ The two extremes include all between | The daily rising points can also be spoken of in the plural. | h:razi@15:19-20 h:ibnashur@17:2-3 h:ibnkathir@14:10-12
++ Each day has its own rising point | Ibn Abzā: 360 rising and setting points. | r:tabari@17:7-8
++ The eastern and western halves of the earth | Ibn ʿĀshūr's extension of the majority view. | h:ibnashur@17:5
+
+## 17 | Iʿrāb and reading of "rabbu l-mashriqayn"
+? What is the grammatical role of "Lord of the two easts"?
++ Predicate of an omitted "He" | The usual analysis. | h:muyassar@17:0 h:alusi@17:0 h:darwish@14:18 h:durr@17:1 h:ibnashur@17:1
++ Subject, with "He released the two seas" as predicate | Darwīsh and al-Ālūsī find it weaker. | r:alusi@17:3-4 r:durr@17:0 r:darwish@14:19
++ Substitute for the pronoun in "He created" | One of the analyses in al-Durr. | r:durr@17:1
++ Genitive "rabbi", substitute for "your Lord" | Ibn Abī ʿAbla, Abū Ḥaywa. | r:kashshaf@17:0 r:alusi@17:5 r:durr@17:2-3
+
+## 17,18 | The favour in the two easts and two wests
+? What blessing lies in them?
++ The seasons and their benefits | The sun runs for the livelihoods of jinn and humans. | h:tabari@17:15 h:ibnkathir@14:12 h:alusi@17:5
++ His power and lordship over sun and moon | Lordship calls for acknowledging creation and sustenance. | h:darwish@14:19 h:ibnashur@16:3
+
+## 19 | Meaning of "maraja"
+? What did He do with the two seas?
++ Let them loose to flow | As an animal is let loose to graze. | h:jalalayn@19:0 h:tabari@17:18,21 h:qurtubi@19:0-1 h:kashshaf@19:0 h:alusi@19:0 h:ibnashur@19:4-7 h:ibnkathir@14:14
++ Mixed them, or sent each into the other | Mixed to the eye, yet neither overruns the other. | h:darwish@14:12 h:razi@15:38 r:qurtubi@19:1
++ Same as "amraja" | Al-Akhfash: the two verb forms have one meaning. | r:qurtubi@19:2
+
+## 19 | Which two seas
+? What are "the two seas"?
++ The salt sea and the fresh water | Rivers as the fresh; compare al-Furqān 53. | h:jalalayn@19:0 h:ibnkathir@14:17-18 h:kashshaf@19:0 h:razi@15:29-30 h:alusi@19:0,3 h:darwish@14:12 r:qurtubi@19:5
++ The sea of the sky and the sea of the earth | Al-Ṭabarī prefers this, as pearls need rain; Ibn Kathīr rejects it. | h:tabari@17:22-26,32 r:qurtubi@19:3 r:ibnkathir@14:19-22
++ The seas of Persia and of the Romans | Al-Ḥasan, Qatāda. | r:tabari@17:27-31 r:qurtubi@19:4 r:alusi@19:1-3
++ The Euphrates and the Persian Gulf | Ibn ʿĀshūr: the two kinds as the Arabs knew them. | h:ibnashur@19:10-14
++ The Red Sea and the Arabian Sea | Ibn ʿĀshūr's likeliest if two salt seas are meant; Bāb al-Mandab between. | h:ibnashur@19:19-20
++ Land-enclosed seas and the encircling ocean, or east and west | Further views on record. | r:razi@15:31-32 r:qurtubi@19:5
++ The paths of good and evil | Sahl ibn ʿAbd Allāh. | r:qurtubi@19:17
+
+## 19 | In what sense the seas "meet"
+? How do they meet if there is a barrier?
++ Adjacent, surfaces touching, no visible divide | So they appear to the eye. | h:jalalayn@19:0 h:kashshaf@19:0 h:alusi@19:0 h:darwish@14:12
++ One pours into the other | As the Euphrates into the Gulf. | h:ibnashur@19:8,13
++ It is their nature to meet and mix, but Allah holds them | A proof of power and choice. | h:razi@15:37-42
++ They meet every year, or at their ends | For the sky and earth seas, or far ends. | r:qurtubi@19:4 r:tabari@17:26
++ He kept them from meeting | Ibn Zayd: by a barrier of land. | r:ibnkathir@14:16
+
+## 19 | Grammar of "yaltaqiyān"
+? What is the syntactic role of "meeting"?
++ A ḥāl of the two seas | Describing their state as He released them, or an expected state. | h:muyassar@19:0 h:durr@19:0 h:darwish@14:19 h:ibnashur@19:23 h:razi@15:38 r:alusi@19:3
++ From an omitted statement | He left them, so they go on meeting without blending. | r:razi@15:38
+
+## 19 | Why the two seas follow the easts and wests
+? How does this verse connect with what precedes?
++ Sun and moon move in their orbit as people move on the sea | East and west also enclose land and sea; land was already mentioned. | h:razi@15:24-25
++ From the regions of the earth to what lies in them | The seas and rivers as further favour and sign. | h:ibnashur@19:2-3
+
+## 20 | What the barrier (barzakh) is
+? What is the barzakh that lies between the two seas?
++ A partition by divine power | Allah's power keeps the two apart, with or without any physical barrier. | h:jalalayn@20:0 h:kashshaf@19:0 r:qurtubi@19:8 h:razi@15:44 r:alusi@20:0
++ Land between them | The dry land or peninsula, held by Qatāda, Ibn Zayd and al-Ḥasan; Ibn Kathīr adopts it. | h:ibnkathir@14:21 r:tabari@17:41-44 r:qurtubi@19:7,13 r:alusi@20:0
++ What lies between sky and earth | For the reading of the two seas as sky and earth; al-Ḍaḥḥāk. Ibn Kathīr rejects it. | r:qurtubi@19:6 r:ibnkathir@14:19-22
++ A distance or partition, unspecified | Whatever separates two things is a barzakh; Mujāhid: a partition from Allah. | h:tabari@17:35,39-40
++ The property that stops salt and sweet mixing | A simile for a barrier: each water's properties repel the other (specific gravity). | h:ibnashur@19:15-18
++ The strait of Bāb al-Mandab | Ibn ʿĀshūr's most likely reading, if the seas are the Red and Arabian Seas. | h:ibnashur@19:19-20
++ The duration of this world | Until the world ends, when the two seas become one. | r:qurtubi@19:16
++ Divine enabling and protection | Sahl ibn ʿAbd Allāh, taking the seas as the paths of good and evil. | r:qurtubi@19:17
+
+## 20 | "They do not transgress" (lā yabghiyān)
+? What is it that the two seas do not do?
++ Neither encroaches on or spoils the other | Each stays within its own quality, without overpowering the other. | h:jalalayn@20:0 h:kashshaf@19:0 h:ibnkathir@14:21 h:ibnashur@19:18 h:alusi@20:0 h:darwish@14:20 r:tabari@17:46-49 r:qurtubi@19:14 h:razi@15:45
++ They do not mix | Mujāhid's gloss. | r:tabari@17:50-52
++ They do not overflow onto land or drown people | Qatāda and al-Ḥasan. | r:tabari@17:53-55 r:qurtubi@19:13 r:alusi@20:0-1
++ They do not seek to meet, or anything else | From baghy as seeking; Ibn Zayd. Al-Rāzī sets it against the natural philosophers. | r:tabari@17:56-58 h:razi@15:46 r:qurtubi@19:15 r:alusi@20:1
++ General: they transgress against nothing | Neither each other nor Allah's limits; al-Ṭabarī prefers this. | h:tabari@17:59
+
+## 20 | Grammar of "baynahumā barzakhun lā yabghiyān"
+? How do the two clauses fit into the sentence?
++ Barzakh as delayed subject, "lā yabghiyān" its adjective | The whole is a new sentence or a ḥāl. | h:muyassar@20:0 h:darwish@14:19-20
++ Two ḥāls, or a new sentence, with varying agents | Al-Samīn prefers the adverb alone as ḥāl, with barzakh as its agent. | h:durr@19:1-2 h:ibnashur@19:23-24
++ "They do not transgress" gives the purpose | "So that they do not transgress"; some posit a deleted "li-allā". | h:durr@19:3 r:durr@19:4
+
+## 21,23,25 | The repeated question after each favour
+? What favours does "which of your Lord's favours" point to here, and whom does it address?
++ Addressed to jinn and humankind | The dual speaks to the two weighty kinds. | h:muyassar@21:0 h:tabari@17:62 h:razi@15:9
++ The favour just mentioned | The two seas and their ornaments, their benefits, then the ships. | h:tabari@17:62,22:38,55 h:ibnkathir@14:35,39 h:alusi@20:1,22:26,24:6
++ A repetition of the earlier refrain | In ayah 21 it falls parenthetically between descriptions of the two seas. | h:ibnashur@21:1,23:0,25:1
+
+## 22 | "From both of them", though pearls come from salt water
+? Why does the ayah say "minhumā" if pearls and coral come only from the salt sea?
++ What comes from one is ascribed to both | Arabic usage, as with "messengers from among you"; al-Zajjāj and al-Kalbī. | h:jalalayn@22:0 h:ibnkathir@14:24 r:qurtubi@19:21-24 r:ibnashur@22:5 h:alusi@22:13-14
++ A suppressed noun: "from one of them" | Abū ʿAlī al-Fārisī, comparing "a great man from the two towns". | r:qurtubi@19:25 r:alusi@22:17 h:durr@22:1 r:ibnashur@22:6 r:tabari@22:25-26
++ The two have met and become like one | As one says "from the sea" though only from part of it. | h:kashshaf@19:1-3 r:alusi@22:13 r:durr@22:7-9 h:darwish@14:25
++ They form where sweet meets salt | Observed by divers; al-Samīn calls it the majority view. Al-Ālūsī rejects "only there". | r:kashshaf@19:4 h:durr@22:3 r:qurtubi@19:30 r:razi@22:7 r:alusi@22:16
++ Fresh water fertilises the salt | Like a child born of male and female; al-Rummānī. | r:qurtubi@19:30 r:alusi@22:18 h:ibnashur@22:3-4 r:durr@22:5
++ Rain, the sea of the sky, enters shells in the sea | So both seas share in the pearl; Ibn ʿAbbās. Al-Ṭabarī adopts it. | h:tabari@17:32,22:27,30-33 r:qurtubi@19:28 r:ibnkathir@14:19-20,32-34 r:alusi@22:18-19 r:durr@22:4 r:razi@22:6
++ Pearls may well come from fresh water too | The Qur'an's apparent sense outweighs human claims of observation. | h:razi@22:3-4 r:alusi@22:20-22 r:durr@22:11 r:qurtubi@19:26
++ Pearls from one sea, coral from the other | Reported without further support. | r:qurtubi@19:27 r:durr@22:2
+
+## 22 | Which is "luʾluʾ" and which "marjān"
+? What are the pearls and the marjān?
++ Luʾluʾ the large pearls, marjān the small | Ibn ʿAbbās, Qatāda, al-Ḍaḥḥāk; al-Ṭabarī takes marjān as small pearls. | h:tabari@22:4-9,23 r:ibnkathir@14:25-26 r:qurtubi@19:32 r:alusi@22:1-2 r:kashshaf@19:1 h:razi@22:1
++ Marjān the large pearls, luʾluʾ the small | ʿAlī, Mujāhid, Murra and a report from Ibn ʿAbbās. | r:tabari@22:12-16 r:qurtubi@19:31 h:alusi@22:0 r:ibnkathir@14:27-29 r:durr@22:13
++ Marjān is coral, the red beads | Ibn Masʿūd and Abū Mālik; al-Ālūsī calls it the familiar meaning. | h:alusi@22:3 h:kashshaf@19:1 h:darwish@14:13 r:ibnkathir@14:30 r:tabari@22:10,22 r:qurtubi@19:33 r:jalalayn@22:0
++ Coral as a sea animal that turns to stone | Grows in salt seas, not where salt meets fresh. | h:ibnashur@22:7-9
++ Fine-quality pearls | A second report from Murra. | r:tabari@22:17-19
+
+## 22 | Readings and word forms in "yakhruju minhumā al-luʾluʾ"
+? How is the verb read, and what are the words' forms?
++ Yakhruju (come out) or yukhraju (are brought out) | Both well known; al-Ṭabarī accepts either as close in meaning. | h:tabari@22:34-35 h:qurtubi@19:19-20 h:ibnashur@22:11-12 h:durr@22:0 h:alusi@22:11 h:razi@22:1 h:jalalayn@22:0
++ Yukhriju or nukhriju with accusative nouns | "Allah brings out" or "We bring out". | r:kashshaf@19:0-1 r:razi@22:1 r:alusi@22:11 r:durr@22:17-18
++ Rare pattern, loanword and dialect forms | Luʾluʾ is a rare formation; marjān is said to be Arabicised. | h:alusi@22:4-10 h:durr@22:14-17 r:darwish@14:13
+
+## 22 | Why count pearls and coral as a great favour
+? What makes ornaments worth mentioning beside the Qur'an and man's creation?
++ Adornment completes the kinds of blessing | After necessities, needs and benefits comes ornament. | h:razi@22:10-12
++ A display of wonders, not only of favours | Water, like earth and fire, is the origin of a wondrous creation. | h:razi@22:13-15
++ Ornament for people to use and praise Allah for | ʿAlī's rebuke of excessive asceticism, cited from this passage. | h:darwish@14:1-6 h:tabari@17:62
+
+## 22 | An allegorical reading of the two seas
+? Do the pearls and marjān stand for al-Ḥasan and al-Ḥusayn?
++ A report reading ʿAlī and Fāṭima, the Prophet ﷺ, al-Ḥasan and al-Ḥusayn | Al-Ālūsī: if authentic it is allegory (taʾwīl), not tafsīr. | r:alusi@22:23-26
+
+## 24 | "His" are the ships
+? Why are the ships singled out as Allah's when He owns everything?
++ Their human builders do not take them from His dominion | Their benefit comes from Him alone. | h:alusi@24:0
++ At sea even the heedless admit His ownership | No one controls a ship there; on land people forget this. | h:razi@24:1-3
++ He subjects their movement | Sea carriage is at His disposal and by His command. | h:ibnashur@24:3-5
+
+## 24 | "Al-munshaʾāt": raised sails or built ships
+? What does al-munshaʾāt (or al-munshiʾāt) mean?
++ With their sails raised | Mujāhid: without raised sails they are not munshaʾāt. | h:kashshaf@24:2 h:alusi@24:4 h:tabari@22:45,48 r:qurtubi@24:2 r:ibnkathir@14:37 r:durr@24:3 r:ibnashur@24:10
++ Created or built | Qatāda; Ibn ʿĀshūr adds the favour of inspiring people to build them. | h:ibnashur@24:8 h:jalalayn@24:0 r:qurtubi@24:1 r:ibnkathir@14:37 r:alusi@24:4
++ Raised up high on the water | Al-Rāzī finds this fits "like mountains" best, though creation also works. | h:razi@24:9-13 r:alusi@24:4
++ With kasra: setting out, raising sails or waves | The reading of Ḥamza and Abū Bakr from ʿĀṣim. | h:tabari@22:44,46 r:qurtubi@24:4 r:kashshaf@24:2 h:alusi@24:4 h:durr@24:2,4 h:ibnashur@24:9-11 r:ibnkathir@14:38
+
+## 24 | "Al-jawār": word, spelling and readings
+? What is al-jawārī, and why is it written without yāʾ?
++ Plural of jāriya: the running ships | An adjective standing for the omitted noun "ships". | h:razi@24:4-8 h:ibnashur@24:6 h:alusi@24:0 h:darwish@14:13-14
++ Yāʾ dropped to match continuous reading | So written in the muṣḥaf; Yaʿqūb's pausal reading is disputed in the sources. | h:ibnashur@24:7 h:durr@24:0 r:qurtubi@24:8
++ Read "al-jawāru" with ḍamma on the rāʾ | ʿAbd Allāh and al-Ḥasan, ignoring the dropped letter. | r:kashshaf@24:0 r:alusi@24:0-3 r:durr@24:1
+
+## 24 | "Like aʿlām"
+? What is the force of likening the ships to mountains?
++ Like mountains in size | ʿAlam is a tall mountain. | h:jalalayn@24:0 h:tabari@22:54 h:qurtubi@24:5-7 h:kashshaf@24:2 h:alusi@24:6 h:darwish@14:15,26
++ It magnifies their making and usefulness | Inspired construction, carrying many people and goods. | h:ibnashur@24:14 h:ibnkathir@14:39
++ A sign of power and of a vast sea | Mountains run on water only by God's power; "the sea" with many ships shows its breadth. | h:razi@24:14,18
+
+## 26 | Who will perish "upon it"
+? What does "it" refer to, and who is meant by "man"?
++ The earth, understood though unnamed here | Some cite its mention in ayah 10. | h:jalalayn@26:0 h:kashshaf@26:0 h:qurtubi@26:0 h:razi@26:0 h:alusi@26:0 h:ibnashur@26:6 h:durr@26:0-2
++ The ship | Those aboard are closer still to perishing; al-Rāzī judges the first view correct. | r:razi@26:3
++ "Man" covers people, or rational beings by precedence | Used because they are the ones the lesson addresses. | h:jalalayn@26:0 h:ibnashur@26:9 h:razi@26:5-6 h:durr@26:0 h:alusi@26:0 h:tabari@26:1
++ The dead include the people of heaven too | Save whom Allah wills; a report says the angels then knew they would perish. | h:ibnkathir@26:0 r:qurtubi@26:1
+
+## 26 | "Fānin": perishing
+? How can those still alive be called "perishing"?
++ Headed for perishing | An active participle with future sense, like "you are dead". | h:ibnashur@26:8,10 h:razi@26:7
++ Human existence is an accident that does not last | What does not endure is already perishing. | h:razi@26:7-9
++ The contingent is non-existent in itself at every moment | Philosophical and Sufi readings that al-Ālūsī sets out. | r:alusi@26:5-18
+
+## 26 | How perishing is a favour
+? Why is universal death listed among Allah's blessings?
++ All are made equal, then judged justly | Death levels everyone. | h:ibnkathir@26:7 r:qurtubi@26:2
++ It brings the time of recompense | The passage to reward and punishment. | r:qurtubi@26:3 h:kashshaf@26:2 r:alusi@26:30-31
++ It is a door to everlasting life | Al-Ālūsī's account of the refrain that follows. | h:alusi@26:30
++ An admonition: ships do not save from death | Prepare by good deeds; the favours of this world end. | h:ibnashur@26:1-4
++ It teaches obedience, patience and tawḥīd | Al-Rāzī lists the benefits of announcing it. | h:razi@26:11-13
+
+## 27 | "The Face of your Lord"
+? What is meant by the wajh?
++ His essence, Himself | The "face" expresses the whole and the self. | h:jalalayn@27:0 h:kashshaf@26:0 h:alusi@26:0 h:ibnashur@26:11-12 h:qurtubi@26:4,11 h:razi@27:1,5-10
++ His existence | Ibn Fūrak, Abū al-Maʿālī; al-Qurṭubī adopts existence and essence. | h:qurtubi@26:6-8,11
++ An attribute additional to the essence | Without description of its modality; reported by al-Qushayrī. | r:qurtubi@26:10
++ The direction or deeds by which He is sought | Al-Ālūsī finds this unsuited to the generality of "everyone upon it". | r:alusi@26:3-5 r:qurtubi@26:13
++ He who is manifest by His proofs | As a person is known by the face. | r:qurtubi@26:12
++ A noble Face to be revered and sought | Ibn Kathīr affirms it, described by majesty and honour, without further gloss. | h:ibnkathir@26:0,4-5
+
+## 27 | Interpreting "face": salaf, khalaf and anthropomorphists
+? How is "face" to be handled theologically?
++ Interpretation (taʾwīl), against the earlier restraint | Al-Ālūsī: the essence gloss follows the khalaf, unlike the salaf. | h:alusi@26:1
++ Both restraint and interpretation reject the literal sense | Ibn ʿĀshūr calls both groups upright. | h:ibnashur@26:14-15
++ Against the anthropomorphists | A bodily "face" would imply His hand does not remain; the essence includes attributes. | h:razi@27:1-4
+
+## 27 | "Your Lord": who is addressed, and why this wording
+? Why the singular "rabbika", and why "Face of your Lord" rather than "Allah"?
++ The Prophet ﷺ, honouring him | The singular address raises his standing. | h:alusi@26:2 h:ibnashur@26:16-17 h:tabari@26:1 r:razi@27:17
++ Every hearer | Anyone fit to be addressed. | h:razi@27:17 r:alusi@26:2 r:ibnashur@26:18
++ Singular so that no addressee thinks himself exempt | All besides Him perish. | h:razi@27:16-19
++ "Face" and "Lord" suit a context of favour | No other word would serve; "Lord" with a pronoun signals gentleness. | h:razi@27:11-15,20-23
+
+## 27 | "Dhū al-jalāli wa-l-ikrām"
+? What do majesty and honour convey?
++ Greatness, and His bestowing honour on His servants | Majesty is greatness; honour is His favour to believers. | h:jalalayn@27:0 h:ibnashur@26:19 r:alusi@26:19-20 h:tabari@26:1
++ He is to be revered and obeyed | Ibn Kathīr; Ibn ʿAbbās: greatness and grandeur. | h:ibnkathir@26:4,6
++ Exalted above what does not befit Him | Too majestic to be likened to creation. | h:kashshaf@26:1-2 h:qurtubi@26:14-15 h:alusi@26:19
++ Negating and affirming attributes | Jalāl covers what is denied of Him, ikrām what is affirmed. | h:razi@27:25-28 r:alusi@26:22-23 h:ibnashur@26:21
++ A name to persist in when supplicating | Ḥadīth "alizzū bi-yā dhā l-jalāli wa-l-ikrām"; some link it to the Greatest Name. | h:qurtubi@26:17-20 h:kashshaf@26:2 h:alusi@26:27-29 r:ibnkathir@26:2
+
+## 27 | "Dhū" or "dhī"
+? Does the description belong to the Face or to the Lord?
++ "Dhū": an adjective of the Face | The majority reading. | h:tabari@26:1 h:durr@27:0 h:kashshaf@26:0 h:muyassar@27:0 h:alusi@26:24-25 h:darwish@14:22
++ "Dhī": an adjective of the Lord | Read by ʿAbd Allāh and Ubayy. | r:tabari@26:2 r:kashshaf@26:1 r:durr@27:1 r:alusi@26:25-26 r:razi@27:28
+
+## 28 | What favour follows "all will perish"
+? Why does "which of your Lord's favours will you deny?" follow the verses on perishing and Allah's remaining?
++ Death leads on to reward and the lasting abode | Perishing opens the way to eternal life and requital. | h:kashshaf@26:2 h:alusi@26:30 r:qurtubi@26:3
++ All are equal in death | Creatures stand on one footing and then meet His just judgment. | h:ibnkathir@26:7 h:qurtubi@26:2
++ Recompense comes, which warns against sin | Al-Ṭayyibī: the warning is itself a favour; al-Ālūsī finds this unsound. | r:alusi@26:30-31
++ No favour lies in perishing, and the refrain does not conclude that verse | It is a repetition as before. | h:ibnashur@28:1
+
+## 29 | What those in the heavens and earth ask
+? What do the dwellers of the heavens and the earth ask of Him?
++ All their needs; none can do without Him | Provision and every concern, asked by angels, humans, jinn and others. | h:tabari@26:8,10-11 h:ibnkathir@26:8,11 h:jalalayn@29:0 h:ibnashur@29:3 h:razi@29:10
++ Heaven asks forgiveness; earth asks forgiveness and provision | Abū Ṣāliḥ and others; some say heaven asks mercy, earth provision. | h:muyassar@29:1 h:darwish@14:23 r:qurtubi@29:0-1 r:alusi@29:2
++ Angels ask on behalf of people on earth | Ibn Jurayj, and a ḥadīth of the four-faced angel; al-Ālūsī sees no ground for restriction. | r:qurtubi@29:2-3 r:alusi@29:2-3
++ Those in heaven ask about religion; those on earth about religion and worldly life | Al-Zamakhsharī's division. | h:kashshaf@29:0
++ Angels glorify and seek pardon for earth; humans ask life and salvation | Ibn ʿĀshūr's account of each asking. | h:ibnashur@29:2
++ Strength for worship | Ibn ʿAṭāʾ; al-Jalālayn lists it among the needs. | r:qurtubi@29:4 h:jalalayn@29:0
++ Knowledge of the unseen, or His command | Al-Rāzī: they may ask their outcome, or angels ask what to do. | h:razi@29:11,13-15
+
+## 29 | Asking "by speech or by state"
+? Is the asking spoken, or the silent need of creatures?
++ Both by the tongue of speech and by the tongue of state | Their contingency means they are asking at every instant. | h:jalalayn@29:0 h:ibnkathir@26:8 h:alusi@29:0-1 h:razi@29:12
+
+## 29 | Is "asks Him" a new sentence or a ḥāl?
+? How does "yasʾaluhu man fī l-samāwāti" connect to what precedes?
++ A new sentence | Al-Rāzī calls this more apparent. | h:muyassar@29:0 h:razi@29:7 h:alusi@29:4 h:ibnashur@29:0 h:darwish@14:22 r:durr@29:0
++ A ḥāl of "the Face", governed by "will remain" | He remains while being asked; al-Rāzī and al-Ālūsī note a difficulty. | r:muyassar@29:0 r:razi@29:1-2 r:alusi@29:4 r:durr@29:1 r:darwish@14:22
++ The ḥāl reading can be defended | Al-Rāzī: He is asked by inner state, or by angels not "upon" the earth. | h:razi@29:3-6,15-17
+
+## 29 | Where "every day" belongs
+? What governs "kulla yawmin", and to whom does "huwa" refer?
++ An adverb of the predicate "in a matter"; "He" is Allah | It is governed by the implied "being" in "fī shaʾn". | h:muyassar@29:1 h:durr@29:2 h:alusi@29:11-12 h:ibnashur@29:8 h:darwish@14:23
++ It may instead belong to the asking | Then "He is in a matter" begins anew. | r:qurtubi@29:5
++ "He" may refer to the day | Al-Rāzī allows it: the asking falls on every day that has its matter. | h:razi@29:18-20 r:razi@29:18
+
+## 29 | What "every day He is in a matter" consists of
+? What is the shaʾn that occupies Him every day?
++ Forgiving sin, relieving distress, raising some and lowering others | Reported from the Prophet ﷺ via Abū al-Dardāʾ, Ibn ʿUmar and others. | h:ibnkathir@26:13-16,20 h:tabari@26:23-24 h:kashshaf@29:0-1 r:qurtubi@29:6-7 r:alusi@29:6-7 h:razi@29:18 h:ibnashur@29:15
++ Answering, giving, freeing captives, healing | ʿUbayd ibn ʿUmayr and Mujāhid. | h:ibnkathir@26:9-10 h:tabari@26:17-21
++ Giving life and death, raising and abasing his creatures | Qatāda and Ibn ʿAbbās; continual bringing into being and removing. | h:tabari@26:10-11,14,22 h:jalalayn@29:0 h:alusi@29:5 h:ibnkathir@26:11-12 h:ibnashur@29:9,19
++ Looking into the Preserved Tablet 360 times a day | Ibn ʿAbbās: with each look He creates, gives life and death. | r:tabari@26:25 r:ibnkathir@26:21-22
++ Moving three hosts: to the wombs, to the world, to the graves | An anonymous saying. | r:alusi@29:7
+
+## 29 | Which "day" is meant
+? Is "day" each moment of this world, or the two ages of this world and the next?
++ Every time and moment | "Day" is figurative for time, even a single instant. | h:jalalayn@29:0 h:kashshaf@29:0 h:alusi@29:4,8 h:ibnashur@29:11-14 r:qurtubi@29:11
++ Two days: this world and the Resurrection | Command, life and giving here; reckoning and recompense there. Ibn ʿUyayna, Ibn Baḥr. | r:kashshaf@29:1 r:qurtubi@29:9-10 r:alusi@29:9-10
+
+## 29 | Occasion: the Jews and the Sabbath
+? Was "every day He is in a matter" revealed against a particular claim?
++ It answers Jews who said Allah decrees nothing on the Sabbath | Reported from Muqātil, or without a name. | r:alusi@29:10 r:kashshaf@29:2
+
+## 29 | New matters when the Pen has dried
+? How can He have a matter every day if all was already decreed?
++ Matters He makes manifest, not matters He newly begins | Al-Ḥusayn ibn al-Faḍl's answer to ʿAbd Allāh ibn Ṭāhir. | h:razi@29:23-26 r:qurtubi@29:18-19,23 r:kashshaf@29:5,7 r:alusi@29:11 r:ibnashur@29:20-21
++ Driving the decrees to their appointed times | Al-Kalbī; al-Rāzī finds it a fine explanation. | r:qurtubi@29:13 h:razi@29:23-24
++ No real difficulty arises | Ibn ʿĀshūr: nothing says these matters differ from what the Pen wrote. | h:ibnashur@29:21
++ Decreed once, the rulings appear day by day in creation | Al-Rāzī's rational answer; one matter never distracts Him from another. | h:razi@29:28,33-36
+
+## 30 | The favour in creatures' asking
+? What favour does the refrain after ayah 29 point to?
++ His answering their asking and bringing things into being | Favours that come from His hand time after time. | h:alusi@29:12
++ His directing creatures to what benefits them | Al-Ṭabarī's gloss here. | h:tabari@26:28
+
+## 31 | Meaning of "sa-nafrughu lakum"
+? What does "We will attend to you" mean when nothing distracts Allah?
++ A threat and warning | Ibn ʿAbbās and al-Ḍaḥḥāk; like a man saying "I will free myself for you". | h:tabari@31:4,7,9 h:ibnkathir@31:0 h:qurtubi@31:1 h:kashshaf@31:0 h:alusi@31:2-3 r:razi@31:0-1 r:darwish@31:6,8
++ We will judge you and call you to account | Ibn Jurayj, al-Bukhārī; reward for the obedient, punishment for the rest. | h:jalalayn@31:0 h:ibnkathir@31:2-3 h:tabari@31:4 h:qurtubi@31:1
++ This world's affairs end, leaving only recompense | A figure: one matter remains out of "every day a matter". | h:kashshaf@31:0 h:alusi@31:1-2 h:ibnashur@31:5-8 r:darwish@31:7-8
++ We will make for you, turn to you | Faragha as qaṣada, with a line of Jarīr; Ibn Qutayba, al-Kisāʾī. | h:qurtubi@31:2-5,7-8 r:alusi@31:4-9 r:durr@31:6-8
++ We will carry out what We promised of reward and threat | Al-Ḥasan, Muqātil, Ibn Zayd. | r:qurtubi@31:9 r:tabari@31:9
++ The time has drawn near | Qatāda. | r:tabari@31:8 r:ibnkathir@31:1
++ An act that now becomes possible, without prior occupation | Al-Rāzī: the hindrance lies in the act, not in the agent. | h:razi@31:3-6,9
+
+## 31 | Readings of "sa-nafrughu"
+? How was the verb read?
++ With nūn: "We will attend" | Most readers of Medina, Basra and some Meccans. | h:tabari@31:1,3 h:durr@31:1 h:ibnashur@31:16 r:qurtubi@31:13
++ With yāʾ: "He will attend" | Ḥamza, al-Kisāʾī and Kufans, linking back to "asks Him". | h:tabari@31:2-3 h:ibnashur@31:16 r:durr@31:0 r:qurtubi@31:13 r:alusi@31:10 r:kashshaf@31:0
++ Other vowellings, passive forms and "ilaykum" | Fatḥa or kasra variants; Ubayy read "sa-nafrughu ilaykum". | r:qurtubi@31:10-13 r:alusi@31:10-13 r:durr@31:2-6 r:kashshaf@31:0-1
+
+## 31 | Why jinn and mankind are "al-thaqalān"
+? Why are they called the two weighty ones?
++ They are the two weights upon the earth | The earth bears them as a load, alive and dead. | h:kashshaf@31:1 r:qurtubi@31:15 h:razi@31:16 h:alusi@31:14 h:durr@31:8 r:darwish@31:10
++ Their great rank, being responsible and reasoning | Anything of worth is a thaqal, as in "the two weighty things". | h:qurtubi@31:14,16-17 r:alusi@31:14-16 r:durr@31:8 h:darwish@31:10
++ They are weighed down with sins | Jaʿfar al-Ṣādiq, al-Ḥasan. | r:qurtubi@31:18 r:razi@31:15 r:alusi@31:16 r:durr@31:8
++ Man is the weight; the jinn share the name by extension | By predominance or proximity. | h:ibnashur@31:10 r:razi@31:17 r:durr@31:8
+
+## 31 | The vocative "ayyuha l-thaqalān"
+? How is the address built and read, and why a plural "lakum" for a dual?
++ A vocative without "yā", clarified by the noun after it | An indefinite call first draws the hearer, then names him. | h:muyassar@31:0 h:darwish@31:19 h:razi@31:10-13
++ Plural because each of the two parties is a multitude | The dual would also have been allowed. | h:qurtubi@31:19
++ Readings of "ayyuha": fatḥa, ḍamma, or a long ā at pause | Ibn ʿĀmir and the Syrians read ḍamma. | h:ibnashur@31:18-20 r:qurtubi@31:20
+
+## 31 | From this life to the reckoning
+? How does ayah 31 connect with what came before, and whom does it threaten?
++ A turn from proofs of power to threatening the idolaters | The guilty of both kinds; the verse moves to the Hereafter. | h:ibnashur@31:1-2,8
++ A threat that may be addressed to all | Al-Ālūsī reports the view that criminals alone are addressed, and an objection to it. | r:alusi@31:4
+
+## 32 | The favour within a threat
+? What favour is meant by the refrain after "We will attend to you"?
++ The warning about the Day of Resurrection is a favour | It guards against what leads to a bad reckoning. | h:alusi@31:16
++ Rewarding the obedient and punishing the disobedient | Al-Ṭabarī's gloss. | h:tabari@31:12
++ It names no favour: what precedes is a threat | A repetition of its counterparts. | h:ibnashur@32:1
+
+## 33 | How ayah 33 follows "We will attend to you"
+? Why does the challenge to pass beyond come here?
++ It explains who the thaqalān are and their position | An elaboration of the address. | h:kashshaf@33:0
++ None can escape the recompense just announced | Delay is not from fear of losing them. | h:alusi@33:0 h:razi@33:1-3
++ Words that will be said to them on the Day | An omitted "then We will say to you". | h:ibnashur@33:1-2 r:tabari@31:16
+
+## 33 | What passing beyond the regions is about
+? From what, when and where would jinn and men try to pass?
++ At the Resurrection, fleeing the Gathering, ringed by angels | Al-Ḍaḥḥāk: rows of angels turn them back. | h:ibnkathir@31:7-8 r:tabari@31:15,18-19 h:kashshaf@33:0 r:qurtubi@31:23-24 r:alusi@33:3 h:ibnashur@33:8 r:razi@33:6
++ In this world, shortly before the Hour | Another report from al-Ḍaḥḥāk. | r:qurtubi@31:26-27 r:alusi@33:3
++ Fleeing from death | Al-Ḍaḥḥāk: death will reach you wherever you go. | r:tabari@31:20,23 r:qurtubi@31:28 r:alusi@33:4
++ Seeking to know what is in the heavens and earth | Ibn ʿAbbās: you will know only by clear proof. | r:tabari@31:24,26 r:qurtubi@31:29 r:alusi@33:4
++ General: there is no way out of His dominion | Al-Rāzī prefers this to limiting it to the Hereafter. | h:razi@33:6
+
+## 33 | Meaning of "illā bi-sulṭān"
+? What is the sulṭān without which they will not pass?
++ Power and overpowering strength, which they lack | The clause confirms their incapacity. | h:jalalayn@33:0 h:kashshaf@33:0 h:alusi@33:2 h:ibnashur@33:14 h:darwish@31:12 h:razi@33:11
++ A proof or clear evidence | ʿIkrima, Mujāhid; al-Ṭabarī prefers this. | h:tabari@31:33-37,43 r:qurtubi@31:29
++ Dominion, which you do not have | Qatāda. | r:tabari@31:38-42 r:qurtubi@31:31
++ "You will not get out of My authority" | Ibn ʿAbbās. | r:tabari@31:27,29 r:qurtubi@31:30
++ "Except to an authority" | The bāʾ read as "to". | r:qurtubi@31:32
++ Only with an authority from Allah that protects you | Even passing would not save without it. | h:razi@33:12-14
++ An excuse (ʿudhr) | A gloss given with al-Ḍaḥḥāk's report. | r:qurtubi@31:25
+
+## 33 | The command "then pass"
+? What is the force of the imperative "fa-nfudhū"?
++ A command to show their incapacity (taʿjīz) | They are unable to flee. | h:jalalayn@33:0 h:qurtubi@31:34 h:alusi@33:2 h:ibnashur@33:6 h:durr@33:0 h:darwish@31:21
+
+## 33 | Why jinn are named before mankind
+? Why does this verse put the jinn first, unlike al-Isrāʾ 88?
++ Passing through the heavens suits the jinn more | Each verse names first whoever might be thought capable of the feat. | h:razi@33:8-9
++ The jinn were famed for arduous feats | Addressed so as to show even their power falls short. | h:alusi@33:0
+
+## 33 | "If you are able": plural, not dual
+? Why "istaṭaʿtum" when two kinds are addressed?
++ Plural for the many individuals in each kind | As in "two parties of believers fight" (al-Ḥujurāt 9). | h:qurtubi@31:19 h:alusi@33:5 h:durr@33:2
++ A variant reads the dual "istaṭaʿtumā" | Zayd ibn ʿAlī, addressing the two species. | r:alusi@33:5 r:durr@33:2
+
+## 34,36,38,40 | The refrain amid warnings
+? How can threat, punishment and terror be counted among the favours in "which of the favours of your Lord would you deny?"
++ The warning itself is a kindness | Being told in advance restrains from evil and sin. | h:alusi@33:5,35:10,37:13 h:ibnkathir@31:30
++ Just recompense is the favour | Obedient are distinguished from disobedient, and only criminals are punished or singled out. | h:tabari@31:12,39:10 h:alusi@35:10
++ None can act against what He wills | Al-Ṭabarī: the favour is that all are equal in this (ayah 34). | h:tabari@31:45-46
++ A repetition for affirmation and rebuke | Read like its earlier occurrences. | h:ibnashur@34:1,36:1,37:9,16-17
+
+## 35 | Meaning of "shuwāẓ"
+? What is the "shuwāẓ" of fire sent against jinn and mankind?
++ Flame without smoke | Ibn ʿAbbās and others: pure blaze. | h:jalalayn@35:0 h:tabari@35:1,5-7 h:kashshaf@33:1 h:ibnashur@35:7 h:alusi@35:0 h:qurtubi@31:38 h:darwish@31:13-14 r:ibnkathir@31:11,21 r:durr@35:0
++ A green or red flame broken off from the fire | Mujāhid. | r:tabari@35:8-11 r:qurtubi@31:47 r:ibnkathir@31:13 r:alusi@35:3 r:durr@35:0
++ Smoke from the flame | Al-Ḍaḥḥāk; also narrated from Saʿīd ibn Jubayr. | r:tabari@35:17-19 r:qurtubi@31:48 r:ibnkathir@31:12 r:alusi@35:3 r:durr@35:0
++ Fire and smoke together, or flame mixed with smoke | Abū ʿAmr; al-Rāzī takes the flame as compounded with smoke. | h:razi@35:13,20 r:qurtubi@31:49 r:alusi@35:3 r:durr@35:0
++ Other glosses | A torrent of fire (al-Ḍaḥḥāk); flame above the fire and below the smoke (Abū Ṣāliḥ). | r:ibnkathir@31:14-15
+
+## 35 | Meaning of "nuḥās"
+? Is "nuḥās" smoke or molten metal?
++ Smoke without flame | Ibn ʿAbbās, Saʿīd ibn Jubayr, al-Khalīl; al-Nābigha's verse; al-Ṭabarī prefers it. | h:jalalayn@35:0 h:tabari@35:22-26,35-37 h:kashshaf@33:2-3 h:alusi@35:4-5 h:darwish@31:15 r:ibnkathir@31:17-20,26-28 r:qurtubi@31:39,62-64 r:ibnashur@35:8-10 r:razi@35:14 r:durr@35:5-6
++ Molten brass or copper poured on them | Mujāhid, Qatāda; also narrated from Ibn ʿAbbās. | h:ibnkathir@31:29-30 r:tabari@35:27-34 r:qurtubi@31:61 r:ibnashur@35:11 r:kashshaf@33:4 r:alusi@35:6 r:razi@35:14 r:darwish@31:15 r:durr@35:5
++ Other glosses | Molten metal or oil dregs, five rivers of brass, or a fiercely windy fire. | r:qurtubi@31:65-66
+
+## 35 | Readings of "shuwāẓ" and "nuḥās"
+? How are the two words read, and what does each case ending imply?
++ Shīn of "shuwāẓ" with ḍamma or kasra | Two dialect forms; Ibn Kathīr reads kasra. Al-Ṭabarī prefers ḍamma. | h:tabari@35:20-21 h:qurtubi@31:49-50 h:ibnashur@35:7 h:durr@35:0 h:alusi@35:4
++ "Nuḥāsun" nominative, joined to "shuwāẓ" | The majority reading: both are sent. | h:muyassar@35:0 h:qurtubi@31:51 h:ibnashur@35:12 h:durr@35:4 h:kashshaf@33:4
++ "Nuḥāsin" genitive, joined to "fire" | Ibn Kathīr, Abū ʿAmr and others: the flame is from nuḥās too. | h:ibnashur@35:12 r:muyassar@35:0 r:qurtubi@31:52 r:alusi@35:6 r:durr@35:4
++ How genitive works if shuwāẓ is smokeless | Supply "something of nuḥās"; or shuwāẓ itself includes smoke. | h:razi@35:17-20 r:qurtubi@31:53-55 r:darwish@31:22-23
++ Further variant readings | "Wa-naḥs" (misfortune), "wa-naḥussu" (We kill), "nursilu" with accusatives, and others. | r:qurtubi@31:55-60 r:kashshaf@33:4-5 r:alusi@35:7-8 r:durr@35:3,7-9
+
+## 35 | When and why the flame is sent
+? When is the flame sent, and how does it relate to the challenge to pass beyond the heavens and earth?
++ It turns back those who try to flee at the Resurrection | Angels and guardians drive the fugitives back. | h:ibnkathir@31:30 h:qurtubi@31:35
++ It drives them to the gathering, before Hell | A punishment preceding entry into the Fire. | h:jalalayn@35:0 h:ibnashur@35:4-6 r:kashshaf@33:4 r:razi@37:8
++ Not tied to the passing: a punishment for the disobedient or deniers | A separate announcement. | r:qurtubi@31:36-37
++ It shows they have no escape and no helper | Depicts their incapacity, whether the call is in this world or the next. | h:razi@35:1-4 h:alusi@35:10 h:ibnashur@35:2
++ It happens in this world | Al-Ḍaḥḥāk: a fire from the west drives people together. | r:alusi@35:8-9
+
+## 35 | The dual "against you both"
+? Why "against you both" after the plural "if you are able", and is everyone meant?
++ Aimed at the two kinds, not every individual | Some of each are saved; lack of escape is general, the punishment is not. | h:razi@35:9-10 h:ibnashur@35:3
++ Plural for a joint effort, or for the company addressed | Even united they cannot; the dual then addresses the two kinds present. | h:razi@35:5-7,11-12
++ Each may get one of the two, or both get both | Fire for humans and copper for jinn is possible; al-Rāzī finds "both" more apparent. | h:razi@35:14-16
+
+## 35 | "Fa-lā tantaṣirān"
+? What does it mean that they will not be able to "defend themselves"?
++ Unable to resist or protect themselves | No escape from the punishment. | h:jalalayn@35:0 h:tabari@35:39-40 h:kashshaf@33:5 h:alusi@35:8 h:darwish@31:23
++ Unable to help one another | Jinn and mankind cannot aid each other. | h:qurtubi@31:67
++ Every kind of help is denied | No helper, from each other or anyone else. | h:razi@35:21-23 h:ibnashur@35:15-16
+
+## 37 | "Warda": what the split sky resembles
+? What does "wardatan" compare the sky to?
++ The rose, or simply redness | The sky turns red like the flower. | h:jalalayn@37:0 h:kashshaf@37:0 h:alusi@37:0 h:ibnashur@37:2-4 h:razi@37:28-29 r:durr@37:1
++ The roan horse, whose colour changes with the seasons | Ibn ʿAbbās, al-Farrāʾ: changing colours. | h:tabari@35:43,46-49 r:ibnkathir@37:5,7-8 r:qurtubi@37:5-7,11 r:alusi@37:1 r:durr@37:1-2 r:darwish@31:30-31
++ Many splits, like a rose's petals | Ibn ʿĀshūr offers this as another possibility. | h:ibnashur@37:5
++ A single "coming": one sweeping event | From "wurūd": everything quakes and is ruined at once. | h:razi@37:30-31
++ Why red | The Fire's heat melts it; or red is the sky's original colour, seen close. | h:razi@37:30 r:qurtubi@37:3-4,13 r:alusi@37:8
+
+## 37 | Meaning of "ka-l-dihān"
+? What is "dihān", and what is the point of the likeness?
++ Oil or oils | Plural of duhn; al-Ṭabarī prefers it, for radiant colour. | h:tabari@35:54-57,59 h:qurtubi@37:0-1 h:kashshaf@37:0 r:alusi@37:6 r:durr@37:5 r:razi@37:32 r:darwish@31:15
++ Red leather | A singular or plural noun for red tanned hide. | h:jalalayn@37:0 r:tabari@35:58 r:qurtubi@37:4 r:ibnkathir@37:4 r:kashshaf@37:1 r:alusi@37:9-12 r:razi@37:33 r:durr@37:6-7
++ Dregs of oil, like "al-muhl" | Compare al-Maʿārij 8; a second image of turbulence. | h:ibnashur@37:6 h:razi@37:34 r:qurtubi@37:9 r:ibnkathir@37:10
++ Paints of many colours | The sky changes colour: red, yellow, blue, green. | h:ibnkathir@37:1 r:ibnkathir@37:9-10
++ The likeness is in melting or pouring | Melted oil flows and pours all at once. | h:razi@37:35-36 r:qurtubi@37:3,8 r:alusi@37:8 r:durr@37:8
++ A noun for what one anoints with | Al-Zamakhsharī, like ḥizām and idām. | h:kashshaf@37:0 r:alusi@37:6 r:durr@37:6 r:darwish@31:15
+
+## 37 | Grammar of "fa-kānat wardatan"
+? How are "wardatan", "ka-l-dihān" and the variant "wardatun" parsed?
++ "Wardatan" is predicate of kānat; "ka-l-dihān" qualifies it | Adjective, second predicate or ḥāl. | h:muyassar@37:0 h:alusi@37:1,4 h:durr@37:4 h:darwish@31:25
++ Nominative "wardatun": "there came to be a rose-red sky" | ʿUbayd ibn ʿUmayr's reading; a case of tajrīd (abstraction). | r:kashshaf@37:1-3 r:alusi@37:2-4 r:durr@37:2-3
++ The hidden subject is the event, not the sky | The splitting movement was a single "warda". | h:razi@37:31
+
+## 37 | The answer of "idhā" (when the sky splits)
+? Where is the apodosis of "when the sky is split", and what force has the fāʾ?
++ Omitted to magnify the terror | Understood as "you will see something tremendous". | h:jalalayn@37:0 h:alusi@37:13 h:durr@37:0 h:razi@37:21-23 r:muyassar@39:0
++ The answer is ayah 39 | "Then on that Day… none will be asked"; no omission needed. | h:muyassar@39:0 h:ibnashur@37:12-13 h:durr@39:0 h:darwish@31:25
++ Implied: then how will you help yourselves? | Al-Rāzī links it to the denial of help in ayah 35. | h:razi@37:11,19,24-25
++ The fāʾ may mark succession in time, reason or speech | The flame comes first, or causes the reddening, or follows in discourse. | h:razi@37:4-12
+
+## 37 | The splitting of the sky
+? When does the sky split, and what does it involve?
++ On the Day of Resurrection, as in other ayat | Compare al-Furqān 25, al-Ḥāqqa 16. | h:ibnkathir@37:0 h:ibnashur@37:9-11 h:tabari@35:43 h:qurtubi@37:0
++ Melting and ruin | Heaven's dwellers lose their places; it melts from Hell's heat. | h:razi@37:2,27 r:ibnkathir@37:13 h:alusi@37:8
++ Opening into gates for the angels to descend | Al-Jalālayn's gloss. | h:jalalayn@37:0
+
+## 39 | No question about sins, yet "We will question them all"
+? How does ayah 39 agree with al-Ḥijr 92 and "they are to be questioned"?
++ Different stations of a long Day | Questioned at one, not at another: ʿIkrima, Qatāda. | h:jalalayn@39:0 h:kashshaf@37:7-8 h:ibnkathir@37:15-17 h:alusi@39:1 h:ibnashur@37:15 r:qurtubi@37:14 r:razi@39:21
++ No question to find out; only rebuke: "why did you do it?" | Ibn ʿAbbās; al-Rāzī judges this answer better. | h:razi@39:22 h:ibnashur@37:14-15 r:qurtubi@37:18 r:ibnkathir@37:18-19 r:alusi@39:1-2 r:kashshaf@37:8
++ Angels need not ask: deeds are recorded and marks show them | Qatāda, Mujāhid. | h:tabari@39:1,5-6 r:qurtubi@37:16-17 r:ibnkathir@37:20 h:kashshaf@37:6 h:ibnashur@41:1
++ First questioning, then mouths are sealed | Limbs then testify. | r:tabari@39:7 r:qurtubi@37:20-23 r:ibnkathir@37:17 r:kashshaf@37:8
++ None is asked about another's sin | Like "no bearer bears another's burden". | h:tabari@39:4 r:razi@39:2 r:qurtubi@37:19
++ Once they are settled in the Fire, or leaving the graves | The absence of questioning belongs to that stage. | r:qurtubi@37:15 r:alusi@39:1 r:ibnkathir@37:21
++ Other views | Questions of what drove them are affirmed; or no one is asked to intercede or pardon. | r:alusi@39:2 r:razi@39:9-19
+
+## 39 | "Dhanbihi": pronoun and wording
+? What does the pronoun in "his sin" refer to, and what are "ins" and "jānn"?
++ Refers to "ins", which follows but ranks first | As deputy subject it is prior; singular by wording. | h:alusi@39:3-4 h:razi@39:5,16
++ Means "some one" of humans or jinn | "Jānn", their father, stands for the jinn. | h:kashshaf@37:4-5 r:alusi@39:4
++ The pronoun for the jinn is implied | "Nor will a jinnī be asked about his sin." | h:durr@39:1-2 h:razi@39:1
++ Both are generic nouns | Al-jānn means jinn, al-ins humankind. | h:jalalayn@39:0 h:muyassar@39:1 h:darwish@31:26
++ Variant "jaʾann" with hamza | Al-Ḥasan and ʿAmr ibn ʿUbayd, avoiding two unvowelled letters. | r:kashshaf@37:9 r:alusi@39:4 r:durr@39:2
+
+## 39 | Why mention that they are not questioned
+? What is the point of saying none will be asked?
++ No escape, help, ransom or intercessor | It completes the sequence of denials after ayat 33–35. | h:razi@39:23-24
++ Punishment there is not delayed even for a question | It contrasts with the respite of this world. | h:razi@39:25,6-7
++ No sinner can hide in the crowd | Every one is known. | h:razi@39:26
+
+## 41 | The criminals' "marks"
+? By what marks are the criminals known?
++ Blackened faces and blue eyes | Al-Ḥasan, Qatāda. | h:jalalayn@41:0 h:tabari@39:13-16 h:kashshaf@37:6 r:qurtubi@41:0 r:ibnkathir@37:22 r:alusi@41:0
++ Also gloom, grief, or blindness and dumbness | Further possibilities mentioned. | r:alusi@41:1
++ Branding, blackness, or dust and darkness | Al-Rāzī lists these, with Qurʾanic parallels. | h:razi@41:2-5
++ Signs for those who need them | Recording and stern angels know them without any mark. | h:razi@41:14-15 h:ibnashur@41:1
+
+## 41 | Seized by forelocks and feet
+? How are they seized?
++ Forelock and feet bound together | Then thrown into the Fire; al-Ḍaḥḥāk: chained behind the back. | h:jalalayn@41:0 h:ibnkathir@37:25 h:razi@41:20,23 r:ibnkathir@37:26-28 r:qurtubi@41:2-3 r:kashshaf@41:0 r:alusi@41:5 r:darwish@31:26-28
++ Dragged, sometimes by the forelock, sometimes by the feet | Or some one way and some the other. | h:tabari@39:19 r:qurtubi@41:5 r:kashshaf@41:0 r:alusi@41:6 r:razi@41:23
++ The point is humiliation and a firm grip | A harsher, disgracing punishment with no escape. | h:razi@41:18 h:ibnashur@41:6 r:qurtubi@41:4
++ Reports in this connection | ʿĀʾisha's ḥadīth on the Bridge, which Ibn Kathīr calls very gharīb; Anas on Hell's angels. | r:ibnkathir@37:29-34 r:alusi@41:7
+
+## 41 | Grammar of "fa-yuʾkhadhu bi-l-nawāṣī"
+? Why the bāʾ, why the singular verb, and what does "al-" stand for?
++ The verb carries the sense "dragged" or "pushed" | Explains the bāʾ on a normally transitive verb. | h:muyassar@41:1 h:darwish@31:27 r:alusi@41:4 r:durr@41:1-2
++ Bāʾ of instrument or usage; the phrase is deputy subject | Hence the singular verb. | h:alusi@41:2 h:razi@41:6-8
++ Bāʾ marks a thing seized for its owner's sake | The forelock is not itself the aim of the taking. | h:razi@41:9-12,19
++ Why not "they will be seized" | It would imply that all who know them seize them; forelocks become the focus. | h:razi@41:13-17
++ "Al-" replaces the pronoun "their" | "By their forelocks and feet"; the Kufan analysis, against the Basran. | h:ibnashur@41:3 r:alusi@41:4-5 r:durr@41:9
+
+## 43,45 | Punishment listed among the favours
+? How can Hell and scalding water be followed by "which of your Lord's favours would you deny?"
++ Warning is itself a favour, since it deters | Telling of punishment restrains from sin and unbelief, and is mercy. | h:ibnkathir@37:50 h:qurtubi@41:14 h:kashshaf@41:3 h:darwish@46:0-1
++ Justice: the guilty are punished and the obedient honoured | The favour lies in punishing unbelievers and honouring believers. | h:tabari@43:23 h:ibnkathir@37:50
++ The favours meant are those named earlier, or the choice at stake | Denying them earns punishment; Fire and Garden are mentioned for fear and longing. | h:razi@43:10-14
+
+## 43 | Who says "This is Hell", and how it connects
+? Is "it will be said to them" implied, and what is the clause's place?
++ Implied speech addressed to the criminals in rebuke | "It will be said to them: this is the Fire you denied." | h:tabari@43:1 h:qurtubi@41:6 h:ibnkathir@37:36 h:durr@43:0 h:alusi@43:0 r:razi@43:2
++ Said on the Day before the whole assembly | It also shows up the criminals' folly. | h:ibnashur@43:1-2
++ A new sentence, or a ḥāl of those seized | Al-Ālūsī lists these as alternatives to joining it to "seized". | h:alusi@43:0-1
++ No ellipsis needed: "this" points to Hell as near | Al-Rāzī prefers this; the present "deny" suits it. | h:razi@43:4-5 r:razi@43:3
+
+## 43 | "Which the criminals deny"
+? Why the present tense, and is there another reading?
++ Present tense shows continuing denial and grounds the rebuke | It replaces the expected "which you denied". | h:alusi@43:1
++ "Used to" is understood if the words are addressed to them then | No denier remains at that time. | h:razi@43:4-5
++ ʿAbd Allāh's reading addresses them directly | "This is Hell which you both used to deny; you will roast in it…" | r:tabari@43:1 r:kashshaf@41:2
+
+## 44 | Going round between Hell and the water
+? How do the criminals "go round" between the two?
++ Alternately burned in the Fire and made to drink the water | Qatāda: once at the water, once at the blaze. | h:ibnkathir@37:38 h:kashshaf@41:0 r:qurtubi@41:7 h:alusi@43:2
++ Seeking relief from the Fire, they are given the water | They go to it for help and it is worse. | h:jalalayn@44:0 h:razi@43:6-7 h:ibnashur@43:7 r:qurtubi@41:11 r:kashshaf@41:0-1 r:alusi@43:3
++ Plunged into a valley where the pus gathers | Their joints come apart, then they are recreated; reported from Kaʿb. | r:qurtubi@41:12 r:kashshaf@41:1 r:alusi@43:3
++ The water is poured on their heads, or they are stirred in it | Reported alternatives. | r:alusi@43:3 r:ibnkathir@37:45
+
+## 44 | Meaning of "ān"
+? What does "ḥamīmin ān" mean?
++ Water whose heat and boiling have reached the limit | Ibn ʿAbbās, Mujāhid, Saʿīd ibn Jubayr and others. | h:jalalayn@44:0 h:tabari@43:4,8-17 h:ibnkathir@37:41-43,49 h:qurtubi@41:8-10 h:kashshaf@41:0 h:razi@43:8 h:alusi@43:2 h:ibnashur@43:8 h:durr@43:0 h:darwish@31:17
++ Boiling since the heavens and earth were created | Qatāda. | r:tabari@43:14-15 r:ibnkathir@37:44 r:qurtubi@41:11 r:alusi@43:2
++ "Present" | Ibn Zayd; Ibn Kathīr says it does not contradict "hot". | r:tabari@43:18-20 h:ibnkathir@37:47-48 r:qurtubi@41:12 r:alusi@43:3
++ A valley in Hell, or water whose time for drinking has come | Kaʿb; Mujāhid. | r:qurtubi@41:12-13
++ Molten copper at its hottest | Reported from al-Ḥasan. | r:alusi@43:3
+
+## 44 | Readings of "yaṭūfūna"
+? How else was the verb read?
++ Majority: yaṭūfūna | From ṭāfa, to go round. | h:durr@43:0
++ Passive: yuṭāfūna | "They are taken round"; reported from ʿAlī, al-Sulamī and others. | r:durr@43:1 r:alusi@43:4 r:kashshaf@41:1
++ Intensive: yuṭawwifūna or yaṭṭawwafūna | Al-Aʿmash, Ṭalḥa, Ibn Miqsam; "they go round much". | r:durr@43:2 r:alusi@43:4 r:kashshaf@41:1
+
+## 46 | The occasion of "for whoever fears"
+? Was the ayah revealed about a particular person?
++ Abū Bakr, after reflecting on the Resurrection | ʿAṭāʾ, Ibn Shawdhab. | r:ibnkathir@46:0 r:qurtubi@46:21 r:alusi@46:22-23
++ Abū Bakr, after vomiting up unlawfully obtained milk | Al-Ḍaḥḥāk. | r:qurtubi@46:22
++ The man who asked to be burned to escape Allah | ʿAṭiyya ibn Qays. | r:ibnkathir@46:1
++ General, not about one person | Ibn Kathīr calls this correct; it covers everyone who fears. | h:ibnkathir@46:2,11 h:ibnashur@46:3
+
+## 46 | Meaning of "maqām rabbihi"
+? Whose "standing" is meant?
++ The servant's standing before his Lord for reckoning | Ibn Zayd cites "the Day mankind will stand before the Lord of the worlds". | h:jalalayn@46:0 h:tabari@46:1,26 h:ibnkathir@46:2 h:kashshaf@46:0 h:qurtubi@46:1,7 h:alusi@46:1 h:durr@46:2 h:darwish@46:11
++ Allah's standing over him, watching and recording | Cites al-Raʿd 33; narrated from Mujāhid and Qatāda. | h:kashshaf@46:0 r:qurtubi@46:2 h:alusi@46:0 h:durr@46:1 h:razi@46:10 h:darwish@46:11
++ The servant's own station of worship or state before his Lord | The place or condition in which he stands towards Him. | h:razi@46:9 h:ibnashur@46:13 r:qurtubi@46:8 r:alusi@46:2-4
++ Allah's rank and majesty | If the standing is ascribed to Allah. | h:ibnashur@46:14-15
++ "Maqām" is an inserted word: "who fears his Lord" | Al-Durr al-Maṣūn rejects adding a noun redundantly. | r:kashshaf@46:0-1 r:razi@46:10 r:alusi@46:4-7 r:durr@46:4-5
+
+## 46 | What fearing consists of
+? Who counts as "one who fears"?
++ One about to sin who remembers and leaves it | Mujāhid and Ibrāhīm al-Nakhaʿī. | r:tabari@46:6-12 r:qurtubi@46:3 r:alusi@46:15
++ One who performs duties and abandons disobedience | Fear shown in action; Ibn ʿAbbās. | h:jalalayn@46:0 h:tabari@46:1,4-5 h:ibnkathir@46:2 r:qurtubi@46:6 h:alusi@46:13-14
++ Fear may coexist with sinning | Al-Ālūsī suggests the reports give a consequence of fear. | h:alusi@46:15-16
+
+## 46 | "Even if he commits adultery or steals?"
+? Are the two gardens promised to one who has sinned gravely?
++ Yes: the Prophet ﷺ affirmed it to Abū al-Dardāʾ | "Even if Abū al-Dardāʾ's nose is rubbed in the dust." | r:ibnkathir@46:7-9 r:tabari@46:15-19,23-24 r:alusi@46:16-21
++ One who fears his Lord will not do these | Reported as Abū al-Dardāʾ's own words. | r:ibnkathir@46:10 r:tabari@46:22
+
+## 46 | Fear (khawf) and awe (khashya)
+? How does the fear here differ from khashya?
++ Khawf comes from one's own weakness, khashya from the other's greatness | Awe ranks higher; if fear earns two gardens, awe earns more. | h:razi@46:1-8
++ Fear of Allah is not terror but avoiding sin and striving in obedience | Al-Rāghib's definition. | r:alusi@46:13
+
+## 46 | A legal point on divorce oaths
+? Can this ayah show that a man is among the people of Paradise?
++ Yes, if he intended a sin and left it for fear of Allah | His oath "divorced if I am not of Paradise" is not broken; Sufyān al-Thawrī. | r:qurtubi@46:4
+
+## 46 | Is "two gardens" really two?
+? Does the dual mean two, one, or many?
++ Two actual gardens | Al-Qurṭubī and al-Rāzī reject reading it as one, since dual pronouns follow. | h:qurtubi@46:9,18-19 h:razi@46:12-17
++ One garden, dual for the verse endings | Attributed to al-Farrāʾ. | r:qurtubi@46:17-19 r:razi@46:13-14 h:darwish@46:11
++ Two classes of gardens, or a dual meaning many | Ibn ʿĀshūr allows both; the dual keeps the rhyme. | h:ibnashur@46:4-11
++ One vast garden that is like two or several | It delights both spirit and body. | h:razi@46:24-25
+
+## 46 | What the two gardens are
+? Why two, and how are they distinguished?
++ One for humans who fear and one for jinn | The address is to both kinds; al-Ālūsī finds this unlikely. | h:kashshaf@46:1-2 h:razi@46:18 r:alusi@46:10 r:durr@46:3 r:darwish@46:12
++ Each person who fears has two | Not two shared among all. | h:qurtubi@46:9 r:qurtubi@46:10 h:alusi@46:7 h:ibnashur@46:12,23
++ One for obeying and one for leaving sin, or reward and extra grace | Also: for belief and deeds; bodily and spiritual. | h:kashshaf@46:3 h:razi@46:19-20 r:alusi@46:9 r:qurtubi@46:5
++ A dwelling and a second residence or orchard | His own and his wives', inside and outside, or upper and lower palaces. | r:qurtubi@46:12-15 r:alusi@46:8 r:ibnashur@46:12
++ ʿAdn and al-Naʿīm | Muqātil. | r:qurtubi@46:16 r:alusi@46:10
++ Gardens of gold for the foremost, silver for the companions of the right | Ḥadīth of Abū Mūsā; Ibn Zayd likewise ranks them above the next two. | r:ibnkathir@46:3-6 r:tabari@46:20,25
+
+## 46 | Jinn in Paradise
+? Does the ayah show that believing jinn enter Paradise?
++ Yes: it is general to mankind and jinn | Ibn Kathīr calls it among the strongest proofs. | h:ibnkathir@46:11
+
+## 48 | Meaning of "afnān"
+? What do the two gardens have?
++ Branches (plural of fanan) | They bear leaves and fruit and give shade; al-Rāzī prefers this. | h:jalalayn@48:0 r:tabari@46:42-44 r:qurtubi@48:1 h:kashshaf@46:3 h:razi@50:0-3 h:alusi@47:5-6 h:ibnashur@46:21 h:durr@48:2-3 h:darwish@46:5,12
++ Kinds and varieties (plural of fann) | Kinds of fruit and delight; al-Ṭabarī explains it so. | h:tabari@46:32,35,39-41 r:ibnkathir@46:18-20 r:qurtubi@48:0 r:kashshaf@46:3-4 r:razi@50:0 h:alusi@47:2-4 r:durr@48:4-5 r:darwish@46:12-13
++ Shade of the branches on the walls | ʿIkrima, also from Mujāhid. | r:tabari@46:36-38 r:ibnkathir@46:14-16 r:qurtubi@48:13
++ Spaciousness and superiority over other gardens | Qatāda. | r:tabari@46:48-51 r:ibnkathir@46:23 r:qurtubi@48:12
++ Branch tips touching one another | Like trellised vines; ʿAṭāʾ al-Khurāsānī, Ibn ʿAbbās. | r:tabari@46:45-47 r:ibnkathir@46:13
++ All these are compatible | Ibn Kathīr sees no contradiction. | h:ibnkathir@46:22
+
+## 48 | Why mention branches at all
+? Every garden has branches, so what is praised here?
++ Branches stand for both fruit and shade | A concise allusion to what grows from them. | h:kashshaf@46:3 h:alusi@47:5 h:darwish@46:5,12
++ Great, laden branches, magnified by the indefinite form | It points to abundance or wonder. | h:ibnashur@46:21 r:razi@50:6
++ Delightful boughs without obstructing trunks | Suspended above the people of Paradise. | h:razi@50:3-5
+
+## 48 | The form and syntax of "dhawātā"
+? How is this dual formed, and what is its grammatical role?
++ An adjective of "two gardens", or predicate of an implied "they" | The refrain between is parenthetical. | h:alusi@47:0 h:durr@48:0 h:ibnashur@46:16 h:muyassar@48:0 h:darwish@46:12
++ Dual of dhāt restoring its original letter wāw | The other dialect form is "dhātā". | h:alusi@47:0-2 h:durr@48:1 h:jalalayn@48:0 h:ibnashur@46:17-19
+
+## 50 | The two flowing springs
+? What are the two springs, and what flows in them?
++ Tasnīm and Salsabīl, with pure water | Al-Ḥasan, also from Ibn ʿAbbās. | r:ibnkathir@46:26 r:qurtubi@48:16 r:kashshaf@46:6 r:alusi@49:0
++ One of unspoiled water, one of delicious wine | ʿAṭiyya. | r:ibnkathir@46:27 r:qurtubi@48:18 r:alusi@49:0
++ Flowing wherever their owner wishes, high and low | Some say from a mountain of musk. | h:kashshaf@46:5 r:qurtubi@48:18 r:alusi@49:1 h:darwish@46:13
++ Watering the trees so they bear every fruit | Links the springs to the branches. | h:ibnkathir@46:26
++ For those whose eyes flowed with tears in fear of Allah | Abū Bakr al-Warrāq. | r:qurtubi@48:19
+
+## 50,52 | Why the springs come between branches and fruit
+? Fruit grows on branches, so why are the springs mentioned between them?
++ The order of an outing: greenery and water first, then eating | People at ease enjoy the view before the fruit. | h:razi@50:17-18
++ To pair the two beauties of the view | Branches and springs together, then fruit for sight and taste. | h:ibnashur@46:24
+
+## 52 | Meaning of "zawjān"
+? What are the "two kinds" of every fruit?
++ Fresh and dried, equally good | Like dates, or grapes and raisins. | h:jalalayn@52:0 r:qurtubi@52:2 r:alusi@51:0 h:ibnashur@46:26
++ Known kinds and unknown ones | Familiar fruits and ones never seen in this world. | h:ibnkathir@46:28 r:kashshaf@46:6 r:alusi@51:0
++ Sweet and bitter of this world, all present there | Ibn ʿAbbās: even colocynth, which there is sweet. | h:jalalayn@52:0 r:ibnkathir@46:29 r:qurtubi@52:1 r:alusi@51:0-1
++ Two sorts, both pleasant | Without further specification. | h:tabari@50:4 h:qurtubi@52:0 h:darwish@46:14
++ The dual means many species | Not every fruit has two; the dual keeps the verse ending. | h:ibnashur@46:25
++ One kind in each garden, or two in each | Al-Rāzī weighs both constructions. | h:razi@50:14-16
++ Shows these gardens surpass the two below | There only one kind of each fruit is implied. | r:qurtubi@52:3
+
+## 46,48,50,52 | The refrain within the description of reward
+? Why does the refrain break up the gardens' description, though punishments were listed together?
++ Mercy prevails: delights are dwelt on one by one | Repeating mention of what is loved is pleasing. | h:razi@50:9-13
++ Parenthetical repetition | Each occurrence repeats its counterparts. | h:ibnashur@46:16,29
++ It stresses that denying either the gardens or their traits is blameworthy | Said of the refrain before "dhawātā afnān". | h:alusi@47:0
+
+## 54 | The grammar of "muttakiʾīn" (reclining)
+? Why is "muttakiʾīn" accusative, and what governs it?
++ Ḥāl of "whoever fears" | Plural by meaning after a singular wording. | h:tabari@54:1 h:alusi@53:1-3 h:ibnashur@54:1 h:razi@54:2 h:durr@54:0 h:muyassar@54:0 h:darwish@46:15
++ Accusative of praise | Al-Zamakhsharī allows it; al-Rāzī explains: the gardens are theirs even when not reclining. | h:kashshaf@46:6-7 r:razi@54:3 r:muyassar@54:0 r:darwish@46:14-15
++ Governor omitted: "they enjoy themselves, reclining" | An implied verb supplies what the ḥāl describes. | h:jalalayn@54:0 r:alusi@53:3 r:durr@54:1 r:muyassar@54:0 r:darwish@46:15
++ Other parsings | Ḥāl tied to "fruit", an implied "I mean", or accusative of specification. | r:razi@54:3-4 r:alusi@53:4 r:durr@54:1
+
+## 54 | What reclining conveys
+? What posture is meant, and what does it say about the people of Paradise?
++ Lying on one side, or sitting cross-legged | Senses Ibn Kathīr gives for the posture. | h:ibnkathir@54:0 h:ibnashur@54:3
++ Ease, health and a heart free of care | The posture of those in comfort who are waited upon. | h:alusi@53:3 h:razi@54:16-17 h:ibnashur@54:8
++ A sign of high rank while eating fruit | Only one of standing eats reclining, for pleasure rather than hunger. | h:razi@54:4-6
+
+## 54 | The linings of istabraq and the outer faces
+? Why are only the linings (baṭāʾin) described?
++ The outer faces must be finer still | Naming the lining points to the higher by the lower. | h:ibnkathir@54:2-3 r:tabari@54:10-11 h:qurtubi@52:6 h:kashshaf@46:7 h:ibnashur@54:16 h:razi@54:18
++ The outer faces are known only to Allah | Saʿīd ibn Jubayr and Ibn ʿAbbās; some cite al-Sajda 17. | r:tabari@54:12-13 r:qurtubi@52:7-9 r:alusi@53:6-7 r:ibnkathir@54:7
++ Reports naming the outer faces: light, mercy or fine silk | Glittering or solid light, mercy, or sundus. | h:jalalayn@54:0 r:ibnkathir@54:4-6 r:qurtubi@52:10-11 r:kashshaf@46:7 r:alusi@53:4-5
++ "Baṭāʾin" here means the outer faces | Al-Ḥasan, al-Farrāʾ, Qatāda: either face may be called lining. | r:tabari@54:14-15 r:qurtubi@52:12-13 r:alusi@53:7
++ Rejected: here linings are simply the opposite of outer covers | Ibn Qutayba limits the interchange to two equal faces; al-Ālūsī keeps the usual sense. | r:qurtubi@52:14 h:alusi@53:7 h:ibnashur@54:9-12
++ Unlike this world, linings match the faces | Here linings are left plain since they are not seen; Paradise is for honouring. | h:razi@54:18-19
+
+## 54 | The word "istabraq"
+? What is istabraq, and is a foreign word compatible with an Arabic Qurʾān?
++ Thick brocade | ʿIkrima, al-Ḍaḥḥāk, Qatāda; woven with gold in some accounts. | h:ibnkathir@54:1-2 h:tabari@54:4-9 h:qurtubi@52:6 h:jalalayn@54:0 h:ibnashur@54:17
++ Arabicised from Persian | Al-Rāzī: its use does not stop the revelation being in clear Arabic. | h:razi@54:11-15 r:ibnashur@54:18 r:durr@54:4
++ Originally an Arabic verb (istafʿala) turned noun | Abū al-Baqāʾ's account. | r:durr@54:4
+
+## 54 | "The fruit of the two gardens is near"
+? How near is the fruit?
++ Picked in any posture, with no climbing | Standing, sitting or lying; neither distance nor thorn holds back the hand. | h:tabari@54:18-23 h:qurtubi@52:18 h:ibnkathir@54:8 h:kashshaf@46:7 h:alusi@53:9 h:jalalayn@54:0 h:ibnashur@54:22
++ The branches or fruit come down to the mouth | Unlike this world, the fruit comes to the one reclining. | h:razi@54:22-24 r:alusi@53:10 r:qurtubi@52:18
+
+## 56 | What "fīhinna" refers to
+? Why "in them" (plural), and what is the pronoun's antecedent?
++ The two gardens, as containing many places | Palaces and sitting areas, or each who fears has two; al-Rāzī prefers the gardens. | h:jalalayn@56:0 h:razi@56:4-7 r:kashshaf@56:1 h:darwish@46:16 r:qurtubi@56:0-1 r:durr@56:0-2 r:alusi@55:0-1
++ The couches | The maidens are on the couches; Abū Ḥayyān and Ibn ʿĀshūr favour this. | h:tabari@56:1 h:ibnashur@56:1-2 r:qurtubi@56:2 r:alusi@55:1-3 r:durr@56:2 r:razi@56:3
++ All the favours listed | Gardens, springs, fruit and couches together. | h:kashshaf@56:0 r:alusi@55:4 r:razi@56:2 r:durr@56:3
++ Objections to "couches" and "favours" | One is on a couch, not in it; al-Rāzī finds both weak. | h:razi@56:3 h:durr@56:4-5 r:alusi@55:2
+
+## 56 | "Restraining their glances"
+? What do "qāṣirāt al-ṭarf" restrain?
++ Their own eyes, to their husbands alone | Ibn ʿAbbās, Mujāhid, Qatāda, Ibn Zayd; the majority view. | h:jalalayn@56:0 h:ibnkathir@54:9-10 h:tabari@56:1-6 h:qurtubi@56:2 h:kashshaf@56:1 h:alusi@55:9-10 h:durr@56:6 h:darwish@46:7
++ The glance of onlookers, which goes no further than them | Their beauty holds the viewer's eye. | r:alusi@55:4-8 r:durr@56:9 r:darwish@46:7
++ A natural lowered gaze | Like the eyes of gazelles; praise that became a name for women. | h:ibnashur@56:3-7
++ Chastity and modesty | Love for husbands keeps them from looking elsewhere. | h:razi@56:20,23 h:darwish@46:20-21
+
+## 56 | Why the women are named only by a quality
+? Why "qāṣirāt al-ṭarf" rather than the word "women"?
++ To signal seclusion and honour | Like royal daughters, they are mentioned only by attributes. | h:razi@56:13-16
++ The quality had become a name in usage | The omitted noun is understood. | h:ibnashur@56:3
++ Indirect expression (irdāf) says more than "chaste" | Every woman of restrained glance is chaste, not the reverse. | h:darwish@46:20-21
+
+## 56 | Meaning of "lam yaṭmithhunna"
+? What does ṭamth mean here?
++ Deflowering; intercourse that draws blood | Al-Farrāʾ's sense; the women are virgins. | h:jalalayn@56:0 h:tabari@56:11,15 h:qurtubi@56:4-5 h:alusi@55:11-12 h:ibnashur@56:8-9 h:darwish@46:8 r:durr@56:14
++ Intercourse of any kind | With or without blood. | h:tabari@56:12 h:ibnkathir@54:12 r:qurtubi@56:6 r:alusi@55:12 h:durr@56:13
++ Touch of any kind | Abū ʿAmr's sense; al-Rāzī finds it fits best but notes the usage difficulty. | h:razi@56:27-29 r:qurtubi@56:10-11 r:tabari@56:10 r:durr@56:14
++ Breaking in | Al-Mubarrad. | r:qurtubi@56:12
+
+## 56 | Why the direct word "ṭamth"
+? Why is intercourse named here more openly than for this world?
++ In Paradise it is free of what makes it unseemly | So it needs no veiled allusion such as "touching". | h:razi@56:30-33
+
+## 56 | Which women are these?
+? Are they ḥūr created in Paradise, or women of this world?
++ Either ḥūr or worldly women created anew | Both are allowed. | h:jalalayn@56:0 h:darwish@46:8
++ Women of this world, untouched since the second creation | Al-Shaʿbī and al-Kalbī. | r:alusi@55:19
++ Women of Paradise, not the believers' earthly wives | Those may have had husbands before. | h:ibnashur@56:10
++ Both kinds for humans and jinn, each with their own | Al-Ālūsī's likeliest view. | h:alusi@55:20-21
+
+## 56 | "Nor jinn": jinn, intercourse and Paradise
+? Why mention jinn, and what does it show about them?
++ Jinn enter Paradise and have intercourse there | Ḍamra ibn Ḥabīb: jinn wives for jinn, human wives for humans. | h:ibnkathir@54:13-16 r:tabari@56:24-27 h:qurtubi@56:13-14 h:kashshaf@56:2 r:alusi@55:16-18,22
++ Jinn can join a man who omits Allah's name | Mujāhid's explanation of why jinn are denied too. | r:tabari@56:22-23 r:qurtubi@56:17 r:alusi@55:13
++ The denial rests on jinn being able to touch human women | Al-Ālūsī: no need to tie it to omitting Allah's name. | h:alusi@55:14-16 h:razi@56:36-38
++ Ḥūr untouched by jinn or humans, unlike worldly women | Jinn do not have such relations with Adam's daughters here, per one view al-Qushayrī mentions. | r:qurtubi@56:15-18
++ A precaution completing the sense | With "no human" alone one might suppose a jinn had touched them. | h:ibnashur@56:14
+
+## 56 | "Before them"
+? Why add "before them", and who is "them"?
++ "Them" means the husbands | Indicated by "restraining their glances" or "reclining". | h:alusi@55:11-12 h:durr@56:16
++ Without it, the believer's own touch would be denied | The phrase keeps the husbands outside the negation. | h:razi@56:34-35
+
+## 56 | The reading "yaṭmithhunna / yaṭmuthhunna"
+? How is the mīm read?
++ Kasra | The majority reading. | h:ibnashur@56:11 h:muyassar@56:0
++ Ḍamma, or a choice between the two | Reported from al-Kisāʾī, Ṭalḥa and others; both are dialects. | r:qurtubi@56:7 r:kashshaf@56:2 r:alusi@55:28-30 r:durr@56:11-12 r:ibnashur@56:12-13
++ Fatḥa | Al-Jaḥdarī; al-Durr al-Maṣūn calls it irregular. | r:alusi@55:30 r:durr@56:15
+
+## 58 | The point of likening them to rubies and coral
+? What quality do "al-yāqūt wa-l-marjān" describe?
++ Purity of rubies, whiteness of pearls | Marjān as small pearls; Mujāhid, al-Ḥasan, Qatāda, Ibn Zayd. | h:jalalayn@58:0 r:ibnkathir@54:17 h:tabari@58:6-15 r:qurtubi@58:3 r:kashshaf@56:3 r:alusi@57:0-1 h:durr@58:1 h:razi@58:2
++ Translucence: the marrow of the shin is seen | From the Prophet ﷺ and Ibn Masʿūd, like a thread inside a ruby. | h:tabari@58:1-5 h:ibnkathir@54:18-22 r:qurtubi@58:0-2 r:kashshaf@56:4 r:alusi@57:3-4
++ Redness of the cheeks or face | With marjān as red coral, or as white skin beside it. | h:ibnashur@56:16 r:alusi@57:1
++ Purity and lustre, as of untouched gems | Like a ruby in its mine and coral in its shell. | h:razi@58:2-4 h:ibnashur@56:18 h:darwish@46:22
++ Preciousness | Hence women were named Marjāna and Durra. | r:durr@58:3
+
+## 58 | Grammar and rhetoric of "kaʾannahunna"
+? How does the simile fit the sentence, and what force does "kaʾanna" have?
++ Adjective or ḥāl of "qāṣirāt al-ṭarf" | The clause describes the same women. | h:alusi@57:0 h:ibnashur@56:15 h:durr@58:0 h:muyassar@58:0 h:darwish@46:17
++ "Kaʾanna" attached to the likened makes a stronger comparison | The ruby keeps its own rank and they are raised to it. | h:razi@58:4-9
+
+## 60 | Who and what the two "iḥsān" refer to
+? "Is the reward of iḥsān anything but iḥsān?": what reward, for what good?
++ Good deeds in this world repaid with good in the Hereafter | Closes the account of the two gardens. | h:ibnkathir@54:29-30 h:tabari@58:21,24,26 r:qurtubi@58:8 h:alusi@59:0 h:ibnashur@60:1-2 h:jalalayn@60:0 r:razi@60:3
++ The reward of tawḥīd is Paradise | "Lā ilāha illā Allāh"; reports from the Prophet ﷺ, ʿIkrima, Ibn ʿAbbās. | r:ibnkathir@54:31-32 r:tabari@58:25 r:qurtubi@58:6-7,9-10 r:alusi@59:0-4 r:razi@60:2
++ General: everyone who does good receives good | Al-Rāzī's likeliest view; al-Ālūsī reports the general sense as preferred. | h:razi@60:4 h:alusi@59:4
++ For the righteous and the wicked alike | Ibn al-Ḥanafiyya; al-Zamakhsharī: good for good, evil for evil. | r:tabari@58:27 r:qurtubi@58:11 h:kashshaf@56:4-5
++ Repaying Allah's favours with worship | His past blessings call for good toward Him. | r:razi@60:4 r:qurtubi@58:10
++ Sufi reading: worshipping as though you see Him | Iḥsān as defined in the ḥadīth. | r:alusi@59:5
+
+## 60 | Particle, wording and what follows from it
+? What do "hal … illā" do, and what does al-Rāzī draw from the verse?
++ A question meaning negation, giving restriction | Nothing but good is the recompense of good. | h:jalalayn@60:0 h:qurtubi@58:4-5 h:ibnashur@60:3 h:muyassar@60:0 h:darwish@46:17-18
++ By implication, evil is repaid with its like | Drawn from the restriction. | h:ibnashur@60:4 h:kashshaf@56:5
++ Senses of iḥsān | Producing beauty, doing good, or knowing well. | h:razi@60:4-7
++ No religious obligation in the Hereafter; wishes granted | Al-Rāzī's subtle points, including the vision of Allah. | h:razi@60:13-21
++ The unspecified reward exceeds any hope | Allah gives above what is wished. | h:razi@60:22-23
++ Variant "illā al-ḥisān" | Ibn Abī Isḥāq: nothing but the beautiful maidens. | r:alusi@59:5 r:durr@60:0
+
+## 55,57,59,61 | The refrain "fa-bi-ayyi ālāʾi rabbikumā"
+? Whom does the repeated question address, and how is it built?
++ Mankind and jinn, over the favours just named | Which reward and honour to the obedient would you deny? | h:muyassar@55:0 h:tabari@54:26 h:tabari@56:30 h:tabari@58:18
++ It follows the rewards since no deed can match them | Pure bounty, so the question is put. | h:ibnkathir@54:33
++ Parsing: explanatory fāʾ, dual verb | The dual alif is the subject. | h:muyassar@57:0
+
+## 62 | What "min dūnihimā" means
+? Are the second two gardens below the first two in rank, in place, or in front of them?
++ Lower in rank and excellence | The first two surpass them; Ibn ʿAbbās "in degree", Ibn Zayd "in excellence". | h:ibnkathir@62:0,3-5,58-60 h:kashshaf@62:0,70:5-7 h:durr@62:0-1 h:alusi@61:0,63:3-4 h:darwish@62:17 r:tabari@62:2-4,8-10 r:qurtubi@62:0 r:razi@62:0-2,5 r:ibnashur@62:6
++ Lower in place | The first two gardens look down from above upon the other two. | h:razi@62:6-10,68:22 r:qurtubi@62:0
++ Simply two further gardens besides the first two | "Dūna" as "other than", like "and more" (Yūnus 26). | h:jalalayn@62:0 r:ibnashur@62:2-4
++ In front of them, nearer the Throne, and superior | Al-Ḍaḥḥāk, al-Kisāʾī, al-Ḥakīm al-Tirmidhī; also reported from Ibn ʿAbbās. | r:qurtubi@62:14-15 r:alusi@61:2-3 r:darwish@62:17 r:durr@62:1
+
+## 62 | For whom are the second two gardens?
+? Who receives these two gardens, as distinct from the first two?
++ The companions of the right; the first two for those brought near | Also worded as the foremost and the rest; reported from Abū Mūsā and Ibn Zayd. | h:ibnkathir@62:1-2 h:kashshaf@62:0 r:tabari@62:10,34 r:qurtubi@62:3-5 r:alusi@61:0-1 h:ibnashur@62:7-8
++ The same God-fearers, who have all four | Possibly in differing ranks of fear; al-Qurṭubī ranks the first pair higher. | h:qurtubi@62:13 h:jalalayn@62:0 r:ibnashur@62:2-4,70:1
++ The offspring and followers of the God-fearing | Joined to them; al-Ālūsī finds no narration supporting it. | h:razi@62:5,68:17 r:alusi@61:2 r:qurtubi@62:2
+
+## 62,64,66,68,70,72 | Which pair of gardens is superior?
+? Do the descriptions show the first two gardens to be better than these two?
++ The first two: each description here is weaker | Dark green, gushing, fruit, ḥūr and furnishings compared point by point. | h:ibnkathir@62:4-6,12,14,24,58-60 h:kashshaf@70:5-7 h:qurtubi@62:6-11,72:6 h:alusi@63:4,71:13-14 r:razi@62:1-2 r:ibnashur@62:14
++ These two are superior, or the descriptions do not prove less | Dark green, gushing and "good and beautiful" can be read as higher praise. | r:alusi@63:5,65:2,67:4-5,71:14-15 r:qurtubi@62:14-15 r:razi@62:11
++ The two descriptions may be equal | The difference is only variation of style (tafannun). | r:ibnashur@62:15
+
+## 63 | The refrain between a noun and its description
+? Why does "which of your Lord's favours" interrupt the description of the gardens and their women?
++ To repeat the affirmation and rebuke wherever it is called for | A parenthesis; denying either the thing or its description deserves rebuke. | h:ibnashur@62:18,70:15 h:alusi@63:0
+
+## 64 | Meaning of "mudhāmmatān"
+? What does "mudhāmmatān" describe?
++ So intensely green they are nearly black, from abundant watering | Duhma is blackness; the Arabs call deep green black. | h:jalalayn@64:0 h:ibnkathir@62:6-7,10 h:tabari@62:16,30-31,34 h:qurtubi@62:17-19 h:kashshaf@62:0 h:alusi@63:1,3 h:ibnashur@62:9-10 h:durr@64:0 h:razi@62:8 h:darwish@62:9
++ Simply green | Ibn ʿAbbās and others; al-Ālūsī cites it as raised to the Prophet ﷺ. | r:ibnkathir@62:8-9 r:tabari@62:19,24,28,35 r:alusi@63:1-3
+
+## 64 | What the greenness implies about the gardens
+? Does "dark green" suggest ground plants rather than the branching trees of the first two?
++ Yes: plants and herbs predominate, against trees in the first two | Also reported from Ibn ʿAbbās: crops and ground plants. | r:qurtubi@62:1 r:alusi@63:3-4 h:razi@68:0
++ No: greenness may equally describe trees | It praises fruitfulness, water and care; said by those who rank these higher. | r:alusi@63:5
+
+## 66 | What the two springs gush with
+? "Naḍḍākhatān": what pours out of these springs?
++ Water | Al-Ṭabarī judges this soundest, since springs are known for water. | h:tabari@62:44-46,59 h:jalalayn@66:0 h:kashshaf@62:0-1 h:ibnashur@62:13 h:alusi@65:1 h:qurtubi@66:0
++ They are full and never cease | Al-Ḍaḥḥāk. | r:tabari@62:47-49 r:ibnkathir@62:13 h:darwish@62:10
++ Fruit, or water and fruit | Saʿīd ibn Jubayr. | r:tabari@62:50-55 r:qurtubi@66:3-4
++ Good and blessing | From Ibn ʿAbbās; also al-Ḥasan and Mujāhid. | r:tabari@62:56-58 r:qurtubi@66:1 r:alusi@65:3
++ Musk, ambergris and camphor sprayed on the dwellings | Ibn Masʿūd, Ibn ʿAbbās and Anas. | r:qurtubi@66:2 r:alusi@65:3
+
+## 66 | Gushing (naḍkh) compared with flowing
+? Is a gushing spring less than the flowing springs of the first two gardens?
++ Less than flowing | The first pair's springs are better; reported from al-Barāʾ. | h:ibnkathir@62:12 h:qurtubi@62:6 h:kashshaf@70:6 r:alusi@65:1-2 r:razi@62:1
++ Not necessarily: gushing may be abundant, or surpass flowing | Upward movement toward the believers; rising water falls like pearls. | h:razi@62:10-12 r:alusi@65:2 r:qurtubi@66:5
+
+## 68 | Why palms and pomegranates are named after "fruit"
+? Are dates and pomegranates fruit, and why are they joined to it with "and"?
++ Fruit, singled out for their excellence | Like Jibrīl and Mīkāl after the angels. | h:ibnkathir@62:14-15 h:qurtubi@66:8 h:kashshaf@62:2 h:ibnashur@62:17 h:alusi@67:0 h:darwish@62:24-26 r:tabari@68:3-5 r:durr@68:2
++ Not fruit, since a thing is not joined to itself | Held by some; al-Azharī rejects it. | r:tabari@68:2 r:qurtubi@66:7 r:durr@68:0 r:darwish@62:26-27 r:jalalayn@68:0
++ They are also food and medicine, not purely for enjoyment | So they count as a separate kind. | h:kashshaf@62:2 r:qurtubi@66:11 r:alusi@67:0-1
++ Because they were plentiful and needed among the first hearers | Dates were staple food, pomegranates a seasonal fruit. | r:qurtubi@66:9-10
++ Two opposites that stand for all tree fruits | Sweet and sour, hot and cold, hot-land and cold-land. | h:razi@68:0-2 r:alusi@67:6-8
++ Not specific after general: "fruit" is indefinite, so not all-inclusive | A grammatical correction of the usual explanation. | h:durr@68:2 h:darwish@62:27 h:ibnkathir@62:14
+
+## 68 | Oath not to eat fruit
+? Does someone who swears off fruit break the oath by eating dates or pomegranates?
++ No | Abū Ḥanīfa's view. | r:kashshaf@62:3 r:qurtubi@66:11 r:alusi@67:1 r:darwish@62:25,27 r:durr@68:1
++ Yes | His two companions, al-Shāfiʿī and most scholars. | r:kashshaf@62:3 r:qurtubi@66:11 r:alusi@67:1 r:darwish@62:25,27
+
+## 68 | The palms and pomegranates of Paradise
+? What do the reports say about these fruits in Paradise?
++ Palms of emerald and gold, huge stoneless fruit, fronds as clothing | Chiefly from Ibn ʿAbbās and Saʿīd ibn Jubayr. | r:ibnkathir@62:18 r:tabari@68:6-7 r:qurtubi@66:13-14 r:alusi@67:2-3
++ A pomegranate as large as a saddled camel | From Abū Saʿīd raised to the Prophet ﷺ, and from Ibn ʿAbbās. | r:ibnkathir@62:19 r:qurtubi@66:12 r:alusi@67:4
++ Fruit is eaten there without bodily waste | The Prophet ﷺ answering some Jews, in a report from ʿUmar. | r:ibnkathir@62:16-17
+
+## 70 | Who or what are the "khayrāt ḥisān"?
+? Does the phrase refer to women, and to what qualities?
++ Women good in character and beautiful of face | Reported from Umm Salama from the Prophet ﷺ. | h:jalalayn@70:0 h:tabari@68:13-21 h:kashshaf@70:0-1 h:qurtubi@70:0,4-5 h:ibnashur@70:3,6-7 h:alusi@69:5 h:razi@68:6 r:ibnkathir@62:21
++ Many good and beautiful things in Paradise | Qatāda. | r:ibnkathir@62:20
++ Chosen ones, or possessors of good | Al-Ḥakīm al-Tirmidhī: those Allah chose. | r:qurtubi@70:7-8
+
+## 70 | Form and reading of "khayrāt"
+? Is "khayrāt" from "khayra" or a lightened "khayyirāt", and how was it read?
++ A lightening of "khayyirāt" | Like hayyin and layyin; some read it with the doubled yāʾ. | h:kashshaf@70:0 h:ibnashur@70:3-5 r:alusi@69:3 r:qurtubi@70:1,6 r:durr@70:0-1 r:ibnkathir@62:23
++ Plural of "khayra" on the pattern faʿla | A woman of goodness, as "sharra" is formed from sharr. | h:razi@68:6 h:qurtubi@70:0 r:alusi@69:2 r:durr@70:0 r:darwish@62:19
++ A further reading, "khayarāt" | Narrated from Abū ʿAmr; al-Durr calls it irregular. | r:alusi@69:4 r:durr@70:2
+
+## 70,72 | "Fīhinna": how many gardens?
+? What does the feminine plural "in them" refer to?
++ All four gardens | Both pairs together; the women of both share the same qualities. | h:ibnashur@70:1,11 h:tabari@68:13 r:ibnashur@62:6
+
+## 72 | The meaning of "ḥūr"
+? What does the word "ḥūr" describe?
++ Eyes intensely white and intensely black | Plural of ḥawrāʾ. | h:jalalayn@72:0 h:qurtubi@72:0 h:ibnashur@70:8 r:alusi@71:1 r:tabari@72:8-9
++ Fair (white) women | Al-Ṭabarī's gloss, from Mujāhid; also from Ibn ʿAbbās. | h:tabari@72:1,5-6 h:alusi@71:0 r:tabari@72:10
+
+## 72 | Grammar of "ḥūrun maqṣūrātun fī l-khiyām"
+? How does "ḥūr" connect to what precedes?
++ In apposition (badal) to "khayrāt" | With "maqṣūrāt" as its adjective. | h:ibnashur@70:8 h:alusi@71:0 h:muyassar@72:0 h:darwish@62:19
++ Predicate or subject of an implied clause | "They are ḥūr", or "among them are ḥūr". | h:muyassar@72:0 h:darwish@62:19
++ "In pavilions" hangs on "maqṣūrāt" or is a second description | The choice follows how "maqṣūrāt" is understood. | h:alusi@71:8 h:muyassar@72:0
+
+## 72 | What "maqṣūrāt" means
+? Are the ḥūr kept within their pavilions, or devoted to their husbands?
++ Secluded in the pavilions, not going out | Praise for women who are guarded and waited upon. | h:kashshaf@70:1 h:jalalayn@72:0 h:qurtubi@72:1,13 h:alusi@71:3,6-8 h:durr@72:0 h:darwish@62:11 r:tabari@72:20-30
++ Restricted to their husbands, wanting no others | Mujāhid and others. | h:ibnashur@70:12 r:tabari@72:11-19 r:qurtubi@72:7 r:alusi@71:8
++ Both senses together | Al-Ṭabarī: the wording is general, so take it generally. | h:tabari@72:31-33
++ Kept from the eyes of all created beings | The pavilion opens only when its master arrives. | r:qurtubi@72:4-5
++ Not an imposed confinement: pavilions and curtains honour them | The believer need not move; the pavilions convey them to him. | h:razi@68:9-10
+
+## 72 | "Maqṣūrāt" compared with "qāṣirāt al-ṭarf"
+? Which is higher praise: being kept secluded, or restraining one's own glance?
++ Restraining the glance herself is better | So the women of the first two gardens rank higher. | h:ibnkathir@62:24 h:alusi@71:13-14
++ The secluded are higher | Al-Qurṭubī, and those ranking the second pair above. | h:qurtubi@72:6 r:alusi@71:15
++ The two groups share the same qualities | Ibn ʿĀshūr; al-Qurṭubī reads the next ayah as likening them. | h:ibnashur@70:10-11 h:qurtubi@72:22
+
+## 72 | The pavilions (khiyām)
+? What are these tents?
++ Hollowed pearls of vast size | In ḥadīth and from ʿUmar, Ibn Masʿūd, Ibn ʿAbbās and others. | h:jalalayn@72:0 h:alusi@71:10-13 r:ibnkathir@62:29-33 r:tabari@72:40-53,64-65 r:qurtubi@72:2-3 r:kashshaf@70:2
++ Curtained bridal chambers (ḥijāl) | Muḥammad ibn Kaʿb, al-Rabīʿ. | h:qurtubi@72:1 r:tabari@72:55-56
++ Dwellings, in the sense of the word | Not camel litters here; linguists describe a tent of wood or poles. | h:tabari@72:36-37 h:ibnashur@70:14 r:alusi@71:9 h:razi@68:9
+
+## 70,72 | Ḥūr and the women of this world
+? Are the ḥūr distinct from believing women, and who is the more beautiful?
++ The ḥūr are created in Paradise, not women of this world | Al-Qurṭubī calls this the well-known view. | h:qurtubi@70:20
++ They are believing women, recreated in the most beautiful form | Al-Ḥasan al-Baṣrī. | r:qurtubi@70:19
++ The ḥūr are more beautiful | From their description and the funeral prayer. | r:qurtubi@70:16
++ The women of this world are superior | For their deeds; they answer the song of the ḥūr. | r:qurtubi@70:13-14,17-18
+
+## 74 | Reading and meaning of "lam yaṭmithhunna"
+? What does "ṭamth" mean here, and is it read with kasra or ḍamma on the mīm?
++ No human or jinn has had intercourse with them before | Before their husbands. | h:tabari@72:72 h:jalalayn@74:0
++ Kasra, the majority reading | Al-Ṭabarī judges it the correct, eloquent form. | h:tabari@72:73-74 h:qurtubi@72:17
++ Ḍamma, or ḍamma in one of the two places | Al-Kisāʾī and others; both are dialect forms. | r:tabari@72:73 h:qurtubi@72:18-21
+
+## 74 | Why the statement is repeated
+? Why is "no human or jinn has touched them" said again after ayah 56?
++ To show these ḥūr are like those of restrained glance | The secluded share that quality. | h:qurtubi@72:22 r:ibnkathir@62:37
+
+## 75,77 | The last repetitions of the refrain
+? What is the refrain "so which of the favours of your Lord would you deny?" doing at the close of the surah?
++ A challenge over the honour just described | Which of these blessings, rewarding the obedient, do you two deny? | h:tabari@72:76-77,76:39-40
++ Repetition to reinforce and rebuke | The final one closes the case that Allah alone bestows favour and governs affairs. | h:ibnashur@75:1,77:2
++ Addressed to mankind and jinn | The two "weighty" kinds are the ones spoken to. | h:muyassar@75:0,77:0
++ Thirty-one occurrences matched to the surah's themes | Eight each for the two garden pairs, matching Paradise's gates; reported from some scholars. | r:alusi@77:13-14
+
+## 76 | Grammar of "muttakiʾīn" (reclining)
+? Why is "reclining" in the accusative, and whom does it describe?
++ A ḥāl or praise with an omitted governor | "They enjoy themselves, reclining", or accusative of praise. | h:muyassar@76:0 h:alusi@75:0 h:darwish@62:20
++ Refers back to "whoever fears standing before his Lord" | Ibn ʿĀshūr: repeated without a conjunction while enumerating blessings. | h:ibnashur@76:1 h:darwish@62:20
++ A ḥāl governed by the sense of "none has touched them before" | Only the believers touch them, and do so reclining. | h:razi@68:19
++ Describes the husbands, parsed as earlier | Al-Jalālayn's gloss. | h:jalalayn@76:0
+
+## 76 | Why reclining comes after the women here
+? In the first two gardens reclining precedes the women; why is the order reversed here?
++ They are always at rest, before and after union | No toil on either side, unlike people in this world. | h:razi@68:14-16 r:alusi@75:37-38
++ These gardens' dwellers are already in them with their wives waiting | Al-Rāzī's second explanation: the offspring of those who strove. | h:razi@68:17-18 r:alusi@75:40
++ Reclining came first earlier to signal removal of fear | Al-Ālūsī: here nothing required putting it first. | h:alusi@75:35-36
+
+## 76 | What "rafraf" is
+? What are the green "rafraf" on which they recline?
++ Bed coverlets or their overhanging surplus | ʿAlī, Ibn ʿAbbās, Qatāda, al-Ḍaḥḥāk and others. | h:ibnkathir@62:39-41 r:tabari@76:7-18 r:qurtubi@76:0-2 r:alusi@75:1-2 h:qurtubi@76:0 h:ibnashur@76:2
++ Carpets or spreads | Al-Ḥasan, al-Quraẓī; green cloth that is spread out. | h:jalalayn@76:0 h:muyassar@76:0 r:qurtubi@76:2-3 h:kashshaf@70:2 r:alusi@75:2 r:darwish@62:14
++ Cushions | ʿĀṣim al-Jaḥdarī, al-Ḥasan, Ibn Kaysān. | r:ibnkathir@62:42 r:tabari@76:19-20 r:qurtubi@76:2 r:alusi@75:3 r:durr@76:7 h:jalalayn@76:0
++ The meadows of Paradise | Saʿīd ibn Jubayr; also reported from Ibn ʿAbbās. | r:ibnkathir@62:43 r:tabari@76:2-6 r:qurtubi@76:7 r:alusi@75:3-4 r:durr@76:8
++ Raised beds or raised carpets | Al-Jubbāʾī; al-Rāzī links it to "raised beds". | r:alusi@75:3 r:qurtubi@76:3 h:razi@68:21-22
++ Wide cloth or the edge of a tent | Any broad cloth, or what hangs from a tent to the ground. | r:kashshaf@70:2-3 r:qurtubi@76:4,10 r:alusi@75:4 r:durr@76:7 r:darwish@62:14
++ A seat that flutters and flies with its occupant | Al-Ḥakīm al-Tirmidhī, relating it to the Miʿrāj rafraf. | r:qurtubi@76:14-18
+
+## 76 | The root of "rafraf"
+? From what image is the word derived?
++ Rising or a bird's fluttering | From raffa, to rise; a bird beating its wings. | r:qurtubi@76:7-9 r:alusi@75:2 r:durr@76:2-3 h:razi@68:21-22
++ Lush, fresh plants | From raffa said of growth that is luxuriant. | r:qurtubi@76:12-13 r:alusi@75:4 r:razi@68:20
+
+## 76 | Singular or plural: "rafraf khuḍr"
+? Why can "rafraf" take the plural adjective "green"?
++ A generic noun, singular "rafrafa" | A generic noun may be described by a plural. | h:durr@76:0,9 h:razi@68:22 h:alusi@75:0-1
++ A collective noun | Reported as an alternative to the generic-noun analysis. | h:ibnashur@76:2 r:durr@76:1 r:alusi@75:0 r:qurtubi@76:21 r:darwish@62:14
++ A plural, shown by its plural description | Some took it as a true plural. | h:jalalayn@76:0 r:alusi@75:1 h:durr@76:3
+
+## 76 | Why the cushions are "green"
+? What is the point of naming the colour?
++ People are most inclined to green | It accords with human nature in this world; al-Rāzī discusses why. | h:razi@68:27,31-32 r:alusi@75:23-25
++ A revealing epithet that calls the pleasing colour to mind | Green cloth was rare and worn by kings and great men. | h:ibnashur@76:2,5-9
+
+## 76 | What "ʿabqarī" is
+? What furnishing is meant by "beautiful ʿabqarī"?
++ Rich carpets (zarābī, ṭanāfis) | Ibn ʿAbbās, Qatāda, al-Ḍaḥḥāk; Saʿīd ibn Jubayr: the finest. | h:jalalayn@76:0 h:muyassar@76:0 h:ibnkathir@62:45-46 r:tabari@76:20,23-29 r:qurtubi@76:23 r:alusi@75:6 r:durr@76:18
++ Silk brocade | Mujāhid. | r:ibnkathir@62:47 r:tabari@76:30-32 r:qurtubi@76:23 r:alusi@75:7 r:durr@76:18
++ Patterned or embroidered cloth | Spread fabrics with figures; Abū ʿUbayda: entirely embroidered carpet. | h:qurtubi@76:19 r:ibnkathir@62:54 r:alusi@75:6-7 r:durr@76:18
++ Cushions, velvet or other fabric | Other reports: al-Ḥasan, Abū l-ʿĀliya; "no one knows it" (Abū Ḥazra). | r:ibnkathir@62:49-53
+
+## 76 | Where the word "ʿabqarī" comes from
+? Why is something superb called ʿabqarī?
++ From ʿAbqar, held by Arabs to be a land of jinn | Anything marvellous was ascribed to it, as if not human work. | h:kashshaf@70:3 h:razi@68:33-34 h:alusi@75:5 h:ibnashur@76:11-16 h:durr@76:17 r:qurtubi@76:27,31-33 r:darwish@62:15
++ From a place where embroidered cloth is woven | Abū ʿUbayd; some place ʿAbqar in Yemen. | r:qurtubi@76:24-26 r:ibnkathir@62:55
++ Any surpassing, precious thing or person | Al-Khalīl; the Prophet ﷺ so described ʿUmar. | r:ibnkathir@62:56-57 r:qurtubi@76:28-29 r:alusi@75:5 h:ibnashur@76:11,13 r:darwish@62:15
+
+## 76 | The form of "ʿabqarī"
+? Is it a relative adjective, and is it singular or collective?
++ A relative adjective to ʿAbqar | Attributed to the place the Arabs named. | h:razi@68:33 h:ibnashur@76:11 h:durr@76:17 h:kashshaf@70:3
++ Not a relative form, like "kursī" | Quṭrub; the sense of ascription is lost. | r:alusi@75:6,16 r:qurtubi@76:35 r:darwish@62:15
++ A collective or generic noun, singular "ʿabqariyya" | Hence the plural "ḥisān". | r:tabari@76:20 h:jalalayn@76:0 r:qurtubi@76:22 r:alusi@75:6 h:durr@76:19
++ A singular standing for the plural | Described with a plural according to sense. | h:qurtubi@76:21 h:razi@68:34 r:durr@76:20 r:alusi@75:6
+
+## 76 | Readings "rafārifa" and "ʿabāqirī"
+? Are the plural readings sound?
++ Rejected or faulted on grammar | No plural keeps the relative ending; al-Ṭabarī, al-Zajjāj and al-Rāzī object to forms of it. | h:tabari@76:35-37 h:razi@68:35-37 r:alusi@75:14 r:qurtubi@76:35 r:kashshaf@70:4
++ Explicable: matching "rafārifa" or like "karāsī" | Defences of the diptote and plural forms. | r:alusi@75:10,15-18 h:durr@76:14-15
++ Reported from the Prophet ﷺ and early readers | ʿUthmān, al-Jaḥdarī and others; al-Ṭabarī calls the Prophetic report unsound. | r:tabari@76:34 r:qurtubi@76:20,36 r:alusi@75:8-12 r:durr@76:10,13 r:razi@68:25
++ The majority reading is without alif | "Rafrafin khuḍrin wa-ʿabqariyyin". | h:tabari@76:33 r:durr@76:10,17
+
+## 76 | These furnishings against those of 55:54
+? Do the green rafraf rank below the brocade-lined couches of the first two gardens?
++ Yes: the earlier description is loftier | Linings of istabraq imply still finer outer covers. | h:ibnkathir@62:58-60 r:alusi@75:22 h:kashshaf@70:6-7
++ No: these may be the higher | Omitting the beds suggests they exceed description; rafraf is worth more than beds. | r:alusi@75:23-25 r:qurtubi@76:15
++ "Raised" rafraf shows "below them" means position | Al-Rāzī reads the lower gardens as lower in place. | h:razi@68:22
+
+## 78 | The meaning of "tabāraka"
+? What does "blessed" (tabāraka) say of the Name?
++ Exalted, transcendent | High above what does not befit it, including denial of His bounties. | h:alusi@77:0-1 h:razi@78:9
++ Abundant in blessing and good | Great good; Ibn ʿĀshūr reads an intensive form of praise. | h:ibnashur@78:2-3 r:alusi@77:2-3 h:razi@78:8
++ Permanent and firmly established | From baraka, stability; His name endures. | h:razi@78:6-7
++ Worthy of reverence, worship and thanks | Ibn Kathīr's gloss: to be obeyed, remembered and not denied. | h:ibnkathir@62:61
++ "Blessed is the mention of your Lord" | Al-Ṭabarī's paraphrase, addressed to Muḥammad ﷺ. | h:tabari@76:43
+
+## 78 | Is "name" redundant?
+? Why is blessing ascribed to the name of your Lord rather than to the Lord?
++ "Name" is extra: blessed is your Lord | Al-Rāzī calls this the well-known view. | h:jalalayn@78:0 h:razi@78:14 r:alusi@77:2 r:darwish@62:21-22
++ The name itself is blessed, so all the more the Named | A stronger, indirect way of exalting Him. | h:ibnashur@78:5-6,14 h:razi@78:15-18 h:alusi@77:1
++ "Name" means the attribute or the Named | Views al-Ālūsī lists. | r:alusi@77:2 h:qurtubi@76:39
+
+## 78 | Why the surah ends this way
+? How does the closing praise connect with what came before?
++ It sums up the surah's theme of Allah's greatness and favours | An announcement that the discourse is complete. | h:ibnashur@78:1 h:alusi@77:0
++ It returns to the opening name al-Raḥmān | All that was described came from His mercy under that name. | h:qurtubi@76:41-43 r:alusi@77:1
++ It parallels "there remains the Face of your Lord" (55:27) | One closes the favours of this world, this the Hereafter's. | h:razi@78:2,10-11
++ The greatest favour is remembering and being with Him | The gardens end with His name, which their people delight in. | h:razi@78:3,5
+
+## 78 | "Dhī" or "dhū al-jalāl"
+? Does "Owner of Majesty" describe the Lord or the name?
++ Majority "dhī": describes "your Lord" | He is the one so described. | h:qurtubi@76:40 h:durr@78:1 h:ibnashur@78:16 h:alusi@77:3 h:muyassar@78:3 h:darwish@62:21
++ Ibn ʿĀmir and the Syrians "dhū": describes "name" | Also the Syrian codex. | r:qurtubi@76:39 r:durr@78:0 r:ibnashur@78:17 r:alusi@77:3 r:kashshaf@70:7
++ Why the Face takes "dhū" (55:27) but here "dhī" | The Face is the Lord's self; the name is other than the Named. | h:razi@78:20-21 h:ibnashur@78:18
++ Whether the name is the Named | Al-Qurṭubī: the "dhū" reading supports that it is. | r:qurtubi@76:39
+
+## 78 | "Al-jalāl wa-l-ikrām"
+? What do majesty and honour mean here?
++ Greatness and grandeur | Ibn ʿAbbās. | r:ibnkathir@62:62 h:tabari@76:43,45 h:qurtubi@76:38
++ Honour due to Him from all creation | Al-Ṭabarī on al-ikrām. | h:tabari@76:43
++ Perfect attributes, and His bestowing of good | So He deserves praise and thanks. | h:ibnashur@78:21-22
++ Majestic in essence, generous in acts | Al-Qurṭubī's gloss. | h:qurtubi@76:43
+
+## 78 | Calling on "Dhū al-Jalāl wa-l-Ikrām"
+? What do the reports cited here say about invoking this name?
++ Hold fast to it in supplication | Ḥadīth "alizzū"; al-Tirmidhī faults one chain. | h:ibnkathir@62:65-72
++ Said after the prayer's salām | ʿĀʾisha's report in Muslim and the Sunan. | h:ibnkathir@62:73

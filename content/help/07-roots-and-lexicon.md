@@ -10,7 +10,9 @@ Most Arabic words are built on a root of three letters. A root page shows every 
 - Tap a word in the ayah, then **Root k-h-f: N uses, lexicon →** in the pop-up. Under it, the pop-up lists the lexicons that have the root (for example *Lane, Maqāyīs, Mufradāt +3*).
 - Tap a root in the word study table.
 - Type an address: `/root/k-h-f` (Latin letters with hyphens) or `/root/كهف` (Arabic letters).
-- On the **Roots** page (on a phone: **More › Roots**), type a root into the box.
+- **Find any root yourself** on the **Root explorer** page (on a phone: **More › Roots**; on a computer, the **Roots** link in the breadcrumb bar of any root page, or *Open the root explorer* in Search). Type the root in Arabic letters (كتب or ك ت ب) or Latin letters (k-t-b or ktb), and pick it from the list that appears as you type. The box is also at the top of every root page.
+- **Browse every root** of the Qurʾan on the Root explorer page, grouped by first letter, with the number of words from each.
+- Searching for a root (كتب or k-t-b) in **Search** shows a link to that root above the passages.
 
 ## The two tabs
 
@@ -83,11 +85,11 @@ Under each entry are **Copy with citation**, **Save** (▾ picks a collection) a
 
 ### English
 
-The Arabic lexicons have no English yet. Each card says **Arabic only · English not yet available**. When English is added for a root, the card shows it beside the Arabic, with a label saying how far it has been checked, and an **English | Arabic** switch.
+Maqāyīs, al-Mufradāt and the ʿUmda are in English (an AI translation, labelled as such) beside the Arabic, with an **English | Arabic** switch. Lisān al-ʿArab and Tāj al-ʿArūs are Arabic only for now; their cards say so.
 
 ### Lane's Lexicon
 
-- Entries show Lane's own structure: verb forms, meanings, and quoted poetry and hadith. When an entry is long, a box at the top lists Lane's **Verb forms** (I, II, III …) and the **Words** he explains. Tap one to go straight to it. On a computer, hover over one of Lane's source abbreviations to see its full name. The citation gives the page numbers; the part number is not in the digital text.
+- Entries show Lane's own structure: verb forms, meanings, and quoted poetry and hadith. When an entry is long, a box at the top lists Lane's **Verb forms** (I, II, III …) and the **Words** he explains. Tap one to go straight to it. Lane's English meanings are in **bold, highlighted**. His source codes (S, K, Msb…) are small and grey; **Hide source codes** removes them for easier reading. On a computer, hover over one to see its full name. The citation gives the page numbers; the part number is not in the digital text.
 - Lane died before finishing. From the letter ك onwards, the entries were completed from his notes and are much shorter, and many only say "See Supplement". The page tells you when this applies.
 - Roots spelled with hamza or weak letters are sometimes filed differently in Lane. If no entry is found, try a related spelling.
 

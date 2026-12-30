@@ -13,15 +13,21 @@ The home page has a short introduction, the surahs that have tafsirs (each card 
 
 - The surah menu in the top bar switches surah.
 - Under the surah name, the **Ayah** menu lists every ayah, grouped by rukūʿ. **Go to ayah** takes a number.
-- The arrows beside the ayah move to the previous (‹, on the left) or next (›, on the right) ayah, as on a phone. The ← and → keys do the same.
+- The arrows beside the ayah follow the Arabic page: **‹ on the left is the next ayah**, **› on the right is the previous one**. The ← key goes to the next ayah and → to the previous.
 - In the **Desk** layout on a wide screen, the ayah list down the left side has a filter box. Type a number or a few words.
 
 **On a phone**
 
 - The title in the top bar (for example **al-Kahf 18:10 ▾**) opens the location picker. Type a surah name or number, or type `18:10` and press Enter. Your recent places sit at the top. Tap a surah, then an ayah.
-- The **‹ ›** buttons in the top bar move to the previous and next ayah.
-- Swipe left on the ayah for the next ayah, and right for the previous one.
+- The **‹ ›** buttons in the top bar work the same way: ‹ (left) for the next ayah, › (right) for the previous.
+- Swipe right on the ayah for the next ayah (like turning a page of an Arabic book), and left for the previous one.
 - The tabs at the bottom are **Read** (the ayah, its translation and word by word), **Tafsir**, **Study**, **Lecture** and **More** (collections, topics, roots, sources, help, settings and your account).
+
+## Breadcrumbs and going back
+
+Under the top bar, a line shows where you are, for example *All surahs › 18. al-Kahf › Ayah 10 › Ibn Kathīr*. Tap any part to go up to it.
+
+When you leave a passage for another part of the site (a root, a help page, a collection), the same line shows **↩ Back to …** with the page you came from, so you can return in one tap.
 
 ## Readable addresses
 

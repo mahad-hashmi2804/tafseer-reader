@@ -8,8 +8,8 @@ Shortcuts work when you're not typing in a box.
 
 | Key | Does |
 |---|---|
-| [[←]] | Previous ayah |
-| [[→]] | Next ayah |
+| [[←]] | Next ayah (the Arabic page turns leftward) |
+| [[→]] | Previous ayah |
 | [[/]] | Search the tafsirs |
 | [[?]] | Open this manual |
 | [[Esc]] | Close a pop-up, then the Study drawer or lecture panel, or a sheet |

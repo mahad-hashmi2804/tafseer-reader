@@ -327,7 +327,7 @@ function dock() {
   const ic = (v, label, svg, cls = '') => `<button class="ic ${cls}" data-dk="${v}" aria-label="${label}" title="${label}">${svg}</button>`;
   d.innerHTML = b('fv', 'ayah', 'Ayah', fv) + b('fm', 'read', 'Tafsir', !fv && S.mode === 'read') + b('fm', 'compare', 'Compare', !fv && S.mode === 'compare') + b('fm', 'topics', 'Topics', !fv && S.mode === 'topics') + b('fm', 'words', 'Words', !fv && S.mode === 'words') +
     `<button data-dk="study" aria-pressed="${!!S.studyOpen}">Study</button><span class="sep"></span>` +
-    ic('prev', 'Previous ayah (← key)', '‹') + ic('next', 'Next ayah (→ key)', '›') +
+    ic('next', 'Next ayah (← key)', '‹') + ic('prev', 'Previous ayah (→ key)', '›') +
     ic('lec', 'Lecture', '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>', 'lk');
 }
 /* phrase-by-phrase compare: rows follow the words of the ayah each commentary quotes in {braces} */
@@ -773,7 +773,41 @@ function rootFrom(q) {
   return parts.map(p => LR[p] || LR[p.toLowerCase()] || '').join('');
 }
 const RT = {idx: null, sh: {}}, LN = {idx: null, sh: {}};
-function rootsIdx() { if (RT.idx) return RT.idx; RT.p ||= getJSON('data/roots/index.json').then(d => { RT.idx = d; render(); }).catch(() => { RT.idx = {roots: {}, shards: 64}; }); return null; }
+/* finding a root: type Arabic or Latin letters, suggestions from the Qurʾan's 1,651 roots */
+function rootMatches(q, n = 12) {
+  const I = rootsIdx(); if (!I || !q.trim()) return [];
+  const ar = /[\u0600-\u06FF]/.test(q), qa = ar ? rnorm(q.replace(/\s+/g, '')) : '', ql = q.toLowerCase().replace(/[^a-z'ʿʾ.]/g, '');
+  const out = [];
+  for (const [k, v] of Object.entries(I.roots)) {
+    const sl = rootSlug(k), flat = sl.replace(/-/g, '').toLowerCase(), hy = sl.toLowerCase();
+    const sc = ar ? (k === qa ? 0 : k.startsWith(qa) ? 1 : -1) : (flat === ql || hy === q.toLowerCase().trim() ? 0 : flat.startsWith(ql) ? 1 : -1);
+    if (sc >= 0) out.push([sc, -v[0], k, v]);
+  }
+  return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, n).map(x => ({k: x[2], n: x[3][0], disp: x[3][1]}));
+}
+function rootFinder(big) {
+  return `<form class="rootf${big ? ' big' : ''}" id="rootForm" role="search"><div class="rfwrap"><input id="rootQ" placeholder="Find a root: كتب or k-t-b" aria-label="Find a root, in Arabic or Latin letters" aria-autocomplete="list" aria-controls="rootSug" autocomplete="off" dir="auto"><ul class="rsug" id="rootSug" role="listbox" hidden></ul></div><button class="tool2">Look up</button></form>`;
+}
+function rootBrowse(I) {
+  if (!I) return loading('the list of roots');
+  const by = {}; Object.entries(I.roots).forEach(([k, v]) => (by[k[0]] ||= []).push([k, v]));
+  const ord = 'ءابتثجحخدذرزسشصضطظعغفقكلمنهوي', letters = Object.keys(by).sort((a, b) => ord.indexOf(a) - ord.indexOf(b));
+  return `<nav class="rjump" aria-label="Jump to a letter">${letters.map(l => `<a href="#rl-${l}" data-rjump="${l}" lang="ar">${l}</a>`).join('')}</nav>
+    ${letters.map(l => `<section class="rlet" id="rl-${l}"><h2><span lang="ar">${l}</span> <small>${by[l].length} roots</small></h2><div class="rlist">${by[l].sort((a, b) => a[0].localeCompare(b[0], 'ar')).map(([k, v]) => `<a href="${hrefOf('root/' + rootSlug(k))}"><b lang="ar" dir="rtl">${esc(v[1])}</b> <span>${esc(rootSlug(k))}</span> <small>${v[0]}</small></a>`).join('')}</div></section>`).join('')}`;
+}
+function rootSugDraw() {
+  const i = $('#rootQ'), ul = $('#rootSug'); if (!i || !ul) return; const m = rootMatches(i.value);
+  ul.hidden = !m.length; ul.innerHTML = m.map((r, j) => `<li role="option" id="rs-${j}"${j === 0 ? ' aria-selected="true"' : ''}><a href="${hrefOf('root/' + rootSlug(r.k))}" data-rsug="${rootSlug(r.k)}"><b lang="ar" dir="rtl">${esc(r.disp)}</b> <span>${esc(rootSlug(r.k))}</span> <small>${r.n} words</small></a></li>`).join('');
+}
+document.addEventListener('input', e => { if (e.target.id === 'rootQ') rootSugDraw(); });
+document.addEventListener('keydown', e => {
+  if (e.target.id !== 'rootQ' || !['ArrowDown', 'ArrowUp', 'Escape'].includes(e.key)) return; const ul = $('#rootSug'); if (!ul || ul.hidden) return;
+  if (e.key === 'Escape') { ul.hidden = true; return; } e.preventDefault();
+  const li = [...ul.children], c = li.findIndex(x => x.getAttribute('aria-selected') === 'true'), n = (c + (e.key === 'ArrowDown' ? 1 : -1) + li.length) % li.length;
+  li.forEach((x, j) => x.setAttribute('aria-selected', j === n ? 'true' : 'false')); e.target.setAttribute('aria-activedescendant', 'rs-' + n);
+});
+document.addEventListener('focusout', e => { if (e.target.id === 'rootQ') setTimeout(() => { const ul = $('#rootSug'); if (ul && !ul.contains(document.activeElement)) ul.hidden = true; }, 200); });
+function rootsIdx() { if (RT.idx) return RT.idx; RT.p ||= getJSON('data/roots/index.json').then(d => { RT.idx = d; render(); drawFind(); }).catch(() => { RT.idx = {roots: {}, shards: 64}; }); return null; }
 function laneIdx() { if (LN.idx) return LN.idx; LN.p ||= getJSON('data/lane/index.json').then(d => { LN.idx = d; render(); lexPopFix(); }).catch(() => { LN.idx = {roots: {}}; render(); }); return null; }
 function shard(T, url, h) { if (T.sh[h] !== undefined) return T.sh[h]; T.sh[h] = null; getJSON(url).then(d => { T.sh[h] = d; render(); }).catch(() => { T.sh[h] = {}; render(); }); return null; }
 const LATER = ['ك', 'ل', 'م', 'ن', 'ه', 'و', 'ي'];
@@ -792,8 +826,8 @@ function laneBlock(k) {
 }
 function rootPage() {
   const k = rootFrom(ROOTQ), I = rootsIdx(), ix = I && (I.roots || {})[k], disp = ix ? ix[1] : [...k].join('');
-  const look = `<form class="rootf" id="rootForm"><input id="rootQ" placeholder="e.g. كهف or k-h-f" aria-label="A root, in Arabic letters or Latin letters with hyphens" autocomplete="off" dir="auto"><button class="tool2">Look up</button></form>`;
-  if (!k) return `<div class="xpage"><h1>Roots</h1><p>Type a root as Arabic letters (كهف) or as Latin letters joined by hyphens (k-h-f). You can also tap any word of an ayah and follow its root link.</p>${look}</div>`;
+  const look = rootFinder(!k);
+  if (!k) return `<div class="xpage"><h1>Root explorer</h1><p>Look up any root: type it in Arabic letters (كهف or ك ه ف) or Latin letters (k-h-f or khf), and pick from the list. Or browse every root of the Qurʾan below, by its first letter. You can also tap any word of an ayah and follow its root link.</p>${look}${rootBrowse(I)}</div>`;
   let occ = loading('the occurrences');
   if (I && !ix) occ = '<p>This root does not occur in the Qurʾan according to the Quranic Arabic Corpus.</p>';
   else if (ix) { const h = rshardExact(k, I.shards || 64), d = shard(RT, `data/roots/s/${h}.json`, h), r = d && d[k];
@@ -817,7 +851,7 @@ function rootPage() {
   const lexP = `<section class="rsec" id="rootLex" role="tabpanel" aria-labelledby="rtab-lex" tabindex="-1"><h2>Meaning in the classical lexicons</h2><p class="sub">Only what the lexicographers wrote, with their references. Nothing here is generated.</p>
       ${lexPanel(k)}</section>`;
   rootRemember(ROOTQ, tab);
-  return `<div class="xpage rootp">${head}
+  return `<div class="xpage rootp"><div class="rptop">${look}<a class="lnk" href="${hrefOf('root/')}">Browse all roots</a></div>${head}
     ${lang.length ? `<p class="rctx">The language of ${esc(sName(+ctx[1]))} ${ctx[1]}:${ctx[2]} is discussed in ${lang.map(t => `<a href="${hrefOf(ayP(+ctx[1], +ctx[2]) + '/' + wSlug(t))}">${esc(REG(t).name)}</a>`).join(', ')}.</p>` : ''}
     ${tabs}${tab === 'lexicon' ? lexP : occP}</div>`;
 }
@@ -1503,7 +1537,7 @@ function render() {
   if (S.theme === 'light' || S.theme === 'dark') document.documentElement.dataset.theme = S.theme; else delete document.documentElement.dataset.theme;
   document.body.classList.toggle('lecpage', !!PAGE); document.body.classList.toggle('simple', !!S.simple && !PAGE && !(PH() && S.surah != null && ptab() === 'comm'));
   if (AUD) return drawAud();
-  linkPending(); offBadge();
+  linkPending(); offBadge(); drawCrumbs();
   if (PAGE) {
     header(); rail(); dock(); document.body.classList.remove('has-dock', 'sd', 'has-rail'); $('#lect').hidden = true; $('#lect').innerHTML = ''; $('#study').hidden = true;
     $('#view').dataset.mode = PAGE === 'lecture' ? 'lecture' : 'page'; document.title = pageTitle();
@@ -2332,7 +2366,12 @@ function findPanel() {
   <form class="fform" id="findForm"><input id="findQ" type="search" value="${esc(FIND.q)}" placeholder="English or Arabic, e.g. rashad, Dajjal, الرقيم" aria-label="Search text" autocomplete="off">
   <div class="frow"><div class="opts">${(opt('fscope', 'all', 'All surahs', FIND.scope) + opt('fscope', 'surah', 'This surah', FIND.scope) + opt('fscope', 'range', 'Surahs…', FIND.scope)).replace(/<button data-o=/g, '<button type="button" data-o=')}</div>${FIND.scope === 'range' ? `<input id="findR" class="frange" value="${esc(FIND.range || '')}" placeholder="e.g. 2-5 or 18" aria-label="Surah or range of surahs">` : ''}<select id="findT" aria-label="Which tafsir"><option value="">All tafsirs</option>${opts}</select></div>
   <div class="frow"><select id="findL" aria-label="Language"><option value="">English and Arabic</option><option value="en"${FIND.lang === 'en' ? ' selected' : ''}>English only</option><option value="ar"${FIND.lang === 'ar' ? ' selected' : ''}>Arabic only</option></select><label class="chk2"><input type="checkbox" id="findX"${FIND.exact ? ' checked' : ''}> Exact phrase</label><button class="tool2" type="submit">Search</button></div></form>
-  <div class="fbody">${res}<p class="srcnote">Finds passages that contain all your words, in any order. Arabic ignores vowel marks, hamza forms and the prefixes و ف ال; English ignores accents and case. A word also matches longer words that start with it.</p></div>`;
+  <div class="fbody">${findRootHit()}${res}<p class="srcnote">Looking for a word’s root rather than passages? <a href="${hrefOf('root/')}">Open the root explorer</a>.</p><p class="srcnote">Finds passages that contain all your words, in any order. Arabic ignores vowel marks, hamza forms and the prefixes و ف ال; English ignores accents and case. A word also matches longer words that start with it.</p></div>`;
+}
+function findRootHit() {   // a query that is a root (كتب, k-t-b) gets a link to the root explorer above the passages
+  const q = (FIND.q || '').trim(); if (!q || q.split(/\s+/).length > 3 || !(/^[\u0621-\u064A\s]{3,9}$/.test(q) || /^[a-z'ʿʾ]{1,3}(-[a-z'ʿʾ]{1,3}){2,3}$/i.test(q))) return '';
+  const m = rootMatches(q, 1)[0]; if (!m || (rootFrom(q) && m.k !== rnorm(rootFrom(q)))) return '';
+  return `<p class="froot"><a href="${hrefOf('root/' + rootSlug(m.k))}" data-fclose>Root <b lang="ar" dir="rtl">${esc(m.disp)}</b> (${esc(rootSlug(m.k))}): ${m.n} words in the Qurʾan, with the classical lexicons →</a></p>`;
 }
 function findResHTML(total) {   // the results: a count, then groups by surah:ayah, each result named by its tafsir (pages of 25)
   const note = FIND.note && !FIND.exact ? `<p class="srcnote">${esc(FIND.note)}</p>` : '';
@@ -2722,7 +2761,7 @@ function phShell() {
   const t = ptab(), rd = reading(), nc = nItems(lec());
   const loc = rd ? `${sName(S.surah)} ${S.surah}:${S.range ? S.range.join('–') : S.ayah}` : PAGE ? pageTitle().split(' · ')[0] : S.surah != null ? sName(S.surah) : 'All surahs';
   const back = PAGE && PAGE !== 'lecture';
-  top.innerHTML = `${back ? `<button class="pic" id="pBack" aria-label="Back">${svgI('back')}</button>` : `<a class="pic pbrand" href="${hrefOf('')}" aria-label="All surahs"><img src="assets/icon.svg" alt="" width="26" height="26"></a>`}<button class="ploc" id="pLoc" aria-haspopup="dialog" aria-label="Go to a surah or ayah. Now showing ${esc(loc)}"><span>${esc(loc)}</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>${rd ? `<button class="pic" data-dk="prev" aria-label="Previous ayah"${S.ayah <= 1 ? ' disabled' : ''}>${svgI('prev')}</button><button class="pic" data-dk="next" aria-label="Next ayah"${S.ayah >= M.ayat.length ? ' disabled' : ''}>${svgI('next')}</button>` : ''}${navigator.onLine === false ? '<span class="poff" title="You are offline. Saved surahs and pages you have opened still work.">Offline</span>' : ''}<button class="pic" id="pFind" aria-label="Search the tafsirs">${svgI('find')}</button><button class="pic phelp" id="pHelp" aria-label="Help">?</button>`;
+  top.innerHTML = `${back ? `<button class="pic" id="pBack" aria-label="Back">${svgI('back')}</button>` : `<a class="pic pbrand" href="${hrefOf('')}" aria-label="All surahs"><img src="assets/icon.svg" alt="" width="26" height="26"></a>`}<button class="ploc" id="pLoc" aria-haspopup="dialog" aria-label="Go to a surah or ayah. Now showing ${esc(loc)}"><span>${esc(loc)}</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>${rd ? `<button class="pic" data-dk="next" aria-label="Next ayah"${S.ayah >= M.ayat.length ? ' disabled' : ''}>${svgI('prev')}</button><button class="pic" data-dk="prev" aria-label="Previous ayah"${S.ayah <= 1 ? ' disabled' : ''}>${svgI('next')}</button>` : ''}${navigator.onLine === false ? '<span class="poff" title="You are offline. Saved surahs and pages you have opened still work.">Offline</span>' : ''}<button class="pic" id="pFind" aria-label="Search the tafsirs">${svgI('find')}</button><button class="pic phelp" id="pHelp" aria-label="Help">?</button>`;
   const T = [['read', 'Read'], ['comm', 'Tafsir'], ['study', 'Study'], ['lecture', 'Lecture'], ['more', 'More']];
   const cur = S.studyOpen && rd ? 'study' : SHEETK === 'more' ? 'more' : t;
   tabs.innerHTML = T.map(([k, l]) => `<button data-ptab="${k}"${cur === k ? ' aria-current="page"' : ''}${k === 'study' && !rd ? ' title="Study the last ayah you read"' : ''}>${svgI(k)}<span>${l}</span>${k === 'lecture' && nc ? `<b class="pbadge" aria-label="${nc} items">${nc}</b>` : ''}</button>`).join('');
@@ -2818,7 +2857,7 @@ document.addEventListener('touchend', e => {
   if (!SW) return; const s = SW; SW = null; const p = e.changedTouches[0], dx = p.clientX - s.x, dy = p.clientY - s.y;
   if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.6 || Date.now() - s.t > 900) return;
   const sel = window.getSelection(); if (sel && !sel.isCollapsed) return;
-  if (s.zone === 'ayah') { go(S.ayah + (dx < 0 ? 1 : -1)); return; }
+  if (s.zone === 'ayah') { go(S.ayah + (dx > 0 ? 1 : -1)); return; }   // like turning an Arabic page: swipe right for the next ayah
   const ch = S.cmp.map(REG).filter(t => t && M.index[t.key]); if (ch.length < 2) return;
   const i = Math.max(0, ch.findIndex(t => t.key === S.cmpOne)), j = (i + (dx < 0 ? 1 : -1) + ch.length) % ch.length; S.cmpOne = ch[j].key; render(); window.scrollTo({top: 0});
 }, {passive: true});
@@ -2853,7 +2892,9 @@ document.addEventListener('click', e => {
   if (b.id === 'ppNotes' && PRES) { PRES.notes = !PRES.notes; return drawPres(); }
   if (b.hasAttribute('data-cbx')) { e.stopPropagation(); if (CLIP && CLIP.kind === 'phrase') pselClear(true); $('#clipbar').hidden = true; document.querySelectorAll('.row.on').forEach(r => r.classList.remove('on')); return; }
 }, true);
-document.addEventListener('submit', e => { if (e.target.id !== 'rootForm') return; e.preventDefault(); const q = $('#rootQ').value.trim(), r = rootFrom(q); if (r) nav('root/' + rootSlug(r)); });
+document.addEventListener('submit', e => { if (e.target.id !== 'rootForm') return; e.preventDefault(); const q = $('#rootQ').value.trim(), ul = $('#rootSug'), sel = ul && !ul.hidden && ul.querySelector('[aria-selected=true] a'), m = rootMatches(q, 1), r = rootFrom(q), I = rootsIdx();
+  const dest = sel ? sel.dataset.rsug : I && r && !(I.roots || {})[rnorm(r)] && m.length ? rootSlug(m[0].k) : r ? rootSlug(r) : m.length ? rootSlug(m[0].k) : '';
+  if (dest) nav('root/' + dest); });
 document.addEventListener('input', e => { if (e.target.id === 'plq') { const l = $('#plList'); if (l) l.innerHTML = plList(e.target.value); } });
 document.addEventListener('submit', e => {
   if (e.target.id !== 'plForm') return; e.preventDefault(); const q = $('#plq').value.trim(), m = q.match(/^(.+?)[\s:.]+(\d{1,3})$/);
@@ -3327,6 +3368,38 @@ function restoreSY(y) {   // wait until the page is tall enough (the surah or ta
   const f = () => { if (document.documentElement.scrollHeight - innerHeight >= y - 2 || Date.now() - t0 > 2500) window.scrollTo(0, y); else setTimeout(f, 80); };
   setTimeout(f, 40);
 }
+/* breadcrumbs: where this page sits (All surahs › al-Kahf › 18:10 › Ibn Kathīr), plus a way back to the page the reader came from */
+let ORIGIN = null;
+const crumbKind = p => { const r = parseRoute(p || ''); return r.page === 'surah' ? 'surah' : r.page; };
+function trackOrigin(prevP, p) {
+  if (prevP == null) return; const k0 = crumbKind(prevP), k1 = crumbKind(p);
+  if (k1 === 'home' || (ORIGIN && ORIGIN.p.split('?')[0] === p.split('?')[0])) { ORIGIN = null; return; }
+  if (['tour', 'audience', 'notfound'].includes(k0) || /^search/.test(prevP) || /^settings/.test(prevP)) return;
+  if (k0 !== k1) ORIGIN = {p: prevP, t: (document.title || '').split(' · ').slice(0, -1).join(' · ') || 'the previous page'};
+}
+function crumbList() {
+  const L = [['All surahs', '']], cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+  if (PAGE === 'root') { L.push(['Roots', null]); if (ROOTQ) L.push([`Root ${ROOTQ}`, 'root/' + ROOTQ], [ROOTTAB === 'lexicon' ? 'Meaning & lexicons' : 'Occurrences', null]); }
+  else if (PAGE === 'help') { L.push(['Help', HELPQ ? 'help' : null]); const t = HELPQ && HELP && helpT(HELPQ); if (t) L.push([t.title, null]); }
+  else if (PAGE === 'lecture') L.push(['Lecture planner', null], [isInbox(lec()) ? 'Saved' : lec().title, null]);
+  else if (PAGE === 'collections') { L.push(['Collections', COLCUR ? 'collections' : null]); if (COLCUR) L.push([COLCUR.title, null]); }
+  else if (PAGE === 'sources') { L.push(['Sources', SRCW && SRCW !== '?' ? 'sources' : null]); if (SRCW && SRCW !== '?') L.push([REG(SRCW) ? REG(SRCW).name : LEXSRC.includes(SRCW) ? lexM(SRCW).title_tr : SRCW, null]); }
+  else if (PAGE === 'topics') L.push(['Topics', null]);
+  else if (PAGE === 'shared') L.push(['Shared lecture', null]);
+  else if (PAGE === 'notfound') L.push(['Page not found', null]);
+  else if (S.surah != null && M) {
+    const info = surahInfo(S.surah), a = S.range ? S.range.join('–') : S.ayah, w = S.mode === 'read' ? (REG(S.taf) || {}).name : {compare: 'Compare', topics: 'Topics', words: 'Word study'}[S.mode];
+    L.push([`${S.surah}. ${info.name}`, surP(S.surah)], [`Ayah ${a}`, w && !S.simple ? ayP(S.surah, S.ayah) : null]); if (w && !S.simple) L.push([w, null]);
+  }
+  L[L.length - 1][1] = null; return L;
+}
+function drawCrumbs() {
+  const el = $('#crumbs'); if (!el) return; const home = !PAGE && S.surah == null;
+  if (home || PRES) { el.hidden = true; el.innerHTML = ''; return; }
+  const L = crumbList(), back = ORIGIN && ORIGIN.p.split('?')[0] !== curPath().split('?')[0] ? ORIGIN : null;
+  el.hidden = false;
+  el.innerHTML = `<div class="wrap"><ol>${L.map(([t, h], i) => `<li>${h != null ? `<a href="${hrefOf(h)}">${esc(t)}</a>` : `<span${i === L.length - 1 ? ' aria-current="page"' : ''}>${esc(t)}</span>`}</li>`).join('')}</ol>${back ? `<a class="crback" href="${hrefOf(back.p)}" title="Return to ${esc(back.t)}">↩ Back to <b>${esc(back.t)}</b></a>` : ''}</div>`;
+}
 function pageTitle() {
   const T = CAT.site.title, cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   if (PAGE === 'lecture') return `${isInbox(lec()) ? 'Saved' : lec().title} · Lecture planner · ${T}`;
@@ -3342,7 +3415,7 @@ function pageTitle() {
   return `${cap(info.name)} ${S.surah}:${S.range ? S.range.join('–') : S.ayah}${w && !S.simple ? ' · ' + w : ''} · ${T}`;
 }
 async function route() {
-  const p = curPath(); if (p === LASTP) return; const prevP = LASTP; LASTP = p; NAVREP = true;
+  const p = curPath(); if (p === LASTP) return; const prevP = LASTP; LASTP = p; NAVREP = true; trackOrigin(prevP, p);
   if (!INNAV && prevP != null) restoreSY(history.state && history.state.sy);
   if (document.activeElement && document.activeElement.blur && document.activeElement !== document.body) document.activeElement.blur();
   const r = parseRoute(p); OVER = '';
@@ -3525,7 +3598,7 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => {
   if (PRES || AUD) { const P = AUD || PRES; if (e.key === 'Escape') { if (PRES && PRES.set) { PRES.set = false; drawPres(); } else if (PRES) endPresent(); return; } if (e.target.closest('select,input,textarea')) return;
     if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key) && !(e.key === 'Enter' && e.target.closest('button'))) { e.preventDefault(); pgo(P.i + 1); } else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); pgo(P.i - 1); } else if (e.key === 'Home') pgo(0); else if (e.key === 'End') pgo(P.slides.length - 1); else if (AUD && (e.key === 'f' || e.key === 'F')) audFull(); return; }
-  if (e.target.closest('input,textarea,select') || S.surah == null) return; if (e.key === 'ArrowLeft') go(S.ayah - 1); if (e.key === 'ArrowRight') go(S.ayah + 1); if (e.key === 'Escape') { if (!$('#pop').hidden) $('#pop').hidden = true; else if (S.studyOpen || S.lecOpen) { S.studyOpen = S.lecOpen = false; render(); } } });
+  if (e.target.closest('input,textarea,select') || S.surah == null) return; if (e.key === 'ArrowLeft') go(S.ayah + 1); if (e.key === 'ArrowRight') go(S.ayah - 1); /* the Arabic page: left is next */ if (e.key === 'Escape') { if (!$('#pop').hidden) $('#pop').hidden = true; else if (S.studyOpen || S.lecOpen) { S.studyOpen = S.lecOpen = false; render(); } } });
 document.addEventListener('input', e => { if (e.target.id === 'rfind') { const q = enNorm(e.target.value.trim()); $('#rail').querySelectorAll('li').forEach(li => { const a = li.firstElementChild; li.hidden = !!q && a.dataset.ra !== q && !enNorm(a.textContent).includes(q); }); return; } if (e.target.id === 'sfind') $('#allgrid').innerHTML = allGrid(e.target.value); });
 document.addEventListener('change', async e => {
   if (e.target.id === 'ayahSel') return go(+e.target.value);

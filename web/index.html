@@ -41,9 +41,9 @@
       <h1 class="stitle" id="stitle"></h1>
       <div class="navrow"><div class="pick"><label for="ayahSel">Ayah</label><select id="ayahSel" aria-label="Choose ayah"></select></div><form class="goto" id="goto"><label for="gotoIn">Go to ayah</label><input id="gotoIn" type="number" min="1" inputmode="numeric"></form></div>
       <div class="hero">
-        <button class="arrow" id="prev" aria-label="Previous ayah" title="Previous ayah (← key)">‹</button>
+        <button class="arrow" id="prev" aria-label="Previous ayah" title="Previous ayah (→ key)">›</button>
         <div class="ay"><div class="ayah-ar" id="ayahAr"></div><div id="ayahTr"></div><div class="aytools"><span class="aref" id="ayahRef"></span><button class="tool" id="studyBtn" aria-expanded="false" aria-controls="study">Study</button></div></div>
-        <button class="arrow" id="next" aria-label="Next ayah" title="Next ayah (→ key)">›</button>
+        <button class="arrow" id="next" aria-label="Next ayah" title="Next ayah (← key)">‹</button>
       </div>
     </div>
     <div class="home-hero" id="homeHead" hidden><h2>{{title}}</h2><p>{{tagline}}</p></div>
@@ -54,6 +54,7 @@
   </div></div>
 <div class="pbanner" id="pbanner" role="note" hidden></div>
 <div class="sban" id="sban" role="note" hidden></div>
+<nav class="crumbs" id="crumbs" aria-label="Breadcrumb" hidden></nav>
 <main><div class="wrap" id="view"><p class="loading">Loading…</p></div></main>
 <nav class="dock" id="dock" hidden aria-label="Focus controls"></nav>
 <div class="pop" id="pop" hidden></div>
